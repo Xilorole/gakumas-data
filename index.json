@@ -1,5 +1,19 @@
 [
   {
+    "path": "アイドルコミュ/その他/bsauto_ume_1.json",
+    "segments": [
+      "アイドルコミュ",
+      "その他",
+      "bsauto_ume_1"
+    ],
+    "session": "bsauto_ume_1",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-08T22:22:20.257324+00:00",
+    "line_count": 0,
+    "needs_review": 0
+  },
+  {
     "path": "アイドルコミュ/月村手毬/親愛度/STEP2/第20話.json",
     "segments": [
       "アイドルコミュ",
@@ -9,7 +23,7 @@
       "第20話"
     ],
     "session": "temari_20",
-    "exported_at": "2026-07-14T22:58:54.772188+00:00",
+    "exported_at": "2026-09-18T15:50:50.249705+00:00",
     "line_count": 61,
     "needs_review": 0,
     "share_id": "temari_20"
@@ -24,7 +38,7 @@
       "第21話"
     ],
     "session": "temari_21",
-    "exported_at": "2026-07-14T22:58:55.232948+00:00",
+    "exported_at": "2026-09-18T15:50:50.251486+00:00",
     "line_count": 46,
     "needs_review": 0,
     "share_id": "temari_21"
@@ -39,7 +53,7 @@
       "第22話"
     ],
     "session": "temari_22",
-    "exported_at": "2026-07-14T22:58:55.678061+00:00",
+    "exported_at": "2026-09-18T15:50:50.253068+00:00",
     "line_count": 49,
     "needs_review": 0,
     "share_id": "temari_22"
@@ -54,7 +68,7 @@
       "第23話"
     ],
     "session": "temari_23",
-    "exported_at": "2026-07-14T22:58:56.121389+00:00",
+    "exported_at": "2026-09-18T15:50:50.255409+00:00",
     "line_count": 112,
     "needs_review": 5,
     "share_id": "temari_23"
@@ -84,7 +98,7 @@
       "第25話"
     ],
     "session": "temari_25",
-    "exported_at": "2026-07-14T22:58:56.998834+00:00",
+    "exported_at": "2026-09-18T15:50:50.259114+00:00",
     "line_count": 82,
     "needs_review": 0,
     "share_id": "temari_25"
@@ -99,7 +113,7 @@
       "第26話"
     ],
     "session": "temari_26",
-    "exported_at": "2026-07-14T22:58:57.439235+00:00",
+    "exported_at": "2026-09-18T15:50:50.261656+00:00",
     "line_count": 95,
     "needs_review": 0,
     "share_id": "temari_26"
@@ -129,7 +143,7 @@
       "第28話"
     ],
     "session": "temari_28",
-    "exported_at": "2026-07-14T22:58:58.326290+00:00",
+    "exported_at": "2026-09-18T15:50:50.264586+00:00",
     "line_count": 61,
     "needs_review": 0,
     "share_id": "temari_28"
@@ -144,7 +158,7 @@
       "1話"
     ],
     "session": "hiro_michinaru_1",
-    "exported_at": "2026-06-16T07:16:38.923391+00:00",
+    "exported_at": "2026-09-18T15:50:50.265785+00:00",
     "line_count": 43,
     "needs_review": 0,
     "share_id": "hiro_michinaru_1"
@@ -174,7 +188,7 @@
       "3話"
     ],
     "session": "hiro_michinaru_3",
-    "exported_at": "2026-06-16T07:16:38.844782+00:00",
+    "exported_at": "2026-09-18T15:50:50.267816+00:00",
     "line_count": 35,
     "needs_review": 0,
     "share_id": "hiro_michinaru_3"
@@ -189,7 +203,7 @@
       "1話"
     ],
     "session": "hiro_garakuta_1",
-    "exported_at": "2026-06-15T14:06:33.740580+00:00",
+    "exported_at": "2026-09-18T15:50:50.269260+00:00",
     "line_count": 52,
     "needs_review": 0,
     "share_id": "hiro_garakuta_1"
@@ -204,7 +218,7 @@
       "2話"
     ],
     "session": "hiro_garakuta_2",
-    "exported_at": "2026-06-16T07:16:39.004139+00:00",
+    "exported_at": "2026-09-18T15:50:50.270461+00:00",
     "line_count": 32,
     "needs_review": 0,
     "share_id": "hiro_garakuta_2"
@@ -219,7 +233,7 @@
       "3話"
     ],
     "session": "hiro_garakuta_3",
-    "exported_at": "2026-06-16T07:16:38.964237+00:00",
+    "exported_at": "2026-09-18T15:50:50.271702+00:00",
     "line_count": 40,
     "needs_review": 0,
     "share_id": "hiro_garakuta_3"
@@ -234,7 +248,7 @@
       "1話"
     ],
     "session": "hiro_contrast_1",
-    "exported_at": "2026-06-15T14:06:33.632670+00:00",
+    "exported_at": "2026-09-18T15:50:50.272780+00:00",
     "line_count": 41,
     "needs_review": 0,
     "share_id": "hiro_contrast_1"
@@ -264,7 +278,7 @@
       "3話"
     ],
     "session": "hiro_contrast_3",
-    "exported_at": "2026-06-16T07:16:38.332367+00:00",
+    "exported_at": "2026-09-18T15:50:50.274917+00:00",
     "line_count": 48,
     "needs_review": 0,
     "share_id": "hiro_contrast_3"
@@ -279,7 +293,7 @@
       "1話"
     ],
     "session": "hiro_sunfaded_1",
-    "exported_at": "2026-06-16T07:16:38.679657+00:00",
+    "exported_at": "2026-09-18T15:50:50.276157+00:00",
     "line_count": 36,
     "needs_review": 0,
     "share_id": "hiro_sunfaded_1"
@@ -294,7 +308,7 @@
       "2話"
     ],
     "session": "hiro_sunfaded_2",
-    "exported_at": "2026-06-16T07:16:38.638534+00:00",
+    "exported_at": "2026-09-18T15:50:50.277251+00:00",
     "line_count": 41,
     "needs_review": 0,
     "share_id": "hiro_sunfaded_2"
@@ -324,7 +338,7 @@
       "1話"
     ],
     "session": "hiro_happymille_1",
-    "exported_at": "2026-06-15T14:06:33.849259+00:00",
+    "exported_at": "2026-09-18T15:50:50.279257+00:00",
     "line_count": 36,
     "needs_review": 0,
     "share_id": "hiro_happymille_1"
@@ -339,7 +353,7 @@
       "2話"
     ],
     "session": "hiro_happymille_2",
-    "exported_at": "2026-07-03T22:44:49.921064+00:00",
+    "exported_at": "2026-09-18T15:50:50.280306+00:00",
     "line_count": 38,
     "needs_review": 0,
     "share_id": "hiro_happymille_2"
@@ -354,7 +368,7 @@
       "3話"
     ],
     "session": "hiro_happymille_3",
-    "exported_at": "2026-06-15T14:06:33.923130+00:00",
+    "exported_at": "2026-09-18T15:50:50.281467+00:00",
     "line_count": 36,
     "needs_review": 0,
     "share_id": "hiro_happymille_3"
@@ -369,7 +383,7 @@
       "1話"
     ],
     "session": "hiro_miracle_1",
-    "exported_at": "2026-06-15T14:06:34.180839+00:00",
+    "exported_at": "2026-09-18T15:50:50.282507+00:00",
     "line_count": 41,
     "needs_review": 0,
     "share_id": "hiro_miracle_1"
@@ -384,7 +398,7 @@
       "2話"
     ],
     "session": "hiro_miracle_2",
-    "exported_at": "2026-06-16T07:16:38.764836+00:00",
+    "exported_at": "2026-09-18T15:50:50.283917+00:00",
     "line_count": 48,
     "needs_review": 0,
     "share_id": "hiro_miracle_2"
@@ -399,7 +413,7 @@
       "3話"
     ],
     "session": "hiro_miracle_3",
-    "exported_at": "2026-06-15T14:06:34.255009+00:00",
+    "exported_at": "2026-09-18T15:50:50.284983+00:00",
     "line_count": 36,
     "needs_review": 0,
     "share_id": "hiro_miracle_3"
@@ -414,7 +428,7 @@
       "1話"
     ],
     "session": "hiro_koukei_1",
-    "exported_at": "2026-06-15T14:06:33.959502+00:00",
+    "exported_at": "2026-09-18T15:50:50.285882+00:00",
     "line_count": 30,
     "needs_review": 0,
     "share_id": "hiro_koukei_1"
@@ -429,7 +443,7 @@
       "2話"
     ],
     "session": "hiro_koukei_2",
-    "exported_at": "2026-06-15T14:06:33.995972+00:00",
+    "exported_at": "2026-09-18T15:50:50.287041+00:00",
     "line_count": 52,
     "needs_review": 0,
     "share_id": "hiro_koukei_2"
@@ -444,7 +458,7 @@
       "3話"
     ],
     "session": "hiro_koukei_3",
-    "exported_at": "2026-06-15T14:06:34.031960+00:00",
+    "exported_at": "2026-09-18T15:50:50.288263+00:00",
     "line_count": 38,
     "needs_review": 0,
     "share_id": "hiro_koukei_3"
@@ -730,7 +744,7 @@
       "第12話"
     ],
     "session": "hiro_12",
-    "exported_at": "2026-06-13T12:22:11.717532+00:00",
+    "exported_at": "2026-09-18T15:50:50.295917+00:00",
     "line_count": 45,
     "needs_review": 0,
     "share_id": "hiro_12"
@@ -745,7 +759,7 @@
       "第13話"
     ],
     "session": "hiro_13",
-    "exported_at": "2026-06-15T14:06:32.770447+00:00",
+    "exported_at": "2026-09-18T15:50:50.297461+00:00",
     "line_count": 69,
     "needs_review": 0,
     "share_id": "hiro_13"
@@ -775,7 +789,7 @@
       "第15話"
     ],
     "session": "hiro_15",
-    "exported_at": "2026-06-16T07:16:39.606047+00:00",
+    "exported_at": "2026-09-18T15:50:50.299406+00:00",
     "line_count": 25,
     "needs_review": 0,
     "share_id": "hiro_15"
@@ -805,7 +819,7 @@
       "第17話"
     ],
     "session": "hiro_17",
-    "exported_at": "2026-06-15T14:06:32.903780+00:00",
+    "exported_at": "2026-09-18T15:50:50.301711+00:00",
     "line_count": 67,
     "needs_review": 0,
     "share_id": "hiro_17"
@@ -820,7 +834,7 @@
       "第18話"
     ],
     "session": "hiro_18",
-    "exported_at": "2026-07-03T22:44:50.368322+00:00",
+    "exported_at": "2026-09-18T15:50:50.302614+00:00",
     "line_count": 18,
     "needs_review": 0,
     "share_id": "hiro_18"
@@ -835,7 +849,7 @@
       "第19話"
     ],
     "session": "hiro_19",
-    "exported_at": "2026-06-13T12:08:31.136384+00:00",
+    "exported_at": "2026-09-18T15:50:50.303708+00:00",
     "line_count": 39,
     "needs_review": 0,
     "share_id": "hiro_19"
@@ -850,7 +864,7 @@
       "第20話"
     ],
     "session": "hiro_20",
-    "exported_at": "2026-06-16T07:16:39.409181+00:00",
+    "exported_at": "2026-09-18T15:50:50.305217+00:00",
     "line_count": 72,
     "needs_review": 0,
     "share_id": "hiro_20"
@@ -880,7 +894,7 @@
       "第22話"
     ],
     "session": "hiro_22",
-    "exported_at": "2026-06-16T07:16:39.329249+00:00",
+    "exported_at": "2026-09-18T15:50:50.307685+00:00",
     "line_count": 77,
     "needs_review": 0,
     "share_id": "hiro_22"
@@ -910,7 +924,7 @@
       "第24話"
     ],
     "session": "hiro_24",
-    "exported_at": "2026-06-15T14:06:33.140391+00:00",
+    "exported_at": "2026-09-18T15:50:50.310928+00:00",
     "line_count": 79,
     "needs_review": 0,
     "share_id": "hiro_24"
@@ -925,7 +939,7 @@
       "第25話"
     ],
     "session": "hiro_25",
-    "exported_at": "2026-06-16T07:16:39.207613+00:00",
+    "exported_at": "2026-09-18T15:50:50.312670+00:00",
     "line_count": 79,
     "needs_review": 0,
     "share_id": "hiro_25"
@@ -940,7 +954,7 @@
       "第26話"
     ],
     "session": "hiro_26",
-    "exported_at": "2026-06-15T14:06:33.211238+00:00",
+    "exported_at": "2026-09-18T15:50:50.314459+00:00",
     "line_count": 79,
     "needs_review": 0,
     "share_id": "hiro_26"
@@ -955,7 +969,7 @@
       "第27話"
     ],
     "session": "hiro_27",
-    "exported_at": "2026-07-03T22:44:50.801229+00:00",
+    "exported_at": "2026-09-18T15:50:50.316070+00:00",
     "line_count": 67,
     "needs_review": 0,
     "share_id": "hiro_27"
@@ -970,7 +984,7 @@
       "第28話"
     ],
     "session": "hiro_28",
-    "exported_at": "2026-06-16T07:16:38.157896+00:00",
+    "exported_at": "2026-09-18T15:50:50.317584+00:00",
     "line_count": 58,
     "needs_review": 0,
     "share_id": "hiro_28"
@@ -985,7 +999,7 @@
       "第29話"
     ],
     "session": "hiro_29",
-    "exported_at": "2026-06-16T07:16:38.116415+00:00",
+    "exported_at": "2026-09-18T15:50:50.319303+00:00",
     "line_count": 79,
     "needs_review": 0,
     "share_id": "hiro_29"
@@ -1000,7 +1014,7 @@
       "第30話"
     ],
     "session": "hiro_30",
-    "exported_at": "2026-06-16T07:16:38.072341+00:00",
+    "exported_at": "2026-09-18T15:50:50.321007+00:00",
     "line_count": 79,
     "needs_review": 0,
     "share_id": "hiro_30"
@@ -1015,7 +1029,7 @@
       "第31話"
     ],
     "session": "hiro_31",
-    "exported_at": "2026-06-16T07:16:38.031821+00:00",
+    "exported_at": "2026-09-18T15:50:50.322692+00:00",
     "line_count": 80,
     "needs_review": 0,
     "share_id": "hiro_31"
@@ -1030,7 +1044,7 @@
       "第32話"
     ],
     "session": "hiro_32",
-    "exported_at": "2026-06-16T07:16:37.989757+00:00",
+    "exported_at": "2026-09-18T15:50:50.324380+00:00",
     "line_count": 74,
     "needs_review": 0,
     "share_id": "hiro_32"
@@ -1045,7 +1059,7 @@
       "第33話"
     ],
     "session": "hiro_33",
-    "exported_at": "2026-06-16T07:16:37.947733+00:00",
+    "exported_at": "2026-09-18T15:50:50.325620+00:00",
     "line_count": 47,
     "needs_review": 0,
     "share_id": "hiro_33"
@@ -1075,7 +1089,7 @@
       "第35話"
     ],
     "session": "hiro_35",
-    "exported_at": "2026-06-16T07:16:37.865042+00:00",
+    "exported_at": "2026-09-18T15:50:50.328671+00:00",
     "line_count": 83,
     "needs_review": 0,
     "share_id": "hiro_35"
@@ -1105,7 +1119,7 @@
       "第37話"
     ],
     "session": "hiro_37",
-    "exported_at": "2026-06-16T07:16:39.084775+00:00",
+    "exported_at": "2026-09-18T15:50:50.331325+00:00",
     "line_count": 71,
     "needs_review": 0,
     "share_id": "hiro_37"
