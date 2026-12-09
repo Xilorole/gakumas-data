@@ -3,15 +3,15 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-06-15T14:06:32.462779+00:00",
-  "line_count": 84,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T17:36:29.939738+00:00",
+  "line_count": 88,
+  "needs_review": 1,
   "lines": [
     {
       "index": 1,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ねぇ、プロデューサー。"
+      "text": "ねえ、プロデューサー。"
     },
     {
       "index": 2,
@@ -53,7 +53,8 @@
       "index": 8,
       "type": "dialogue",
       "speaker": "広",
-      "text": "アイドルを目指すために入った\nって答えたら……"
+      "text": "アイドルを《《目指すため》》に入った\nって答えたら……",
+      "needs_review": true
     },
     {
       "index": 9,
@@ -233,7 +234,8 @@
       "index": 38,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……うん。"
+      "text": "……うん。",
+      "inner_voice": true
     },
     {
       "index": 39,
@@ -274,7 +276,7 @@
       "index": 45,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……むぅ。"
+      "text": "……むう。"
     },
     {
       "index": 46,
@@ -392,122 +394,143 @@
     },
     {
       "index": 65,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "……ずっと聞けずにいたんだけど。"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 66,
       "type": "dialogue",
       "speaker": "広",
-      "text": "あの時、どうしてわたしを\nプロデュースしてくれる気になったの？"
+      "text": "……ずっと聞けずにいたんだけど。"
     },
     {
       "index": 67,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしのことが、好みだったから？"
+      "text": "あの時、どうしてわたしを\nプロデュースしてくれる気になったの？"
     },
     {
       "index": 68,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "いままでは……自分でも、\nよくわからなかったんです。"
+      "speaker": "広",
+      "text": "わたしのことが、好みだったから？"
     },
     {
       "index": 69,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "どうしてこんなに意味不明で\n見込みのない生徒を、と。"
+      "text": "いままでは……自分でも、\nよくわからなかったんです。"
     },
     {
       "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうしてこんなに意味不明で\n見込みのない生徒を、と。"
+    },
+    {
+      "index": 71,
       "type": "dialogue",
       "speaker": "広",
       "text": "今日のプロデューサーは特別ひどい。"
     },
     {
-      "index": 71,
+      "index": 72,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "ようやく、適切な言葉を見つけました。"
     },
     {
-      "index": 72,
+      "index": 73,
       "type": "choice",
       "text": "趣味です"
-    },
-    {
-      "index": 73,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "……趣味ならしょうがない。"
     },
     {
       "index": 74,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "自分の手でトップアイドルを\n育てるのが、俺の夢なんです。"
+      "text": "ようやく、適切な言葉を見つけました。"
     },
     {
       "index": 75,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしはきっと、\n夢の役には立たないね。"
+      "text": "……趣味ならしょうがない。"
     },
     {
       "index": 76,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "それでもいいんです。趣味なので。"
+      "text": "自分の手でトップアイドルを\n育てるのが、俺の夢なんです。"
     },
     {
       "index": 77,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……趣味ならしょうがない。"
+      "text": "わたしはきっと、\n夢の役には立たないね。"
     },
     {
       "index": 78,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "趣味だからこそ、\n本気でプロデュースをします。"
+      "text": "それでもいいんです。趣味なので。"
     },
     {
       "index": 79,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……うん。"
+      "text": "……趣味ならしょうがない。"
     },
     {
       "index": 80,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "新鮮で、苦しくて、ままならない。\nそんな日々を期待していますよ。"
+      "text": "趣味だからこそ、\n本気でプロデュースをします。"
     },
     {
       "index": 81,
       "type": "dialogue",
       "speaker": "広",
-      "text": "任せて。"
+      "text": "……うん。"
     },
     {
       "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "新鮮で、苦しくて、ままならない。\nそんな日々を期待していますよ。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "任せて。"
+    },
+    {
+      "index": 84,
       "type": "dialogue",
       "speaker": "広",
       "text": "きっと、すごく楽しいよ。"
     },
     {
-      "index": 83,
+      "index": 85,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 86,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "一度、レポートをまとめなおそう。"
     },
     {
-      "index": 84,
+      "index": 87,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "少し、篠澤さんのことがわかってきた。\n……不要な資料を処分しよう。"
+    },
+    {
+      "index": 88,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

@@ -3,8 +3,8 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-06-13T12:08:31.098949+00:00",
-  "line_count": 63,
+  "exported_at": "2026-12-09T17:36:28.167383+00:00",
+  "line_count": 67,
   "needs_review": 0,
   "lines": [
     {
@@ -137,7 +137,7 @@
       "index": 22,
       "type": "dialogue",
       "speaker": "広",
-      "text": "いめーじ、とれ一にんぐ？"
+      "text": "いめーじ、とれーにんぐ？"
     },
     {
       "index": 23,
@@ -226,163 +226,184 @@
       "index": 37,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……プロデューサー。"
+      "text": "わたしに才能がなくて\nアイドルになれないこと？"
     },
     {
       "index": 38,
       "type": "dialogue",
       "speaker": "広",
-      "text": "えっと……ごめんなさい。心配させた。"
+      "text": "……プロデューサー。"
     },
     {
       "index": 39,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "えっと……ごめんなさい。心配させた。"
+    },
+    {
+      "index": 40,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "いえ。そういうわけですので、\n食事習慣について確認させてください。"
     },
     {
-      "index": 40,
+      "index": 41,
       "type": "dialogue",
       "speaker": "広",
       "text": "いいよ。ちょうど朝ごはんの時間\nだから、一緒に食べよう。"
     },
     {
-      "index": 41,
+      "index": 42,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 43,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "……篠澤さん、これは？"
     },
     {
-      "index": 42,
+      "index": 44,
       "type": "dialogue",
       "speaker": "広",
       "text": "トップアイドル養成ごはん。"
     },
     {
-      "index": 43,
+      "index": 45,
       "type": "dialogue",
       "speaker": "広",
       "text": "わたしは深く反省した。\nアイドルには、健全な肉体が必要。"
     },
     {
-      "index": 44,
+      "index": 46,
       "type": "dialogue",
       "speaker": "広",
       "text": "このごはんとドリンクで、\n健康になる。"
     },
     {
-      "index": 45,
+      "index": 47,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "後で成分分析をさせてください。"
     },
     {
-      "index": 46,
+      "index": 48,
       "type": "dialogue",
       "speaker": "広",
       "text": "いいけど……\nプロデューサー、疑い深いね。"
     },
     {
-      "index": 47,
+      "index": 49,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "……当然の警戒だと思いますが。\nその、味はどうなのですか？"
     },
     {
-      "index": 48,
+      "index": 50,
       "type": "dialogue",
       "speaker": "広",
       "text": "とっても不思議な味。"
     },
     {
-      "index": 49,
+      "index": 51,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "食事でストレスをためるのは\n本末転倒ですよ。"
     },
     {
-      "index": 50,
+      "index": 52,
       "type": "dialogue",
       "speaker": "広",
       "text": "プロデューサー、わたしはね。"
     },
     {
-      "index": 51,
+      "index": 53,
       "type": "dialogue",
       "speaker": "広",
       "text": "ちっともアイドルに向いてなくて、\nなにをやってもうまくいかなくて。"
     },
     {
-      "index": 52,
+      "index": 54,
       "type": "dialogue",
       "speaker": "広",
       "text": "心配されるばかりで、\n誰にも期待されない今が。"
     },
     {
-      "index": 53,
+      "index": 55,
       "type": "dialogue",
       "speaker": "広",
       "text": "一番下から一歩ずつ、\n上っていこうとしてる今が。"
     },
     {
-      "index": 54,
+      "index": 56,
       "type": "dialogue",
       "speaker": "広",
       "text": "とても幸せ。"
     },
     {
-      "index": 55,
+      "index": 57,
       "type": "dialogue",
       "speaker": "広",
       "text": "だから、大丈夫。"
     },
     {
-      "index": 56,
+      "index": 58,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "……プロデュースを引き受けた今も、\nあなたのことがわかりません。"
     },
     {
-      "index": 57,
+      "index": 59,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "ただ……1つだけ共感できることが\nあるとするなら。"
     },
     {
-      "index": 58,
+      "index": 60,
       "type": "dialogue",
       "speaker": "広",
       "text": "するなら？"
     },
     {
-      "index": 59,
+      "index": 61,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "困難な仕事は、とても楽しい。"
     },
     {
-      "index": 60,
+      "index": 62,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "張り切っていきましょう、お互いに。"
     },
     {
-      "index": 61,
+      "index": 63,
       "type": "dialogue",
       "speaker": "広",
       "text": "うんっ！"
     },
     {
-      "index": 62,
+      "index": 64,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 65,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "今日のプロデュース状況を\nメモしておこう。"
     },
     {
-      "index": 63,
+      "index": 66,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "とにかく、レッスンに耐えうる\n体力を早急につけてもらわねば……！"
+    },
+    {
+      "index": 67,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

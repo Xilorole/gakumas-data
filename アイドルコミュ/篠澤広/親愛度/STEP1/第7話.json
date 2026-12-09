@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-06-16T07:16:40.008292+00:00",
-  "line_count": 65,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T17:36:30.527170+00:00",
+  "line_count": 68,
+  "needs_review": 4,
   "lines": [
     {
       "index": 1,
@@ -41,7 +41,7 @@
       "index": 6,
       "type": "dialogue",
       "speaker": "広",
-      "text": "いまのわたしなら………………\n真っすぐ歩くことさえ可能。"
+      "text": "いまのわたしなら…………\n真っすぐ歩くことさえ可能。"
     },
     {
       "index": 7,
@@ -53,7 +53,8 @@
       "index": 8,
       "type": "dialogue",
       "speaker": "広",
-      "text": "うん、これで5月の{月課|まんすりーみっしょん}を達成。\n……ふぅ。"
+      "text": "うん、これで5月の{月課|まんすりーみっしょん}を達成。\n……ふう。",
+      "needs_review": true
     },
     {
       "index": 9,
@@ -208,194 +209,213 @@
     {
       "index": 34,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "ままならない状況であがくこと、\nそのものが夢だったのだ、と。"
+      "speaker": "広",
+      "text": "うん。"
     },
     {
       "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ままならない状況であがくこと、\n《《そのもの》》が夢だったのだ、と。",
+      "needs_review": true
+    },
+    {
+      "index": 36,
       "type": "dialogue",
       "speaker": "広",
       "text": "そのとおり。"
     },
     {
-      "index": 36,
+      "index": 37,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "では、今後、万が一、あなたの\n努力が実ることがあったなら。"
     },
     {
-      "index": 37,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "篠澤広がアイドルとして\n軌道に乗ったなら――"
-    },
-    {
       "index": 38,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "ふふ、プロデューサーは………"
+      "speaker": "プロデューサー",
+      "text": "篠澤広がアイドルとして\n軌道に乗ったなら――――――――"
     },
     {
       "index": 39,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしを深く理解してる。"
+      "text": "ふふ、プロデューサーは……"
     },
     {
       "index": 40,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……うれしい。"
+      "text": "わたしを深く理解してる。"
     },
     {
       "index": 41,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたし、アイドルになれたなら。"
+      "text": "……うれしい。"
     },
     {
       "index": 42,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ライブが成功するたびに、\nしょんほりすると思う。"
+      "text": "わたし、アイドルになれたなら。"
     },
     {
       "index": 43,
       "type": "dialogue",
       "speaker": "広",
-      "text": "うまくいくばかりだった頃を\n思い出して、ため息をつくと思う。"
+      "text": "ライブが成功するたびに、\nしょんぼりすると思う。"
     },
     {
       "index": 44,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "うまくいくばかりだった頃を\n思い出して、ため息をつくと思う。"
+    },
+    {
+      "index": 45,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "そんな面倒くさいアイドルを、\nどうやってプロデュースすれば……"
     },
     {
-      "index": 45,
+      "index": 46,
       "type": "dialogue",
       "speaker": "広",
-      "text": "{producer}さん。\n怖がる必要はありませんよ。"
+      "text": "ろしろさん。\n怖がる必要はありませんよ。",
+      "needs_review": true
     },
     {
-      "index": 46,
+      "index": 47,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "……篠澤さん？"
     },
     {
-      "index": 47,
+      "index": 48,
       "type": "dialogue",
       "speaker": "広",
       "text": "何故ならアイドルという仕事は、\n決して安定などしないからです。"
     },
     {
-      "index": 48,
+      "index": 49,
       "type": "dialogue",
       "speaker": "広",
       "text": "プロデューサーの真似。似てる？"
     },
     {
-      "index": 49,
+      "index": 50,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "……続けてください。"
     },
     {
-      "index": 50,
+      "index": 51,
       "type": "dialogue",
       "speaker": "広",
       "text": "幾度も奇跡が起こって、わたしが\n優れたアイドルになれたとして。"
     },
     {
-      "index": 51,
+      "index": 52,
       "type": "dialogue",
       "speaker": "広",
       "text": "安泰な状況になど、なりはしない。\nままならない日々は、終わらない。"
     },
     {
-      "index": 52,
+      "index": 53,
       "type": "dialogue",
       "speaker": "広",
-      "text": "だからこそ、わたしは\nアイドルを選んだのだから。"
+      "text": "だからこそ、わたしは\nアイドルを選んだから。",
+      "needs_review": true
     },
     {
-      "index": 53,
+      "index": 54,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "……似てませんよ、ちっとも。"
     },
     {
-      "index": 54,
+      "index": 55,
       "type": "dialogue",
       "speaker": "広",
       "text": "うまくいかなかった。"
     },
     {
-      "index": 55,
+      "index": 56,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "ですが、よく……わかりました。"
     },
     {
-      "index": 56,
+      "index": 57,
       "type": "dialogue",
       "speaker": "広",
       "text": "……わたしを見限る？"
     },
     {
-      "index": 57,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "そうですね……\nー一篠澤さん。"
-    },
-    {
       "index": 58,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "ー一はい。"
+      "speaker": "プロデューサー",
+      "text": "そうですね……\n――篠澤さん。"
     },
     {
       "index": 59,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "――はい。"
+    },
+    {
+      "index": 60,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "明日からは、通常のレッスンを\n受けてください。"
     },
     {
-      "index": 60,
+      "index": 61,
       "type": "dialogue",
       "speaker": "広",
       "text": "………………いいの？"
     },
     {
-      "index": 61,
+      "index": 62,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "もう、倒れることはないはずです。\nただ……厳しい日々になりますよ。"
     },
     {
-      "index": 62,
+      "index": 63,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "音を上げたら……わかっていますね？"
     },
     {
-      "index": 63,
+      "index": 64,
       "type": "dialogue",
       "speaker": "広",
       "text": "うんっ！"
     },
     {
-      "index": 64,
+      "index": 65,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 66,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "今日のプロデュース状況を\nメモしておこう。"
     },
     {
-      "index": 65,
+      "index": 67,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "やっとなのか、遂になのか……\n通常レッスン参加、頑張れ。"
+    },
+    {
+      "index": 68,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }
