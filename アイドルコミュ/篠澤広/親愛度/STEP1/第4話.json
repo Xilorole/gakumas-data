@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-06-13T12:08:31.103909+00:00",
-  "line_count": 56,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T17:36:29.348851+00:00",
+  "line_count": 59,
+  "needs_review": 1,
   "lines": [
     {
       "index": 1,
@@ -101,7 +101,7 @@
       "index": 16,
       "type": "dialogue",
       "speaker": "ダンストレーナー",
-      "text": "そういうわけで、特別メニューだ。\nー一確認しろ。"
+      "text": "そういうわけで、特別メニューだ。\n――確認しろ。"
     },
     {
       "index": 17,
@@ -155,7 +155,8 @@
       "index": 25,
       "type": "dialogue",
       "speaker": "広",
-      "text": "………………………………？"
+      "text": "………………………………？",
+      "needs_review": true
     },
     {
       "index": 26,
@@ -189,159 +190,174 @@
     },
     {
       "index": 31,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 32,
       "type": "dialogue",
       "speaker": "ダンストレーナー",
       "text": "ここまでにしておこう。\nまあ……頑張ったな。"
     },
     {
-      "index": 32,
+      "index": 33,
       "type": "dialogue",
       "speaker": "広",
       "text": "はぁ……はぁ……っ……"
     },
     {
-      "index": 33,
+      "index": 34,
       "type": "dialogue",
       "speaker": "広",
       "text": "ふふ……ふふふふっ……"
     },
     {
-      "index": 34,
+      "index": 35,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "ご機嫌ですね。"
     },
     {
-      "index": 35,
+      "index": 36,
       "type": "dialogue",
       "speaker": "広",
       "text": "プロデューサー……きてたんだ。"
     },
     {
-      "index": 36,
+      "index": 37,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "心配で迎えにきました。"
     },
     {
-      "index": 37,
+      "index": 38,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "トレーナー、無理はさせないようにと\nお願いしたはずですが。"
     },
     {
-      "index": 38,
+      "index": 39,
       "type": "dialogue",
       "speaker": "ダンストレーナー",
       "text": "軽いストレッチしかさせてないぞ。"
     },
     {
-      "index": 39,
+      "index": 40,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "……では、この……フルマラソンを\n完走したかのような有様は？"
     },
     {
-      "index": 40,
+      "index": 41,
       "type": "dialogue",
       "speaker": "ダンストレーナー",
       "text": "軽いストレッチをした結果だ。"
     },
     {
-      "index": 41,
+      "index": 42,
       "type": "dialogue",
       "speaker": "広",
-      "text": "限界きりぎりまでがんばった。"
+      "text": "限界ぎりぎりまでがんばった。"
     },
     {
-      "index": 42,
+      "index": 43,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "…………お疲れさまでした。"
     },
     {
-      "index": 43,
+      "index": 44,
       "type": "dialogue",
       "speaker": "ダンストレーナー",
       "text": "なあ、プロデューサー。\nこう言っちゃなんだが……"
     },
     {
-      "index": 44,
+      "index": 45,
       "type": "dialogue",
       "speaker": "ダンストレーナー",
       "text": "彼女をアイドルにするのは\n無理じゃないか？"
     },
     {
-      "index": 45,
+      "index": 46,
       "type": "dialogue",
       "speaker": "ダンストレーナー",
       "text": "まったく見込みがないと思うぞ。"
     },
     {
-      "index": 46,
+      "index": 47,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "そんなことは最初から\nわかっていたことです。"
     },
     {
-      "index": 47,
+      "index": 48,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "すべて承知の上で、\n引き受けた仕事です。"
     },
     {
-      "index": 48,
+      "index": 49,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "ー一篠澤さん。\n今日のレッスンは、いかがでしたか？"
+      "text": "――篠澤さん。\n今日のレッスンは、いかがでしたか？"
     },
     {
-      "index": 49,
+      "index": 50,
       "type": "dialogue",
       "speaker": "広",
       "text": "……今は、ただただ苦しい。\n生と死のはざまをたゆたっている。"
     },
     {
-      "index": 50,
+      "index": 51,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "担当アイドルに言われたら怖い人台詞\n第一位が日々更新されていきますね。"
+      "text": "担当アイドルに言われたら怖い台詞\n第一位が日々更新されていきますね。"
     },
     {
-      "index": 51,
+      "index": 52,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "本当に死なないでくださいよ？"
     },
     {
-      "index": 52,
+      "index": 53,
       "type": "dialogue",
       "speaker": "広",
       "text": "ごめんね、プロデューサー。"
     },
     {
-      "index": 53,
+      "index": 54,
       "type": "dialogue",
       "speaker": "広",
       "text": "わたし……\nこの学園に、入ってよかった。"
     },
     {
-      "index": 54,
+      "index": 55,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "なら、よかった。\n……死に際の台詞じゃないですよね？"
     },
     {
-      "index": 55,
+      "index": 56,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 57,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "今日のプロデュース状況を\nメモしておこう。"
     },
     {
-      "index": 56,
+      "index": 58,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "本人はいたって楽しそうだ。\n少しずつでも、進歩はしている様子。"
+    },
+    {
+      "index": 59,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

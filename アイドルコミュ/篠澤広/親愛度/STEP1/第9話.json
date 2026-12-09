@@ -3,8 +3,8 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-06-15T14:06:32.601384+00:00",
-  "line_count": 66,
+  "exported_at": "2026-12-09T17:36:31.713736+00:00",
+  "line_count": 69,
   "needs_review": 0,
   "lines": [
     {
@@ -41,7 +41,7 @@
       "index": 6,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ふふ………やっぱり\nなんとかしてくれた。"
+      "text": "ふふ……やっぱり\nなんとかしてくれた。"
     },
     {
       "index": 7,
@@ -155,7 +155,7 @@
       "index": 25,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "育を叩いて送り出すことはできません。"
+      "text": "背を叩いて送り出すことはできません。"
     },
     {
       "index": 26,
@@ -237,171 +237,186 @@
     },
     {
       "index": 39,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "ただいま、プロデューサー。"
-    },
-    {
-      "index": 40,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "……すごく楽しかった。"
-    },
-    {
-      "index": 41,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "わたしのライブ、どうだった？"
-    },
-    {
-      "index": 42,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "素晴らしい！本当によかった……！\n可も不可もない出来ですよ！"
-    },
-    {
-      "index": 43,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "……わたし、褒められてる？"
-    },
-    {
-      "index": 44,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "もちろんです。これならば――"
-    },
-    {
-      "index": 45,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "小さなライブの前座として、最低限の\n役割は果たせたといえるでしょう！"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 46,
       "type": "dialogue",
       "speaker": "広",
-      "text": "えへへ……こんなにプロデューサーが\n褒めてくれるの、はじめて。"
+      "text": "ただいま、プロデューサー。"
     },
     {
       "index": 47,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "分の悪い賭けに勝ちましたから。\nこんなに楽しいことはない。"
+      "speaker": "広",
+      "text": "……すごく楽しかった。"
     },
     {
       "index": 48,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "大きな収穫もありました。"
+      "speaker": "広",
+      "text": "わたしのライブ、どうだった？"
     },
     {
       "index": 49,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "収穫？"
+      "speaker": "プロデューサー",
+      "text": "素晴らしい！　本当によかった……！\n可も不可もない出来ですよ！"
     },
     {
       "index": 50,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "篠澤さんの『アイドルの才能』に\nついてです。"
+      "speaker": "広",
+      "text": "……わたし、褒められてる？"
     },
     {
       "index": 51,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "あなたはどんな逆境でも臆さない。\n揺らがない。怯まない。"
+      "text": "もちろんです。これならば――"
     },
     {
       "index": 52,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "……だって、そのために\nアイドルになったから。"
+      "speaker": "プロデューサー",
+      "text": "小さなライブの前座として、最低限の\n役割は果たせたといえるでしょう！"
     },
     {
       "index": 53,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "むしろ窮地であればあるほど\n実力以上の力を発揮する人だ。"
+      "speaker": "広",
+      "text": "えへへ……こんなにプロデューサーが\n褒めてくれるの、はじめて。"
     },
     {
       "index": 54,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "自分でもびっくり。\n練習よりも、ずっとうまく歌えた。"
+      "speaker": "プロデューサー",
+      "text": "分の悪い賭けに勝ちましたから。\nこんなに楽しいことはない。"
     },
     {
       "index": 55,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "これがわかったことが、\n一番の収穫でしょうね。"
+      "text": "大きな収穫もありました。"
     },
     {
       "index": 56,
       "type": "dialogue",
       "speaker": "広",
-      "text": "でも、ピンチじゃなくなったら……"
+      "text": "収穫？"
     },
     {
       "index": 57,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "いまよりもっと、\nだめだめなわたしになると思う。"
+      "speaker": "プロデューサー",
+      "text": "篠澤さんの『アイドルの才能』に\nついてです。"
     },
     {
       "index": 58,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "自分で言っていたではないですか。"
+      "text": "あなたはどんな逆境でも臆さない。\n揺らがない。嘆かない。"
     },
     {
       "index": 59,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "そんな日は来ません。アイドルを続ける\n限り、この先ずっと窮地です。"
+      "speaker": "広",
+      "text": "……だって、そのために\nアイドルになったから。"
     },
     {
       "index": 60,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "……ほんとだ。問題ないね。"
+      "speaker": "プロデューサー",
+      "text": "むしろ窮地であればあるほど\n実力以上の力を発揮する人だ。"
     },
     {
       "index": 61,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "そうでしょう？　そういうわけで――"
+      "speaker": "広",
+      "text": "自分でもびっくり。\n練習よりも、ずっとうまく歌えた。"
     },
     {
       "index": 62,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "今回のライブは大成功です。\n――感想をどうぞ。"
+      "text": "これがわかったことが、\n一番の収穫でしょうね。"
     },
     {
       "index": 63,
       "type": "dialogue",
       "speaker": "広",
-      "text": "すっごくうれしい！"
+      "text": "でも、ピンチじゃなくなったら……"
     },
     {
       "index": 64,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……ふぅ。"
+      "text": "いまよりもっと、\nだめだめなわたしになると思う。"
     },
     {
       "index": 65,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "プロデュース状況を\nメモしておこう。"
+      "text": "自分で言っていたではないですか。"
     },
     {
       "index": 66,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "なんとかなった……………篠澤さんと\n自分自身を、お疲れ様と労いたい。"
+      "text": "そんな日は来ません。アイドルを続ける\n限り、この先ずっと窮地です。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……ほんとだ。問題ないね。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうでしょう？　そういうわけで――"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今回のライブは大成功です。\n――感想をどうぞ。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "すっごくうれしい！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……ふう。"
+    },
+    {
+      "index": 72,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんとかなった…………篠澤さんと\n自分自身を、お疲れ様と労いたい。"
+    },
+    {
+      "index": 75,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }
