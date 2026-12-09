@@ -3,7 +3,7 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T17:36:30.527170+00:00",
+  "exported_at": "2026-12-09T17:37:07.668841+00:00",
   "line_count": 68,
   "needs_review": 4,
   "lines": [
@@ -283,7 +283,7 @@
       "index": 46,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ろしろさん。\n怖がる必要はありませんよ。",
+      "text": "{producer}さん。\n怖がる必要はありませんよ。",
       "needs_review": true
     },
     {
