@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:13.767513+00:00",
-  "line_count": 86,
-  "needs_review": 3,
+  "exported_at": "2026-12-09T15:32:45.696828+00:00",
+  "line_count": 85,
+  "needs_review": 2,
   "lines": [
     {
       "index": 1,
@@ -149,7 +149,7 @@
       "index": 31,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "はあっ……はあっ……はあっ……！",
+      "text": "はぁっ……はぁっ……はぁっ……！",
       "needs_review": true
     },
     {
@@ -492,12 +492,6 @@
     },
     {
       "index": 88,
-      "type": "dialogue",
-      "text": "…",
-      "needs_review": true
-    },
-    {
-      "index": 89,
       "type": "scene_transition",
       "text": ""
     },
