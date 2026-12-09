@@ -3,15 +3,16 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.322692+00:00",
-  "line_count": 80,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T15:23:06.455618+00:00",
+  "line_count": 84,
+  "needs_review": 3,
   "lines": [
     {
       "index": 1,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ふぅぅ～～～～～～～～～～…………"
+      "text": "ふぅぅ〜〜〜〜〜〜〜〜〜〜…………",
+      "needs_review": true
     },
     {
       "index": 2,
@@ -35,7 +36,7 @@
       "index": 5,
       "type": "dialogue",
       "speaker": "広",
-      "text": "うん……佑芽と、千奈のおかげ。"
+      "text": "うん……佑芽と、千奈のおかげ"
     },
     {
       "index": 6,
@@ -86,10 +87,15 @@
       "text": "きっとこれも……星南が言ってた……\n数値にできない、不思議な力。"
     },
     {
+      "index": 14,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 15,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "むしろ私は、こう願っているのよー一"
+      "text": "むしろ私は、こう願っているのよ――"
     },
     {
       "index": 16,
@@ -99,392 +105,409 @@
     },
     {
       "index": 17,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 18,
       "type": "dialogue",
       "speaker": "広",
       "text": "あんなに悩んでたくせに……\n自分が一番、積み上げてる。"
     },
     {
-      "index": 18,
+      "index": 19,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "我々にとって一番身近な\nトップアイドルが、\nお手本を見せてくれましたね。"
     },
     {
-      "index": 19,
+      "index": 20,
       "type": "dialogue",
       "speaker": "広",
       "text": "これも、しっかり、取り入れていこう。"
     },
     {
-      "index": 20,
+      "index": 21,
       "type": "dialogue",
       "speaker": "広",
       "text": "勝つために、奇跡を起こすために、\nなんでもやろう。"
     },
     {
-      "index": 21,
+      "index": 22,
       "type": "dialogue",
       "speaker": "広",
       "text": "負けたら終わりのデスゲーム、だけど。"
     },
     {
-      "index": 22,
+      "index": 23,
       "type": "dialogue",
       "speaker": "広",
       "text": "生まれてからいままでで、一番、\nままならなくて怖い日々、だけど。"
     },
     {
-      "index": 23,
+      "index": 24,
       "type": "dialogue",
       "speaker": "広",
       "text": "あなたと一緒なら、しあわせ。"
     },
     {
-      "index": 24,
+      "index": 25,
       "type": "choice",
       "text": "俺もです"
-    },
-    {
-      "index": 25,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "あっ、いま、いい雰囲気になってる？"
-    },
-    {
-      "index": 26,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "たったいま、消え失せましたね。"
     },
     {
       "index": 27,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ぶー。"
+      "text": "あっ、いま、いい雰囲気になってる？"
     },
     {
       "index": 28,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "ミーティングを続けましょう。\n今回のリザルトですが……"
+      "text": "たったいま、消え失せましたね。"
     },
     {
       "index": 29,
       "type": "dialogue",
       "speaker": "広",
-      "text": "“Vocal”、上がった、でしょ？"
+      "text": "ぶー。"
     },
     {
       "index": 30,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "自信たっぷりですね。\n実際、その通りです。\n素晴らしい歌声でした。"
+      "text": "ミーティングを続けましょう。\n今回のリザルトですが……"
     },
     {
       "index": 31,
       "type": "dialogue",
       "speaker": "広",
-      "text": "特訓したから……3人で。"
+      "text": "“Vocal”、上がった、でしょ？"
     },
     {
       "index": 32,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "我ら補習組、ひとときの再結成。\nレッスンの効果はばつぐん。"
+      "speaker": "プロデューサー",
+      "text": "自信たっぷりですね。\n実際、その通りです。\n素晴らしい歌声でした。"
     },
     {
       "index": 33,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "よほど気に入っているんですね、\nその呼び名。"
+      "speaker": "広",
+      "text": "特訓したから……3人で。"
     },
     {
       "index": 34,
       "type": "dialogue",
       "speaker": "広",
-      "text": "うん……千奈と佑芽は、いつも\n悔しがってた、けど。わたしは……"
+      "text": "我ら補習組、ひとときの再結成。\nレッスンの効果はばつぐん。"
     },
     {
       "index": 35,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "ここからはじまった、って、\n感じがする……補習組、すき。"
+      "speaker": "プロデューサー",
+      "text": "よほど気に入っているんですね、\nその呼び名。"
     },
     {
       "index": 36,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "いっそその名前のまま、\n臨時ユニットを組みますか？"
+      "speaker": "広",
+      "text": "うん……千奈と佑芽は、いつも\n悔しがってた、けど。わたしは……"
     },
     {
       "index": 37,
       "type": "dialogue",
       "speaker": "広",
-      "text": "いい考え。きっと楽しい。それも……"
+      "text": "ここからはじまった、って、\n感じがする……補習組、すき。"
     },
     {
       "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いっそその名前のまま、\n臨時ユニットを組みますか？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "いい考え。きっと楽しい。それも……"
+    },
+    {
+      "index": 40,
       "type": "dialogue",
       "speaker": "広",
       "text": "『H.I.F』が終わってから、ね。"
     },
     {
-      "index": 39,
+      "index": 41,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "……期待していますよ。\nあなたがたのユニットライブを。"
     },
     {
-      "index": 40,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "さて、{『選抜試験』|セレクション}もあとひとつを\n残すのみとなりました。"
-    },
-    {
-      "index": 41,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "そろそろ本戦での戦略について\n話しておきましょう。"
-    },
-    {
       "index": 42,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "んっ、よろしくお願いします。"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 43,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "新生『H.I.F』は2ラウンドに\n分かれていて、"
+      "text": "さて、{『選抜試験』|セレクション}もあとひとつを\n残すのみとなりました。",
+      "needs_review": true
     },
     {
       "index": 44,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "各アイドルは、\n課題曲と自由曲を歌います。"
+      "text": "そろそろ本戦での戦略について\n話しておきましょう。"
     },
     {
       "index": 45,
       "type": "dialogue",
       "speaker": "広",
-      "text": "共通の課題曲を、\nいかに歌いこなすかが大事。"
+      "text": "んっ、よろしくお願いします。"
     },
     {
       "index": 46,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "その通り。先ほどのライブを見る限り、\n問題なく戦えそうですね。"
+      "text": "新生『H.I.F』は2ラウンドに\n分かれていて、"
     },
     {
       "index": 47,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "プロデューサー……\n今日はすごく褒めてくれる。"
+      "speaker": "プロデューサー",
+      "text": "各アイドルは、\n課題曲と自由曲を歌います。"
     },
     {
       "index": 48,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……口説いてる？"
+      "text": "共通の課題曲を、\nいかに歌いこなすかが大事。"
     },
     {
       "index": 49,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "いいえ、まったく。\nただ……本心ですよ。"
+      "text": "その通り。先ほどのライブを見る限り、\n問題なく戦えそうですね。"
     },
     {
       "index": 50,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……そうなんだ。じゃあいいか。"
+      "text": "プロデューサー……\n今日はすごく褒めてくれる。"
     },
     {
       "index": 51,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "もちろん篠澤広の歌唱力は、いまだ\nトップアイドルレベルとは言えません。"
+      "speaker": "広",
+      "text": "……口説いてる？"
     },
     {
       "index": 52,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "まとう『神聖』を加味すれば……\nあるいは、といったところでしょうか。"
+      "text": "いいえ、まったく。\nただ……本心ですよ。"
     },
     {
       "index": 53,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ふふ、『{選抜試験|セレクション}』がはじまったとき、"
+      "text": "……そうなんだ。じゃあいいか。"
     },
     {
       "index": 54,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "わたしの勝機は、\n『0ではない』程度だった。"
+      "speaker": "プロデューサー",
+      "text": "もちろん篠澤広の歌唱力は、いまだ\nトップアイドルレベルとは言えません。"
     },
     {
       "index": 55,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "いまは、どう？"
+      "speaker": "プロデューサー",
+      "text": "まとう『神聖』を加味すれば……\nあるいは、といったところでしょうか。"
     },
     {
       "index": 56,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "0.9％ほど……いまさらながら、\n数字にするのはナンセンスですね。"
+      "speaker": "広",
+      "text": "ふふ、『{選抜試験|セレクション}』がはじまったとき、",
+      "needs_review": true
     },
     {
       "index": 57,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わかりやすくていい。\nあとちょっと、だね。"
+      "text": "わたしの勝機は、\n『0ではない』程度だった。"
     },
     {
       "index": 58,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "ええ……あとすこしで、\nふたたび命が賭けられる数字になる。"
+      "speaker": "広",
+      "text": "いまは、どう？"
     },
     {
       "index": 59,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "そのためには……"
+      "text": "0.9％ほど……いまさらながら、\n数字にするのはナンセンスですね。"
     },
     {
       "index": 60,
       "type": "dialogue",
       "speaker": "広",
-      "text": "自由曲。"
+      "text": "わかりやすくていい。\nあとちょっと、だね。"
     },
     {
       "index": 61,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "わかっているようですね。\n篠澤広が歌う自由曲こそが、"
+      "text": "ええ……あとすこしで、\nふたたび命が賭けられる数字になる。"
     },
     {
       "index": 62,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "奇跡を起こすための、最後のピース。"
+      "text": "そのためには……"
     },
     {
       "index": 63,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしの持ち歌の中から……\nなにを選ぶのかが、大事。"
+      "text": "自由曲。"
     },
     {
       "index": 64,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "夢を叶えるために、\nギリギリまで研ぎ澄ます。"
+      "speaker": "プロデューサー",
+      "text": "わかっているようですね。\n篠澤広が歌う自由曲こそが、"
     },
     {
       "index": 65,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "わたしの灼熱を……こめていく。"
+      "speaker": "プロデューサー",
+      "text": "奇跡を起こすための、最後のピース。"
     },
     {
       "index": 66,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしのことが大好きな、\n変わり者のひとたちとの思い出も。"
+      "text": "わたしの持ち歌の中から……\nなにを選ぶのかが、大事。"
     },
     {
       "index": 67,
       "type": "dialogue",
       "speaker": "広",
-      "text": "大切な友達との約束も……\n大切な趣味と、夢も。"
+      "text": "夢を叶えるために、\nギリギリまで研ぎ澄ます。"
     },
     {
       "index": 68,
       "type": "dialogue",
       "speaker": "広",
-      "text": "あなたとわたしの……道のりも。"
+      "text": "わたしの灼熱を……こめていく。"
     },
     {
       "index": 69,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ぜんぶ、こめて歌う。"
+      "text": "わたしのことが大好きな、\n変わり者のひとたちとの思い出も。"
     },
     {
       "index": 70,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "俺は……いや、我々は。"
+      "speaker": "広",
+      "text": "大切な友達との約束も……\n大切な趣味と、夢も。"
     },
     {
       "index": 71,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "夢を捨て、趣味に走った愚者。\nそう思われているようです。"
+      "speaker": "広",
+      "text": "あなたとわたしの……道のりも。"
     },
     {
       "index": 72,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ふっ、ざんねんながら見当違い。"
+      "text": "ぜんぶ、こめて歌う。"
     },
     {
       "index": 73,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "いまのわたしたちは、\n夢も、趣味も、楽しんでる。"
+      "speaker": "プロデューサー",
+      "text": "俺は……いや、我々は。"
     },
     {
       "index": 74,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "他のプロデューサーや、\nアイドルたちからすれば、"
+      "text": "夢を捨て、趣味に走った愚者。\nそう思われているようです。"
     },
     {
       "index": 75,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "なんとも中途半端で、真剣味に欠ける、\n腹立たしい存在かもしれません。"
+      "speaker": "広",
+      "text": "ふっ、ざんねんながら見当違い。"
     },
     {
       "index": 76,
       "type": "dialogue",
       "speaker": "広",
-      "text": "すべて皆さんのおっしゃる通り。\nなにも言い返せない、ね。"
+      "text": "いまのわたしたちは、\n夢も、趣味も、楽しんでる。"
     },
     {
       "index": 77,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "真面目に夢に取り組む彼ら・彼女らを\n抜き去ろうというのなら。"
+      "text": "他のプロデューサーや、\nアイドルたちからすれば、"
     },
     {
       "index": 78,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "我々は、すべてを賭けなくては。"
+      "text": "なんとも中途半端で、真剣味に欠ける、\n腹立たしい存在かもしれません。"
     },
     {
       "index": 79,
       "type": "dialogue",
       "speaker": "広",
-      "text": "プロデューサー。"
+      "text": "すべて皆さんのおっしゃる通り。\nなにも言い返せない、ね。"
     },
     {
       "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "真面目に夢に取り組む彼ら・彼女らを\n抜き去ろうというのなら。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "我々は、すべてを賭けなくては。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "プロデューサー。"
+    },
+    {
+      "index": 83,
       "type": "dialogue",
       "speaker": "広",
       "text": "そういうところが、大好き。"
     },
     {
-      "index": 81,
+      "index": 84,
       "type": "dialogue",
       "speaker": "広",
       "text": "これから一緒に……\nあの火の中に、飛び込もう、ね。"
+    },
+    {
+      "index": 85,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

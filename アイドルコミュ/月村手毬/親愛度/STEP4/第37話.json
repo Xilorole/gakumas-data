@@ -1,0 +1,520 @@
+{
+  "session": "temari_37",
+  "title": null,
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:13.085024+00:00",
+  "line_count": 85,
+  "needs_review": 2,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――早かったですね。\nもう、いいんですか？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "はい、\nたっぷりと自慢してきました。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そんなことより――……\nどうしたんですか、その顔。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あぁ……これですか？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さっきからずっと……\n優勝ライブの最中から。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "涙が止まらなくて。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……情けないな。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんとでも言ってください。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ハンカチを2枚用意してきたの\nですが……まったく足りませんでした。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いつもいつも……\nあなたというひとは……\nこちらのプランを壊してくれますね。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "月村手毬を相手にしているのに、\n《《ふたつ》》しか用意しないのが悪いよね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おっしゃる通りです。反省しています。\nハァ〜〜〜〜〜〜〜〜〜……"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "…………あぁ。"
+    },
+    {
+      "index": 14,
+      "type": "choice",
+      "text": "目標を達成しました"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "はい……言ったでしょう、\n出会ったばかりの頃に。"
+    },
+    {
+      "index": 16,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "よかったね、プロデューサー。\nあなたの目標、達成できるよ。"
+    },
+    {
+      "index": 18,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あれからずっと……同じ目標に\n向かって、走ってきましたね。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "実に大変な毎日でした。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "嫌味ばっかり言われてきました。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とても……やりがいのある仕事でした。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたのプロデュースは、問題ばかりの\n私を、しっかりと支えてくれました。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あらためて……ありがとう、\nプロデューサー。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……あまり、泣かせないでください。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "それ、泣く前に言う台詞じゃないの？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もっと……あっさりしたものだと\n想像していたんです。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "言ってましたね、今朝。\n気の抜ける会話をしながら。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "トップアイドルになる日って、\n意外とこんなものなのかもって。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大間違いでした。\n――とんでもない日でしたよ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私もです。たった一日なのに、\n色々ありすぎて……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "感情が追いついてない。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "明日になって、この――\n『一番{星|ピン}の証』を見て。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "実感が……わくのかな？\nまだわからないです。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ハハ……ずいぶん落ち着いている。\n月村さんのくせに。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサーが、目の前で\nボロ泣きしているからでしょ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "はじめて見た……大人のひとが……\nこんなに泣くところ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ホラ、ハンカチ貸しますから。\nふいてください、涙。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……こんな小さなハンカチで、\nこの涙を……ぬぐいきれるとでも？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いいから。もう。私が泣かしてる\nみたいじゃないですか。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたに泣かされたんですよ。"
+    },
+    {
+      "index": 42,
+      "type": "choice",
+      "text": "最高のライブでした"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "気の利いた賞賛をしたいのですが……\n他に言葉がない。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "伝わってますよ。いままでで一番……\n喜んでくれているって。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "おかげで……すこしずつ、\n実感がわいてきました。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "なったんですね、私。{『一番星』|プリマステラ}に。",
+      "needs_review": true
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "歌ったんですね、私。\nあの日、憧れたステージに立って。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ……かつてあなたを導いた、\n太陽の歌姫のように。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日、月村手毬に憧れて――\nきっと新しい夢が生まれました。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私に憧れて、見知らぬ誰かが\nアイドルを目指す――……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……あるのかな、そんなこと。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なにをいまさら。\n夢を振りまくのがアイドル。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その最高峰をこう呼びます。"
+    },
+    {
+      "index": 54,
+      "type": "choice",
+      "text": "トップアイドル"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "トップアイドル・月村手毬。\n我ながら悪くない響きだよね。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すぐそうやって調子に乗る。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いつも通りすぎて、\n段々と涙が引っ込んできましたよ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ふっ……そんな私を、これからどう\nプロデュースしてくれるんですか？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "{『一番星』|プリマステラ}になって、\nトップアイドルになって。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ふたりの目標を達成して――"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "これで終わりじゃないでしょう？\nここからが始まりでしょう？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサー！！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私たちの、次の目標はなんですか？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "決まっている。\nこの場所よりもさらに上――"
+    },
+    {
+      "index": 65,
+      "type": "choice",
+      "text": "世界一のアイドル"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "妥当すぎて、\n確認するまでもなかったね。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いいよ、それでいこう。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そうと決まったら、\nさっそくミーティングです。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『H.I.F』が終わった直後なのに？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "『H.I.F』が終わった\n直後だからこそです。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "嫌なんですか？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいえ、まったく。ただ……その前に。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先ほどあなたをライブに送り出すとき、\n言葉選びを間違えました。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やり直しをさせてください。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "？　よくわかりませんけど……どうぞ。"
+    },
+    {
+      "index": 76,
+      "type": "choice",
+      "text": "手毬"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ミーティングの前に、\nラーメン食いに行きましょう。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "………",
+      "needs_review": true
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "はいっ。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いつかあなたは、私たちは似た者同士だ\nって言っていましたね。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "それなら、きっと同じ気持ちだと思う。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私は、今日の私が一番好き！\nいまのあなたが一番好き！",
+      "in_flashback": true
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたにも、私にも。もっともっと\n私を好きになってもらいたい。",
+      "in_flashback": true
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "だから――……",
+      "in_flashback": true
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "トップアイドル・月村手毬を\n今後ともよろしくお願いします！",
+      "in_flashback": true
+    }
+  ]
+}

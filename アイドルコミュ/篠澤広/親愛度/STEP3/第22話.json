@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.307685+00:00",
-  "line_count": 77,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T15:22:49.475527+00:00",
+  "line_count": 79,
+  "needs_review": 12,
   "lines": [
     {
       "index": 1,
@@ -35,7 +35,8 @@
       "index": 5,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "デートではなく息抜きです。\n{選抜試験|セレクション}が始まれば、"
+      "text": "デートではなく息抜きです。\n{選抜試験|セレクション}が始まれば、",
+      "needs_review": true
     },
     {
       "index": 6,
@@ -46,428 +47,477 @@
     {
       "index": 7,
       "type": "dialogue",
+      "speaker": "広",
+      "text": "うん、貴重な休日。大切に使おう。",
+      "needs_review": true
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "そういうわけで、休憩しながら\nミーティングをしましょう。"
     },
     {
-      "index": 8,
+      "index": 9,
       "type": "dialogue",
       "speaker": "広",
       "text": "……………デート中なのに、\nとんでもないこと言い出した。"
     },
     {
-      "index": 9,
+      "index": 10,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "息抜きです。"
     },
     {
-      "index": 10,
+      "index": 11,
       "type": "dialogue",
       "speaker": "広",
       "text": "息抜き中でも『ミーティングを\nしましょう』はひどい。"
     },
     {
-      "index": 11,
+      "index": 12,
       "type": "dialogue",
       "speaker": "広",
       "text": "あなたじゃなかったら、怒ってた、よ。"
     },
     {
-      "index": 12,
+      "index": 13,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "怒っていなくてよかった。議題ですが、\n十王星南さんについてです。"
     },
     {
-      "index": 13,
+      "index": 14,
       "type": "dialogue",
       "speaker": "広",
       "text": "わたしと一緒なのに……別の女の話……"
     },
     {
-      "index": 14,
+      "index": 15,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "ライバルの話です。\nいいですか、広さん。"
     },
     {
-      "index": 15,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "{『一番星』|プリマステラ}を奪るためには、\n{『一番星』|プリマステラ}を倒さなければならない。"
-    },
-    {
       "index": 16,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "わかってる。{『一番星』|プリマステラ}十王星南……\n学園で一番、すごいアイドル。"
+      "speaker": "プロデューサー",
+      "text": "{『一番星』|プリマステラ}を奪るためには、\n{『一番星』|プリマステラ}を倒さなければならない。",
+      "needs_review": true
     },
     {
       "index": 17,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしたちは、あのひとに\n挑まなくちゃいけない。"
+      "text": "わかってる。{『一番星』|プリマステラ}十王星南……\n学園で一番、すごいアイドル。",
+      "needs_review": true
     },
     {
       "index": 18,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしたちは、あのひとに\n挑まなくちゃいけない。"
+    },
+    {
+      "index": 19,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "彼女の実力……\n目に焼き付いていますか？"
     },
     {
-      "index": 19,
+      "index": 20,
       "type": "dialogue",
       "speaker": "広",
       "text": "もちろん。プロデューサーとの\nデートで見聞きしたことは……"
     },
     {
-      "index": 20,
+      "index": 21,
       "type": "dialogue",
       "speaker": "広",
       "text": "一生忘れない、よ。"
     },
     {
-      "index": 21,
+      "index": 22,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "夏の『H.I.F』を一緒に観たときの\nことですね。デートではなく。"
     },
     {
-      "index": 22,
+      "index": 23,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "初星学園一のアイドルを決める\n夏の祭典。――感想は？"
     },
     {
-      "index": 23,
+      "index": 24,
       "type": "dialogue",
       "speaker": "広",
       "text": "星南も……佑芽も……咲季も……\nみんなみんなすごかった。"
     },
     {
-      "index": 24,
+      "index": 25,
       "type": "dialogue",
       "speaker": "広",
       "text": "とっても……悔しかった、な。"
     },
     {
-      "index": 25,
+      "index": 26,
       "type": "dialogue",
       "speaker": "広",
       "text": "どうしてわたしは、\n客席にいるんだろう……って。"
     },
     {
-      "index": 26,
+      "index": 27,
       "type": "dialogue",
       "speaker": "広",
       "text": "どうしてあのステージに、わたしは\n立っていないんだろう……って。"
     },
     {
-      "index": 27,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "実力が足りなくて、{選抜試験|セレクション}を\n受けなかったからでしょう。"
-    },
-    {
       "index": 28,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "その通り。だから……次こそは。\n{選抜試験|セレクション}を突破して、本戦に出る。"
+      "speaker": "プロデューサー",
+      "text": "実力が足りなくて、{選抜試験|セレクション}を\n受けなかったからでしょう。",
+      "needs_review": true
     },
     {
       "index": 29,
       "type": "dialogue",
       "speaker": "広",
-      "text": "すごいアイドルたちと競い合って、\nわたしが勝つ。"
+      "text": "その通り。だから……次こそは。\n{選抜試験|セレクション}を突破して、本戦に出る。",
+      "needs_review": true
     },
     {
       "index": 30,
       "type": "dialogue",
       "speaker": "広",
-      "text": "一番すごかった……星南にも。"
+      "text": "すごいアイドルたちと競い合って、\nわたしが勝つ。"
     },
     {
       "index": 31,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "彼女は歴代{『一番星』|プリマステラ}の中でも、\n有数の実力者です。"
+      "speaker": "広",
+      "text": "一番すごかった……星南にも。"
     },
     {
       "index": 32,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "まずは、必ず出場してくるであろう\n彼女に勝つ算段を付けましょう。"
+      "text": "彼女は歴代{『一番星』|プリマステラ}の中でも、\n有数の実力者です。",
+      "needs_review": true
     },
     {
       "index": 33,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "学園一のアイドルを、目印にして進む。\nおこがましいけど……妥当な考え。"
+      "speaker": "プロデューサー",
+      "text": "まずは、必ず出場してくるであろう\n彼女に勝つ算段を付けましょう。"
     },
     {
       "index": 34,
       "type": "dialogue",
       "speaker": "広",
-      "text": "問題は……わたしの\n勝率が0パーセントなこと。"
+      "text": "学園一のアイドルを、目印にして進む。\nおこがましいけど……妥当な考え。"
     },
     {
       "index": 35,
       "type": "dialogue",
       "speaker": "広",
-      "text": "0を1にするのは……\nとても、とても難しい。"
+      "text": "問題は……わたしの\n勝率が0パーセントなこと。"
     },
     {
       "index": 36,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ふふ、打開策、なにも思いつかない……\nプロデューサーには、考えがある？"
+      "text": "0を1にするのは……\nとても、とても難しい。"
     },
     {
       "index": 37,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ、打開策、なにも思いつかない……\nプロデューサーには、考えがある？"
+    },
+    {
+      "index": 38,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "もちろん、たくさんありますよ。"
     },
     {
-      "index": 38,
+      "index": 39,
       "type": "dialogue",
       "speaker": "広",
       "text": "おぉ……さすが。頼もしい。"
     },
     {
-      "index": 39,
+      "index": 40,
       "type": "dialogue",
       "speaker": "広",
       "text": "なら、それ、やれるだけ、やろう。\n効果がありそうなものから、順番に。"
     },
     {
-      "index": 40,
+      "index": 41,
       "type": "dialogue",
       "speaker": "広",
       "text": "作戦その1は、なに？"
     },
     {
-      "index": 41,
+      "index": 42,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "十王星南さんご本人から、\nアドバイスをいただきましょう。"
     },
     {
-      "index": 42,
+      "index": 43,
       "type": "dialogue",
       "speaker": "広",
       "text": "えー……あなたを倒したいので、\n俺の広ちゃんに助言してよって言うの？"
     },
     {
-      "index": 43,
+      "index": 44,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "後輩であるあなたの頼みなら、\n快く本気の助言をくれるはず。"
     },
     {
-      "index": 44,
+      "index": 45,
       "type": "dialogue",
       "speaker": "広",
       "text": "一瞬呆れちゃったけど……確かに、\n星南ならそう言うかも。"
     },
     {
-      "index": 45,
+      "index": 46,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "面識があるんですか？"
     },
     {
-      "index": 46,
+      "index": 47,
       "type": "dialogue",
       "speaker": "広",
       "text": "うん。プロデューサーと出逢ってから、\nちょっと経ったくらいのころ……"
     },
     {
-      "index": 47,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "はじめまして、十王星南会長。"
-    },
-    {
-      "index": 48,
-      "type": "dialogue",
-      "speaker": "星南",
-      "text": "あら、はじめまして――篠澤広さん。\n星南でいいわ。なにか御用かしら？"
-    },
-    {
       "index": 49,
       "type": "dialogue",
       "speaker": "広",
-      "text": "じゃあ星南って呼ぶ。\nあなたも、広って呼んで。"
+      "text": "はじめまして、十王星南会長。",
+      "in_flashback": true
     },
     {
       "index": 50,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "星南は、アイドルの才能や実力を\n見抜けるって聞いた。本当？"
+      "speaker": "星南",
+      "text": "あら、はじめまして――篠澤広さん。\n星南でいいわ。なにか御用かしら？",
+      "in_flashback": true
     },
     {
       "index": 51,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "ええ、本当よ。誰から聞いたの？"
+      "speaker": "広",
+      "text": "じゃあ星南って呼ぶ。\nあなたも、広って呼んで。",
+      "in_flashback": true
     },
     {
       "index": 52,
       "type": "dialogue",
       "speaker": "広",
-      "text": "学園長のおじいちゃん。"
+      "text": "星南は、アイドルの才能や実力を\n見抜けるって聞いた。本当？",
+      "in_flashback": true
     },
     {
       "index": 53,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "そ、そう。"
+      "text": "ええ、本当よ。誰から聞いたの？",
+      "in_flashback": true
     },
     {
       "index": 54,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしのアイドルとしての才能と\n実力も、見える？"
+      "text": "学園長のおじいちゃん。",
+      "in_flashback": true
     },
     {
       "index": 55,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "もちろん。あなたの現時点での実力と、\n{潜在能力|ポテンシャル}、どちらも視えるわ。"
+      "text": "そ、そう。",
+      "in_flashback": true
     },
     {
       "index": 56,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "篠澤広のアイドルパワーは、そうね、\n{潜在能力|ポテンシャル}を加味すると数値にして――"
+      "speaker": "広",
+      "text": "わたしのアイドルとしての才能と\n実力も、見える？",
+      "in_flashback": true
     },
     {
       "index": 57,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "潜在能力には興味がない。\nいまの実力だけを視てほしい。"
+      "speaker": "星南",
+      "text": "もちろん。あなたの現時点での実力と、\n{潜在能力|ポテンシャル}、どちらも視えるわ。",
+      "needs_review": true,
+      "in_flashback": true
     },
     {
       "index": 58,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "それなら、{潜在能力|ポテンシャル}を加味しない、\nあなたのアイドルパワーは――"
+      "text": "篠澤広のアイドルパワーは、そうね、\n{潜在能力|ポテンシャル}を加味すると数値にして――",
+      "needs_review": true,
+      "in_flashback": true
     },
     {
       "index": 59,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "4よ。"
+      "speaker": "広",
+      "text": "{潜在能力|ポテンシャル}には興味がない。\nいまの実力だけを視てほしい。",
+      "needs_review": true,
+      "in_flashback": true
     },
     {
       "index": 60,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "4よ……"
+      "text": "それなら、{潜在能力|ポテンシャル}を加味しない、\nあなたのアイドルパワーは――",
+      "needs_review": true,
+      "in_flashback": true
     },
     {
       "index": 61,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "ふふ……低いっぽいのはわかった。"
+      "speaker": "星南",
+      "text": "4よ。",
+      "in_flashback": true
     },
     {
       "index": 62,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "おじいちゃんからのアドバイス、\nやってみていい？"
+      "speaker": "星南",
+      "text": "4よ……",
+      "in_flashback": true
     },
     {
       "index": 63,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "え？　ええ……どうぞ？"
+      "speaker": "広",
+      "text": "ふふ……低いっぽいのはわかった。",
+      "in_flashback": true
     },
     {
       "index": 64,
       "type": "dialogue",
       "speaker": "広",
-      "text": "じゃあ、そのまま見ててね……"
+      "text": "おじいちゃんからのアドバイス、\nやってみていい？",
+      "in_flashback": true
     },
     {
       "index": 65,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "はああああああ……………………"
+      "speaker": "星南",
+      "text": "え？　ええ……どうぞ？",
+      "in_flashback": true
     },
     {
       "index": 66,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "なっ……アイドルパワーが\n上昇しているですって……？"
+      "speaker": "広",
+      "text": "じゃあ、そのまま見ててね……",
+      "in_flashback": true
     },
     {
       "index": 67,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "10、20、40……そ、そんな……\nまだ上がるというの……？"
+      "speaker": "広",
+      "text": "はああああああ……………………",
+      "in_flashback": true
     },
     {
       "index": 68,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "――はぁっ。ふぅぅ～……どう？\nわたしの数値、いくつになった？"
+      "speaker": "星南",
+      "text": "なっ……アイドルパワーが\n上昇しているですって……？",
+      "in_flashback": true
     },
     {
       "index": 69,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "驚いた……400まで上がったわ。"
+      "text": "10、20、40……そ、そんな……\nまだ上がるというの……？",
+      "in_flashback": true
     },
     {
       "index": 70,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "アイドルパワーを……\nコントロールするなんて……"
+      "speaker": "広",
+      "text": "――はぁっ。ふぅぅ〜……どう？\nわたしの数値、いくつになった？",
+      "in_flashback": true
     },
     {
       "index": 71,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "広……あなた、いったい何者？"
+      "text": "驚いた……400まで上がったわ。",
+      "in_flashback": true
     },
     {
       "index": 72,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "ふっ。"
+      "speaker": "星南",
+      "text": "アイドルパワーを……\nコントロールするなんて……",
+      "in_flashback": true
     },
     {
       "index": 73,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "趣味でアイドルをやっている者だ、よ。"
+      "speaker": "星南",
+      "text": "広……あなた、いったい何者？",
+      "in_flashback": true
     },
     {
       "index": 74,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "……妄想かなにかの話ですか？"
+      "speaker": "広",
+      "text": "ふっ。",
+      "in_flashback": true
     },
     {
       "index": 75,
       "type": "dialogue",
       "speaker": "広",
+      "text": "趣味でアイドルをやっている者だ、よ。",
+      "in_flashback": true
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……妄想かなにかの話ですか？",
+      "needs_review": true
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "広",
       "text": "現実にあったほんとうの話。\nわたしと星南の出会い。"
     },
     {
-      "index": 76,
+      "index": 79,
       "type": "dialogue",
       "speaker": "広",
       "text": "星南は、わたしにとって……\nゆかいな先輩。"
     },
     {
-      "index": 77,
+      "index": 80,
       "type": "dialogue",
       "speaker": "広",
       "text": "ノリがよくて、すき。"
+    },
+    {
+      "index": 81,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

@@ -3,7 +3,7 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-08-19T12:04:45.260347+00:00",
+  "exported_at": "2026-12-09T15:22:48.267523+00:00",
   "line_count": 54,
   "needs_review": 0,
   "lines": [
@@ -11,7 +11,7 @@
       "index": 1,
       "type": "dialogue",
       "speaker": "広",
-      "text": "『NEXT　IDOL　AUDITION』……\n……わたしが出るの？"
+      "text": "『NEXT IDOL AUDITION』……\n……わたしが出るの？"
     },
     {
       "index": 2,
@@ -47,7 +47,7 @@
       "index": 7,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "『FINALE』で優勝すれば……新人\nアイドルとして大きな箱が付きます。"
+      "text": "『FINALE』で優勝すれば……新人\nアイドルとして大きな箔が付きます。"
     },
     {
       "index": 8,
@@ -155,7 +155,7 @@
       "index": 25,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ゼロじゃない、の？＿すごいアイドル\n……たくさん出るのに。"
+      "text": "ゼロじゃない、の？　すごいアイドル\n……たくさん出るのに。"
     },
     {
       "index": 26,

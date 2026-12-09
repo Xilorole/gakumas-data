@@ -1,0 +1,473 @@
+{
+  "session": "china_11",
+  "title": "第11話",
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-09T15:22:48.038304+00:00",
+  "line_count": 77,
+  "needs_review": 1,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "『NEXT IDOL AUDITION』！！\n先生、わたくし存じておりますわっ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "学園の皆様が噂をしている、\nあの大会ですのね！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ、倉本さんの次の目標は『N.I.A』\n最終日に開催されるオーディション、"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『FINALE』で\n優勝ライブをすることです。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えぇぇ〜〜っ！　せっ、先生ぇ……\nさすがに無謀なのでは……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さんは当初の予定よりも\nずっと早く、ずっと強く、"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "立派なアイドルとして\nスタートを切りました。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "決して無謀な挑戦などではありません。\n十分な勝機があります。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ほ、本当ですの……？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん。\nそれに、あとで説明しますが……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』は我々にとって、\nとても有利な大会なんですよ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まぁ先生が……悪い笑顔を。\nうふふ……先生がおっしゃるのなら。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし信じますわ！\n倉本千奈に勝機はあると！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "たくさんたくさん\nファンの皆様から支持を得て……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "『FINALE』で、優勝を目指しますわっ！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いい意気込みです。調子よく\nステップアップをしていければ……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もしかすると……冬の『H.I.F』には、\n出場できるかもしれませんよ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うふふ、夢が膨らみますわぁ〜！\nさあ、まずはなにをいたしましょう！"
+    },
+    {
+      "index": 19,
+      "type": "choice",
+      "text": "ファンクラブの設立を"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしの……ファンクラブ！！\nついにですのね！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ついに、というか。実は……\n倉本グループの皆様によって、"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "非公式のファンクラブが\nすでに発足しています。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ええっ！？　わたくしなんにも\n聞いておりませんわ！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いつの間にかできていたんです。\n熱狂的な倉本千奈ファンによって……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "熱狂的なわたくしのファン……\nそんな方々がいらっしゃいますの？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "メイド",
+      "text": "大旦那様、大奥様、旦那様、奥様、\nご親族や系列会社の役員の皆様方……"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふぇ、ふぇええええええ…………？\n一族の重鎮ばかりですわ〜〜〜！",
+      "needs_review": true
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "メイド",
+      "text": "僭越ながらこの私も、会員No.9として、\nお嬢様との取次を担当しております。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……香名江。あなたまで……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "メイド",
+      "text": "お嬢様のライブは、それだけ……\n素晴らしいものだったのです。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "メイド",
+      "text": "ご親族一同、家臣一同……皆、泣いて\nいました。ご立派になられた、と。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えぇ……も、もう……皆さまったら、\n身内びいきなのですから……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "メイド",
+      "text": "お嬢様の認可をいただければ、即座に\n公式ファンクラブとして発表を。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしの知らないところで、大変な\nできごとが起こっていたようですわ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "メイド",
+      "text": "一言号令をいただければ、\nお嬢様の御許に、"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "メイド",
+      "text": "出場条件を満たして余りあるファン投票\nが集まることでしょう。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そ、そそ、それは！　いけませんわ！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "命じて好きになっていただくのでは、\nアイドルとはいえませんもの。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生はおっしゃいました。倉本の名や\n権威は……わたくしの才能だと。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしと切り離すことはできない\nもので、だからこそ……"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "行使には責任が伴うのですわ。\n濫用するわけにはいかないのです。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ファンクラブを認可しますわ。\nですけれど、ファンを増やすのは。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし自身の、アイドル活動で。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まっとうな『アイドル活動』への\n支援は、ありがたくいただきますわ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "メイド",
+      "text": "仰せのままに、お嬢様。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……ふぅ、びっくりしちゃいましたわ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "立派でしたよ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えへへ……ありがとうございます先生。\nでも、わたくしね、改めて思うのです。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしの家柄は……本当に……\nずるいですわね、と。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "繰り返しますが、立派な才能ですよ。\n後ろめたい気持ちがあるんですか？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いいえ、まったく！\n責任を持って、我が道を進みますわ！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よろしい。では、改めて……\n倉本千奈の勝機について話しましょう。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　先生は、\nこうおっしゃいました。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "『N.I.A』は、我々にとって\n有利な大会だと……何故なのでしょう？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "公開オーディションの審査には、\n観客による投票が含まれるからです。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うふふ……ちっともわかりませんわ。\n簡単におっしゃってくださいませ！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いままでの『試験』と比べて、プロ\nデューサーの力量が大きく問われます。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "力を合わせてがんばりましょう。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わぁぁ〜〜〜〜っ！　それなら\nわたくし、優勝間違いなしですわ！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "だってわたくしの先生は、世界一の\nプロデューサーですものっ！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（む、無垢な信頼が……眩しい……！）"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』で特に注目すべき\nプロデューサーはふたり。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ひとりは星南お姉さまですわね！\nふたりめはどなたでしょう？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "極月学園理事長にして、961プロ社長\nでもある黒井崇男氏です。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "理事長で、社長で、プロデューサー……\nなのですか？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼をプロデューサーと呼んでいいものか\n……国内有数の実績を持つ方、ですね。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "得意な戦術は、豊富な資金力を活用した\nメディア展開で……"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』との相性は、すこぶる良い。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まぁ……強敵なのですね！\n先生、わたくし、どうすれば――？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "たくさんテレビに出演しましょう。\n……お友達も一緒に。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えっ……て、テレビですのっ！？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さんは、バラエティ番組への高い\n適性があります。ですから……"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "極月学園と同じく『豊富な資金力を活用\nしたメディア展開』をしましょう。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あの……先生？　それって、\n黒井社長がお得意だという……"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そう……今回はこちらも『N.I.A』と\nすこぶる相性の良い戦術を使います。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本グループフルコミットの……そう、\n961式プロデュース改をお見せしますよ。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生……そんな悪いお顔をしても\nわたくし騙されませんわ。"
+    }
+  ]
+}

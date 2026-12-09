@@ -3,7 +3,7 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-06-16T06:56:14.154900+00:00",
+  "exported_at": "2026-12-09T15:23:07.340960+00:00",
   "line_count": 44,
   "needs_review": 0,
   "lines": [
@@ -65,7 +65,7 @@
       "index": 10,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "えっと……あたしが思う、\n広ちゃんの魅力はね～。"
+      "text": "えっと……あたしが思う、\n広ちゃんの魅力はね〜。"
     },
     {
       "index": 11,
@@ -101,7 +101,7 @@
       "index": 16,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "んー、ごめんね……\nうまくいえなくて。"
+      "text": "ん〜、ごめんね……\nうまくいえなくて。"
     },
     {
       "index": 17,
@@ -161,7 +161,7 @@
       "index": 26,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "きっと、そういうところが………"
+      "text": "きっと、そういうところが……"
     },
     {
       "index": 27,
@@ -239,7 +239,7 @@
       "index": 39,
       "type": "dialogue",
       "speaker": "学園長",
-      "text": "篠澤広君、おぬしの魅力はー一"
+      "text": "篠澤広君、おぬしの魅力は――"
     },
     {
       "index": 40,
@@ -251,7 +251,7 @@
       "index": 41,
       "type": "dialogue",
       "speaker": "学園長",
-      "text": "輝かしい経歴をすべて投げ捨て、\nアイドルへと転身したいまもなお……"
+      "text": "輝かしい経歴や才をすべて投げ捨て、\nアイドルへと転身したいまもなお……"
     },
     {
       "index": 42,

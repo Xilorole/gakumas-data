@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-07-14T20:09:07.253588+00:00",
+  "exported_at": "2026-12-09T15:23:11.846554+00:00",
   "line_count": 67,
-  "needs_review": 1,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -40,7 +40,7 @@
       "index": 6,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "え？　——十王会長。"
+      "text": "え？　――十王会長。"
     },
     {
       "index": 7,
@@ -112,8 +112,7 @@
       "index": 18,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "こちらこそ、ありがとうございます。\n私たちが憧れた『{一番星|プリマステラ}』の称号を……",
-      "needs_review": true
+      "text": "こちらこそ、ありがとうございます。\n私たちが憧れた『{一番星|プリマステラ}』の称号を……"
     },
     {
       "index": 19,
@@ -137,7 +136,8 @@
       "index": 22,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "頂点で待っているわ！！"
+      "text": "頂点で待っているわ！！",
+      "inner_voice": true
     },
     {
       "index": 23,
@@ -268,7 +268,7 @@
       "index": 44,
       "type": "dialogue",
       "speaker": "美鈴",
-      "text": "『{一番星|プリマステラ}』だろうとトップアイドル\nだろうと、脇役にしてしまえるように。"
+      "text": "{『一番星』|プリマステラ}だろうとトップアイドル\nだろうと、脇役にしてしまえるように。"
     },
     {
       "index": 45,
@@ -280,7 +280,7 @@
       "index": 46,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "『SyngUp！』を解散して、よかった。\nソロアイドルになって……よかった。"
+      "text": "『SyngUp!』を解散して、よかった。\nソロアイドルになって……よかった。"
     },
     {
       "index": 47,
@@ -304,7 +304,7 @@
       "index": 50,
       "type": "dialogue",
       "speaker": "美鈴",
-      "text": "いまの幸福な日々は、\n『SyngUp！』があったからこそだと"
+      "text": "いまの幸福な日々は、\n『SyngUp!』があったからこそだと"
     },
     {
       "index": 51,

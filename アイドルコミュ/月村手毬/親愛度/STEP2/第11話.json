@@ -1,0 +1,357 @@
+{
+  "session": "temari_11",
+  "title": null,
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:09.954643+00:00",
+  "line_count": 58,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "きみもすでに承知の通り、\nアイドル科、各学年の3組には、"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "特別な事情を持つ生徒たちが\n集められています。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "すでにアイドルとして\n活躍している生徒や――"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "{100|じゅうおう}プロ以外に所属する\n高校生アイドル。\n学内外からスカウトされた特待生など。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "『SyngUp!』の元リーダー、\n賀陽燐羽さんは、異例の特待生で……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "特待生でありながら、アイドル活動を\n行っていない――唯一の生徒でした。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "内部進学をするつもりがなかった\n彼女を、十王《《社長》》が説得したんだとか。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "お話しできるのはこのくらいです。\n『今回の件』については、わたしにも。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十分です。\nありがとうございました。"
+    },
+    {
+      "index": 10,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサーいる！？\nそのっ……聞いて欲しい話が！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こんにちは、月村さん。\n校内を走ってはいけませんよ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次の目標についてなら――\n『NEXT IDOL AUDITION』です。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ほんと！？　私もぜひ出場したいと\n思っていて――じゃなくて！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "燐羽が！　初星学園を退学して、\n961プロに移籍したって――"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その話ですか。事実のようです――\n――詳細はここに。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "見せてください……\n燐羽が、極月学園に？　どうして……？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女自身の動機はわかりません……が。\n961プロの思惑は明白です。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『NEXT IDOL AUDITION』に出場\nさせるためでしょう。――賀陽燐羽を。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "燐羽が『N.I.A』に出てくるって\nいうんですか？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いまさら？　入学してから数ヶ月、\nなにもしていなかったくせに？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "アイドルを続けるつもりなんて……\nもうないくせに！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女自身のことはわかりません。\n面識さえありませんから。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どうせ調べたんでしょう？　色々と……\n私をスカウトするときに。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そう多くありません。たとえば……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『SyngUp!』のメンバーが目標にして\nいたアイドル・{賀陽継|かやけい}のこと。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……私が、《《かつて》》憧れた人。\nアイドルになった、きっかけ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "以前、すこしだけ……話しましたよね。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "中等部入学時点での賀陽燐羽について、\n信憑性の低い噂を幾つも聞きました。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "だいたい想像がつくよ。\nたぶん、その噂は本当。燐羽は……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "はじめて会ったときから……いまの私と\n同じくらいの実力があったから。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは……その、調子がいいときの？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "もちろん。私に歌い方を、アイドルを、\n教えてくれたのは……燐羽なんだ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『SyngUp!』解散後、彼女が\n大きな炎上事件を起こした、と。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あれは！　あれは……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……整理する時間をください。\nいずれ、きちんと話します。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "わかりました。\n……あと、調べられたのは……"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ユニット結成後、彼女が大きなイメージ\nチェンジをしたことくらいです。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "《《ぐれちゃった》》んだよね。\nその……当時、色々あって。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ぐれ……そんな……\n可愛らしいものですか？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "燐羽は燐羽だから。あれはあれで……\nすごく、カッコいいし。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "憧れのアイドルだよ、いまも。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なら……喜ばしい状況ですね。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "は？　どういう意味？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』にはきっと、\n秦谷さんも出場するでしょう。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "それは……\nそうなるだろうとは思います、けど。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "元『SyngUp!』が、\n『N.I.A』でぶつかり合う。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村手毬が、かつて格上だった\n仲間たちを抜き去って優勝する。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "燃える展開だと思いませんか？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……プロデューサーって、\nたまに子供っぽいよね。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村手毬と出会って、\n夢を叶えている最中ですから。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……あっそ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――じゃあ、それでいきましょう。\n次は『N.I.A』を制覇するよ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "美鈴にも、燐羽にも、勝ってみせる。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よろしい。\nそれでは続けましょう。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村手毬をトップアイドルに\nするためのプロデュースを！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "よろしくお願いします！\nプロデューサー！"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

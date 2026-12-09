@@ -3,7 +3,7 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.272780+00:00",
+  "exported_at": "2026-12-09T15:23:07.231496+00:00",
   "line_count": 41,
   "needs_review": 0,
   "lines": [
@@ -233,7 +233,7 @@
       "index": 38,
       "type": "dialogue",
       "speaker": "広",
-      "text": "うん………"
+      "text": "うん……"
     },
     {
       "index": 39,

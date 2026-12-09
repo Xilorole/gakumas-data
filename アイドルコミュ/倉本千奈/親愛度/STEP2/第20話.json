@@ -1,0 +1,365 @@
+{
+  "session": "china_20",
+  "title": "第20話",
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-09T15:22:48.159812+00:00",
+  "line_count": 59,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生……ただいま戻りましたわ。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さん……涙が溢れていますよ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はい……歌い終わるまでは……\n我慢できたのですが……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "せんせぇ……\nあんなに……あんなに……っ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あんなに大勢の方が……\nわたくしのステージで……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "喜んで……くださいましたぁ……！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "どうしましょう……！\nこんなにも嬉しいのに……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "こんなにも素敵な日ですのに……\n涙が止まりませんわ……"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その想いを、\nどうか忘れないでください。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日の記憶は、きっと……\n倉本千奈の宝物です。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "忘れませんわ！　ずっと、ずっと……\n初星学園を卒業しても！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いつかアイドルを卒業する日がきても。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "遠い未来、わたくしが、しわくちゃの\nお婆さまになっても！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "覚えていますわ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "今日、一生懸命応援してくださった\n皆さま、ひとりひとりのお顔……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "忘れられるわけ、ありませんもの。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんなライブを、\nこれから何度も作りましょう。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "できるでしょうか……わたくしに。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』を通じて……あなたは\n駆け出しアイドルとして、"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "様々な活動をしてきましたね。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はい……レッスン、オーディション、\nライブ……それだけではなく。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしを知っていただくため、\n色々なお仕事に挑戦しましたわ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうでしたか？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "と〜〜〜〜〜っても大変でしたわ！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "毎日が目まぐるしくて……なにもかも\nはじめてのことばかりで。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "多くの方にご迷惑をお掛けして……\nいつも申し訳なくて。ですけれど……"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "楽しかったですわ。たくさんの……\nたくさんの学びがありました。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしを好きになってくださった、\nファンの皆さま。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "未熟なわたくしを、\nアイドルとして輝かせんと、"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "音楽で、作詞で、振り付けで、\n力を尽くしてくださった皆さま。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "不安で心細いとき、格上のアイドルたち\nに呑まれかけていたとき。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "辛いレッスンや、ハードスケジュールで\n音を上げている最中。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いつだってわたくしを応援する\n皆さまの声が、背を押してくださった。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "どれだけ心強かったことか。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "アイドルとしてステージに立ち、\n改めて……よくわかりましたわ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ファンの皆さまこそが、倉本千奈が\n振るう、アイドルとしての力だと。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "《《皆さま》》とわたくしが揃って、\nはじめてアイドルたりえるのだと。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "支えてくださる皆さまがいなければ\nわたくしっ――"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ひとりでは、\nなんにもできない自信がありますわ！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……やはりあなたには、\nアイドルの才能がありますね。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "学園長の目は正しかった。\n{耄碌|もうろく}など……していなかった。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生のご指導は、不思議ですわね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "だめだめなところをお見せしたのに……\n褒めてくださるなんて。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生……わたくし――\nお友達と約束しましたの。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "{『一番星』|プリマステラ}になってみせると。\n……できるでしょうか？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "苦戦するでしょう。『N.I.A』と\n倉本千奈の相性はすこぶる良く、"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今大会中、あなたは準『{一番星|プリマステラ}』と\n呼べるほどの活躍をしました。しかし、"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "『H.I.F』は、わたくし本来の実力で\n闘わねばなりませんものね。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは……すこし違います。\nたとえ審査と関係なくとも、"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本千奈を強く支えているその力を、\n切り離すことなど、もうできはしない。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "デビューしたアイドルにとって、\n『本来の実力』とは――"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "己を支えるすべての力を含むもの……\n授業で習いましたわ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そうであるならば……わたくし。\n『H.I.F』でも、立派に闘えますわ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "だってわたくしには、心強い皆さまが\n付いていますもの！"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "最高のプロデューサーが、\n付いていますものっ！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしっ……絶対に誰よりも、\n恵まれているアイドルですわ！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そう……多くの皆さまに支えられて立つ\nいまのわたくしは、きっと……きっと。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "世界で一番未熟な――――"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "一流アイドルですわっ！"
+    }
+  ]
+}

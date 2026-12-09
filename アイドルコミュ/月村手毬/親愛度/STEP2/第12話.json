@@ -1,0 +1,416 @@
+{
+  "session": "temari_12",
+  "title": null,
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:10.062966+00:00",
+  "line_count": 68,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "さぁ、プロデューサー。\n教えてください。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "『N.I.A』を制するために、\n私はなにをすればいいんですか？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "オーディションに勝ち、ライブをし、\nファンを増やし、支持を得て――"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』ランキングを\n上げていきます。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "普通だね。それで勝てるの？\n生徒会の連中とか、極月学園は、"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "すごいプロモーションを\nはじめているみたいだけど。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ガラじゃないんだけど……\nプロデューサーが必要だって言うなら。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私……\nテレビとか、出てあげてもいいよ。"
+    },
+    {
+      "index": 9,
+      "type": "choice",
+      "text": "冗談では\nありません"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どっ、どういう意味ですか！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村手毬に、俗なイメージを\n付けたくないんです。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……えっ？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドル・月村手毬の大きな武器の\n1つは――"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その美しく凛々しい外見です。\n孤高の狼のようなカリスマ性です。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そっ、そうなんだ……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俗なメディアを通して喋ることで、\n《《それら》》はたやすく喪われてしまう。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ふ、ふぅ〜ん、じゃあ……だめだね。\nテレビとか、よくないね、うん。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "メディアに露出しないことで、"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村手毬の神秘性を高めていこうと\n思います。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "（神秘性……美しく凛々しい外見……）",
+      "inner_voice": true
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "（私、そういうイメージなんだ〜〜♡）",
+      "inner_voice": true
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……いいんじゃない？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これがプランAです。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "Aってなに？\n他のプランもあるってこと？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このまま何事もなければプランAで。\nもしも想定外の事態が起こっても……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プランBを準備しています。\n万全の体勢です。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ふ〜ん？　まあいいや……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "具体的に、どんなプロモーションを\nするつもりなんですか？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まずは月村手毬のカッコいい\nPVやMVを、ばんばん作ります。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いいね。他には？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次のオーディションが終わった頃に……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "学園主導のプロモーション施策が\nあります。こちらが資料です。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "他校のアイドルたちと共演する番組……\nいいの？　テレビの仕事だけど。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "断れませんでした。月村さん個人を\n取り上げる番組ではないので、"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大丈夫でしょう……きっと。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "なんで不安そうなんですか。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいですか、月村さん。くれぐれも……\n無難にこなしてくださいね。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "わかってます。\nふふ、まったく……心配性ですね。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "これでも心を入れ替えて\n反省したんです。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いまの私はもう……問題なんて、\n起こしませんから。"
+    },
+    {
+      "index": 41,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "text": "――翌日。"
+    },
+    {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……プロデューサー、いる？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村さん……\nなにをやらかしたんです？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……なんでいつも、\nそうやって決めつけるんですか？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "態度でわかります。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……たいしたことじゃないんだけど。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私……SNSをはじめたんです。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "え…………"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "で、今朝の投稿が、ちょっぴり話題に\nなっていて……これなんですけど。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『ちょっぴり』ではないですね。\nしっかり炎上してますね。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ごめん。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサー…………なんとかして。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんとかしました。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "えっ？　いまの一瞬で？\n指一本動かしてないよね？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村手毬の公式SNSは、\nすでにこちらで作成済みです。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "悪質な偽物は、\n見つけ次第通報しています。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私、本物なんだけど！！！！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まさか本物が混じっていたとは……"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ああっ！　いま見たらアカウントが\n消えてる〜〜〜〜〜！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "炎上騒動を起こしていた\n偽物については、"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先ほど公式声明を投稿したので、\nじきに収まると思います。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私の気持ちは収まらないんですけど！\nうぅ……私のアカウントが……"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "引き続きプランAでいきましょう。\nSNSはお任せください。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村さんは、次のオーディションに\n向けて集中を。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "はい……！\nこの悔しさをぶつけてきます！"
+    },
+    {
+      "index": 68,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

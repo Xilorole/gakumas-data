@@ -3,7 +3,7 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.259114+00:00",
+  "exported_at": "2026-12-09T15:23:11.621850+00:00",
   "line_count": 82,
   "needs_review": 0,
   "lines": [
@@ -89,7 +89,7 @@
       "index": 14,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "いまの私は、『SyngUp！』解散前の\n私と、同程度の実力のはずだけど。"
+      "text": "いまの私は、『SyngUp!』解散前の\n私と、同程度の実力のはずだけど。"
     },
     {
       "index": 15,
@@ -161,7 +161,7 @@
       "index": 26,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "かつての『{一番星|プリマステラ}』貫陽継の\n完全コピー。声も実力もそっくり同じ。"
+      "text": "かつての{『一番星』|プリマステラ}賀陽継の\n完全コピー。声も実力もそっくり同じ。"
     },
     {
       "index": 27,
@@ -400,7 +400,7 @@
       "index": 66,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "ば～～～～～っかじゃないですか！？"
+      "text": "ば〜〜〜〜〜っかじゃないですか！？"
     },
     {
       "index": 67,

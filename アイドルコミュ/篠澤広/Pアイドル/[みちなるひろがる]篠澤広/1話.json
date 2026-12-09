@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.265785+00:00",
+  "exported_at": "2026-12-09T15:23:08.427361+00:00",
   "line_count": 43,
-  "needs_review": 0,
+  "needs_review": 1,
   "lines": [
     {
       "index": 1,
@@ -95,13 +95,13 @@
       "index": 15,
       "type": "dialogue",
       "speaker": "広",
-      "text": "うん、ずっと………\nユニットライブ、やりたかった。"
+      "text": "うん、ずっと……\nユニットライブ、やりたかった。"
     },
     {
       "index": 16,
       "type": "dialogue",
       "speaker": "広",
-      "text": "仕事で、ちょっぴりだけ、\nやってみて………‥"
+      "text": "仕事で、ちょっぴりだけ、\nやってみて……"
     },
     {
       "index": 17,
@@ -167,7 +167,8 @@
       "index": 27,
       "type": "dialogue",
       "speaker": "広",
-      "text": "《《大規模で派手派手なオーディションに》》\n《《なりそう。》》"
+      "text": "《《大規模で派手派手なオーディションに》》\n《《なりそう。》》",
+      "needs_review": true
     },
     {
       "index": 28,

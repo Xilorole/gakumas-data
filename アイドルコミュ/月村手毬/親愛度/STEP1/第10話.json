@@ -1,0 +1,505 @@
+{
+  "session": "temari_10",
+  "title": null,
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:09.736850+00:00",
+  "line_count": 83,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "お疲れさま、プロデューサー。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしたちの引っ越しを\n手伝っていただきまして……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ありがとうございました。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "相部屋の手続きでお世話になった\nのに、荷物運びまでさせてしまって……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、先日の賭けは、\nこちらの負けでしたから。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この程度の手伝いで清算できるのなら、\n安いものです。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そんなことを\nおっしゃらないでください。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサーが望むのなら、\nぜひ、わたしも……"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃんと一緒に、\nプロデュースしていただきたいです。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ちょ、ちょっと！　美鈴！\nダメだよ！！　そんなのっ！！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ、どうして？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ど、どうして……って！\nそれは……その……言ったでしょ？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふふ……声が小さくて、\n聞こえませんでした。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "み、美鈴のそういうところが嫌い！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしも、まりちゃんのすぐ怒って\nごまかすところ、嫌いです。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "嫌いでいいよ。美鈴がいなくたって、\nこれまでやってこられたし。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ひとりで身支度できるようになって、\nえらいえらいですね。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "こ、子供扱いしてっ！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すっかり仲直りしたようですね。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "は？　なにその無関係みたいな言い草。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふふ、そうですよ。\nプロデューサーが原因なのですから。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私と！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたし。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どっちがいいの！？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いつの間にそんな話に……？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……………………！"
+    },
+    {
+      "index": 27,
+      "type": "choice",
+      "text": "秦谷さん"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……………………！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ、嬉しい。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "は？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "は？　は？　は？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（近い近い……！）"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "現時点では、\n秦谷さんが上だと思います。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――アイドルとして。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……な、なんだ、そういう……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "って、私じゃなくて美鈴を\nプロデュースしたいってこと！？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいえ。プロデュースするなら、\n月村さんがいい。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……美鈴の方が実力あるのに、\n私の方がいいの？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "初めて会ったときから、\nそう伝えてきたつもりです。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……ふーん。そんなに……\n私の方がいいんだ？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ふぅ〜ん。あっ、そう。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "残念だったね、美鈴。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そ、そうですね……ふふっ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "では……\nまりちゃん、プロデューサー。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしは、新しいお部屋で\nひと眠りしてきます。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……たまには自主トレしたら？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "これがわたしの全力なんです。\n無理せずゆっくりと歩いて……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "夢の場所で、待っています。"
+    },
+    {
+      "index": 49,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "聞いた？　信じられないよね？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ああいうこと言うんだよ？\n悪気とかぜんぜんないの。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あれって絶対さあ――――"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまさらですが……秦谷さんと、\n相部屋で暮らすことにしたんですね。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……うん。同じステージで歌うことは\nできなくても……"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "友達ではいられるから。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "きっと、もう、\n前みたいにはならない。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサーのおかげ。今回の\nことだけじゃなくて……色々、さ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "その……ありがとう。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どういたしまして。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "…………そういえば。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……まだ、言ってなかったよね。\n私が、アイドルになった理由。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……小さい頃……私、太っててさ。\n怠け者で、甘えん坊で、性格も悪くて。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "なんの取柄もなかった。そんな自分の\nことが、大嫌いだった。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "トップアイドルを目指したのは……\n誰もが憧れる存在だから。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "初めて会ったアイドルは、\n翼があるみたいに踊ってた。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "女神様みたいな歌で、\n私と、みんなの心を奪っていった。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "もしも自分があんな風になれたなら、\n私は私を好きになれるかもしれない。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そう、思ったんだ。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "毎日必死になって、背伸びをして、\n憧れに近づこうとする自分が好き。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "だけど、少しでも気を抜くと、\n嫌いな自分に逆戻りしてる。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサーは、さ。\n本当に、美鈴よりも私がいいの？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "確かに月村さんは、努力を努力と\n思わぬような超人ではありません。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "努力せずとも夢を叶えてしまう\nような、規格外の天才でもない。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そんなのとっくに知ってるよ。\n私の翼は造り物で、本物じゃない。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "それでも、私がいいの？"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "日々の努力を苦痛に感じる怠け者が、\n誰よりも努力し、高みを目指している。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "超人よりも、天才よりも、他のどんな\nアイドルよりも、魅力的です。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――あなたがいい。"
+    },
+    {
+      "index": 79,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あっそう。ほんっと、\n変わり者だねプロデューサー。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "なら、最後まで付いてきなよ。"
+    },
+    {
+      "index": 82,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "一番高いところまで、\n連れていってあげるから。"
+    }
+  ]
+}

@@ -3,15 +3,16 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.297461+00:00",
-  "line_count": 69,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T15:22:48.482960+00:00",
+  "line_count": 70,
+  "needs_review": 2,
   "lines": [
     {
       "index": 1,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "篠澤さ〜〜〜〜んっ！\n聞いてくださいませぇ〜〜〜♡"
+      "text": "篠澤さ〜〜〜〜んっ！\n聞いてくださいませぇ〜〜〜♡",
+      "needs_review": true
     },
     {
       "index": 2,
@@ -23,7 +24,7 @@
       "index": 3,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "このたびわたくし、篠澤広ファンクラブ\nに入会いたしましたわ～っ！"
+      "text": "このたびわたくし、篠澤広ファンクラブ\nに入会いたしましたわ〜っ！"
     },
     {
       "index": 4,
@@ -47,7 +48,7 @@
       "index": 7,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "わたくし、ず～っと前から\n篠澤さんの大ファンですもの。"
+      "text": "わたくし、ず〜っと前から\n篠澤さんの大ファンですもの。"
     },
     {
       "index": 8,
@@ -101,7 +102,7 @@
       "index": 16,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "ー一ところで。ご存じでしょうか……\n篠澤さんのグッズが、"
+      "text": "――ところで。ご存じでしょうか……\n篠澤さんのグッズが、"
     },
     {
       "index": 17,
@@ -197,7 +198,7 @@
       "index": 32,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "わたくしも、お部さまと星南お姉さまに\n相談しておきますわ。"
+      "text": "わたくしも、お爺さまと星南お姉さまに\n相談しておきますわ。"
     },
     {
       "index": 33,
@@ -269,7 +270,8 @@
       "index": 44,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "そのっ……わたくしを――……"
+      "text": "そのっ……わたくしを――……",
+      "needs_review": true
     },
     {
       "index": 45,
@@ -299,7 +301,7 @@
       "index": 49,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "うふふ……わたくしたち。、\n一緒の気持ちだったのですわね。"
+      "text": "うふふ……わたくしたち、\n一緒の気持ちだったのですわね。"
     },
     {
       "index": 50,
@@ -420,6 +422,11 @@
       "type": "dialogue",
       "speaker": "千奈",
       "text": "わたくしが、\nぶっちぎって差し上げますわ！"
+    },
+    {
+      "index": 70,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

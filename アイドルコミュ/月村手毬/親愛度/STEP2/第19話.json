@@ -1,0 +1,346 @@
+{
+  "session": "temari_19",
+  "title": null,
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:10.842313+00:00",
+  "line_count": 56,
+  "needs_review": 1,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どう、プロデューサー！\n美鈴に勝ってきましたよ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私の醜態を笑っていた人たちも、\n思い知ってくれたかな――"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "月村手毬が、いずれトップアイドルに\nなる器だと！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あの……プロデューサー？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どうしたんですか、\nさっきからずっと……黙って。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "も、もしかして……怒ってる？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なにを言っているんですか……\nまったく。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんなわけがない。\n改めて思い知っていただけです――"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ステージに上った月村手毬は、\n最高のアイドルだと。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "っと、当然です！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたがプロデュースした、\nアイドルですから。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうしてステージの外では……\nああなってしまうんですかね。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "他人事みたいに言わないでください！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたがプロデュースした\nアイドルですよ！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（くっ……感動と胃痛が……\n……同時に襲ってくる……！）"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "な、直そうとは思ってますから！\nすごく……反省してるし！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今後とも……共に頑張りましょう……！"
+    },
+    {
+      "index": 18,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃん！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "美鈴！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "…………………………………………"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "…………",
+      "needs_review": true
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私の勝ちだね。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ええ……わたしの負けです。\n優勝、おめでとうございます。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "わかってくれた？　いまの私が、\n去年までの私じゃないって。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "とっくにわかっていましたよ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ただ……わたしを抜き去るほどだとは、\n思いませんでした。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "本当に……素敵だった。\n惚れ惚れするような、歌……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ……よく、頑張りましたね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "この期に及んで……\n上から物を言うんだから。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――目は覚めた？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "なら、いい加減に歩くのをやめて……\n走って追いかけてきなよ、美鈴。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いいえ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それはできません。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……どうして？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "感情に任せて走ってしまえば……\n余計に追いつけませんから。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ごめんなさい、まりちゃん。\nたったいま《《起きました》》ので――……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "すこしだけ、待っていてください。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "すぐに、歩いて、追いつきます。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "………………こっの。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "とことん傲慢だよね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いいよ。\n次は『H.I.F』で負かしてやる。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "{『一番星』|プリマステラ}になった私を見れば……\nもう認めざるを得ないよね。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "月村手毬が……\n秦谷美鈴のライバルだって。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……本気で言っているんですか？\n困った子ですね。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "むっ……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わかっていないようなので、\nきちんと言葉にしましょうか。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "次の『H.I.F』では、私が挑戦者です。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "{『一番星』|プリマステラ}になって……\nあなたに認めさせてみせます。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "秦谷美鈴こそが……\n月村手毬のライバルだと。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "…………………………………………"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あ、あっそ！　ふぅ〜ん！\nそうなんだっ……！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "受けて立つよ、美鈴――"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "楽しみに……楽しみにしてるからっ！"
+    },
+    {
+      "index": 56,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.328671+00:00",
-  "line_count": 83,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T15:23:06.897621+00:00",
+  "line_count": 90,
+  "needs_review": 1,
   "lines": [
     {
       "index": 1,
@@ -65,7 +65,7 @@
       "index": 10,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "それは……否定しません。\n——では、ままならない状況整理を。"
+      "text": "それは……否定しません。\n――では、ままならない状況整理を。"
     },
     {
       "index": 11,
@@ -185,7 +185,7 @@
       "index": 30,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "——これを。"
+      "text": "――これを。"
     },
     {
       "index": 31,
@@ -221,7 +221,7 @@
       "index": 36,
       "type": "dialogue",
       "speaker": "広",
-      "text": "——わかった。読む。"
+      "text": "――わかった。読む。"
     },
     {
       "index": 37,
@@ -251,7 +251,7 @@
       "index": 41,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "もしかしたら——"
+      "text": "もしかしたら――"
     },
     {
       "index": 42,
@@ -285,210 +285,245 @@
     },
     {
       "index": 47,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 48,
       "type": "dialogue",
       "speaker": "広",
       "text": "………………………………………………\n………………………………………………"
     },
     {
-      "index": 48,
-      "type": "dialogue",
-      "text": "——親愛なる友へ。あの日、\n私が観ていた動画が……"
-    },
-    {
       "index": 49,
-      "type": "dialogue",
-      "text": "アイドル・篠澤広、誕生のきっかけと\nなったことを光栄に思う。"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 50,
       "type": "dialogue",
-      "text": "『定期公演』のときも、\n『N.I.A』で優勝したときも、"
+      "text": "――親愛なる友へ。あの日、\n私が観ていた動画が……"
     },
     {
       "index": 51,
       "type": "dialogue",
-      "text": "あの日のタブレットは、\nあなたを映していた。"
+      "text": "アイドル・篠澤広、誕生のきっかけと\nなったことを光栄に思う。"
     },
     {
       "index": 52,
       "type": "dialogue",
-      "text": "いつも、みんなで応援していた。"
+      "text": "『定期公演』のときも、\n『N.I.A』で優勝したときも、"
     },
     {
       "index": 53,
       "type": "dialogue",
-      "text": "アイドルファンであった私の立場は、\nあなたのおかげで急上昇。"
+      "text": "私の愛おしいフクロウさんの\nライブに、シークレットゲストとして\n登場したときも――"
     },
     {
       "index": 54,
       "type": "dialogue",
-      "text": "いなくなった学友が、突如として\nアイドルに——これって夢？？？"
+      "text": "あの日のタブレットは、\nあなたを映していた。"
     },
     {
       "index": 55,
       "type": "dialogue",
-      "text": "秘密の鑑賞会は、いつしか私たちに\nとって素敵な趣味のひとときになった。"
+      "text": "いつも、みんなで応援していた。"
     },
     {
       "index": 56,
+      "type": "dialogue",
+      "text": "アイドルファンであった私の立場は、\nあなたのおかげで急上昇。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "text": "いなくなった学友が、突如として\nアイドルに――これって夢？？？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "text": "秘密の鑑賞会は、いつしか私たちに\nとって素敵な趣味のひとときになった。"
+    },
+    {
+      "index": 59,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 60,
       "type": "dialogue",
       "speaker": "広",
       "text": "アイドルファンの長文と\n彼氏自慢が続くので割愛。"
     },
     {
-      "index": 57,
-      "type": "dialogue",
-      "text": "そうして、いま。"
-    },
-    {
-      "index": 58,
-      "type": "dialogue",
-      "text": "あなたの歌声が流れている部屋で、\n手紙を書いている。"
-    },
-    {
-      "index": 59,
-      "type": "dialogue",
-      "text": "あなたは自分の経歴を、\n最近まで伏せていたようだけど、"
-    },
-    {
-      "index": 60,
-      "type": "dialogue",
-      "text": "タブレット越しではなく、会場で。"
-    },
-    {
       "index": 61,
-      "type": "dialogue",
-      "text": "みんなと共に大声で。"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 62,
       "type": "dialogue",
-      "text": "あなたを応援して、いいかな？"
+      "text": "そうして、いま。"
     },
     {
       "index": 63,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "うん……いい、よ。"
+      "text": "あなたの歌声が流れている部屋で、\n手紙を書いている。"
     },
     {
       "index": 64,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "………………………………………………"
+      "text": "あなたは自分の経歴を、\n最近まで伏せていたようだけど、"
     },
     {
       "index": 65,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "プロデューサー……"
+      "text": "そろそろ自慢してもいいかな？"
     },
     {
       "index": 66,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "わたし、友達、いたみたい。"
+      "text": "タブレット越しではなく、会場で。"
     },
     {
       "index": 67,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "補習組のおふたりから\n『はじめての友達』の称号を、\nはく奪しなければいけませんね。"
+      "text": "みんなと共に大声で。"
     },
     {
       "index": 68,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "……いじわる。"
+      "text": "あなたを応援して、いいかな？"
     },
     {
       "index": 69,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "どうやら賭けに勝ったようです。"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 70,
       "type": "dialogue",
       "speaker": "広",
-      "text": "どうかな……自分でも……\nどう受け止めていいか、わからない。"
+      "text": "………………………………………………"
     },
     {
       "index": 71,
       "type": "dialogue",
       "speaker": "広",
-      "text": "余計に負けられなくなったって\nことは、確か。"
+      "text": "プロデューサー……"
     },
     {
       "index": 72,
       "type": "dialogue",
       "speaker": "広",
-      "text": "いままでの人生すべてが、アイドルの\n武器だって、あなたは言った。"
+      "text": "わたし、友達、いたみたい。"
     },
     {
       "index": 73,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "ほんとうに、そうだった。\n素手で挑むつもりだったのに……"
+      "speaker": "プロデューサー",
+      "text": "補習組のおふたりから\n『はじめての友達』の称号を、\nはく奪しなければいけませんね。"
     },
     {
       "index": 74,
       "type": "dialogue",
       "speaker": "広",
-      "text": "取り外せないものが、こんなに……\nわたしを輝かせてる。"
+      "text": "……いじわる。"
     },
     {
       "index": 75,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "残念ですね……ここにきて、\n勝率が上がってしまった。ですが、"
+      "text": "どうやら賭けに勝ったようです。"
     },
     {
       "index": 76,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "それはもう、素手のうちです。"
+      "speaker": "広",
+      "text": "どうかな……自分でも……\nどう受け止めていいか、わからない。"
     },
     {
       "index": 77,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "広さん——"
+      "speaker": "広",
+      "text": "余計に負けられなくなったって\nことは、確か。"
     },
     {
       "index": 78,
-      "type": "choice",
-      "text": "夢を叶えましょう"
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "いままでの人生すべてが、アイドルの\n武器だって、あなたは言った。"
     },
     {
       "index": 79,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ほんとは、ね。{『一番星』|プリマステラ}になって\nから、言うつもりだった。"
+      "text": "ほんとうに、そうだった。\n素手で挑むつもりだったのに……"
     },
     {
       "index": 80,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "取り外せないものが、こんなに……\nわたしを輝かせてる。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "残念ですね……ここにきて、\n勝率が上がってしまった。ですが、"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "《《それ》》はもう、素手のうちです。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "広さん――"
+    },
+    {
+      "index": 84,
+      "type": "choice",
+      "text": "夢を叶えましょう"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ほんとは、ね。{『一番星』|プリマステラ}になって\nから、言うつもりだった。",
+      "needs_review": true
+    },
+    {
+      "index": 86,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "では、言わなくて結構。\nなってから聞きますよ。"
     },
     {
-      "index": 81,
+      "index": 87,
       "type": "dialogue",
       "speaker": "広",
       "text": "プロデューサーは、\n最後までハードルを上げ続ける……"
     },
     {
-      "index": 82,
+      "index": 88,
       "type": "dialogue",
       "speaker": "広",
       "text": "まかせて。"
     },
     {
-      "index": 83,
+      "index": 89,
       "type": "dialogue",
       "speaker": "広",
       "text": "ふたりの夢を……叶えてくる、よ。"
+    },
+    {
+      "index": 90,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

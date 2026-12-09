@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.331325+00:00",
-  "line_count": 71,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T15:23:07.122494+00:00",
+  "line_count": 72,
+  "needs_review": 4,
   "lines": [
     {
       "index": 1,
@@ -17,7 +17,8 @@
       "index": 2,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "――いけませんわ、花海さん。"
+      "text": "――いけませんわ、花海さん。",
+      "needs_review": true
     },
     {
       "index": 3,
@@ -47,389 +48,401 @@
       "index": 7,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "おめでと～～～～～～～～～～～～～！"
+      "text": "おめでと〜〜〜〜〜〜〜〜〜〜〜〜〜！"
     },
     {
       "index": 8,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "……ありがとう、千奈、佑芽。"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 9,
       "type": "dialogue",
       "speaker": "広",
-      "text": "プロデューサー……ただいま。"
+      "text": "……ありがとう、千奈、佑芽。"
     },
     {
       "index": 10,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "おかえりなさい、広さん。\n前代未聞のスピーチでしたね。"
+      "speaker": "広",
+      "text": "プロデューサー……ただいま。"
     },
     {
       "index": 11,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "大舞台であんなことを\n言い放った『{一番星|プリマステラ}』は、\n歴代ではじめてでしょう。"
+      "text": "おかえりなさい、広さん。\n前代未聞のスピーチでしたね。"
     },
     {
       "index": 12,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "ふふ、正直にぶっちゃけてみた。"
+      "speaker": "プロデューサー",
+      "text": "大舞台であんなことを\n言い放った『{一番星|プリマステラ}』は、\n歴代ではじめてでしょう。",
+      "needs_review": true
     },
     {
       "index": 13,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたし、自分がみんなの邪魔になるのは\n嫌だけど……"
+      "text": "ふふ、正直にぶっちゃけてみた。"
     },
     {
       "index": 14,
       "type": "dialogue",
       "speaker": "広",
-      "text": "煽るのは好き。"
+      "text": "わたし、自分がみんなの邪魔になるのは\n嫌だけど……"
     },
     {
       "index": 15,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "煽るのは好き。"
+    },
+    {
+      "index": 16,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "荒れますよ、きっと。"
     },
     {
-      "index": 16,
+      "index": 17,
       "type": "dialogue",
       "speaker": "広",
       "text": "望むところ。それに、みんなは……"
     },
     {
-      "index": 17,
+      "index": 18,
       "type": "dialogue",
       "speaker": "広",
       "text": "篠澤広が学園トップという事態を、\nもっと深刻にとらえるべき。"
     },
     {
-      "index": 18,
+      "index": 19,
       "type": "dialogue",
       "speaker": "広",
-      "text": "今日のわたしは学園一のアイドル\nだった、けど。"
+      "text": "《《今日のわたし》》は学園一のアイドル\nだった、けど。"
     },
     {
-      "index": 19,
+      "index": 20,
       "type": "dialogue",
       "speaker": "広",
       "text": "普段のわたしはそうでもない。\n奇跡は続かない。"
     },
     {
-      "index": 20,
+      "index": 21,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "言われるまでもありません。"
     },
     {
-      "index": 21,
+      "index": 22,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "先ほども……瞬間最大風速で、\n全員を上回っただけでしたね。"
     },
     {
-      "index": 22,
+      "index": 23,
       "type": "dialogue",
       "speaker": "広",
       "text": "言い方。"
     },
     {
-      "index": 23,
+      "index": 24,
       "type": "dialogue",
       "speaker": "広",
       "text": "愛の力で奇跡を起こしたって\n言ってほしい。"
     },
     {
-      "index": 24,
+      "index": 25,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "ハハ……"
     },
     {
-      "index": 25,
+      "index": 26,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "本当に……勝ってしまうとは……\n思いませんでした。"
     },
     {
-      "index": 26,
+      "index": 27,
       "type": "dialogue",
       "speaker": "広",
       "text": "プロデューサーとして、\nあるまじき台詞。"
     },
     {
-      "index": 27,
+      "index": 28,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "実は……心中するような\n気持ちで送り出したんです。"
     },
     {
-      "index": 28,
+      "index": 29,
       "type": "dialogue",
       "speaker": "広",
       "text": "人間としてあるまじき台詞。\nでも、ね。"
     },
     {
-      "index": 29,
+      "index": 30,
       "type": "dialogue",
       "speaker": "広",
       "text": "……わたしも、同じ。"
     },
     {
-      "index": 30,
+      "index": 31,
       "type": "dialogue",
       "speaker": "広",
       "text": "最後かもしれないから……"
     },
     {
-      "index": 31,
+      "index": 32,
       "type": "dialogue",
       "speaker": "広",
       "text": "お別れかもしれないから……"
     },
     {
-      "index": 32,
+      "index": 33,
       "type": "dialogue",
       "speaker": "広",
       "text": "忘れないでほしいから……"
     },
     {
-      "index": 33,
+      "index": 34,
       "type": "dialogue",
       "speaker": "広",
       "text": "あなたとの日々を、\nぜんぶ……ぜんぶ……"
     },
     {
-      "index": 34,
+      "index": 35,
       "type": "dialogue",
       "speaker": "広",
       "text": "こめて、歌った。"
     },
     {
-      "index": 35,
+      "index": 36,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "伝わってきましたよ。"
     },
     {
-      "index": 36,
+      "index": 37,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "きっと会場の全員が、\nあなたに共感していた。\n皆が篠澤広と共鳴していた。"
     },
     {
-      "index": 37,
+      "index": 38,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "だからこそ勝てたのだ、\nと、そう思います。"
     },
     {
-      "index": 38,
+      "index": 39,
       "type": "choice",
       "text": "今日のあなたは、トップアイドルです"
-    },
-    {
-      "index": 39,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "明日のわたしは……違う、よ。"
-    },
-    {
-      "index": 40,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "そうですね。こんなやり方は\n今回限りにしましょう。"
     },
     {
       "index": 41,
       "type": "dialogue",
       "speaker": "広",
-      "text": "いい、の？　わたしが……\nトップアイドルじゃなくて。"
+      "text": "明日のわたしは……違う、よ。"
     },
     {
       "index": 42,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "よくはないです。"
+      "text": "そうですね。こんなやり方は\n今回限りにしましょう。"
     },
     {
       "index": 43,
       "type": "dialogue",
       "speaker": "広",
-      "text": "よくはないんだ。"
+      "text": "いい、の？　わたしが……\nトップアイドルじゃなくて。"
     },
     {
       "index": 44,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "断じてよくはないですが……"
+      "text": "よくはないです。"
     },
     {
       "index": 45,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "いくら趣味でも、こんなに\n怖い思いは二度とごめんです。"
+      "speaker": "広",
+      "text": "よくはないんだ。"
     },
     {
       "index": 46,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "ふふ……ふ。\nうそが下手。"
+      "speaker": "プロデューサー",
+      "text": "断じてよくはないですが……"
     },
     {
       "index": 47,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "……………………"
+      "text": "いくら趣味でも、こんなに\n怖い思いは二度とごめんです。"
     },
     {
       "index": 48,
       "type": "dialogue",
       "speaker": "広",
-      "text": "おかげで……\n涙、止まった。"
+      "text": "ふふ……ふ。\nうそが下手。"
     },
     {
       "index": 49,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "ああ、そんなことより……\n言い忘れていました。"
+      "text": "……………………"
     },
     {
       "index": 50,
-      "type": "choice",
-      "text": "夢を叶えてくれましたね"
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "おかげで……\n涙、止まった。"
     },
     {
       "index": 51,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "ありがとう、広さん。"
+      "text": "ああ、そんなことより……\n言い忘れていました。"
     },
     {
       "index": 52,
+      "type": "choice",
+      "text": "夢を叶えてくれましたね"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありがとう、広さん。"
+    },
+    {
+      "index": 55,
       "type": "dialogue",
       "speaker": "広",
       "text": "うんっ。"
     },
     {
-      "index": 53,
+      "index": 56,
       "type": "dialogue",
       "speaker": "広",
       "text": "わたしたちの夢……\n叶った、ね。"
     },
     {
-      "index": 54,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "ー一今夜だけ。"
-    },
-    {
-      "index": 55,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "なんとも我々らしい。"
-    },
-    {
-      "index": 56,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "やれやれ……\n明日から大変ですよ。"
-    },
-    {
       "index": 57,
       "type": "dialogue",
       "speaker": "広",
-      "text": "奇跡を封印したわたしに、\nつとまるのかな、『{一番星|プリマステラ}』。"
+      "text": "――今夜だけ。",
+      "needs_review": true
     },
     {
       "index": 58,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "つとまるワケがないでしょう。\nあまり調子に乗らないように。"
+      "text": "なんとも我々らしい。"
     },
     {
       "index": 59,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "ままならないね。"
+      "speaker": "プロデューサー",
+      "text": "やれやれ……\n明日から大変ですよ。"
     },
     {
       "index": 60,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "それが楽しいんでしょう？"
+      "speaker": "広",
+      "text": "奇跡を封印したわたしに、\nつとまるのかな、『{一番星|プリマステラ}』。"
     },
     {
       "index": 61,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "だって……それがわたしたちの、\n趣味だから。"
+      "speaker": "プロデューサー",
+      "text": "つとまるワケがないでしょう。\nあまり調子に乗らないように。"
     },
     {
       "index": 62,
       "type": "dialogue",
       "speaker": "広",
-      "text": "プロデューサー。\n{『一番星』|プリマステラ}になった、から。"
+      "text": "ままならないね。"
     },
     {
       "index": 63,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "あらためて……\nわたしの夢、聞いてほしい。"
+      "speaker": "プロデューサー",
+      "text": "それが楽しいんでしょう？"
     },
     {
       "index": 64,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ー一トップアイドルになる、よ。"
+      "text": "だって……それがわたしたちの、\n趣味だから。"
     },
     {
       "index": 65,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……今度こそ、\nちゃんと言えた。"
+      "text": "プロデューサー。\n{『一番星』|プリマステラ}になった、から。"
     },
     {
       "index": 66,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "また、同じ夢を見てもいいですか？"
+      "speaker": "広",
+      "text": "あらためて……\nわたしの夢、聞いてほしい。"
     },
     {
       "index": 67,
       "type": "dialogue",
       "speaker": "広",
-      "text": "プロデューサーは、この期に及んで\nいまさらなことをいう。"
+      "text": "――トップアイドルになる、よ。",
+      "needs_review": true
     },
     {
       "index": 68,
       "type": "dialogue",
       "speaker": "広",
-      "text": "約束した。\nずっと一緒にいようね、って。"
+      "text": "……今度こそ、\nちゃんと言えた。"
     },
     {
       "index": 69,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "篠澤広は、\n一夜限りのトップアイドル。"
+      "speaker": "プロデューサー",
+      "text": "また、同じ夢を見てもいいですか？"
     },
     {
       "index": 70,
       "type": "dialogue",
       "speaker": "広",
-      "text": "奇跡が残っているうちに……\nもう一度、約束する。"
+      "text": "プロデューサーは、この期に及んで\nいまさらなことをいう。"
     },
     {
-      "index": 71,
+      "index": 72,
       "type": "dialogue",
       "speaker": "広",
-      "text": "最後まで、一緒だよ。"
+      "text": "約束した。\nずっと一緒にいようね、って。",
+      "in_flashback": true
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "篠澤広は、\n一夜限りのトップアイドル。",
+      "in_flashback": true
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "奇跡が残っているうちに……\nもう一度、約束する。",
+      "in_flashback": true
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "最後まで、一緒だよ。",
+      "in_flashback": true
     }
   ]
 }

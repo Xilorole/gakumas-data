@@ -3,7 +3,7 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-06-16T07:16:38.884624+00:00",
+  "exported_at": "2026-12-09T15:23:08.537372+00:00",
   "line_count": 31,
   "needs_review": 0,
   "lines": [
@@ -29,13 +29,13 @@
       "index": 4,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "例のごとく、あなたのお部様からの\n依頼なの。"
+      "text": "例のごとく、あなたのお爺様からの\n依頼なの。"
     },
     {
       "index": 5,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "千奈がユニットライブをやりたがって\nいるから、なんとかしろという………"
+      "text": "千奈がユニットライブをやりたがって\nいるから、なんとかしろという……"
     },
     {
       "index": 6,
@@ -149,7 +149,7 @@
       "index": 24,
       "type": "dialogue",
       "speaker": "広",
-      "text": "だけど……\nあなたとわたしは宿合のライバル。"
+      "text": "だけど……\nあなたとわたしは宿命のライバル。"
     },
     {
       "index": 25,
@@ -167,7 +167,7 @@
       "index": 27,
       "type": "dialogue",
       "speaker": "広",
-      "text": "それなら――…\nいまのわたしも、同じ、だね。"
+      "text": "それなら……\nいまのわたしも、同じ、だね。"
     },
     {
       "index": 28,

@@ -3,7 +3,7 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-08-19T12:05:09.913517+00:00",
+  "exported_at": "2026-12-09T15:22:49.364404+00:00",
   "line_count": 73,
   "needs_review": 7,
   "lines": [
@@ -22,7 +22,7 @@
       "index": 4,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……………………………………………",
+      "text": "………………………………………………",
       "needs_review": true
     },
     {
@@ -35,7 +35,7 @@
       "index": 6,
       "type": "dialogue",
       "speaker": "広",
-      "text": "篠澤さんじゃなくて、広。"
+      "text": "篠澤さんじゃなくて、広"
     },
     {
       "index": 7,
@@ -65,7 +65,7 @@
       "index": 11,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしは『NEXT　IDOL　AUDITION』で\n優勝した。そして……"
+      "text": "わたしは『NEXT IDOL AUDITION』で\n優勝した。そして……"
     },
     {
       "index": 12,
@@ -334,7 +334,7 @@
       "index": 57,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "そう、ひとことで言うならば――",
+      "text": "そう、ひとことで言うならば――――",
       "needs_review": true
     },
     {
@@ -366,7 +366,7 @@
       "index": 62,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "広さんが「{一番星|プリマステラ}」になれる可能性は、\nいまのところ0パーセントです。",
+      "text": "広さんが{『一番星』|プリマステラ}になれる可能性は、\nいまのところ0パーセントです。",
       "needs_review": true
     },
     {

@@ -1,0 +1,506 @@
+{
+  "session": "temari_4",
+  "title": null,
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:13.202925+00:00",
+  "line_count": 83,
+  "needs_review": 1,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサー。レッスンメニューを\n変更するって、どういうこと？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その件について資料を用意しました。\nどうぞこちらへ。"
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――ひぇっ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "な、なななな……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサー！？\nなんですかこれは！？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村手毬を詳細に分析した資料です。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私の写真が壁一面に……！？\nみっ、身の危険を感じるんですけど。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村さんは、不調の原因が\n仲間を失ったことにある。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そう言いましたね。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "まだ動揺してるのに、話をどんどん\n進めないで。というか、その件は……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "はぁ……いいよ、\n指示に従うって言ったし"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "当時、私が所属していたユニットは、\n『SyngUp!』。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "メンバーは、月村手毬、秦谷美鈴、\n賀陽燐羽の3名。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村さんのワンマンユニットだと\n世間では認識されていたようですね。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが実際は、そうではない。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "よく見てるね。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "『SyngUp!』の中で、\n私だけがいつも全力だった。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "だから私だけが目立っていた。\n……ただそれだけ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "他のふたりは、\nいつも全力ではなかったと？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサーには、\nそう見えなかったの？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "確かに映像を見た限りでは、ふたりとも\n余力があるように感じました。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そうでしょう！？　あいつらはー",
+      "needs_review": true
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村さんを\n支えるためだったのでは？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……ッ！？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ライブ映像を繰り返し見て、\n気付いたことがあります。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……なに？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "全力で歌うと、\n最後までスタミナが持たない。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村手毬の弱点は、中等部時代\nからのものだったんですね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "体力作りをおろそかにしたことなんて\n一度もないよ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "わかっています。スタミナが尽きる\n原因は、他にある。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どういうこと？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村さんは、集中力が高まると、"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "実力以上のパフォーマンスを\n発揮する才能があるようです。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そっ、それは……\nいいことじゃないの？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本来の全力よりもさらに疲れてしまう。\nだからあっという間に力尽きる。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "くっ……"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "中等部時代そうならなかったのは、\n献身的なフォローがあってこそ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "気持ちよく歌おうとするたびに、\n邪魔なアドリブを入れてきて……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "燐羽がいると、\n私は全力で歌えなかった。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だからこそ、最後まで\n歌い切ることができていた。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "美鈴はいつも怠けてばかり。\n一度も本気を見せてくれない。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ステージの上でも、\n私ばかりを気にかけて……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だからどんなアクシデントにも\n即応できた。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そんなの私は望んでないっ！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサーって、\n絶対に性格が悪いです……！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "白状すればいいんでしょう！？\n私がふたりの足を引っ張っていたって！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私よりも遥かにすごいふたりが、\n私のレベルに合わせてくれるのがっ！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ずっと申し訳なかった！\n仲間の好意に耐えられなかった！"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "美鈴も！　燐羽も！　私自身も！\nみんなみんな許せなかった！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ユニットから\n抜けるしかなかったんです！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村さん……"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "一緒にトップアイドルになろうって。\n約束したんです。なのに……"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "結局、私のせいで\nバラバラになった。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "確かに『SyngUp!』の\n解散がきっかけで、"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "元メンバーの現状は、決して良いもの\nではなくなってしまいました。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "恨まれてると思います。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本人に確認しましたか？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いいえ。ひとり部屋に移りましたし……\nクラスも別々で、話す機会も……"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "とにかく、もう同じことを\n繰り返すつもりはないんです。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんの話ですか？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……私に、新しいユニットを\n組ませるつもりなんでしょう？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村さんの弱点をフォローできる人\nなんて、そうそう見つかりません。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですので、\n弱点は自分で克服してください。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "えっ？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今回の議題は、レッスンメニューの\n変更についてだと言ったはず。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "全力で歌い切れないのなら、"
+    },
+    {
+      "index": 68,
+      "type": "choice",
+      "text": "歌い切れるように鍛えればいい。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……いいんですか？　いまよりも……\nもっと……《《頑張っても》》。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "言わないんですか？\n無理はしないでください、って。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "言いません。ぎりぎりまで\n無理をしてもらいます。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "本当に、言わないんですか？"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "天気がいいからレッスンを休んで、\nお昼寝しましょう、とか。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "余計なことしないで、とか。\nいい加減にしてくれる、とか。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "言いませんよ。月村さん、\n遊んでいる暇はないんです。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夏までに弱点を克服して、\n{『一番星』|プリマステラ}を獲りましょう！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……そっか。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "わかった、プロデューサー。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私、もっともっともっと頑張って！\n弱点を克服してみせる！"
+    },
+    {
+      "index": 81,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一度、レポートをまとめなおそう。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "弱点克服のため、\nどんどん月村さんを鍛えよう！"
+    },
+    {
+      "index": 84,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}
