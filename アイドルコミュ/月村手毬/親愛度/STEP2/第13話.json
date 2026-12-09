@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:10.173133+00:00",
+  "exported_at": "2026-12-09T15:26:57.090622+00:00",
   "line_count": 79,
-  "needs_review": 16,
+  "needs_review": 3,
   "lines": [
     {
       "index": 1,
@@ -305,78 +305,67 @@
       "index": 50,
       "type": "dialogue",
       "speaker": "四音",
-      "text": "………………………………………",
-      "needs_review": true
+      "text": "…………………………………………"
     },
     {
       "index": 51,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "えっ？　あれ、もしかして……\nまだ1曲もないの？",
-      "needs_review": true
+      "text": "えっ？　あれ、もしかして……\nまだ1曲もないの？"
     },
     {
       "index": 52,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "ごめんなさい……ぷっ、\n私、しらなくて――――",
-      "needs_review": true
+      "text": "ごめんなさい……ぷっ、\n私、しらなくて――――"
     },
     {
       "index": 53,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "極月学園の皆さんが、先輩方の\nカバー曲ばかり歌ってるだなんて。",
-      "needs_review": true
+      "text": "極月学園の皆さんが、先輩方の\nカバー曲ばかり歌ってるだなんて。"
     },
     {
       "index": 54,
       "type": "dialogue",
       "speaker": "四音",
-      "text": "あ、あなた………",
-      "needs_review": true
+      "text": "あ、あなた…………"
     },
     {
       "index": 55,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "ふっ……悔しかったら、\n961のトップを呼んできなよ。",
-      "needs_review": true
+      "text": "ふっ……悔しかったら、\n961のトップを呼んできなよ。"
     },
     {
       "index": 56,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "初星学園の藤田ことねと月村手毬が、\n叩き潰してやるから！",
-      "needs_review": true
+      "text": "初星学園の藤田ことねと月村手毬が、\n叩き潰してやるから！"
     },
     {
       "index": 57,
       "type": "dialogue",
       "speaker": "四音",
-      "text": "……莫迦の相手はしていられません。\nいきましょう。",
-      "needs_review": true
+      "text": "……莫迦の相手はしていられません。\nいきましょう。"
     },
     {
       "index": 58,
       "type": "dialogue",
       "speaker": "四音",
-      "text": "藤田ことね……その名前、覚えました。",
-      "needs_review": true
+      "text": "《《藤田ことね》》……その名前、覚えました。"
     },
     {
       "index": 59,
       "type": "dialogue",
       "speaker": "撫子",
-      "text": "べ〜っ！\n黒井理事長に言いつけてやりますわ〜！",
-      "needs_review": true
+      "text": "べ〜っ！\n黒井理事長に言いつけてやりますわ〜！"
     },
     {
       "index": 60,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "（ふう〜〜〜〜、怖かったぁ〜〜〜〜",
-      "needs_review": true,
+      "text": "（ふぅ〜〜〜〜、怖かったぁ〜〜〜〜",
       "inner_voice": true
     },
     {
@@ -479,15 +468,13 @@
       "index": 77,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "…………………いま、確認しました。",
-      "needs_review": true
+      "text": "……………………いま、確認しました。"
     },
     {
       "index": 78,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "プランAが……崩壊していく……",
-      "needs_review": true
+      "text": "プランAが……崩壊していく……"
     },
     {
       "index": 79,

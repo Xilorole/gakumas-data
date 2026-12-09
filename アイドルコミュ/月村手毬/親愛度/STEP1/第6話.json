@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:13.431734+00:00",
+  "exported_at": "2026-12-09T15:26:56.464486+00:00",
   "line_count": 83,
-  "needs_review": 28,
+  "needs_review": 1,
   "lines": [
     {
       "index": 1,
@@ -324,85 +324,73 @@
       "index": 55,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "………………………………",
-      "needs_review": true
+      "text": "………………………………"
     },
     {
       "index": 56,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "……頭抱えてないで、\nなんとか言ったら？",
-      "needs_review": true
+      "text": "……頭抱えてないで、\nなんとか言ったら？"
     },
     {
       "index": 57,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "……収穫はありました！",
-      "needs_review": true
+      "text": "……収穫はありました！"
     },
     {
       "index": 58,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "月村さんの現時点での実力を確認\nできましたし、新たな発見も……",
-      "needs_review": true
+      "text": "月村さんの現時点での実力を確認\nできましたし、新たな発見も……"
     },
     {
       "index": 59,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "新たな発見って？",
-      "needs_review": true
+      "text": "新たな発見って？"
     },
     {
       "index": 60,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "月村さんがソロ活動をすることで\n見えてきたものです。",
-      "needs_review": true
+      "text": "月村さんがソロ活動をすることで\n見えてきたものです。"
     },
     {
       "index": 61,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "長所と短所を兼ね備えた、\n切り離せない特性といいますか。",
-      "needs_review": true
+      "text": "長所と短所を兼ね備えた、\n切り離せない特性といいますか。"
     },
     {
       "index": 62,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "それって、もしかして…………",
-      "needs_review": true
+      "text": "それって、もしかして…………"
     },
     {
       "index": 63,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "私がクールすぎるってこと？",
-      "needs_review": true
+      "text": "私がクールすぎるってこと？"
     },
     {
       "index": 64,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "は？",
-      "needs_review": true
+      "text": "は？"
     },
     {
       "index": 65,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "よく言われる。感情が薄くて、\n冷たい印象が作り物めいているって。",
-      "needs_review": true
+      "text": "よく言われる。感情が薄くて、\n冷たい印象が作り物めいているって。"
     },
     {
       "index": 66,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "……\n実力が安定しすぎるっていうのかな？\nそういうことじゃない？",
-      "needs_review": true
+      "text": "実力が《《安定しすぎる》》っていうのかな？\nそういうことじゃない？"
     },
     {
       "index": 67,
@@ -413,15 +401,13 @@
       "index": 68,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "じゃ、じゃあ\nなんだっていうんですかぁ！",
-      "needs_review": true
+      "text": "じゃ、じゃあ\nなんだっていうんですかぁ！"
     },
     {
       "index": 69,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "月村手毬はー",
-      "needs_review": true
+      "text": "月村手毬は――"
     },
     {
       "index": 70,
@@ -432,78 +418,67 @@
       "index": 71,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "なっ……！",
-      "needs_review": true
+      "text": "なっ……！"
     },
     {
       "index": 72,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "下ブレすれば大惨事。　しかし\nひとたび上ブレすれば――",
-      "needs_review": true
+      "text": "下ブレすれば大惨事。しかし\nひとたび上ブレすれば――"
     },
     {
       "index": 73,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "う、上ブレすれば？",
-      "needs_review": true
+      "text": "う、上ブレすれば？"
     },
     {
       "index": 74,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "いえ、潜在的な実力が凄まじくても、\n狙って出せないのでは無意味ですね。",
-      "needs_review": true
+      "text": "いえ、潜在的な実力が凄まじくても、\n狙って出せないのでは無意味ですね。"
     },
     {
       "index": 75,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "慰めるのを途中で\n諦めないでくださいっ！",
-      "needs_review": true
+      "text": "慰めるのを途中で\n諦めないでくださいっ！"
     },
     {
       "index": 76,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "なんとか前向きになろうと\nしたのですが、無理でした。",
-      "needs_review": true
+      "text": "なんとか前向きになろうと\nしたのですが、無理でした。"
     },
     {
       "index": 77,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "信じられない。それが大失敗した\nアイドルにかける言葉ですか？",
-      "needs_review": true
+      "text": "信じられない。それが大失敗した\nアイドルにかける言葉ですか？"
     },
     {
       "index": 78,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "大失敗した直後なのに、\nずいぶんフテブテしいですね。",
-      "needs_review": true
+      "text": "大失敗した直後なのに、\nずいぶんフテブテしいですね。"
     },
     {
       "index": 79,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "ライブが失敗して落ち込むのって\n意味あります？",
-      "needs_review": true
+      "text": "ライブが失敗して落ち込むのって\n意味あります？"
     },
     {
       "index": 80,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "早く帰って反省会したいんですけど。",
-      "needs_review": true
+      "text": "早く帰って反省会したいんですけど。"
     },
     {
       "index": 81,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "………それでこそ、月村さんです。",
-      "needs_review": true
+      "text": "…………それでこそ、月村さんです。"
     },
     {
       "index": 82,
@@ -514,15 +489,13 @@
       "index": 84,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "今日のプロデュース状況を\nメモしておこう。",
-      "needs_review": true
+      "text": "今日のプロデュース状況を\nメモしておこう。"
     },
     {
       "index": 85,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "まったく言うことを聞いてくれない……",
-      "needs_review": true
+      "text": "まったく言うことを聞いてくれない……"
     },
     {
       "index": 86,
