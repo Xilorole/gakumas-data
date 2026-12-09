@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:09.624675+00:00",
-  "line_count": 39,
-  "needs_review": 3,
+  "exported_at": "2026-12-09T18:06:54.278923+00:00",
+  "line_count": 40,
+  "needs_review": 1,
   "lines": [
     {
       "index": 1,
@@ -22,8 +22,7 @@
       "index": 3,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "――出て行っていただけますか",
-      "needs_review": true
+      "text": "――出て行っていただけますか。"
     },
     {
       "index": 4,
@@ -149,98 +148,103 @@
       "index": 24,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "（……そんなに怒ってる\nみたいに見えるのかな……？）"
+      "text": "なんでもありません。考え中なので、\n話しかけないでください。",
+      "needs_review": true
     },
     {
       "index": 25,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "（……そんなに怒ってる\nみたいに見えるのかな……？）"
+    },
+    {
+      "index": 26,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "（……ともあれ）",
       "inner_voice": true
     },
     {
-      "index": 26,
+      "index": 27,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "（悪い話じゃない……と、思う）",
       "inner_voice": true
     },
     {
-      "index": 27,
+      "index": 28,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "（制度の恩恵を受けられるだけでも、\n十分なメリットだし……それに）"
     },
     {
-      "index": 28,
+      "index": 29,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "（『いまの私』をスカウトしよう\nなんて人、他にいるわけない）",
-      "needs_review": true
+      "text": "（『いまの私』をスカウトしよう\nなんて人、他にいるわけない）"
     },
     {
-      "index": 29,
+      "index": 30,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "――決めました。",
       "inner_voice": true
     },
     {
-      "index": 30,
+      "index": 31,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "私をプロデュースさせてあげます。"
     },
     {
-      "index": 31,
+      "index": 32,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "（って、なんでこんな\n偉そうに言ってるの私！）"
     },
     {
-      "index": 32,
+      "index": 33,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "（うう……怒らせちゃった……？）",
-      "needs_review": true
-    },
-    {
-      "index": 34,
-      "type": "dialogue",
-      "speaker": "手毬",
-      "text": "えっ？　え、ええ…………コホン。"
+      "text": "（ぅぅ……怒らせちゃった……？）"
     },
     {
       "index": 35,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "私には夢があるの。\n必ず叶えると誓った夢が。"
+      "text": "えっ？　え、ええ…………コホン。"
     },
     {
       "index": 36,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "だから、その……"
+      "text": "私には夢があるの。\n必ず叶えると誓った夢が。"
     },
     {
       "index": 37,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "私を失望させないで。"
+      "text": "だから、その……"
     },
     {
       "index": 38,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私を失望させないで。"
+    },
+    {
+      "index": 39,
       "type": "scene_transition",
       "text": ""
     },
     {
-      "index": 39,
+      "index": 40,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "なんとかスカウトは成功した……\nしっかり信頼を積み重ねていこう。"
     },
     {
-      "index": 40,
+      "index": 41,
       "type": "scene_transition",
       "text": ""
     }

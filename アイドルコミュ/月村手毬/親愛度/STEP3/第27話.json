@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:11.846554+00:00",
-  "line_count": 67,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T18:06:57.104988+00:00",
+  "line_count": 68,
+  "needs_review": 1,
   "lines": [
     {
       "index": 1,
@@ -310,100 +310,107 @@
       "index": 51,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "――――――あのね。"
+      "text": "……うん。",
+      "needs_review": true
     },
     {
       "index": 52,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "夏……負けて、悔しかった。\n悔しく思えたことが、嬉しかった。"
+      "text": "――――――あのね。"
     },
     {
       "index": 53,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "私よりも悔しがってくれるひとがいて、\nくすぐったかった。"
+      "text": "夏……負けて、悔しかった。\n悔しく思えたことが、嬉しかった。"
     },
     {
       "index": 54,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "ずっと先を歩いていると思ってた\n美鈴に……私が負けていないって。"
+      "text": "私よりも悔しがってくれるひとがいて、\nくすぐったかった。"
     },
     {
       "index": 55,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "トップアイドルにだって勝ち目は\nあるぞって……"
+      "text": "ずっと先を歩いていると思ってた\n美鈴に……私が負けていないって。"
     },
     {
       "index": 56,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "信じてくれるひとがいるんだ。\nだから、私も私を信じていられる。"
+      "text": "トップアイドルにだって勝ち目は\nあるぞって……"
     },
     {
       "index": 57,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "月村手毬は、太陽よりも高く\n飛べるんだって。"
+      "text": "信じてくれるひとがいるんだ。\nだから、私も私を信じていられる。"
     },
     {
       "index": 58,
       "type": "dialogue",
-      "speaker": "美鈴",
-      "text": "忘れないでください。わたしも、\nまりちゃんを信じていますよ。"
+      "speaker": "手毬",
+      "text": "月村手毬は、太陽よりも高く\n飛べるんだって。"
     },
     {
       "index": 59,
       "type": "dialogue",
       "speaker": "美鈴",
-      "text": "あなたはいつも、自分の翼は造り物だと\n卑下しますが。"
+      "text": "忘れないでください。わたしも、\nまりちゃんを信じていますよ。"
     },
     {
       "index": 60,
       "type": "dialogue",
       "speaker": "美鈴",
-      "text": "飛行機の方が、\n鳥よりずっと……高く飛べるんです。"
+      "text": "あなたはいつも、自分の翼は造り物だと\n卑下しますが。"
     },
     {
       "index": 61,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "飛行機の方が、\n鳥よりずっと……高く飛べるんです。"
+    },
+    {
+      "index": 62,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "……いいこというね、美鈴。"
     },
     {
-      "index": 62,
+      "index": 63,
       "type": "dialogue",
       "speaker": "美鈴",
       "text": "もちろんわたしの翼は特別なので。\nもっともっと高く飛びますが。"
     },
     {
-      "index": 63,
+      "index": 64,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "……らしいこと言うね、美鈴。"
     },
     {
-      "index": 64,
+      "index": 65,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "じゃあ私は、\n飛行機じゃなくてロケットになるよ。"
     },
     {
-      "index": 65,
+      "index": 66,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "誰よりも何よりも速く、\nどこまでも{宙|そら}を飛んで行って――"
     },
     {
-      "index": 66,
+      "index": 67,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "あなたよりも高いところで、\n派手に目立ってやる！"
     },
     {
-      "index": 67,
+      "index": 68,
       "type": "scene_transition",
       "text": ""
     }

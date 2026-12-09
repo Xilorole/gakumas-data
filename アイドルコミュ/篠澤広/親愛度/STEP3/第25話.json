@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:22:49.803572+00:00",
+  "exported_at": "2026-12-09T18:06:53.152689+00:00",
   "line_count": 92,
-  "needs_review": 3,
+  "needs_review": 4,
   "lines": [
     {
       "index": 1,
@@ -264,8 +264,10 @@
     },
     {
       "index": 45,
-      "type": "scene_transition",
-      "text": ""
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "素敵な歌詞だとは思ってた、けど。\nあまり気にしたこと、なかった。",
+      "needs_review": true
     },
     {
       "index": 46,

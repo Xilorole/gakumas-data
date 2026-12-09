@@ -3,8 +3,8 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:26:57.090622+00:00",
-  "line_count": 79,
+  "exported_at": "2026-12-09T18:06:54.835047+00:00",
+  "line_count": 80,
   "needs_review": 3,
   "lines": [
     {
@@ -370,114 +370,120 @@
     },
     {
       "index": 61,
-      "type": "scene_transition",
-      "text": ""
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "（学園の仲間を助けられた、かな）",
+      "needs_review": true
     },
     {
       "index": 62,
-      "type": "dialogue",
-      "speaker": "ことね",
-      "text": "手毬い〜！　……なんであたしの名前\n最初に言ったし！",
-      "needs_review": true
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 63,
       "type": "dialogue",
       "speaker": "ことね",
-      "text": "極月学園を煽った主犯、\n『藤田ことね』になってない！？"
+      "text": "手毬ぃ〜！　……なんであたしの名前\n最初に言ったし！"
     },
     {
       "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "極月学園を煽った主犯、\n『藤田ことね』になってない！？"
+    },
+    {
+      "index": 65,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "お礼なんていいよ。私だけの手柄にする\nのが、申し訳ないなって思っただけ。"
     },
     {
-      "index": 65,
+      "index": 66,
       "type": "dialogue",
       "speaker": "ことね",
       "text": "うごごごご……プロデューサーが\n付いて改心したと思ったら〜〜！"
     },
     {
-      "index": 66,
+      "index": 67,
       "type": "dialogue",
       "speaker": "ことね",
       "text": "961のトップって……"
     },
     {
-      "index": 67,
+      "index": 68,
       "type": "dialogue",
       "speaker": "ことね",
       "text": "どうすんの！？　《《あの人》》とか――\n《《あの人》》とかっ！　ホントに出てきたら！",
       "inner_voice": true
     },
     {
-      "index": 68,
+      "index": 69,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "サインをもらって、握手をねだって。\nそれから挑むよ。"
     },
     {
-      "index": 69,
+      "index": 70,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "一緒にやるでしょ？"
     },
     {
-      "index": 70,
+      "index": 71,
       "type": "dialogue",
       "speaker": "ことね",
       "text": "咲季とやれ！　そーゆーのぉ〜〜〜！"
     },
     {
-      "index": 71,
+      "index": 72,
       "type": "scene_transition",
       "text": ""
-    },
-    {
-      "index": 72,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "（ハァ……ハァ……月村さんが心配だ\n……本当に大丈夫だろうか……？）"
     },
     {
       "index": 73,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "はい。"
+      "text": "（ハァ……ハァ……月村さんが心配だ\n……本当に大丈夫だろうか……？）"
     },
     {
       "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。"
+    },
+    {
+      "index": 75,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "プロデューサー……ごめん。\nあの、私は悪くないんだけど……"
     },
     {
-      "index": 75,
+      "index": 76,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "な、なにがあったんです……？"
     },
     {
-      "index": 76,
+      "index": 77,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "極月学園とトラブルになって……\nやり取りがネットに流出しちゃった。"
     },
     {
-      "index": 77,
+      "index": 78,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "……………………いま、確認しました。"
     },
     {
-      "index": 78,
+      "index": 79,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "プランAが……崩壊していく……"
     },
     {
-      "index": 79,
+      "index": 80,
       "type": "scene_transition",
       "text": ""
     }

@@ -3,8 +3,8 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:12.854257+00:00",
-  "line_count": 89,
+  "exported_at": "2026-12-09T18:06:57.672339+00:00",
+  "line_count": 90,
   "needs_review": 2,
   "lines": [
     {
@@ -272,267 +272,273 @@
     {
       "index": 46,
       "type": "dialogue",
+      "speaker": "四音",
+      "text": "…………",
+      "needs_review": true
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
       "speaker": "手毬",
       "text": "あなたたちまで……！？"
     },
     {
-      "index": 47,
+      "index": 48,
       "type": "dialogue",
       "speaker": "四音",
       "text": "……勘違いしないでください。あなたが\n勝つのが一番マシだからです。"
     },
     {
-      "index": 48,
+      "index": 49,
       "type": "scene_transition",
       "text": ""
-    },
-    {
-      "index": 49,
-      "type": "dialogue",
-      "speaker": "燐羽",
-      "text": "私たちに勝っておいて、他のアイドルに\n負けるなんて……"
     },
     {
       "index": 50,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "ありえないでしょう、ねえ？"
+      "text": "私たちに勝っておいて、他のアイドルに\n負けるなんて……"
     },
     {
       "index": 51,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ありえないでしょう、ねえ？"
+    },
+    {
+      "index": 52,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "燐羽！"
     },
     {
-      "index": 52,
+      "index": 53,
       "type": "dialogue",
       "speaker": "燐羽",
       "text": "義理で観に来てあげたわよ、手毬。\n今日だけ応援してあげる。"
     },
     {
-      "index": 53,
+      "index": 54,
       "type": "dialogue",
       "speaker": "燐羽",
       "text": "見なさい。久しぶりに、\n物販でグッズ買っちゃった♪"
     },
     {
-      "index": 54,
+      "index": 55,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "ああああああああああああああ！？"
     },
     {
-      "index": 55,
+      "index": 56,
       "type": "dialogue",
       "speaker": "燐羽",
       "text": "ぷっ……なぁに？"
     },
     {
-      "index": 56,
+      "index": 57,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "ライトの色が違う！！！！！！"
     },
     {
-      "index": 57,
+      "index": 58,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "私のイメージカラー、青なんだけど！"
     },
     {
-      "index": 58,
+      "index": 59,
       "type": "dialogue",
       "speaker": "燐羽",
       "text": "ククク……それは……だって、\n美鈴も応援するし？"
     },
     {
-      "index": 59,
+      "index": 60,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "美鈴のイメージカラーも青！"
     },
     {
-      "index": 60,
+      "index": 61,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "あなたが持ってるのは赤！"
     },
     {
-      "index": 61,
+      "index": 62,
       "type": "dialogue",
       "speaker": "燐羽",
       "text": "失礼ね。黄色も買ったわ。"
     },
     {
-      "index": 62,
+      "index": 63,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "十王星南カラー〜〜〜〜〜〜〜〜〜ぁ！"
     },
     {
-      "index": 63,
+      "index": 64,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "ほんっとに応援する気あるの……？"
     },
     {
-      "index": 64,
+      "index": 65,
       "type": "dialogue",
       "speaker": "燐羽",
       "text": "あるある。別にアイドルを何人\n応援したっていいんでしょ？"
     },
     {
-      "index": 65,
+      "index": 66,
       "type": "dialogue",
       "speaker": "燐羽",
       "text": "あなたがそう言ったんじゃない。\n涙ながらに。"
     },
     {
-      "index": 66,
+      "index": 67,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "言ったけど……"
     },
     {
-      "index": 67,
+      "index": 68,
       "type": "dialogue",
       "speaker": "四音",
       "text": "……青いライトも買っていましたよ。"
     },
     {
-      "index": 68,
+      "index": 69,
       "type": "dialogue",
       "speaker": "燐羽",
       "text": "あっおバカ。"
     },
     {
-      "index": 69,
+      "index": 70,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "燐羽ぁ〜〜〜〜〜〜〜〜〜〜♡\n照れ隠しとかバカじゃないの〜〜〜？"
     },
     {
-      "index": 70,
+      "index": 71,
       "type": "dialogue",
       "speaker": "燐羽",
       "text": "あ〜……うっとうしい。\nすこしは落ち着きなさい。"
     },
     {
-      "index": 71,
+      "index": 72,
       "type": "dialogue",
       "speaker": "燐羽",
       "text": "手毬。\nトップアイドルを決めるステージ……"
     },
     {
-      "index": 72,
+      "index": 73,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "――とちったら殺すから。",
-      "needs_review": true
+      "text": "――とちったら殺すから。"
     },
     {
-      "index": 73,
+      "index": 74,
       "type": "scene_transition",
       "text": ""
     },
     {
-      "index": 74,
+      "index": 75,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "これで、責任は取れましたか？"
     },
     {
-      "index": 75,
+      "index": 76,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "……ふん、そうですね。"
     },
     {
-      "index": 76,
+      "index": 77,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "余計に負けられなくは、なったかな。"
     },
     {
-      "index": 77,
+      "index": 78,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "今日は、会場のひとたち全員に……\nいままでで一番……さいっこうに……"
     },
     {
-      "index": 78,
+      "index": 79,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "上ブレした月村手毬を\n見せてあげられそうです！"
     },
     {
-      "index": 79,
+      "index": 80,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "楽しみにしています。月村さん――"
     },
     {
-      "index": 80,
+      "index": 81,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "この期に及んで……プロデューサーに、\nなにかできることはありますか？"
     },
     {
-      "index": 81,
+      "index": 82,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "ふっ……なんですか、それ。"
     },
     {
-      "index": 82,
+      "index": 83,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "夢が叶うかどうかの瀬戸際なんです。\nなんでもしますよ。"
     },
     {
-      "index": 83,
+      "index": 84,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "じゃあ、遠慮なく。私のこと、\nいまだけ、月村さんじゃなくて……"
     },
     {
-      "index": 84,
+      "index": 85,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "呼び捨てで、送り出してください。"
     },
     {
-      "index": 85,
+      "index": 86,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "そんなことでいいんですか？"
     },
     {
-      "index": 86,
+      "index": 87,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "そんなことがいいんです。\nお願いします。"
     },
     {
-      "index": 87,
+      "index": 88,
       "type": "choice",
       "text": "月村"
     },
     {
-      "index": 88,
+      "index": 89,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "トップアイドルになってこい！"
     },
     {
-      "index": 89,
+      "index": 90,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "はいっ！！　行ってくるよ、\nプロデューサー！！"
     },
     {
-      "index": 90,
+      "index": 91,
       "type": "scene_transition",
       "text": ""
     }

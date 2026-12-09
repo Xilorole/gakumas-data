@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:11.066531+00:00",
-  "line_count": 63,
-  "needs_review": 1,
+  "exported_at": "2026-12-09T18:06:55.976025+00:00",
+  "line_count": 64,
+  "needs_review": 2,
   "lines": [
     {
       "index": 1,
@@ -75,313 +75,320 @@
     {
       "index": 13,
       "type": "dialogue",
-      "speaker": "燐羽",
-      "text": "ついてきなさい。\n契約期間は終わっていないから――",
+      "speaker": "一同",
+      "text": "……っ！",
       "needs_review": true
     },
     {
       "index": 14,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "自分をアイドルに《《戻す》》ついでに……\n鍛え直してあげる。"
+      "text": "ついてきなさい。\n契約期間は終わっていないから――",
+      "needs_review": true
     },
     {
       "index": 15,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "自分をアイドルに《《戻す》》ついでに……\n鍛え直してあげる。"
+    },
+    {
+      "index": 16,
       "type": "scene_transition",
       "text": ""
     },
     {
-      "index": 16,
+      "index": 17,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "プロデューサー――いた？"
     },
     {
-      "index": 17,
+      "index": 18,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "いいえ。"
     },
     {
-      "index": 18,
+      "index": 19,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "さっきステージから姿を確認したので。\n来てないハズはないんですけど……"
     },
     {
-      "index": 19,
+      "index": 20,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "もう帰ってしまったのでは？"
     },
     {
-      "index": 20,
+      "index": 21,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "くっ……優勝したからには、\n燐羽にも勝ち誇っておきたかったのに！"
     },
     {
-      "index": 21,
+      "index": 22,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "月村さん……\nそういうところだと思いますよ？"
     },
     {
-      "index": 22,
+      "index": 23,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "わかってます！　けどっ……！\n今回だけは特別っていうか……"
     },
     {
-      "index": 23,
+      "index": 24,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "燐羽に勝って、美鈴に勝って、\n月村手毬史上最高のライブができて……"
     },
     {
-      "index": 24,
+      "index": 25,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "いま自慢しなくてどうするんですか！？"
     },
     {
-      "index": 25,
+      "index": 26,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "何度だって機会はありますよ。\n――トップアイドルになるんでしょう？"
     },
     {
-      "index": 26,
+      "index": 27,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "そう、ですね――……"
     },
     {
-      "index": 27,
+      "index": 28,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "いや！　やっぱり今日すっきりしたい！"
     },
     {
-      "index": 28,
+      "index": 29,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "ず〜〜〜〜〜っとヘタクソ呼ばわり、\n格下扱いされてきた恨みっ！"
     },
     {
-      "index": 29,
+      "index": 30,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "百倍返しにする絶好の機会なんです！\n燐羽ぁ〜〜〜〜〜〜〜〜〜〜！"
     },
     {
-      "index": 30,
+      "index": 31,
       "type": "scene_transition",
       "text": ""
-    },
-    {
-      "index": 31,
-      "type": "dialogue",
-      "speaker": "手毬",
-      "text": "はぁっ……はぁっ……\nくっ……そんな……見つからない……"
     },
     {
       "index": 32,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "この際、極月学園の連中でも……\n咲季でもことねでもいいのに……"
+      "text": "はぁっ……はぁっ……\nくっ……そんな……見つからない……"
     },
     {
       "index": 33,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "初星学園を代表して\n『N.I.A』を制した月村手毬に――"
+      "text": "この際、極月学園の連中でも……\n咲季でもことねでもいいのに……"
     },
     {
       "index": 34,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "誰も会いに来ないのは\nどうしてなんですかプロデューサー！"
+      "text": "初星学園を代表して\n『N.I.A』を制した月村手毬に――"
     },
     {
       "index": 35,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "誰も会いに来ないのは\nどうしてなんですかプロデューサー！"
+    },
+    {
+      "index": 36,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "大人しく控え室にいれば、\n皆さんお祝いにきてくれたのでは？"
     },
     {
-      "index": 36,
+      "index": 37,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "うっ……"
     },
     {
-      "index": 37,
+      "index": 38,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "会場の外に出てしまっては、\n誰もくるわけがないでしょう。"
     },
     {
-      "index": 38,
+      "index": 39,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "私、正論は好きじゃないです。"
     },
     {
-      "index": 39,
+      "index": 40,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "せっかく優勝したのに……\n落ち込んだ気分になってきました。"
     },
     {
-      "index": 40,
+      "index": 41,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "月村さん……"
     },
     {
-      "index": 41,
+      "index": 42,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "なんですか？　お小言なら後で――"
     },
     {
-      "index": 42,
+      "index": 43,
       "type": "choice",
       "text": "ありがとう"
-    },
-    {
-      "index": 43,
-      "type": "dialogue",
-      "speaker": "手毬",
-      "text": "えっ……"
     },
     {
       "index": 44,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "な、なんでプロデューサーが\nお礼を言うんですか？"
+      "text": "えっ……"
     },
     {
       "index": 45,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "いつもの嫌味……じゃ、\nない……ですよね。"
+      "text": "な、なんでプロデューサーが\nお礼を言うんですか？"
     },
     {
       "index": 46,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "今日のライブを観て、確信しました。"
+      "speaker": "手毬",
+      "text": "いつもの嫌味……じゃ、\nない……ですよね。"
     },
     {
       "index": 47,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "あなたは必ずトップアイドルになれる。"
+      "text": "今日のライブを観て、確信しました。"
     },
     {
       "index": 48,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "俺の夢を……叶えてくれる。"
+      "text": "あなたは必ずトップアイドルになれる。"
     },
     {
       "index": 49,
       "type": "dialogue",
-      "speaker": "手毬",
-      "text": "プロデューサー……間違えていますよ。"
+      "speaker": "プロデューサー",
+      "text": "俺の夢を……叶えてくれる。"
     },
     {
       "index": 50,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "夢じゃなくて、目標でしょう？"
+      "text": "プロデューサー……間違えていますよ。"
     },
     {
       "index": 51,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "あのとき言ったはずです。\nあなたの目標は叶えられると。"
+      "text": "夢じゃなくて、目標でしょう？"
     },
     {
       "index": 52,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あのとき言ったはずです。\nあなたの目標は叶えられると。"
+    },
+    {
+      "index": 53,
       "type": "scene_transition",
       "text": ""
     },
     {
-      "index": 53,
+      "index": 54,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "私についてこられるなら、だけど。"
     },
     {
-      "index": 54,
+      "index": 55,
       "type": "scene_transition",
       "text": ""
-    },
-    {
-      "index": 55,
-      "type": "dialogue",
-      "speaker": "手毬",
-      "text": "ついてきて……くれましたね。"
     },
     {
       "index": 56,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "それどころか……私の手を引っ張って、\n背を押して、肩を貸して、声をかけて。"
+      "text": "ついてきて……くれましたね。"
     },
     {
       "index": 57,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "こんなに高いところまで……\n連れてきてくれた。"
+      "text": "それどころか……私の手を引っ張って、\n背を押して、肩を貸して、声をかけて。"
     },
     {
       "index": 58,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "こんなに高いところまで……\n連れてきてくれた。"
+    },
+    {
+      "index": 59,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "あなたの期待に応えられましたか？"
     },
     {
-      "index": 59,
+      "index": 60,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "いまさら聞くんですか？\nいいけど……特別な日、ですから。"
     },
     {
-      "index": 60,
+      "index": 61,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "今日のライブで、確信しました――"
     },
     {
-      "index": 61,
+      "index": 62,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "あなたは私を、\n必ずトップアイドルにしてくれる。"
     },
     {
-      "index": 62,
+      "index": 63,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "あなたがいれば……私の翼は、\n本物よりも高く飛べる。"
     },
     {
-      "index": 63,
+      "index": 64,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "近い将来、証明してみせます。\nあなたが――……"
     },
     {
-      "index": 64,
+      "index": 65,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "トップアイドルを導き育てた、\n最高のプロデューサーだって！"
     },
     {
-      "index": 65,
+      "index": 66,
       "type": "scene_transition",
       "text": ""
     }

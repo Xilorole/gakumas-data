@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:22:49.144936+00:00",
-  "line_count": 42,
-  "needs_review": 3,
+  "exported_at": "2026-12-09T18:06:52.014058+00:00",
+  "line_count": 43,
+  "needs_review": 4,
   "lines": [
     {
       "index": 1,
@@ -226,35 +226,42 @@
     {
       "index": 38,
       "type": "dialogue",
+      "speaker": "広",
+      "text": "ん……",
+      "needs_review": true
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "気が付きましたか？"
     },
     {
-      "index": 39,
+      "index": 40,
       "type": "dialogue",
       "speaker": "広",
       "text": "途中から……聴こえてた、よ。"
     },
     {
-      "index": 40,
+      "index": 41,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "ライバルに、恵まれましたね。"
     },
     {
-      "index": 41,
+      "index": 42,
       "type": "dialogue",
       "speaker": "広",
       "text": "うん……はじめてできた……"
     },
     {
-      "index": 42,
+      "index": 43,
       "type": "dialogue",
       "speaker": "広",
       "text": "最高の友達。"
     },
     {
-      "index": 43,
+      "index": 44,
       "type": "scene_transition",
       "text": ""
     }

@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:32:45.189449+00:00",
-  "line_count": 74,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T18:06:58.231464+00:00",
+  "line_count": 75,
+  "needs_review": 1,
   "lines": [
     {
       "index": 1,
@@ -296,155 +296,162 @@
     {
       "index": 50,
       "type": "dialogue",
-      "speaker": "あさり先生",
-      "text": "アイドル科の先生から\n預かった件なんです。"
+      "speaker": "プロデューサー",
+      "text": "！？",
+      "needs_review": true
     },
     {
       "index": 51,
       "type": "dialogue",
       "speaker": "あさり先生",
-      "text": "彼女、授業中にスマートフォンの\n画面ばかり見ていたらしくて。"
+      "text": "アイドル科の先生から\n預かった件なんです。"
     },
     {
       "index": 52,
       "type": "dialogue",
       "speaker": "あさり先生",
-      "text": "注意して没収したら、その……\nきみの写真がたくさん……"
+      "text": "彼女、授業中にスマートフォンの\n画面ばかり見ていたらしくて。"
     },
     {
       "index": 53,
       "type": "dialogue",
       "speaker": "あさり先生",
+      "text": "注意して没収したら、その……\nきみの写真がたくさん……"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "あさり先生",
       "text": "どういうことか、説明してくれる？"
     },
     {
-      "index": 55,
+      "index": 56,
       "type": "dialogue",
       "text": "あさり先生に、必死で弁明した。",
       "in_flashback": true
     },
     {
-      "index": 57,
+      "index": 58,
       "type": "dialogue",
       "speaker": "あさり先生",
       "text": "なぁんだ、\nそういうことだったんですね〜。"
     },
     {
-      "index": 58,
+      "index": 59,
       "type": "dialogue",
       "speaker": "あさり先生",
       "text": "先生、きみのことを信じてました。"
     },
     {
-      "index": 59,
+      "index": 60,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "…………本当ですか？"
     },
     {
-      "index": 60,
+      "index": 61,
       "type": "dialogue",
       "speaker": "あさり先生",
       "text": "ほ、本当ですよ？　ただちょっと、\n月村さんが挙動不審だったから。"
     },
     {
-      "index": 61,
+      "index": 62,
       "type": "dialogue",
       "speaker": "あさり先生",
       "text": "一応？　念のために？\n事情を聴いてみただけです。"
     },
     {
-      "index": 62,
+      "index": 63,
       "type": "dialogue",
       "speaker": "あさり先生",
       "text": "まったく疑ってませんでしたよ〜？"
     },
     {
-      "index": 63,
+      "index": 64,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "プロデューサー、説明上手いね。"
     },
     {
-      "index": 64,
+      "index": 65,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "…………………………………………"
     },
     {
-      "index": 65,
+      "index": 66,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "（睨んでる〜っ）"
     },
     {
-      "index": 66,
+      "index": 67,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "…………反省してるから。",
       "inner_voice": true
     },
     {
-      "index": 67,
+      "index": 68,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "……前向きに考えましょう。\n貴重な予行演習ができたと。"
     },
     {
-      "index": 68,
+      "index": 69,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "将来トップアイドルになってから、\n炎上されるよりはマシだったと。"
     },
     {
-      "index": 69,
+      "index": 70,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "そ、そこまで\n言わなくてもいいでしょ！"
     },
     {
-      "index": 70,
+      "index": 71,
       "type": "dialogue",
       "speaker": "あさり先生",
       "text": "…………月村さん。"
     },
     {
-      "index": 71,
+      "index": 72,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "えっ？"
     },
     {
-      "index": 72,
+      "index": 73,
       "type": "dialogue",
       "speaker": "あさり先生",
       "text": "{producer}くんのこと、\n好きなんですか？"
     },
     {
-      "index": 73,
+      "index": 74,
       "type": "dialogue",
       "speaker": "手毬",
       "text": "………あ、あり得ませんからっ。"
     },
     {
-      "index": 74,
+      "index": 75,
       "type": "scene_transition",
       "text": ""
-    },
-    {
-      "index": 76,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "今日のプロデュース状況を\nメモしておこう。"
     },
     {
       "index": 77,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "隠し事は苦手そうだから、\nその点は安心……かもしれないな。"
+      "text": "今日のプロデュース状況を\nメモしておこう。"
     },
     {
       "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "隠し事は苦手そうだから、\nその点は安心……かもしれないな。"
+    },
+    {
+      "index": 79,
       "type": "scene_transition",
       "text": ""
     }
