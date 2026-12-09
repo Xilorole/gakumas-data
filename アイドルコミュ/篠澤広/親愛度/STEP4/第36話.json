@@ -3,16 +3,15 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:07.009466+00:00",
-  "line_count": 65,
-  "needs_review": 17,
+  "exported_at": "2026-12-09T18:06:53.713343+00:00",
+  "line_count": 66,
+  "needs_review": 16,
   "lines": [
     {
       "index": 1,
       "type": "dialogue",
       "speaker": "学園長",
-      "text": "『Hatsuboshi IDOL FESTIVAL』――",
-      "needs_review": true
+      "text": "『Hatsuboshi IDOL FESTIVAL』――"
     },
     {
       "index": 2,
@@ -24,8 +23,7 @@
       "index": 3,
       "type": "dialogue",
       "speaker": "学園長",
-      "text": "アイドルの頂点『{一番星|プリマステラ}』を生み出す\n世界有数のイベントにじゃ！！！",
-      "needs_review": true
+      "text": "アイドルの頂点『{一番星|プリマステラ}』を生み出す\n世界有数のイベントにじゃ！！！"
     },
     {
       "index": 4,
@@ -93,320 +91,327 @@
       "index": 15,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "奇跡を起こしたわね。"
+      "text": "広。",
+      "needs_review": true
     },
     {
       "index": 16,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "奇跡を起こしたわね。"
+    },
+    {
+      "index": 17,
       "type": "dialogue",
       "speaker": "広",
       "text": "……うん。"
     },
     {
-      "index": 17,
+      "index": 18,
       "type": "dialogue",
       "speaker": "広",
       "text": "びっくり。",
       "needs_review": true
     },
     {
-      "index": 18,
+      "index": 19,
       "type": "dialogue",
       "speaker": "広",
       "text": "ステージが始まる直前まで。ううん……\n歌っている間もきっと。"
     },
     {
-      "index": 19,
+      "index": 20,
       "type": "dialogue",
       "speaker": "広",
       "text": "勝てるとは、思ってなかった。\n勝利なんて、信じてなかった。"
     },
     {
-      "index": 20,
+      "index": 21,
       "type": "dialogue",
       "speaker": "星南",
       "text": "……アイドルらしからぬ発言ね。"
     },
     {
-      "index": 21,
+      "index": 22,
       "type": "dialogue",
       "speaker": "広",
       "text": "わたしもそう思う。佑芽が、\nほんとうのアイドルになったいま。"
     },
     {
-      "index": 22,
+      "index": 23,
       "type": "dialogue",
       "speaker": "広",
       "text": "きっとわたしが、《《ここ》》で一番……\n不純なアイドル。"
     },
     {
-      "index": 23,
+      "index": 24,
       "type": "dialogue",
       "speaker": "広",
       "text": "夢中で……必死で……\n手を伸ばしただけ。"
     },
     {
-      "index": 24,
+      "index": 25,
       "type": "dialogue",
       "speaker": "広",
       "text": "けど、ね。\n今日、この会場で、一番……"
     },
     {
-      "index": 25,
+      "index": 26,
       "type": "dialogue",
       "speaker": "広",
       "text": "負けられない理由があったのは、\nわたし。"
     },
     {
-      "index": 26,
+      "index": 27,
       "type": "dialogue",
       "speaker": "広",
       "text": "ふたりとファンの人生を賭けて、\n歌っていたのは、わたし。"
     },
     {
-      "index": 27,
+      "index": 28,
       "type": "dialogue",
       "speaker": "星南",
       "text": "そう……自己申告通り。あなた、\n神さまなんかじゃなかったわね。"
     },
     {
-      "index": 28,
+      "index": 29,
       "type": "dialogue",
       "speaker": "星南",
       "text": "誰よりも不純で……",
       "needs_review": true
     },
     {
-      "index": 29,
+      "index": 30,
       "type": "dialogue",
       "speaker": "星南",
       "text": "可愛い{悪魔|アイドル}よ。",
       "needs_review": true
     },
     {
-      "index": 30,
+      "index": 31,
       "type": "dialogue",
       "speaker": "広",
       "text": "……うれしい。"
     },
     {
-      "index": 31,
+      "index": 32,
       "type": "dialogue",
       "speaker": "広",
       "text": "かつてあなたは……この場所から、\nわたしたちに、こう教えてくれた。"
     },
     {
-      "index": 32,
+      "index": 33,
       "type": "dialogue",
       "speaker": "広",
       "text": "{『一番星』|プリマステラ}とは、学園で、\nもっとも多くを背負う者。\n溢れる想いを込めて歌う者。"
     },
     {
-      "index": 33,
+      "index": 34,
       "type": "dialogue",
       "speaker": "広",
       "text": "じゃあ、わたしだね。"
     },
     {
-      "index": 34,
+      "index": 35,
       "type": "dialogue",
       "speaker": "星南",
       "text": "ふっ……ええ！　認めるわ――",
       "needs_review": true
     },
     {
-      "index": 35,
+      "index": 36,
       "type": "dialogue",
       "speaker": "星南",
       "text": "あなたこそが{『一番星』|プリマステラ}よ！",
       "needs_review": true
     },
     {
-      "index": 36,
+      "index": 37,
       "type": "dialogue",
       "speaker": "広",
       "text": "……わたしが、アイドルを……\nはじめて見たとき。"
     },
     {
-      "index": 37,
+      "index": 38,
       "type": "dialogue",
       "speaker": "広",
       "text": "この証は、あなたの胸で輝いていた。"
     },
     {
-      "index": 38,
+      "index": 39,
       "type": "dialogue",
       "speaker": "広",
       "text": "わたしが憧れたアイドルは、\nあなたに敗れ、\nくやしそうに祝福していた。"
     },
     {
-      "index": 39,
+      "index": 40,
       "type": "dialogue",
       "speaker": "広",
       "text": "ずっと、あなたに言いたいことが\nあった。"
     },
     {
-      "index": 40,
+      "index": 41,
       "type": "dialogue",
       "speaker": "広",
       "text": "会場のみんなと一緒に、聞いてくれる？"
     },
     {
-      "index": 41,
+      "index": 42,
       "type": "dialogue",
       "speaker": "星南",
       "text": "……もちろんよ。――どうぞ。",
       "needs_review": true
     },
     {
-      "index": 42,
+      "index": 43,
       "type": "dialogue",
       "speaker": "広",
       "text": "ありがとう。じゃあ、いくよ。\nすぅ――……"
     },
     {
-      "index": 43,
+      "index": 44,
       "type": "dialogue",
       "speaker": "広",
       "text": "や〜い♡\n後輩に負けてどんな気持ち〜〜〜〜♪"
     },
     {
-      "index": 44,
+      "index": 45,
       "type": "scene_transition",
       "text": ""
-    },
-    {
-      "index": 45,
-      "type": "dialogue",
-      "speaker": "星南",
-      "text": "悔しいに決まっているでしょう！！！！"
     },
     {
       "index": 46,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "うぅぅうぅぅぅ〜〜〜〜〜〜〜〜〜！！"
+      "text": "悔しいに決まっているでしょう！！！！"
     },
     {
       "index": 47,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "――次は勝つわ。"
+      "text": "うぅぅうぅぅぅ〜〜〜〜〜〜〜〜〜！！"
     },
     {
       "index": 48,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――次は勝つわ。"
+    },
+    {
+      "index": 49,
       "type": "dialogue",
       "speaker": "広",
       "text": "うん……！　もう二度と勝てない！"
     },
     {
-      "index": 49,
+      "index": 50,
       "type": "dialogue",
       "speaker": "星南",
       "text": "最悪の買い言葉をありがとう。\nアイドル失格ね。"
     },
     {
-      "index": 50,
+      "index": 51,
       "type": "dialogue",
       "speaker": "広",
       "text": "ふふ、自分でもそう思う。"
     },
     {
-      "index": 51,
+      "index": 52,
       "type": "dialogue",
       "speaker": "星南",
       "text": "――ほら、しっかり立って、\n足の震えを止めて。\n皆さんに挨拶なさい。"
     },
     {
-      "index": 52,
+      "index": 53,
       "type": "dialogue",
       "speaker": "星南",
       "text": "これからはあなたが、\n{『一番星』|プリマステラ}なのだから。"
     },
     {
-      "index": 53,
+      "index": 54,
       "type": "dialogue",
       "speaker": "広",
       "text": "ごめん……げんかいが近い。"
     },
     {
-      "index": 54,
+      "index": 55,
       "type": "dialogue",
       "speaker": "広",
       "text": "ふぅ……皆さん。"
     },
     {
-      "index": 55,
+      "index": 56,
       "type": "dialogue",
       "speaker": "広",
       "text": "ごらんの通り――",
       "needs_review": true
     },
     {
-      "index": 56,
+      "index": 57,
       "type": "dialogue",
       "speaker": "広",
       "text": "わたしは、きっと、\n歴代最弱の{『一番星』|プリマステラ}だと思う。",
       "needs_review": true
     },
     {
-      "index": 57,
+      "index": 58,
       "type": "dialogue",
       "speaker": "広",
       "text": "これからも、アイドル失格な\n言動を繰り返すと思う。"
     },
     {
-      "index": 58,
+      "index": 59,
       "type": "dialogue",
       "speaker": "広",
       "text": "歴代最高の『{一番星|プリマステラ}』から\n受け継いだ称号を、",
       "needs_review": true
     },
     {
-      "index": 59,
+      "index": 60,
       "type": "dialogue",
       "speaker": "広",
       "text": "泥まみれにしていく自信がある。"
     },
     {
-      "index": 60,
+      "index": 61,
       "type": "dialogue",
       "speaker": "広",
       "text": "先輩や、同級生や、\nこれから入学してくる後輩たちは、\nそんなわたしを見て……"
     },
     {
-      "index": 61,
+      "index": 62,
       "type": "dialogue",
       "speaker": "広",
       "text": "ままならないねって\n呆れるかもしれない。\nふざけるなよって怒るかもしれない。"
     },
     {
-      "index": 62,
+      "index": 63,
       "type": "dialogue",
       "speaker": "広",
       "text": "だけどわたしは謝らない。\n好きにやらせてもらう。だって……",
       "needs_review": true
     },
     {
-      "index": 63,
+      "index": 64,
       "type": "dialogue",
       "speaker": "広",
       "text": "今日、勝ったのはわたし。\nわたし風情に負ける皆さんが悪い。"
     },
     {
-      "index": 64,
+      "index": 65,
       "type": "dialogue",
       "speaker": "広",
       "text": "くやしかったら、かかってこい。\n取り返したかったら、挑んでこい。"
     },
     {
-      "index": 65,
+      "index": 66,
       "type": "dialogue",
       "speaker": "広",
       "text": "{『一番星』|プリマステラ}篠澤広が、受けて立つ、よ。",
       "needs_review": true
     },
     {
-      "index": 66,
+      "index": 67,
       "type": "scene_transition",
       "text": ""
     }

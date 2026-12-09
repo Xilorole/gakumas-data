@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:22:48.592433+00:00",
-  "line_count": 48,
-  "needs_review": 1,
+  "exported_at": "2026-12-09T18:06:51.443365+00:00",
+  "line_count": 49,
+  "needs_review": 2,
   "lines": [
     {
       "index": 1,
@@ -210,8 +210,7 @@
       "index": 35,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしが、もしも佑芽に勝てたら……\nとっても嬉しくなって……喜んで。",
-      "needs_review": true
+      "text": "わたしが、もしも佑芽に勝てたら……\nとっても嬉しくなって……喜んで。"
     },
     {
       "index": 36,
@@ -275,8 +274,10 @@
     },
     {
       "index": 46,
-      "type": "scene_transition",
-      "text": ""
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふつうのオーディションじゃ、\nいまのわたしに勝ち目なんてない。",
+      "needs_review": true
     },
     {
       "index": 47,
@@ -288,6 +289,13 @@
       "index": 48,
       "type": "scene_transition",
       "text": ""
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしが勝つ、よ。",
+      "needs_review": true
     }
   ]
 }

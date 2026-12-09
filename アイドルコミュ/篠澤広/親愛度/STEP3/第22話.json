@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:22:49.475527+00:00",
-  "line_count": 79,
-  "needs_review": 12,
+  "exported_at": "2026-12-09T18:06:52.578619+00:00",
+  "line_count": 80,
+  "needs_review": 13,
   "lines": [
     {
       "index": 1,
@@ -394,128 +394,135 @@
     {
       "index": 62,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "4よ……",
-      "in_flashback": true
+      "speaker": "広",
+      "text": "4。",
+      "needs_review": true
     },
     {
       "index": 63,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "ふふ……低いっぽいのはわかった。",
+      "speaker": "星南",
+      "text": "4よ……",
       "in_flashback": true
     },
     {
       "index": 64,
       "type": "dialogue",
       "speaker": "広",
-      "text": "おじいちゃんからのアドバイス、\nやってみていい？",
+      "text": "ふふ……低いっぽいのはわかった。",
       "in_flashback": true
     },
     {
       "index": 65,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "おじいちゃんからのアドバイス、\nやってみていい？",
+      "in_flashback": true
+    },
+    {
+      "index": 66,
       "type": "dialogue",
       "speaker": "星南",
       "text": "え？　ええ……どうぞ？",
       "in_flashback": true
     },
     {
-      "index": 66,
+      "index": 67,
       "type": "dialogue",
       "speaker": "広",
       "text": "じゃあ、そのまま見ててね……",
       "in_flashback": true
     },
     {
-      "index": 67,
+      "index": 68,
       "type": "dialogue",
       "speaker": "広",
       "text": "はああああああ……………………",
       "in_flashback": true
     },
     {
-      "index": 68,
+      "index": 69,
       "type": "dialogue",
       "speaker": "星南",
       "text": "なっ……アイドルパワーが\n上昇しているですって……？",
       "in_flashback": true
     },
     {
-      "index": 69,
+      "index": 70,
       "type": "dialogue",
       "speaker": "星南",
       "text": "10、20、40……そ、そんな……\nまだ上がるというの……？",
       "in_flashback": true
     },
     {
-      "index": 70,
+      "index": 71,
       "type": "dialogue",
       "speaker": "広",
       "text": "――はぁっ。ふぅぅ〜……どう？\nわたしの数値、いくつになった？",
       "in_flashback": true
     },
     {
-      "index": 71,
+      "index": 72,
       "type": "dialogue",
       "speaker": "星南",
       "text": "驚いた……400まで上がったわ。",
       "in_flashback": true
     },
     {
-      "index": 72,
+      "index": 73,
       "type": "dialogue",
       "speaker": "星南",
       "text": "アイドルパワーを……\nコントロールするなんて……",
       "in_flashback": true
     },
     {
-      "index": 73,
+      "index": 74,
       "type": "dialogue",
       "speaker": "星南",
       "text": "広……あなた、いったい何者？",
       "in_flashback": true
     },
     {
-      "index": 74,
+      "index": 75,
       "type": "dialogue",
       "speaker": "広",
       "text": "ふっ。",
       "in_flashback": true
     },
     {
-      "index": 75,
+      "index": 76,
       "type": "dialogue",
       "speaker": "広",
       "text": "趣味でアイドルをやっている者だ、よ。",
       "in_flashback": true
     },
     {
-      "index": 77,
+      "index": 78,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "……妄想かなにかの話ですか？",
       "needs_review": true
     },
     {
-      "index": 78,
+      "index": 79,
       "type": "dialogue",
       "speaker": "広",
       "text": "現実にあったほんとうの話。\nわたしと星南の出会い。"
     },
     {
-      "index": 79,
+      "index": 80,
       "type": "dialogue",
       "speaker": "広",
       "text": "星南は、わたしにとって……\nゆかいな先輩。"
     },
     {
-      "index": 80,
+      "index": 81,
       "type": "dialogue",
       "speaker": "広",
       "text": "ノリがよくて、すき。"
     },
     {
-      "index": 81,
+      "index": 82,
       "type": "scene_transition",
       "text": ""
     }
