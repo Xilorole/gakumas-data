@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:13.315523+00:00",
-  "line_count": 70,
-  "needs_review": 1,
+  "exported_at": "2026-12-09T15:32:45.189449+00:00",
+  "line_count": 74,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -190,6 +190,11 @@
       "text": "ほら、ポーズ取ってよ。\nアイドルみたいに。撮るから。"
     },
     {
+      "index": 31,
+      "type": "choice",
+      "text": "……恥ずかしいん\nですけど"
+    },
+    {
       "index": 32,
       "type": "dialogue",
       "speaker": "手毬",
@@ -197,6 +202,12 @@
     },
     {
       "index": 33,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "はい、今度は椅子に座って。\nもっとシャツのボタン外して。"
+    },
+    {
+      "index": 34,
       "type": "scene_transition",
       "text": ""
     },
@@ -231,10 +242,19 @@
       "text": "プロデューサーの恥ずかしい写真は、\n誰にも見せないようにするから。"
     },
     {
-      "index": 42,
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 41,
       "type": "dialogue",
-      "text": "…",
-      "needs_review": true,
+      "text": "翌日。"
+    },
+    {
+      "index": 42,
+      "type": "scene_transition",
+      "text": "",
       "in_flashback": true
     },
     {
@@ -407,7 +427,7 @@
       "text": "………あ、あり得ませんからっ。"
     },
     {
-      "index": 75,
+      "index": 74,
       "type": "scene_transition",
       "text": ""
     },

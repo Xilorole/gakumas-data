@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:10.956052+00:00",
-  "line_count": 64,
-  "needs_review": 4,
+  "exported_at": "2026-12-09T15:32:44.680804+00:00",
+  "line_count": 62,
+  "needs_review": 2,
   "lines": [
     {
       "index": 1,
@@ -82,12 +82,6 @@
     },
     {
       "index": 13,
-      "type": "dialogue",
-      "text": "……",
-      "needs_review": true
-    },
-    {
-      "index": 14,
       "type": "scene_transition",
       "text": ""
     },
@@ -366,15 +360,9 @@
     },
     {
       "index": 60,
-      "type": "dialogue",
-      "text": "…",
-      "needs_review": true,
-      "inner_voice": true
-    },
-    {
-      "index": 61,
       "type": "scene_transition",
-      "text": ""
+      "text": "",
+      "inner_voice": true
     },
     {
       "index": 62,
