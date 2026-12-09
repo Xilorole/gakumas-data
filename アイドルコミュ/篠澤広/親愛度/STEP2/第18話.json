@@ -3,15 +3,16 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.302614+00:00",
-  "line_count": 18,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T15:22:49.035658+00:00",
+  "line_count": 19,
+  "needs_review": 2,
   "lines": [
     {
       "index": 1,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "篠澤さん、我々が参加する\nオーディションは―――"
+      "text": "篠澤さん、我々が参加する\nオーディションは――――",
+      "needs_review": true
     },
     {
       "index": 2,
@@ -46,73 +47,79 @@
     {
       "index": 7,
       "type": "choice",
-      "text": "はい"
+      "text": "はい",
+      "needs_review": true
     },
     {
-      "index": 8,
+      "index": 9,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "予想していましたよ……花海佑芽さんに\n勝ったあの瞬間から。"
     },
     {
-      "index": 9,
+      "index": 10,
       "type": "dialogue",
       "speaker": "広",
       "text": "わりと最近。"
     },
     {
-      "index": 10,
+      "index": 11,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "当時の心境を正直に吐露します、が。"
     },
     {
-      "index": 11,
+      "index": 12,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "『すごいな。本当に勝って\nしまったぞ』と、思いました。"
     },
     {
-      "index": 12,
+      "index": 13,
       "type": "dialogue",
       "speaker": "広",
       "text": "とんでもない暴言が飛び出した。"
     },
     {
-      "index": 13,
+      "index": 14,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "そのくらいの大金星だった\nということです。"
     },
     {
-      "index": 14,
+      "index": 15,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "決戦の前に、テンションを\n下げたくないのですが……"
     },
     {
-      "index": 15,
+      "index": 16,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "あなたを……思いっ切り\n褒めてもいいでしょうか？"
     },
     {
-      "index": 16,
+      "index": 17,
       "type": "dialogue",
       "speaker": "広",
       "text": "だめ。嬉しすぎて……\nふぅ、ってなっちゃうから。"
     },
     {
-      "index": 17,
+      "index": 18,
       "type": "dialogue",
       "speaker": "広",
       "text": "勝って、帰ってきたら……\n……たくさん褒めて、ね。"
     },
     {
-      "index": 18,
+      "index": 19,
       "type": "dialogue",
       "speaker": "広",
       "text": "いってきます、プロデューサー。"
+    },
+    {
+      "index": 20,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

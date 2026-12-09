@@ -1,0 +1,131 @@
+{
+  "session": "support_obento_2",
+  "title": "進化したお弁当、気になる / あいさつしてもいい？",
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:09.516827+00:00",
+  "line_count": 20,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "優",
+      "text": "（ここで、お昼を済ませておこうかな）"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "優",
+      "text": "（ど、どうしよう……）"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "それでね！　どぉ〜しても\n上手く歌えないところがあって……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "それは、たしかに大変そう。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そういう時は、いくつか\n効果的な練習方法があって――"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "優",
+      "text": "（アイドル科の皆さんが、すぐ後ろで\nご飯を食べ始めてしまった……）"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "優",
+      "text": "こういう時って、\nあいさつとかしてもいいのかな……？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "優",
+      "text": "でも、会話をさえぎって、\n変な空気になってもいやだし……"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "優",
+      "text": "う〜ん……どうしよう……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "いいよ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "優",
+      "text": "うわぁ！？　篠澤さん！？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "広、あなたねぇ……"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そうやっていきなり現れて、\n人を驚かせるのやめなさいよ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "優が、わたしたちと\n仲良ししたそうに、してたから。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "悩みを解消してあげようと、思って。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "優",
+      "text": "し、篠澤さん、\n聞いてたんですか……！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "うん、ばっちり。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "優",
+      "text": "は、恥ずかしい…………"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ、いっしょにご飯、食べよう？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "優",
+      "text": "……はいっ！\nありがとうございます。"
+    }
+  ]
+}

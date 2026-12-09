@@ -1,5 +1,356 @@
 [
   {
+    "path": "アイドルコミュ/その他/bsauto_ume_1.json",
+    "segments": [
+      "アイドルコミュ",
+      "その他",
+      "bsauto_ume_1"
+    ],
+    "session": "bsauto_ume_1",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-08T22:22:20.257324+00:00",
+    "line_count": 0,
+    "needs_review": 0,
+    "share_id": "bsauto_ume_1"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP2/第11話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP2",
+      "第11話"
+    ],
+    "session": "china_11",
+    "title": "第11話",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-09T15:22:48.038304+00:00",
+    "line_count": 77,
+    "needs_review": 1,
+    "share_id": "china_11"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP2/第20話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP2",
+      "第20話"
+    ],
+    "session": "china_20",
+    "title": "第20話",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-09T15:22:48.159812+00:00",
+    "line_count": 59,
+    "needs_review": 0,
+    "share_id": "china_20"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP1/第10.5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP1",
+      "第10.5話"
+    ],
+    "session": "temari_10.5",
+    "exported_at": "2026-12-09T15:23:09.843547+00:00",
+    "line_count": 34,
+    "needs_review": 1,
+    "share_id": "temari_10.5"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP1/第10話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP1",
+      "第10話"
+    ],
+    "session": "temari_10",
+    "exported_at": "2026-12-09T15:23:09.736850+00:00",
+    "line_count": 83,
+    "needs_review": 0,
+    "share_id": "temari_10"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP1/第1話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP1",
+      "第1話"
+    ],
+    "session": "temari_1",
+    "exported_at": "2026-12-09T15:23:09.624675+00:00",
+    "line_count": 39,
+    "needs_review": 3,
+    "share_id": "temari_1"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP1/第2話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP1",
+      "第2話"
+    ],
+    "session": "temari_2",
+    "exported_at": "2026-12-09T15:23:10.956052+00:00",
+    "line_count": 64,
+    "needs_review": 4,
+    "share_id": "temari_2"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP1/第3話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP1",
+      "第3話"
+    ],
+    "session": "temari_3",
+    "exported_at": "2026-12-09T15:23:12.185210+00:00",
+    "line_count": 72,
+    "needs_review": 0,
+    "share_id": "temari_3"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP1/第4話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP1",
+      "第4話"
+    ],
+    "session": "temari_4",
+    "exported_at": "2026-12-09T15:23:13.202925+00:00",
+    "line_count": 83,
+    "needs_review": 1,
+    "share_id": "temari_4"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP1/第5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP1",
+      "第5話"
+    ],
+    "session": "temari_5",
+    "exported_at": "2026-12-09T15:23:13.315523+00:00",
+    "line_count": 70,
+    "needs_review": 1,
+    "share_id": "temari_5"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP1/第6話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP1",
+      "第6話"
+    ],
+    "session": "temari_6",
+    "exported_at": "2026-12-09T15:23:13.431734+00:00",
+    "line_count": 83,
+    "needs_review": 28,
+    "share_id": "temari_6"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP1/第7話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP1",
+      "第7話"
+    ],
+    "session": "temari_7",
+    "exported_at": "2026-12-09T15:23:13.544731+00:00",
+    "line_count": 67,
+    "needs_review": 1,
+    "share_id": "temari_7"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP1/第8話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP1",
+      "第8話"
+    ],
+    "session": "temari_8",
+    "exported_at": "2026-12-09T15:23:13.656375+00:00",
+    "line_count": 81,
+    "needs_review": 0,
+    "share_id": "temari_8"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP1/第9話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP1",
+      "第9話"
+    ],
+    "session": "temari_9",
+    "exported_at": "2026-12-09T15:23:13.767513+00:00",
+    "line_count": 86,
+    "needs_review": 3,
+    "share_id": "temari_9"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP2/第11話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP2",
+      "第11話"
+    ],
+    "session": "temari_11",
+    "exported_at": "2026-12-09T15:23:09.954643+00:00",
+    "line_count": 58,
+    "needs_review": 0,
+    "share_id": "temari_11"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP2/第12話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP2",
+      "第12話"
+    ],
+    "session": "temari_12",
+    "exported_at": "2026-12-09T15:23:10.062966+00:00",
+    "line_count": 68,
+    "needs_review": 0,
+    "share_id": "temari_12"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP2/第13話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP2",
+      "第13話"
+    ],
+    "session": "temari_13",
+    "exported_at": "2026-12-09T15:23:10.173133+00:00",
+    "line_count": 79,
+    "needs_review": 16,
+    "share_id": "temari_13"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP2/第14話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP2",
+      "第14話"
+    ],
+    "session": "temari_14",
+    "exported_at": "2026-12-09T15:23:10.283411+00:00",
+    "line_count": 76,
+    "needs_review": 3,
+    "share_id": "temari_14"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP2/第15話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP2",
+      "第15話"
+    ],
+    "session": "temari_15",
+    "exported_at": "2026-12-09T15:23:10.394811+00:00",
+    "line_count": 58,
+    "needs_review": 4,
+    "share_id": "temari_15"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP2/第16話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP2",
+      "第16話"
+    ],
+    "session": "temari_16",
+    "exported_at": "2026-12-09T15:23:10.509291+00:00",
+    "line_count": 73,
+    "needs_review": 5,
+    "share_id": "temari_16"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP2/第17話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP2",
+      "第17話"
+    ],
+    "session": "temari_17",
+    "exported_at": "2026-12-09T15:23:10.621120+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "temari_17"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP2/第18話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP2",
+      "第18話"
+    ],
+    "session": "temari_18",
+    "exported_at": "2026-12-09T15:23:10.731075+00:00",
+    "line_count": 65,
+    "needs_review": 1,
+    "share_id": "temari_18"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP2/第19話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP2",
+      "第19話"
+    ],
+    "session": "temari_19",
+    "exported_at": "2026-12-09T15:23:10.842313+00:00",
+    "line_count": 56,
+    "needs_review": 1,
+    "share_id": "temari_19"
+  },
+  {
     "path": "アイドルコミュ/月村手毬/親愛度/STEP2/第20話.json",
     "segments": [
       "アイドルコミュ",
@@ -9,9 +360,9 @@
       "第20話"
     ],
     "session": "temari_20",
-    "exported_at": "2026-07-14T22:58:54.772188+00:00",
-    "line_count": 61,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:23:11.066531+00:00",
+    "line_count": 63,
+    "needs_review": 1,
     "share_id": "temari_20"
   },
   {
@@ -24,7 +375,7 @@
       "第21話"
     ],
     "session": "temari_21",
-    "exported_at": "2026-07-14T22:58:55.232948+00:00",
+    "exported_at": "2026-12-09T15:23:11.176616+00:00",
     "line_count": 46,
     "needs_review": 0,
     "share_id": "temari_21"
@@ -39,8 +390,8 @@
       "第22話"
     ],
     "session": "temari_22",
-    "exported_at": "2026-07-14T22:58:55.678061+00:00",
-    "line_count": 49,
+    "exported_at": "2026-12-09T15:23:11.287395+00:00",
+    "line_count": 51,
     "needs_review": 0,
     "share_id": "temari_22"
   },
@@ -54,9 +405,9 @@
       "第23話"
     ],
     "session": "temari_23",
-    "exported_at": "2026-07-14T22:58:56.121389+00:00",
-    "line_count": 112,
-    "needs_review": 5,
+    "exported_at": "2026-12-09T15:23:11.400324+00:00",
+    "line_count": 113,
+    "needs_review": 1,
     "share_id": "temari_23"
   },
   {
@@ -69,8 +420,8 @@
       "第24話"
     ],
     "session": "temari_24",
-    "exported_at": "2026-07-14T22:51:42.311876+00:00",
-    "line_count": 82,
+    "exported_at": "2026-12-09T15:23:11.511002+00:00",
+    "line_count": 84,
     "needs_review": 0,
     "share_id": "temari_24"
   },
@@ -84,7 +435,7 @@
       "第25話"
     ],
     "session": "temari_25",
-    "exported_at": "2026-07-14T22:58:56.998834+00:00",
+    "exported_at": "2026-12-09T15:23:11.621850+00:00",
     "line_count": 82,
     "needs_review": 0,
     "share_id": "temari_25"
@@ -99,9 +450,9 @@
       "第26話"
     ],
     "session": "temari_26",
-    "exported_at": "2026-07-14T22:58:57.439235+00:00",
+    "exported_at": "2026-12-09T15:23:11.733357+00:00",
     "line_count": 95,
-    "needs_review": 0,
+    "needs_review": 1,
     "share_id": "temari_26"
   },
   {
@@ -114,9 +465,9 @@
       "第27話"
     ],
     "session": "temari_27",
-    "exported_at": "2026-07-14T20:09:07.253588+00:00",
+    "exported_at": "2026-12-09T15:23:11.846554+00:00",
     "line_count": 67,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "temari_27"
   },
   {
@@ -129,10 +480,145 @@
       "第28話"
     ],
     "session": "temari_28",
-    "exported_at": "2026-07-14T22:58:58.326290+00:00",
+    "exported_at": "2026-12-09T15:23:11.958846+00:00",
     "line_count": 61,
     "needs_review": 0,
     "share_id": "temari_28"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP4/第29話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP4",
+      "第29話"
+    ],
+    "session": "temari_29",
+    "exported_at": "2026-12-09T15:23:12.074088+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "temari_29"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP4/第30話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP4",
+      "第30話"
+    ],
+    "session": "temari_30",
+    "exported_at": "2026-12-09T15:23:12.295024+00:00",
+    "line_count": 67,
+    "needs_review": 0,
+    "share_id": "temari_30"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP4/第31話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP4",
+      "第31話"
+    ],
+    "session": "temari_31",
+    "exported_at": "2026-12-09T15:23:12.409205+00:00",
+    "line_count": 64,
+    "needs_review": 0,
+    "share_id": "temari_31"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP4/第32話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP4",
+      "第32話"
+    ],
+    "session": "temari_32",
+    "exported_at": "2026-12-09T15:23:12.520915+00:00",
+    "line_count": 83,
+    "needs_review": 0,
+    "share_id": "temari_32"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP4/第33話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP4",
+      "第33話"
+    ],
+    "session": "temari_33",
+    "exported_at": "2026-12-09T15:23:12.632496+00:00",
+    "line_count": 72,
+    "needs_review": 0,
+    "share_id": "temari_33"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP4/第34話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP4",
+      "第34話"
+    ],
+    "session": "temari_34",
+    "exported_at": "2026-12-09T15:23:12.742894+00:00",
+    "line_count": 61,
+    "needs_review": 0,
+    "share_id": "temari_34"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP4/第35話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP4",
+      "第35話"
+    ],
+    "session": "temari_35",
+    "exported_at": "2026-12-09T15:23:12.854257+00:00",
+    "line_count": 89,
+    "needs_review": 2,
+    "share_id": "temari_35"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP4/第36話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP4",
+      "第36話"
+    ],
+    "session": "temari_36",
+    "exported_at": "2026-12-09T15:23:12.967411+00:00",
+    "line_count": 51,
+    "needs_review": 2,
+    "share_id": "temari_36"
+  },
+  {
+    "path": "アイドルコミュ/月村手毬/親愛度/STEP4/第37話.json",
+    "segments": [
+      "アイドルコミュ",
+      "月村手毬",
+      "親愛度",
+      "STEP4",
+      "第37話"
+    ],
+    "session": "temari_37",
+    "exported_at": "2026-12-09T15:23:13.085024+00:00",
+    "line_count": 85,
+    "needs_review": 2,
+    "share_id": "temari_37"
   },
   {
     "path": "アイドルコミュ/篠澤広/Pアイドル/[みちなるひろがる]篠澤広/1話.json",
@@ -144,9 +630,9 @@
       "1話"
     ],
     "session": "hiro_michinaru_1",
-    "exported_at": "2026-06-16T07:16:38.923391+00:00",
+    "exported_at": "2026-12-09T15:23:08.427361+00:00",
     "line_count": 43,
-    "needs_review": 0,
+    "needs_review": 1,
     "share_id": "hiro_michinaru_1"
   },
   {
@@ -159,7 +645,7 @@
       "2話"
     ],
     "session": "hiro_michinaru_2",
-    "exported_at": "2026-06-16T07:16:38.884624+00:00",
+    "exported_at": "2026-12-09T15:23:08.537372+00:00",
     "line_count": 31,
     "needs_review": 0,
     "share_id": "hiro_michinaru_2"
@@ -174,9 +660,9 @@
       "3話"
     ],
     "session": "hiro_michinaru_3",
-    "exported_at": "2026-06-16T07:16:38.844782+00:00",
+    "exported_at": "2026-12-09T15:23:08.644062+00:00",
     "line_count": 35,
-    "needs_review": 0,
+    "needs_review": 1,
     "share_id": "hiro_michinaru_3"
   },
   {
@@ -189,7 +675,7 @@
       "1話"
     ],
     "session": "hiro_garakuta_1",
-    "exported_at": "2026-06-15T14:06:33.740580+00:00",
+    "exported_at": "2026-12-09T15:23:07.558998+00:00",
     "line_count": 52,
     "needs_review": 0,
     "share_id": "hiro_garakuta_1"
@@ -204,7 +690,7 @@
       "2話"
     ],
     "session": "hiro_garakuta_2",
-    "exported_at": "2026-06-16T07:16:39.004139+00:00",
+    "exported_at": "2026-12-09T15:23:07.666206+00:00",
     "line_count": 32,
     "needs_review": 0,
     "share_id": "hiro_garakuta_2"
@@ -219,7 +705,7 @@
       "3話"
     ],
     "session": "hiro_garakuta_3",
-    "exported_at": "2026-06-16T07:16:38.964237+00:00",
+    "exported_at": "2026-12-09T15:23:07.772524+00:00",
     "line_count": 40,
     "needs_review": 0,
     "share_id": "hiro_garakuta_3"
@@ -234,7 +720,7 @@
       "1話"
     ],
     "session": "hiro_contrast_1",
-    "exported_at": "2026-06-15T14:06:33.632670+00:00",
+    "exported_at": "2026-12-09T15:23:07.231496+00:00",
     "line_count": 41,
     "needs_review": 0,
     "share_id": "hiro_contrast_1"
@@ -249,7 +735,7 @@
       "2話"
     ],
     "session": "hiro_contrast_2",
-    "exported_at": "2026-06-16T06:56:14.154900+00:00",
+    "exported_at": "2026-12-09T15:23:07.340960+00:00",
     "line_count": 44,
     "needs_review": 0,
     "share_id": "hiro_contrast_2"
@@ -264,7 +750,7 @@
       "3話"
     ],
     "session": "hiro_contrast_3",
-    "exported_at": "2026-06-16T07:16:38.332367+00:00",
+    "exported_at": "2026-12-09T15:23:07.451543+00:00",
     "line_count": 48,
     "needs_review": 0,
     "share_id": "hiro_contrast_3"
@@ -279,7 +765,7 @@
       "1話"
     ],
     "session": "hiro_sunfaded_1",
-    "exported_at": "2026-06-16T07:16:38.679657+00:00",
+    "exported_at": "2026-12-09T15:23:09.080862+00:00",
     "line_count": 36,
     "needs_review": 0,
     "share_id": "hiro_sunfaded_1"
@@ -294,9 +780,9 @@
       "2話"
     ],
     "session": "hiro_sunfaded_2",
-    "exported_at": "2026-06-16T07:16:38.638534+00:00",
+    "exported_at": "2026-12-09T15:23:09.189112+00:00",
     "line_count": 41,
-    "needs_review": 0,
+    "needs_review": 1,
     "share_id": "hiro_sunfaded_2"
   },
   {
@@ -309,9 +795,9 @@
       "3話"
     ],
     "session": "hiro_sunfaded_3",
-    "exported_at": "2026-06-16T06:56:14.786327+00:00",
+    "exported_at": "2026-12-09T15:23:09.299116+00:00",
     "line_count": 48,
-    "needs_review": 0,
+    "needs_review": 1,
     "share_id": "hiro_sunfaded_3"
   },
   {
@@ -324,9 +810,9 @@
       "1話"
     ],
     "session": "hiro_happymille_1",
-    "exported_at": "2026-06-15T14:06:33.849259+00:00",
+    "exported_at": "2026-12-09T15:23:07.880542+00:00",
     "line_count": 36,
-    "needs_review": 0,
+    "needs_review": 1,
     "share_id": "hiro_happymille_1"
   },
   {
@@ -339,7 +825,7 @@
       "2話"
     ],
     "session": "hiro_happymille_2",
-    "exported_at": "2026-07-03T22:44:49.921064+00:00",
+    "exported_at": "2026-12-09T15:23:07.987265+00:00",
     "line_count": 38,
     "needs_review": 0,
     "share_id": "hiro_happymille_2"
@@ -354,7 +840,7 @@
       "3話"
     ],
     "session": "hiro_happymille_3",
-    "exported_at": "2026-06-15T14:06:33.923130+00:00",
+    "exported_at": "2026-12-09T15:23:08.097882+00:00",
     "line_count": 36,
     "needs_review": 0,
     "share_id": "hiro_happymille_3"
@@ -369,9 +855,9 @@
       "1話"
     ],
     "session": "hiro_miracle_1",
-    "exported_at": "2026-06-15T14:06:34.180839+00:00",
+    "exported_at": "2026-12-09T15:23:08.754916+00:00",
     "line_count": 41,
-    "needs_review": 0,
+    "needs_review": 1,
     "share_id": "hiro_miracle_1"
   },
   {
@@ -384,7 +870,7 @@
       "2話"
     ],
     "session": "hiro_miracle_2",
-    "exported_at": "2026-06-16T07:16:38.764836+00:00",
+    "exported_at": "2026-12-09T15:23:08.864978+00:00",
     "line_count": 48,
     "needs_review": 0,
     "share_id": "hiro_miracle_2"
@@ -399,9 +885,9 @@
       "3話"
     ],
     "session": "hiro_miracle_3",
-    "exported_at": "2026-06-15T14:06:34.255009+00:00",
+    "exported_at": "2026-12-09T15:23:08.973304+00:00",
     "line_count": 36,
-    "needs_review": 0,
+    "needs_review": 1,
     "share_id": "hiro_miracle_3"
   },
   {
@@ -414,7 +900,7 @@
       "1話"
     ],
     "session": "hiro_koukei_1",
-    "exported_at": "2026-06-15T14:06:33.959502+00:00",
+    "exported_at": "2026-09-18T15:50:50.285882+00:00",
     "line_count": 30,
     "needs_review": 0,
     "share_id": "hiro_koukei_1"
@@ -429,7 +915,7 @@
       "2話"
     ],
     "session": "hiro_koukei_2",
-    "exported_at": "2026-06-15T14:06:33.995972+00:00",
+    "exported_at": "2026-12-09T15:23:08.207880+00:00",
     "line_count": 52,
     "needs_review": 0,
     "share_id": "hiro_koukei_2"
@@ -444,7 +930,7 @@
       "3話"
     ],
     "session": "hiro_koukei_3",
-    "exported_at": "2026-06-15T14:06:34.031960+00:00",
+    "exported_at": "2026-12-09T15:23:08.316369+00:00",
     "line_count": 38,
     "needs_review": 0,
     "share_id": "hiro_koukei_3"
@@ -715,7 +1201,7 @@
       "第11話"
     ],
     "session": "hiro_11",
-    "exported_at": "2026-08-19T12:04:45.260347+00:00",
+    "exported_at": "2026-12-09T15:22:48.267523+00:00",
     "line_count": 54,
     "needs_review": 0,
     "share_id": "hiro_11"
@@ -730,8 +1216,8 @@
       "第12話"
     ],
     "session": "hiro_12",
-    "exported_at": "2026-06-13T12:22:11.717532+00:00",
-    "line_count": 45,
+    "exported_at": "2026-12-09T15:22:48.374306+00:00",
+    "line_count": 48,
     "needs_review": 0,
     "share_id": "hiro_12"
   },
@@ -745,9 +1231,9 @@
       "第13話"
     ],
     "session": "hiro_13",
-    "exported_at": "2026-06-15T14:06:32.770447+00:00",
-    "line_count": 69,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:22:48.482960+00:00",
+    "line_count": 70,
+    "needs_review": 2,
     "share_id": "hiro_13"
   },
   {
@@ -760,9 +1246,9 @@
       "第14話"
     ],
     "session": "hiro_14",
-    "exported_at": "2026-06-16T07:16:39.645827+00:00",
-    "line_count": 45,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:22:48.592433+00:00",
+    "line_count": 48,
+    "needs_review": 1,
     "share_id": "hiro_14"
   },
   {
@@ -775,8 +1261,8 @@
       "第15話"
     ],
     "session": "hiro_15",
-    "exported_at": "2026-06-16T07:16:39.606047+00:00",
-    "line_count": 25,
+    "exported_at": "2026-12-09T15:22:48.697973+00:00",
+    "line_count": 26,
     "needs_review": 0,
     "share_id": "hiro_15"
   },
@@ -790,9 +1276,9 @@
       "第16話"
     ],
     "session": "hiro_16",
-    "exported_at": "2026-06-15T14:06:32.871029+00:00",
-    "line_count": 30,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:22:48.809180+00:00",
+    "line_count": 32,
+    "needs_review": 6,
     "share_id": "hiro_16"
   },
   {
@@ -805,9 +1291,9 @@
       "第17話"
     ],
     "session": "hiro_17",
-    "exported_at": "2026-06-15T14:06:32.903780+00:00",
-    "line_count": 67,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:22:48.924768+00:00",
+    "line_count": 72,
+    "needs_review": 7,
     "share_id": "hiro_17"
   },
   {
@@ -820,9 +1306,9 @@
       "第18話"
     ],
     "session": "hiro_18",
-    "exported_at": "2026-07-03T22:44:50.368322+00:00",
-    "line_count": 18,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:22:49.035658+00:00",
+    "line_count": 19,
+    "needs_review": 2,
     "share_id": "hiro_18"
   },
   {
@@ -835,9 +1321,9 @@
       "第19話"
     ],
     "session": "hiro_19",
-    "exported_at": "2026-06-13T12:08:31.136384+00:00",
-    "line_count": 39,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:22:49.144936+00:00",
+    "line_count": 42,
+    "needs_review": 3,
     "share_id": "hiro_19"
   },
   {
@@ -850,8 +1336,8 @@
       "第20話"
     ],
     "session": "hiro_20",
-    "exported_at": "2026-06-16T07:16:39.409181+00:00",
-    "line_count": 72,
+    "exported_at": "2026-12-09T15:22:49.255589+00:00",
+    "line_count": 73,
     "needs_review": 0,
     "share_id": "hiro_20"
   },
@@ -865,7 +1351,7 @@
       "第21話"
     ],
     "session": "hiro_21",
-    "exported_at": "2026-08-19T12:05:09.913517+00:00",
+    "exported_at": "2026-12-09T15:22:49.364404+00:00",
     "line_count": 73,
     "needs_review": 7,
     "share_id": "hiro_21"
@@ -880,9 +1366,9 @@
       "第22話"
     ],
     "session": "hiro_22",
-    "exported_at": "2026-06-16T07:16:39.329249+00:00",
-    "line_count": 77,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:22:49.475527+00:00",
+    "line_count": 79,
+    "needs_review": 12,
     "share_id": "hiro_22"
   },
   {
@@ -895,9 +1381,9 @@
       "第23話"
     ],
     "session": "hiro_23",
-    "exported_at": "2026-06-16T07:16:39.287824+00:00",
-    "line_count": 79,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:22:49.586230+00:00",
+    "line_count": 84,
+    "needs_review": 5,
     "share_id": "hiro_23"
   },
   {
@@ -910,9 +1396,9 @@
       "第24話"
     ],
     "session": "hiro_24",
-    "exported_at": "2026-06-15T14:06:33.140391+00:00",
-    "line_count": 79,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:22:49.694361+00:00",
+    "line_count": 82,
+    "needs_review": 5,
     "share_id": "hiro_24"
   },
   {
@@ -925,9 +1411,9 @@
       "第25話"
     ],
     "session": "hiro_25",
-    "exported_at": "2026-06-16T07:16:39.207613+00:00",
-    "line_count": 79,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:22:49.803572+00:00",
+    "line_count": 92,
+    "needs_review": 3,
     "share_id": "hiro_25"
   },
   {
@@ -940,9 +1426,9 @@
       "第26話"
     ],
     "session": "hiro_26",
-    "exported_at": "2026-06-15T14:06:33.211238+00:00",
-    "line_count": 79,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:22:49.916815+00:00",
+    "line_count": 83,
+    "needs_review": 3,
     "share_id": "hiro_26"
   },
   {
@@ -955,54 +1441,54 @@
       "第27話"
     ],
     "session": "hiro_27",
-    "exported_at": "2026-07-03T22:44:50.801229+00:00",
-    "line_count": 67,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:22:50.030528+00:00",
+    "line_count": 69,
+    "needs_review": 9,
     "share_id": "hiro_27"
   },
   {
-    "path": "アイドルコミュ/篠澤広/親愛度/STEP3/第28話.json",
+    "path": "アイドルコミュ/篠澤広/親愛度/STEP4/第28話.json",
     "segments": [
       "アイドルコミュ",
       "篠澤広",
       "親愛度",
-      "STEP3",
+      "STEP4",
       "第28話"
     ],
     "session": "hiro_28",
-    "exported_at": "2026-06-16T07:16:38.157896+00:00",
-    "line_count": 58,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:22:50.139154+00:00",
+    "line_count": 61,
+    "needs_review": 2,
     "share_id": "hiro_28"
   },
   {
-    "path": "アイドルコミュ/篠澤広/親愛度/STEP3/第29話.json",
+    "path": "アイドルコミュ/篠澤広/親愛度/STEP4/第29話.json",
     "segments": [
       "アイドルコミュ",
       "篠澤広",
       "親愛度",
-      "STEP3",
+      "STEP4",
       "第29話"
     ],
     "session": "hiro_29",
-    "exported_at": "2026-06-16T07:16:38.116415+00:00",
-    "line_count": 79,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:23:06.234926+00:00",
+    "line_count": 87,
+    "needs_review": 11,
     "share_id": "hiro_29"
   },
   {
-    "path": "アイドルコミュ/篠澤広/親愛度/STEP3/第30話.json",
+    "path": "アイドルコミュ/篠澤広/親愛度/STEP4/第30話.json",
     "segments": [
       "アイドルコミュ",
       "篠澤広",
       "親愛度",
-      "STEP3",
+      "STEP4",
       "第30話"
     ],
     "session": "hiro_30",
-    "exported_at": "2026-06-16T07:16:38.072341+00:00",
-    "line_count": 79,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:23:06.344046+00:00",
+    "line_count": 90,
+    "needs_review": 13,
     "share_id": "hiro_30"
   },
   {
@@ -1015,9 +1501,9 @@
       "第31話"
     ],
     "session": "hiro_31",
-    "exported_at": "2026-06-16T07:16:38.031821+00:00",
-    "line_count": 80,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:23:06.455618+00:00",
+    "line_count": 84,
+    "needs_review": 3,
     "share_id": "hiro_31"
   },
   {
@@ -1030,9 +1516,9 @@
       "第32話"
     ],
     "session": "hiro_32",
-    "exported_at": "2026-06-16T07:16:37.989757+00:00",
-    "line_count": 74,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:23:06.565481+00:00",
+    "line_count": 75,
+    "needs_review": 6,
     "share_id": "hiro_32"
   },
   {
@@ -1045,9 +1531,9 @@
       "第33話"
     ],
     "session": "hiro_33",
-    "exported_at": "2026-06-16T07:16:37.947733+00:00",
-    "line_count": 47,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:23:06.674673+00:00",
+    "line_count": 56,
+    "needs_review": 9,
     "share_id": "hiro_33"
   },
   {
@@ -1060,9 +1546,9 @@
       "第34話"
     ],
     "session": "hiro_34",
-    "exported_at": "2026-06-16T07:16:37.906286+00:00",
-    "line_count": 78,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:23:06.784117+00:00",
+    "line_count": 88,
+    "needs_review": 10,
     "share_id": "hiro_34"
   },
   {
@@ -1075,9 +1561,9 @@
       "第35話"
     ],
     "session": "hiro_35",
-    "exported_at": "2026-06-16T07:16:37.865042+00:00",
-    "line_count": 83,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:23:06.897621+00:00",
+    "line_count": 90,
+    "needs_review": 1,
     "share_id": "hiro_35"
   },
   {
@@ -1090,9 +1576,9 @@
       "第36話"
     ],
     "session": "hiro_36",
-    "exported_at": "2026-06-16T07:16:37.805544+00:00",
-    "line_count": 55,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:23:07.009466+00:00",
+    "line_count": 65,
+    "needs_review": 17,
     "share_id": "hiro_36"
   },
   {
@@ -1105,9 +1591,9 @@
       "第37話"
     ],
     "session": "hiro_37",
-    "exported_at": "2026-06-16T07:16:39.084775+00:00",
-    "line_count": 71,
-    "needs_review": 0,
+    "exported_at": "2026-12-09T15:23:07.122494+00:00",
+    "line_count": 72,
+    "needs_review": 4,
     "share_id": "hiro_37"
   },
   {
@@ -1119,7 +1605,7 @@
     ],
     "session": "support_obento_2",
     "title": "進化したお弁当、気になる / あいさつしてもいい？",
-    "exported_at": "2026-06-16T13:22:21.070485+00:00",
+    "exported_at": "2026-12-09T15:23:09.516827+00:00",
     "line_count": 20,
     "needs_review": 0,
     "share_id": "support_obento_2"
@@ -1133,9 +1619,9 @@
     ],
     "session": "support_obento_1",
     "title": "進化したお弁当、気になる / もうひとりの妹？",
-    "exported_at": "2026-06-16T13:22:20.627517+00:00",
+    "exported_at": "2026-12-09T15:23:09.408781+00:00",
     "line_count": 19,
-    "needs_review": 0,
+    "needs_review": 1,
     "share_id": "support_obento_1"
   }
 ]

@@ -3,7 +3,7 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.283917+00:00",
+  "exported_at": "2026-12-09T15:23:08.864978+00:00",
   "line_count": 48,
   "needs_review": 0,
   "lines": [
@@ -17,7 +17,7 @@
       "index": 2,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ちょっと待ってて。\n……ここで見てて、ね。"
+      "text": "ちょっと待ってて。\n……そこで見てて、ね。"
     },
     {
       "index": 3,
@@ -41,7 +41,7 @@
       "index": 6,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "声、聞こえてる一？"
+      "text": "声、聞こえてるー？"
     },
     {
       "index": 7,
@@ -65,7 +65,7 @@
       "index": 10,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "うわぁー、デート自慢されちゃった！"
+      "text": "うわぁ〜、デート自慢されちゃった！"
     },
     {
       "index": 11,
@@ -203,7 +203,7 @@
       "index": 33,
       "type": "dialogue",
       "speaker": "広",
-      "text": "おお・……\nやっぱり、美鈴には、ばれちゃうね。"
+      "text": "おぉ……\nやっぱり、美鈴には、ばれちゃうね。"
     },
     {
       "index": 34,
@@ -287,7 +287,7 @@
       "index": 47,
       "type": "dialogue",
       "speaker": "一同",
-      "text": "うわぁ～～～～～～～～～～～～♡"
+      "text": "うわぁ〜〜〜〜〜〜〜〜〜〜〜〜♡"
     },
     {
       "index": 48,

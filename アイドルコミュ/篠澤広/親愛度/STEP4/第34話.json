@@ -3,477 +3,540 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-06-16T07:16:37.906286+00:00",
-  "line_count": 78,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T15:23:06.784117+00:00",
+  "line_count": 88,
+  "needs_review": 10,
   "lines": [
     {
       "index": 1,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 14,
       "type": "dialogue",
       "speaker": "千奈",
       "text": "では、篠澤さん……また後ほど。\n行きましょう、香名江。"
     },
     {
-      "index": 2,
+      "index": 15,
       "type": "dialogue",
       "speaker": "香名江",
       "text": "はい、お嬢様。"
     },
     {
-      "index": 3,
+      "index": 16,
       "type": "dialogue",
       "speaker": "香名江",
-      "text": "――篠澤様。"
+      "text": "――篠澤様。",
+      "needs_review": true
     },
     {
-      "index": 4,
+      "index": 17,
       "type": "dialogue",
       "speaker": "香名江",
-      "text": "生徒会選挙では\nお世話になりました、が。"
+      "text": "《《生徒会選挙では》》\n《《お世話になりました》》、が。"
     },
     {
-      "index": 5,
+      "index": 18,
       "type": "dialogue",
       "speaker": "香名江",
       "text": "今回は敵同士です。お覚悟を。"
     },
     {
-      "index": 6,
+      "index": 19,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 20,
       "type": "dialogue",
       "speaker": "広",
       "text": "うん……わたしには、\n素敵なプロデューサーがいる、けど。"
     },
     {
-      "index": 7,
+      "index": 21,
       "type": "dialogue",
       "speaker": "広",
       "text": "千奈にも、心強い仲間がいた。\n強敵だ、ね。"
     },
     {
-      "index": 8,
+      "index": 22,
       "type": "dialogue",
       "speaker": "千奈",
       "text": "はいっ！\nわたくし、自慢ではありませんが――"
     },
     {
-      "index": 9,
+      "index": 23,
       "type": "dialogue",
       "speaker": "千奈",
       "text": "ひとりではなんにもできませんもの！"
     },
     {
-      "index": 10,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "ふふん……わたしだって、ひとりでは\nなんにもできない自信がある。"
-    },
-    {
-      "index": 11,
-      "type": "dialogue",
-      "speaker": "千奈",
-      "text": "お揃いですわね。"
-    },
-    {
-      "index": 12,
-      "type": "dialogue",
-      "speaker": "香名江",
-      "text": "おふたりとも……いつもの雰囲気に\n戻ってしまわれましたね。"
-    },
-    {
-      "index": 13,
-      "type": "dialogue",
-      "speaker": "千奈",
-      "text": "あら、いけませんわ……\n決戦前ですのに。"
-    },
-    {
-      "index": 14,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "大丈夫……\nいつものノリはそのままに。"
-    },
-    {
-      "index": 15,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "ちゃんと……ひりひりしてる、よ。"
-    },
-    {
-      "index": 16,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "千奈。――またあとで。"
-    },
-    {
-      "index": 17,
-      "type": "dialogue",
-      "speaker": "星南",
-      "text": "おはよう、広。"
-    },
-    {
-      "index": 18,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "あ、星南だ。\nもしかして……わたしを待ってた？"
-    },
-    {
-      "index": 19,
-      "type": "dialogue",
-      "speaker": "星南",
-      "text": "ええ。本戦でまみえる前に、\nあなたと話しておきたくて。"
-    },
-    {
-      "index": 20,
-      "type": "dialogue",
-      "speaker": "星南",
-      "text": "ー一ありがとう。"
-    },
-    {
-      "index": 21,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "なんのお礼？"
-    },
-    {
-      "index": 22,
-      "type": "dialogue",
-      "speaker": "星南",
-      "text": "色々よ。"
-    },
-    {
-      "index": 23,
-      "type": "dialogue",
-      "speaker": "星南",
-      "text": "まずは……この私に、限界を超える\nヒントを与えてくれたこと。"
-    },
-    {
       "index": 24,
       "type": "dialogue",
       "speaker": "広",
-      "text": "？　……まったく心当たりがない。\nもしかして……"
+      "text": "ふふん……わ",
+      "needs_review": true
     },
     {
       "index": 25,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "はあああああああ………………"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 26,
       "type": "dialogue",
       "speaker": "広",
-      "text": "これ？"
+      "text": "ふふん……わたしだって、ひとりでは\nなんにもできない自信がある。"
     },
     {
       "index": 27,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "……効果あったんだ、これ。"
+      "speaker": "千奈",
+      "text": "お揃いですわね♪",
+      "needs_review": true
     },
     {
       "index": 28,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "もちろんよー一\nと、言いたいところだけれど。"
+      "speaker": "香名江",
+      "text": "おふたりとも……いつもの雰囲気に\n戻ってしまわれましたね。"
     },
     {
       "index": 29,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "実際のところは、どうかしらね。\n依然として、私の数値は変わらない。"
+      "speaker": "千奈",
+      "text": "あら、いけませんわ……\n決戦前ですのに。"
     },
     {
       "index": 30,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "それでも、もう、悩むことはないわ。\n全力で走り続けるだけよ。"
+      "speaker": "広",
+      "text": "大丈夫……\nいつものノリはそのままに。"
     },
     {
       "index": 31,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "あなたを含む、\n素晴らしいライバルたちを見習ってね。"
+      "speaker": "広",
+      "text": "ちゃんと……ひりひりしてる、よ。"
     },
     {
       "index": 32,
       "type": "dialogue",
       "speaker": "広",
-      "text": "いまの星南は……前よりずっと、\n自信と魅力が溢れてる。"
+      "text": "千奈。――またあとで。",
+      "needs_review": true
     },
     {
       "index": 33,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "トップアイドル、っぽい。"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 34,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "フフ……そう、嬉しいわ。\nまったくもう……"
+      "speaker": "広",
+      "text": "千奈。――またあとで。",
+      "needs_review": true
     },
     {
       "index": 35,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "お礼をしている最中なのに、感謝の\n気持ちが増えてしまったじゃない。"
+      "text": "おはよう、広。"
     },
     {
       "index": 36,
       "type": "dialogue",
       "speaker": "広",
-      "text": "他にもある、の？"
+      "text": "あ、星南だ。\nもしかして……わたしを待ってた？"
     },
     {
       "index": 37,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "まだまだあるわ。\nこの場では伝えきれないけれど……"
+      "text": "ええ。本戦でまみえる前に、\nあなたと話しておきたくて。"
     },
     {
       "index": 38,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "たとえば……『N.I.A』で優勝し、"
+      "text": "――ありがとう。",
+      "needs_review": true
     },
     {
       "index": 39,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "先日の千奈との対バンで\n素晴らしいライブをし、"
+      "speaker": "広",
+      "text": "なんのお礼？"
     },
     {
       "index": 40,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "この『H.I.F』をさらに\n盛り上げてくれたこと。"
+      "text": "色々よ。"
     },
     {
       "index": 41,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "テレビ出演の件、\nあれは千奈の功績。"
+      "speaker": "星南",
+      "text": "まずは……この私に、限界を超える\nヒントを与えてくれたこと。"
     },
     {
       "index": 42,
       "type": "dialogue",
       "speaker": "広",
-      "text": "あんなふうに想いをぶつけられて……\n燃えないわけ、ない。"
+      "text": "？　……まったく心当たりがない。\nもしかして……"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "はあああああああ………………"
     },
     {
       "index": 44,
       "type": "dialogue",
       "speaker": "広",
-      "text": "生徒会選挙でも……そうだった。"
+      "text": "これ？"
     },
     {
       "index": 45,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "みんなを巻き込んで、惹きつけて……\n盛り上げて。"
+      "speaker": "星南",
+      "text": "それよ。",
+      "needs_review": true
     },
     {
       "index": 46,
       "type": "dialogue",
       "speaker": "広",
-      "text": "いつの間にか、\nみんなが千奈を大好きになってる。"
+      "text": "……効果あったんだ、これ。"
     },
     {
       "index": 47,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "それが……\nわたしたちの世代の生徒会長。"
+      "speaker": "星南",
+      "text": "もちろんよ――\nと、言いたいところだけれど。"
     },
     {
       "index": 48,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "ええ……途方もなく大きくて、\n愛らしい、女王の器。けれど……"
+      "text": "実際のところは、どうかしらね。\n依然として、私の数値は変わらない。"
     },
     {
       "index": 49,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "勝つのは私よ。あなたにも、\n誰にも、負けはしない。"
+      "text": "それでも、もう、悩むことはないわ。\n全力で走り続けるだけよ。"
     },
     {
       "index": 50,
       "type": "dialogue",
-      "speaker": "？？？",
-      "text": "そ〜れはど〜かなぁ〜〜〜〜〜？"
+      "speaker": "星南",
+      "text": "あなたを含む、\n素晴らしいライバルたちを見習ってね。"
     },
     {
       "index": 51,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "この声は……"
+      "speaker": "広",
+      "text": "いまの星南は……前よりずっと、\n自信と魅力が溢れてる。"
     },
     {
       "index": 52,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わ……owl先輩。"
+      "text": "トップアイドル、っぽい。"
     },
     {
       "index": 53,
       "type": "dialogue",
-      "speaker": "owl",
-      "text": "はぁ～い、owlちゃんで～っす♪\nしばらくぶりだねん、ひーろちゃん♡"
+      "speaker": "星南",
+      "text": "フフ……そう、嬉しいわ。\nまったくもう……"
     },
     {
       "index": 54,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "はいっ。……今日は、《《いつもの感じ》》。\nなんです、ね。"
+      "speaker": "星南",
+      "text": "お礼をしている最中なのに、感謝の\n気持ちが増えてしまったじゃない。"
     },
     {
       "index": 55,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "ひ、広……？　私への態度と……\nずいぶん違うのね……？"
+      "speaker": "広",
+      "text": "他にもある、の？"
     },
     {
       "index": 56,
       "type": "dialogue",
-      "speaker": "owl",
-      "text": "お〜す。ひっさしぶり〜、星ぇ〜南。"
+      "speaker": "星南",
+      "text": "まだまだあるわ。\nこの場では伝えきれないけれど……"
     },
     {
       "index": 57,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "お久しぶりです。いまは……\nowl先輩、と、お呼びすれば？"
+      "text": "たとえば……『N.I.A』で優勝し、"
     },
     {
       "index": 58,
       "type": "dialogue",
-      "speaker": "owl",
-      "text": "いっや〜、おそれおーくも\nトップアイドル十王星南サマに対して、\n先輩風なんて吹かせられないっすよー♪"
+      "speaker": "星南",
+      "text": "先日の千奈との対バンで\n素晴らしいライブをし、"
     },
     {
       "index": 59,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "フフ……相変わらずですね。\n100プロのホープが、どうしてここに？"
+      "text": "この『H.I.F』をさらに\n盛り上げてくれたこと。"
     },
     {
       "index": 60,
       "type": "dialogue",
-      "speaker": "owl",
-      "text": "去年私を負かした、\n君が負けるところを見に。"
+      "speaker": "広",
+      "text": "テレビ出演の件、\nあれは千奈の功績。"
     },
     {
       "index": 61,
       "type": "dialogue",
-      "speaker": "星南",
-      "text": "おっしゃっていましたね――\n『それはどうかな』と。"
+      "speaker": "広",
+      "text": "あんなふうに想いをぶつけられて……\n燃えないわけ、ない。"
     },
     {
       "index": 62,
-      "type": "dialogue",
-      "speaker": "星南",
-      "text": "今日、私に勝てるアイドルがいると、\nそうお思いですか？"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 63,
       "type": "dialogue",
-      "speaker": "owl",
-      "text": "初星学園最強アイドルは十王星南。\n……そうでなければ困るのです。\n我々の立つ瀬がない。"
+      "speaker": "広",
+      "text": "生徒会選挙でも……そうだった。"
     },
     {
       "index": 64,
-      "type": "dialogue",
-      "speaker": "owl",
-      "text": "で・も・ね♪"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 65,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わ、わっ。"
+      "text": "みんなを巻き込んで、惹きつけて……\n盛り上げて。"
     },
     {
       "index": 66,
       "type": "dialogue",
-      "speaker": "owl",
-      "text": "せっかく買った宝くじの当選番号を、\n確認しないバカはいないでしょぉ〜？"
+      "speaker": "広",
+      "text": "いつの間にか、\nみんなが千奈を大好きになってる。"
     },
     {
       "index": 67,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたし、宝くじ？"
+      "text": "それが……\nわたしたちの世代の生徒会長。"
     },
     {
       "index": 68,
       "type": "dialogue",
-      "speaker": "owl",
-      "text": "うんっ、君が星南に勝ったなら――\n私がめちゃくちゃスカッとする！"
+      "speaker": "星南",
+      "text": "ええ……途方もなく大きくて、\n愛らしい、女王の器。けれど……"
     },
     {
       "index": 69,
       "type": "dialogue",
-      "speaker": "owl",
-      "text": "1等3億円なんて、\nメじゃないほどの価値があるよーん！"
+      "speaker": "星南",
+      "text": "勝つのは私よ。あなたにも、\n誰にも、負けはしない。"
     },
     {
       "index": 70,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "ふぅぅぅ……わたしの好きな人たち、\nみんなプレッシャーをかけてくる。"
+      "speaker": "？？？",
+      "text": "そ〜れはど〜かなぁ〜〜〜〜〜？",
+      "needs_review": true
     },
     {
       "index": 71,
       "type": "dialogue",
-      "speaker": "owl",
-      "text": "窮地ほど燃えるんでしょう？\nハードルを上げて欲しいんでしょう？"
+      "speaker": "星南",
+      "text": "この声は……"
     },
     {
       "index": 72,
       "type": "dialogue",
       "speaker": "広",
-      "text": "うん、ぜひ、お願いします。"
+      "text": "わ……owl先輩。",
+      "needs_review": true
     },
     {
       "index": 73,
       "type": "dialogue",
       "speaker": "owl",
-      "text": "おっけぇ〜♪　事態がままならない\nほどにテンションが上がる君に！"
+      "text": "はぁ〜い、owlちゃんで〜っす♪\nしばらくぶりだねん、ひーろちゃん♡"
     },
     {
       "index": 74,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "はいっ。……今日は、《《いつもの感じ》》。\nなんです、ね。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ひ、広……？　私への態度と……\nずいぶん違うのね……？"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "お〜す。ひっさしぶり〜、星ぇ〜南。",
+      "needs_review": true
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "お久しぶりです。いまは……\nowl先輩、と、お呼びすれば？"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "いっや〜、おそれおーくも\nトップアイドル十王星南サマに対して、\n先輩風なんて吹かせられないっすよー♪"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……相変わらずですね。\n100プロのホープが、どうしてここに？"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "去年私を負かした、\n君が負けるところを見に。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "おっしゃっていましたね――\n『それはどうかな』と。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今日、私に勝てるアイドルがいると、\nそうお思いですか？"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "初星学園最強アイドルは十王星南。\n……そうでなければ困るのです。\n我々の立つ瀬がない。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "で・も・ね♪"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わ、わっ。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "せっかく買った宝くじの当選番号を、\n確認しないバカはいないでしょぉ〜？"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたし、宝くじ？"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "うんっ、君が星南に勝ったなら――\n私がめちゃくちゃスカッとする！"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "1等3億円なんて、\nメじゃないほどの価値があるよ〜ん！"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふぅぅぅ……わたしの好きな人たち、\nみんなプレッシャーをかけてくる。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "窮地ほど燃えるんでしょう？\nハードルを上げて欲しいんでしょう？"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "うん、ぜひ、お願いします。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "おっけぇ〜♪　事態がままならない\nほどにテンションが上がる君に！"
+    },
+    {
+      "index": 94,
       "type": "dialogue",
       "speaker": "owl",
       "text": "憧れの私から、\n激励の言葉を贈るのです。"
     },
     {
-      "index": 75,
+      "index": 95,
       "type": "dialogue",
       "speaker": "owl",
       "text": "『負けたらキライになっちゃうゾ♡』"
     },
     {
-      "index": 76,
+      "index": 96,
       "type": "dialogue",
       "speaker": "広",
       "text": "うぅっ……かわいい……つらい……\n重い……ままならない……"
     },
     {
-      "index": 77,
+      "index": 97,
       "type": "dialogue",
       "speaker": "広",
       "text": "ふふ……ありがとう、先輩。\nおかげで初心を思い出した。"
     },
     {
-      "index": 78,
+      "index": 98,
       "type": "dialogue",
       "speaker": "広",
       "text": "憧れを胸に、不可能に挑む。"
     },
     {
-      "index": 79,
+      "index": 99,
       "type": "dialogue",
       "speaker": "広",
       "text": "それはとても辛くて……\n幸せで、楽しい、ね。"
+    },
+    {
+      "index": 100,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

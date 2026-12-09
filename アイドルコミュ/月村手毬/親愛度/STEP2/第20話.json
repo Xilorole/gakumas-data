@@ -3,14 +3,14 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.249705+00:00",
-  "line_count": 61,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T15:23:11.066531+00:00",
+  "line_count": 63,
+  "needs_review": 1,
   "lines": [
     {
       "index": 1,
       "type": "dialogue",
-      "text": "優勝ライブが終わり――\n『NEXTIDOLAUDITION』の幕が閉じる。"
+      "text": "優勝ライブが終わり――\n『NEXT IDOL AUDITION』の幕が閉じる。"
     },
     {
       "index": 2,
@@ -22,7 +22,7 @@
       "index": 3,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "（思い出した……\n『SyngUp！』を結成した理由）",
+      "text": "（思い出した……\n『SyngUp!』を結成した理由）",
       "inner_voice": true
     },
     {
@@ -43,7 +43,7 @@
       "index": 7,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "テレビに出てるアイドルより、\n燐羽の方がずぅ～～っとすごい！",
+      "text": "テレビに出てるアイドルより、\n燐羽の方がずぅ〜〜っとすごい！",
       "in_flashback": true
     },
     {
@@ -76,7 +76,8 @@
       "index": 13,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "ついてきなさい。\n契約期間は終わっていないから――"
+      "text": "ついてきなさい。\n契約期間は終わっていないから――",
+      "needs_review": true
     },
     {
       "index": 14,
@@ -165,13 +166,13 @@
       "index": 28,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "ず～～～～〜っとヘタクソ呼ばわり、\n格下扱いされてきた恨みっ！"
+      "text": "ず〜〜〜〜〜っとヘタクソ呼ばわり、\n格下扱いされてきた恨みっ！"
     },
     {
       "index": 29,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "百倍返しにする絶好の機会なんです！\n燐羽ぁ～～～～～～～～～～！"
+      "text": "百倍返しにする絶好の機会なんです！\n燐羽ぁ〜〜〜〜〜〜〜〜〜〜！"
     },
     {
       "index": 30,
@@ -194,7 +195,7 @@
       "index": 33,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "初星学園を代表して\n『N.I.A.』を制した月村手毬にーー"
+      "text": "初星学園を代表して\n『N.I.A』を制した月村手毬に――"
     },
     {
       "index": 34,
@@ -242,7 +243,7 @@
       "index": 41,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "なんですか？　お小言なら後でー"
+      "text": "なんですか？　お小言なら後で――"
     },
     {
       "index": 42,
@@ -271,7 +272,7 @@
       "index": 46,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "今日のライブを観て、配信しました。"
+      "text": "今日のライブを観て、確信しました。"
     },
     {
       "index": 47,
@@ -304,11 +305,20 @@
       "text": "あのとき言ったはずです。\nあなたの目標は叶えられると。"
     },
     {
+      "index": 52,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 53,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "私についてこられるなら、だけど。",
-      "in_flashback": true
+      "text": "私についてこられるなら、だけど。"
+    },
+    {
+      "index": 54,
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 55,
@@ -362,7 +372,7 @@
       "index": 63,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "近い将来、証明してみせます。\nあなたがーー……"
+      "text": "近い将来、証明してみせます。\nあなたが――……"
     },
     {
       "index": 64,

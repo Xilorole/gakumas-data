@@ -3,15 +3,15 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.303708+00:00",
-  "line_count": 39,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T15:22:49.144936+00:00",
+  "line_count": 42,
+  "needs_review": 3,
   "lines": [
     {
       "index": 1,
       "type": "dialogue",
       "speaker": "広",
-      "text": "プロデューサー……………………"
+      "text": "プロデューサー………………"
     },
     {
       "index": 2,
@@ -46,199 +46,217 @@
     {
       "index": 7,
       "type": "choice",
-      "text": "可愛いアイドルに\n……なりましたね"
-    },
-    {
-      "index": 8,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "……覚えててくれたんだ。"
+      "text": "可愛いアイドルに\n……なりましたね",
+      "needs_review": true
     },
     {
       "index": 9,
       "type": "dialogue",
       "speaker": "広",
-      "text": "じゅうぶん。その言葉だけでいい……\nその言葉だけがいい。"
+      "text": "……覚えててくれたんだ。"
     },
     {
       "index": 10,
       "type": "dialogue",
       "speaker": "広",
-      "text": "あの、ね。"
+      "text": "じゅうぶん。その言葉だけでいい……\nその言葉だけがいい。"
     },
     {
       "index": 11,
       "type": "dialogue",
       "speaker": "広",
-      "text": "プロデューサーに……大切な報告と、\nお願いがある。"
+      "text": "あの、ね。"
     },
     {
       "index": 12,
       "type": "dialogue",
       "speaker": "広",
-      "text": "聞いてくれる？"
+      "text": "プロデューサーに……大切な報告と、\nお願いがある。"
     },
     {
       "index": 13,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "聞いてくれる？"
+    },
+    {
+      "index": 14,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "もちろん。なんでも言ってください。"
     },
     {
-      "index": 14,
+      "index": 15,
       "type": "dialogue",
       "speaker": "広",
       "text": "じゃあ、えっと……"
     },
     {
-      "index": 15,
+      "index": 16,
       "type": "dialogue",
       "speaker": "広",
       "text": "会場に、パパとママがきてる。"
     },
     {
-      "index": 16,
+      "index": 17,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "……えっ。"
     },
     {
-      "index": 17,
+      "index": 18,
       "type": "dialogue",
       "speaker": "広",
       "text": "一緒に……会ってくれる？"
     },
     {
-      "index": 18,
-      "type": "dialogue",
-      "speaker": "千奈",
-      "text": "篠澤さんっ！"
-    },
-    {
       "index": 19,
-      "type": "dialogue",
-      "speaker": "佑芽",
-      "text": "広ちゃん！　……あっ。"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 20,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "……お邪魔してしまいましたか？"
+      "text": "篠澤さんっ！"
     },
     {
       "index": 21,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "……力尽きて、眠ってしまったんです。\n……激闘でしたね。"
+      "speaker": "佑芽",
+      "text": "広ちゃん！　……あっ。"
     },
     {
       "index": 22,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "はい……とても。……くやしくて。"
+      "text": "……お邪魔してしまいましたか？"
     },
     {
       "index": 23,
       "type": "dialogue",
-      "speaker": "佑芽",
-      "text": "だけど、どうしてもお祝いをしたくて。"
+      "speaker": "プロデューサー",
+      "text": "……力尽きて、眠ってしまったんです。\n……激闘でしたね。"
     },
     {
       "index": 24,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "次の機会に、しておきますわ。"
+      "text": "はい……とても。……くやしくて。"
     },
     {
       "index": 25,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "プロデューサーさん……広ちゃんから\n聞いてたのと、雰囲気が違いますね。"
+      "text": "だけど、どうしてもお祝いをしたくて。"
     },
     {
       "index": 26,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "どんなふうに言われているのか……\n……聞くのが怖いのですが。"
+      "speaker": "千奈",
+      "text": "次の機会に、しておきますわ。"
     },
     {
       "index": 27,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "いまにも見限ってきそうな冷たい目。\n鬼みたいで、悪魔みたいで……"
+      "text": "プロデューサーさん……広ちゃんから\n聞いてたのと、雰囲気が違いますね。"
     },
     {
       "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どんなふうに言われているのか……\n……聞くのが怖いのですが。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "いまにも見限ってきそうな冷たい目。\n鬼みたいで、悪魔みたいで……"
+    },
+    {
+      "index": 30,
       "type": "dialogue",
       "speaker": "千奈",
       "text": "……そういうところが、好き。"
     },
     {
-      "index": 29,
+      "index": 31,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "……誤解です。半分ほどは。"
     },
     {
-      "index": 30,
+      "index": 32,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "ああぁ〜〜〜〜！\n聞いてたとおりの目になった〜〜〜！"
+      "text": "ああぁ〜〜〜〜！\n聞いてたとおりの目になった〜〜〜！",
+      "needs_review": true
     },
     {
-      "index": 31,
+      "index": 33,
       "type": "dialogue",
       "speaker": "千奈",
       "text": "は、花海さん！\n篠澤さんが起きちゃいますわ！"
     },
     {
-      "index": 32,
+      "index": 34,
       "type": "dialogue",
       "speaker": "佑芽",
       "text": "おっと危ない。じゃ、あたしたちは\nこれで失礼しまっす！"
     },
     {
-      "index": 33,
+      "index": 35,
       "type": "dialogue",
       "speaker": "佑芽",
       "text": "広ちゃんに伝えておいてください！"
     },
     {
-      "index": 34,
+      "index": 36,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "次こそは、負けませんわ！　――と。"
+      "text": "次こそは、負けませんわ！　――と。",
+      "needs_review": true
     },
     {
-      "index": 35,
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "気が付きましたか？"
     },
     {
-      "index": 36,
+      "index": 39,
       "type": "dialogue",
       "speaker": "広",
       "text": "途中から……聴こえてた、よ。"
     },
     {
-      "index": 37,
+      "index": 40,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "ライバルに、恵まれましたね。"
     },
     {
-      "index": 38,
+      "index": 41,
       "type": "dialogue",
       "speaker": "広",
       "text": "うん……はじめてできた……"
     },
     {
-      "index": 39,
+      "index": 42,
       "type": "dialogue",
       "speaker": "広",
       "text": "最高の友達。"
+    },
+    {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

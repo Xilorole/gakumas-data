@@ -1,0 +1,409 @@
+{
+  "session": "temari_30",
+  "title": null,
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:12.295024+00:00",
+  "line_count": 67,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "月村さぁ〜〜〜〜〜〜〜〜〜ん♪"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "手毬、手毬。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "素晴らしいライブでしたわっ♡"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "さすがだ、ね。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたたちもね。いいライブだった。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "1位でこそなかったけど……本戦に\n選抜される可能性はあるんじゃない。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "褒められちゃった。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "褒められちゃいましたわね♪"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――ただ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "負けて喜んでるようじゃ、\nまだまだだね。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "アイドルなら、\nもっと向上心を持った方がいいよ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……まあ、月村さんったら……うふふ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ちっちっちっちっ……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……なに？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "手毬はちっともわかってない。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしたち、\nちゃんと悔しがっておりますわ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "それ以上に、嬉しいだけ。\n今回の{『選抜試験』|セレクション}で、よくわかった。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしは――"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしは――"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "月村手毬と渡り合える。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "{『一番星』|プリマステラ}に届きうる。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "たとえそれが……\nほんのわずかな可能性であっても。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "奇跡を起こしてなお、\n厳しい戦いであろうとも。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "あなたと対等に競い合えるのが嬉しい。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あんなに遠かったあなたと、\n同じステージに立てることが……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "誇らしいのです。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ば……かじゃないの……\nやめてくれる……盤外戦術とか……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……………気持ち、わかるよ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたたちの気持ち……すごくわかる。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "『{選抜試験|セレクション}』はまだ続く。私は、\n必ず選抜されてみせる。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたたちが本戦に残ったら……\nもう一度、競い合おう。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はい、きっと。いいえ……必ず！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "約束。今日よりすごいわたしたちが、\n本戦で待ってる、よ。"
+    },
+    {
+      "index": 34,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "手毬ぃ〜、先輩風を吹かせているみたい\nじゃない。かっこいい〜。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あ、燐羽だ。見てたの？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ええ、さっきからずーっと。\n……可愛い後輩たちね。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "同級生だけどね。妹分っていうか……\nそんな感じで。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いまは、手ごわいライバルになった。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "そ。……どこかで聞いたような話。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "それよりどう？\nいいライブだったでしょ？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "『{選抜試験|セレクション}』1回目にして、\nこれはもう選抜間違いなしだよね。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ったく、いまの手毬をさっきの子たちに\n見せてあげたい。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "予選ですこし調子が良かったくらいで\n舞い上がっちゃって、ばっかみたい。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "アイドルなら、もっと向上心を――……"
+    },
+    {
+      "index": 47,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "アイドルなら、\nもっと向上心を持った方がいいよ。"
+    },
+    {
+      "index": 49,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "………………………………………………"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どうかした？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "なんでもない！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ゴホン！　そんなことは\nどうでもいいのよ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "今日は、手毬と美鈴に、\n嫌がらせをしにきたの。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ヘー、面白そうだね。\nその言い方は期待できそう。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ハ、つまんない反応。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "愛知に新しくアイドルのトレーニング\n施設ができたの、しってる？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "しってるもなにも、友達の実家だよ。\nなんだかすごいところらしいけど……"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あなたとの再勝負が終わってから、\nずぅ……っとあそこで特訓していたの。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "――咲季お姉ちゃんと。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "なっ……さ、咲季お姉ちゃん？？？？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ックク……いいリアクション。\nそういう顔が見たかったの。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "いまの咲季お姉ちゃんは、歴代の\n{『一番星』|プリマステラ}にだってきっと負けないわ。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "この先『{選抜試験|セレクション}』で当たったら――\nご愁傷様。あなた、負けちゃうかもね。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "じゃあね、手毬。\nせいぜい私を恨みなさい。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "………………………………………………"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――じゃなくて！！\n咲季お姉ちゃんってなに！？"
+    },
+    {
+      "index": 68,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

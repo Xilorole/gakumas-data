@@ -3,8 +3,8 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-07-14T22:51:42.311876+00:00",
-  "line_count": 82,
+  "exported_at": "2026-12-09T15:23:11.511002+00:00",
+  "line_count": 84,
   "needs_review": 0,
   "lines": [
     {
@@ -166,7 +166,7 @@
       "index": 28,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "……あっこれ……間かないって\n言っても勝手に話すやつ……"
+      "text": "……あっこれ……聞かないって\n言っても勝手に話すやつ……"
     },
     {
       "index": 29,
@@ -242,7 +242,7 @@
       "index": 41,
       "type": "dialogue",
       "speaker": "美鈴",
-      "text": "『{一番星|プリマステラ}』にしてやられて……\n初心に戻りたい気分なんです。"
+      "text": "{『一番星』|プリマステラ}にしてやられて……\n初心に戻りたい気分なんです。"
     },
     {
       "index": 42,
@@ -272,7 +272,7 @@
       "index": 46,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "へ～えぇ～？"
+      "text": "へ〜えぇ〜？"
     },
     {
       "index": 47,
@@ -353,11 +353,20 @@
       "text": "なら……すこしだけ、\n思い出話をしましょうか。"
     },
     {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 61,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "美鈴、みてっ♪　燐羽と同じ髪型～♪",
-      "in_flashback": true
+      "text": "美鈴、みてっ♪　燐羽と同じ髪型〜♪"
+    },
+    {
+      "index": 62,
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 63,
@@ -453,7 +462,7 @@
       "index": 78,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "あ　゙ぁ～～～～～～～なっつかしい！\n図々しくて、なりふり構わない……"
+      "text": "あ　゙ぁ〜〜〜〜〜〜〜なっつかしい！\n図々しくて、なりふり構わない……"
     },
     {
       "index": 79,

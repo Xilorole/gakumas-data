@@ -3,7 +3,7 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.280306+00:00",
+  "exported_at": "2026-12-09T15:23:07.987265+00:00",
   "line_count": 38,
   "needs_review": 0,
   "lines": [
@@ -53,7 +53,7 @@
       "index": 8,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "今日！　共有スペースのキッチンは\n使っちゃだめで一す♪"
+      "text": "今日！　共有スペースのキッチンは\n使っちゃだめでーす♪"
     },
     {
       "index": 9,
@@ -77,7 +77,7 @@
       "index": 12,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "使っちゃだめで一す♪"
+      "text": "使っちゃだめでーす♪"
     },
     {
       "index": 13,
@@ -95,7 +95,7 @@
       "index": 15,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "はいっ！　それはですねぇ―――"
+      "text": "はいっ！　それはですねぇ――――"
     },
     {
       "index": 16,
@@ -167,7 +167,7 @@
       "index": 27,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "喧嘩中だよね～？　広ちゃん。"
+      "text": "喧嘩中だよね〜？　広ちゃん。"
     },
     {
       "index": 28,
@@ -203,7 +203,7 @@
       "index": 33,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "使っちゃだめで一す♪"
+      "text": "使っちゃだめでーす♪"
     },
     {
       "index": 34,
@@ -221,7 +221,7 @@
       "index": 36,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "あー…………ないですね。\n残念、今日は諦めましょう。"
+      "text": "あー…………《《ないですね》》。\n残念、今日は諦めましょう。"
     },
     {
       "index": 37,

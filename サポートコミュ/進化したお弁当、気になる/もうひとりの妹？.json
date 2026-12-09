@@ -1,0 +1,125 @@
+{
+  "session": "support_obento_1",
+  "title": "進化したお弁当、気になる / もうひとりの妹？",
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:09.408781+00:00",
+  "line_count": 19,
+  "needs_review": 1,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "今日はここでお昼を食べましょ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "エントランスの休憩スペースかぁ〜。\n新鮮でいいね！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あ、あそこのテーブルあいてるよ！\n確保〜っ！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "わぁ〜！　お姉ちゃんが作ってくれた\nお弁当、今日も美味しそうっ！"
+    },
+    {
+      "index": 5,
+      "type": "choice",
+      "text": "…ちが"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "見た目も味も栄養も！\n完璧なものに進化したわ！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ほんとだ。\nペーストじゃ、なくなってる。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "うわぁ！？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あ、広ちゃん。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "び、びっくりしたぁ〜〜〜っ！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "さぷらーいず。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしも、お昼、いっしょにいい？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "もちろん！\nいいよね？　お姉ちゃん！",
+      "needs_review": true
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ええ。歓迎するわ！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "進化した咲季のお弁当、気になる。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "一口、ちょうだい？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いいわよ。\nほら、そこに座りなさい。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "やさしい。\nお姉ちゃん…………好き。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "広ちゃん！？　お姉ちゃんは\nあたしのお姉ちゃんだよ！？！？"
+    }
+  ]
+}

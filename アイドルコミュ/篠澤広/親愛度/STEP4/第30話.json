@@ -1,0 +1,560 @@
+{
+  "session": "hiro_30",
+  "title": null,
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:06.344046+00:00",
+  "line_count": 90,
+  "needs_review": 13,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふぅぅ〜〜〜〜〜〜〜〜〜〜…………",
+      "needs_review": true
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "勝っ……た。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんとか……勝てました、ね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ……『FINALE』よりきつい。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まだ『{選抜試験|セレクション}』だというのに……",
+      "needs_review": true
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "実にハイレベルな\nオーディションでした。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "これが生ま",
+      "needs_review": true
+    },
+    {
+      "index": 8,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "これが生まれ変わった『H.I.F』……\n……ふぅ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈、だいじょうぶかな。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ライバルの心配をしている状況ですか？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "おっしゃる通り。\nもう……足ががくがく。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "オーディション中……ずうっ……と。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "頭の中で、自分のささやき声が\n聴こえてた。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "負けたら終",
+      "needs_review": true
+    },
+    {
+      "index": 16,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "負けたら終わり。\n負けたら破滅……って。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "最高に",
+      "needs_review": true
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "最高に……スリリングな体験。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "フフフ……見ている方も、\n心臓が止まりそうでしたよ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "反響を見るに……篠澤広のファンたち\nも、同じ気持ちだったようです。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ステージに立ってるアイドルの気持ち、\n伝わるんだ、ね。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "感情移入……してもらえるんだ、ね。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それができるのが、\n真のアイドルですよ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……褒めてくれてる？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おおいに。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……そうなんだ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "審査員のひとたちや、\n会場にいたひとたち。ファンのみんな。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "予告なしのサプライズをしちゃった。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "不意打ちで灼熱を\nプレゼントしてしまいましたね。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "効果はてきめんでした。",
+      "needs_review": true
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "てきめんすぎた。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "勝ったけど……終わったときには、\nみんなへろへろになっちゃった。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それが最新版・篠澤広のライブです。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "褒めてくれてる？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あまり。この調子だと、\nライブツアーで死人が出ます。"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "がーん。",
+      "needs_review": true
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "最初の犠牲",
+      "needs_review": true
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "最初の犠牲者はわたし。\nツアーの続きはあの世だ、ね。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "シャレになっていないんですよ……\nただ、まあ。繰り返しになりますが。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『H.I.F』は《《これ》》でいきましょう。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "篠澤広・冥界ライブツアー？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "女神のようなアイドル・篠澤広による、\n灼熱のライブです。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイ",
+      "needs_review": true
+    },
+    {
+      "index": 46,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドルにだって通用する。\nそう信じていますよ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "トップアイドルにだって通用する。\nそう信じていますよ――",
+      "needs_review": true
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "きゃあ〜〜〜〜〜〜〜〜〜♡"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさんに\n信頼されているんだね！　広ちゃん♪"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "うん……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "篠澤さんのお話は、\nいつも甘酸っぱくて、\n心があたたかくなりますわね。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うんうん♪"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あ、だけど広ちゃ〜ん、\n今日のお話には解説が足りないかも。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしも観てたよ、『{選抜試験|セレクション}』。\n広ちゃんのライブ。",
+      "needs_review": true
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "セカイが灼け焦げるような……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "真冬の舞台に、真夏の太陽を\n持ち込むような。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あの強いイメージは、どうやって……\nどこから生まれたの？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "さすが佑芽。本質をついてくる、ね。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……ひみつ。\n今回だけは、言えない。言わない。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "（本気で競い合いたいから、ね）",
+      "inner_voice": true
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "！？　花海さん！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "千奈ちゃん！"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "言えないくらい\n恥ずかしいことなんだ〜〜〜♪"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ……千奈にはもう言った、けど。\n佑芽にも伝えたいことがある。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "なになにっ？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "あなたには、負けないよ！"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "――広ちゃん。",
+      "needs_review": true
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしね、ずーっと楽しみに\nしていたことがあるんだ。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "広ちゃんとも、千奈ちゃんとも、\n夏の『H.I.F』では競えなかった。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "『N.I.A』では、\n広ちゃんに完敗だった。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "だから、冬の『H.I.F』はね。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "広ちゃんにリベンジするよ！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "千奈ちゃんも星南先輩も、\n燕先輩も……お姉ちゃんも！"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "全員倒して、トップアイドルになる！"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "やっとみんなに追いついた……\nやっとスタートラインに立ったんだ。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ここからが……あたしの夢のはじまり。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "本当の勝負だぁあぁ〜〜〜〜〜！！！",
+      "needs_review": true
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……花海さんたら。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈。勝手に置いていかれた\n気になってたのは、\nわたしたちだけだった、ね。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はい……そのようですわね。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "も〜、ふたり仲良く先に行っちゃって、\nさみしかったんだからね〜？"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ……佑芽は、\nそういう認識だったんだ。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "本当に……花海さんらしい。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしたち……3人ともが、\nまったく違うアイドルになりましたわ。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それぞれの道を進んで、\nアイドルになりましたわ。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "《《また会った》》、ね。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "しばらくは、同じ道、一緒だねっ♪"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "『H.I.F』……思いっきり、楽しもう。"
+    },
+    {
+      "index": 90,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

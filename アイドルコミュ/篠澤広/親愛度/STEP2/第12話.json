@@ -3,8 +3,8 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.295917+00:00",
-  "line_count": 45,
+  "exported_at": "2026-12-09T15:22:48.374306+00:00",
+  "line_count": 48,
   "needs_review": 0,
   "lines": [
     {
@@ -113,169 +113,184 @@
       "index": 18,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "多くのファンや視聴者たちも、\nそう言っていますよー一"
+      "text": "多くのファンや視聴者たちも、\nそう言っていますよ――"
     },
     {
       "index": 19,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 20,
       "type": "dialogue",
       "speaker": "広",
       "text": "……盛ってる？　わたし、こんなに……"
     },
     {
-      "index": 20,
+      "index": 21,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "――綺麗で神秘的なアイドルでしょう？"
     },
     {
-      "index": 21,
+      "index": 22,
       "type": "dialogue",
       "speaker": "広",
       "text": "……………………そう、見える、かも。"
     },
     {
-      "index": 22,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "で……バズりました。"
-    },
-    {
       "index": 23,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "……そうなんだ。"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 24,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "こちらの想定をはるかに超えて……\nものすごく……バズりました。"
+      "text": "で……バズりました。"
     },
     {
       "index": 25,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……プロデューサー、も……想定外？"
+      "text": "……そうなんだ。"
     },
     {
       "index": 26,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "ファンの皆さんが、その、どう表現して\nいいか迷うほど……積極的な宣伝を。"
+      "text": "こちらの想定をはるかに超えて……\nものすごく……バズりました。"
     },
     {
       "index": 27,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ふふ……\nファンのみんな、変わり者だから。"
+      "text": "……プロデューサー、も……想定外？"
     },
     {
       "index": 28,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "短期間のうちにファンアートが大量に\n作られました。――こちらが資料です。"
+      "text": "ファンの皆さんが、その、どう表現して\nいいか迷うほど……積極的な宣伝を。"
     },
     {
       "index": 29,
       "type": "dialogue",
       "speaker": "広",
-      "text": "イラストだけじゃなくて、音楽とか、\nマンガとか、小説まである。"
+      "text": "ふふ……\nファンのみんな、変わり者だから。"
     },
     {
       "index": 30,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "あまりにも無軌道に\n拡散されていくので、"
+      "text": "短期間のうちにファンアートが大量に\n作られました。――こちらが資料です。"
     },
     {
       "index": 31,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "ファンクラブを中心に、最低限の\n制御を試みました。その結果……"
+      "speaker": "広",
+      "text": "イラストだけじゃなくて、音楽とか、\nマンガとか、小説まである。"
     },
     {
       "index": 32,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "どうなったの？"
+      "speaker": "プロデューサー",
+      "text": "あまりにも無軌道に\n拡散されていくので、"
     },
     {
       "index": 33,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "アイドル・篠澤広が……\nええと、なんといいますか。"
+      "text": "ファンクラブを中心に、最低限の\n制御を試みました。その結果……"
     },
     {
       "index": 34,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "神格化されつつあります。"
+      "speaker": "広",
+      "text": "どうなったの？"
     },
     {
       "index": 35,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "ちっとも制御できてない。"
+      "speaker": "プロデューサー",
+      "text": "アイドル・篠澤広が……\nええと、なんといいますか。"
     },
     {
       "index": 36,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "あくまで『いちアイドルのファン活動』\nに留められたことを褒めてください。"
+      "text": "神格化されつつあります。"
     },
     {
       "index": 37,
       "type": "dialogue",
       "speaker": "広",
-      "text": "がんばったね。えらい、すごい。"
+      "text": "ちっとも制御できてない。"
     },
     {
       "index": 38,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "わたしを女神って呼ぶの、\nなんとかできない？"
+      "speaker": "プロデューサー",
+      "text": "あくまで『いちアイドルのファン活動』\nに留められたことを褒めてください。"
     },
     {
       "index": 39,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "もう無理です。"
+      "speaker": "広",
+      "text": "がんばったね。えらい、すごい。"
     },
     {
       "index": 40,
       "type": "dialogue",
       "speaker": "広",
-      "text": "無理かー……"
+      "text": "わたしを女神って呼ぶの、\nなんとかできない？"
     },
     {
       "index": 41,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "ふふ……ファンがたくさん増えて……\nとっても嬉しい。"
+      "speaker": "プロデューサー",
+      "text": "もう無理です。"
     },
     {
       "index": 42,
       "type": "dialogue",
       "speaker": "広",
-      "text": "でも、やっぱり。"
+      "text": "無理かー……"
     },
     {
       "index": 43,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしを好きな人たち……\nみんなは、変わり者ばかりだと思う。"
+      "text": "ふふ……ファンがたくさん増えて……\nとっても嬉しい。"
     },
     {
       "index": 44,
       "type": "dialogue",
       "speaker": "広",
-      "text": "そういうところが……好き。"
+      "text": "でも、やっぱり。"
     },
     {
       "index": 45,
       "type": "dialogue",
       "speaker": "広",
+      "text": "わたしを好きな人たち……\nみんなは、変わり者ばかりだと思う。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "そういうところが……好き。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "広",
       "text": "これからも、よろしく、ね。"
+    },
+    {
+      "index": 48,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

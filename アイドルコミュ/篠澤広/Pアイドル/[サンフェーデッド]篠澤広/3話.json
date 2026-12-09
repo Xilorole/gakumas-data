@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-06-16T06:56:14.786327+00:00",
+  "exported_at": "2026-12-09T15:23:09.299116+00:00",
   "line_count": 48,
-  "needs_review": 0,
+  "needs_review": 1,
   "lines": [
     {
       "index": 1,
@@ -23,13 +23,13 @@
       "index": 3,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "ふわぁ～～～～～～～～～～～～～♡"
+      "text": "ふわぁ〜〜〜〜〜〜〜〜〜〜〜〜〜♡"
     },
     {
       "index": 4,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "広ちゃんのプロデューサーさん、\nかっこいい～～～～～～～～～♡"
+      "text": "広ちゃんのプロデューサーさん、\nかっこいい〜〜〜〜〜〜〜〜〜♡"
     },
     {
       "index": 5,
@@ -41,7 +41,7 @@
       "index": 6,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "結婚の約束だよねぇ～～～～～～♪"
+      "text": "結婚の約束だよねぇ〜〜〜〜〜〜〜♪"
     },
     {
       "index": 7,
@@ -95,7 +95,7 @@
       "index": 15,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "広ちゃんがすごい子だー一なんて、\nとっくにしってたよ。"
+      "text": "広ちゃんがすごい子だ――なんて、\nとっくにしってたよ。"
     },
     {
       "index": 16,
@@ -137,7 +137,7 @@
       "index": 22,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "気になるよね！＿ここからどうやって、\n広ちゃんをプロデュースするのか！"
+      "text": "気になるよね！　ここからどうやって、\n広ちゃんをプロデュースするのか！"
     },
     {
       "index": 23,
@@ -185,7 +185,7 @@
       "index": 30,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "まだまだ、た～っくさん、あるもんね！"
+      "text": "まだまだ、た〜っくさん、あるもんね！"
     },
     {
       "index": 31,
@@ -215,7 +215,8 @@
       "index": 35,
       "type": "dialogue",
       "speaker": "広",
-      "text": "神々しい女神のような、触れれば\n壊れてしまいそうな停い少女が……"
+      "text": "神々しい女神のような、触れれば\n壊れてしまいそうな停い少女が……",
+      "needs_review": true
     },
     {
       "index": 36,
@@ -275,7 +276,7 @@
       "index": 45,
       "type": "dialogue",
       "speaker": "広",
-      "text": "——だって。"
+      "text": "――だって。"
     },
     {
       "index": 46,

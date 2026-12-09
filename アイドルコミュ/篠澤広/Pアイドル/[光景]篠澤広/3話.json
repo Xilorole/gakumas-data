@@ -3,7 +3,7 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.288263+00:00",
+  "exported_at": "2026-12-09T15:23:08.316369+00:00",
   "line_count": 38,
   "needs_review": 0,
   "lines": [
@@ -149,7 +149,7 @@
       "index": 25,
       "type": "dialogue",
       "speaker": "広",
-      "text": "こうして………\n胸を張って、観に来てくれる。"
+      "text": "こうして……\n胸を張って、観に来てくれる。"
     },
     {
       "index": 26,

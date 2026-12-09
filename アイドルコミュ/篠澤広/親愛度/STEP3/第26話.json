@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.314459+00:00",
-  "line_count": 79,
-  "needs_review": 0,
+  "exported_at": "2026-12-09T15:22:49.916815+00:00",
+  "line_count": 83,
+  "needs_review": 3,
   "lines": [
     {
       "index": 1,
@@ -75,8 +75,9 @@
     },
     {
       "index": 12,
-      "type": "choice",
-      "text": "…"
+      "type": "dialogue",
+      "text": "…",
+      "needs_review": true
     },
     {
       "index": 13,
@@ -94,7 +95,8 @@
       "index": 15,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "よかったですね。\nowl先輩の直前ですよ。"
+      "text": "よかったですね。\nowl先輩の直前ですよ。",
+      "needs_review": true
     },
     {
       "index": 16,
@@ -124,13 +126,14 @@
       "index": 20,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ぐううううううう……………………"
+      "text": "ぐううううううう………………",
+      "needs_review": true
     },
     {
       "index": 21,
       "type": "dialogue",
       "speaker": "広",
-      "text": "プロデューサーは………どえす。きちく。\nわたしをいじめて楽しんでる。"
+      "text": "プロデューサーは……どえす。きちく。\nわたしをいじめて楽しんでる。"
     },
     {
       "index": 22,
@@ -153,7 +156,7 @@
       "index": 25,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ねえ、プロデューサー。\nここで失敗したら……"
+      "text": "ねぇ、プロデューサー。\nここで失敗したら……"
     },
     {
       "index": 26,
@@ -181,303 +184,324 @@
     },
     {
       "index": 30,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "うん……だけど、それは……嫌だな。"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 31,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ライブ、ぜったい、成功させないと。"
+      "text": "うん……だけど、それは……嫌だな。"
     },
     {
       "index": 32,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "あなたにしては良い気迫です。では……"
+      "speaker": "広",
+      "text": "ライブ、ぜったい、成功させないと。"
     },
     {
       "index": 33,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "ここで証明してください。\n十王星南を倒しうる神格を得た、と。"
+      "text": "あなたにしては良い気迫です。では……"
     },
     {
       "index": 34,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "できるでしょう？\n俺の担当アイドルなら。"
+      "text": "ここで証明してください。\n十王星南を倒しうる神格を得た、と。"
     },
     {
       "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "できるでしょう？\n俺の担当アイドルなら。"
+    },
+    {
+      "index": 36,
       "type": "dialogue",
       "speaker": "広",
       "text": "ふ……ふふ。もちろん……\n……で、でき……る、よ。"
     },
     {
-      "index": 36,
+      "index": 37,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "よろしい。\n失望させないでくださいね、広さん。"
     },
     {
-      "index": 37,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "はぁ……こんなにプレッシャーを\n感じたのは、はじめて。"
-    },
-    {
       "index": 38,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "まかせて。死ぬ気で、いってくる。"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 39,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ただいま、プロデューサー。"
+      "text": "はぁ……こんなにプレッシャーを\n感じたのは、はじめて。"
     },
     {
       "index": 40,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "おかえりなさい、広さん。"
+      "speaker": "広",
+      "text": "まかせて。死ぬ気で、いってくる。"
     },
     {
       "index": 41,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "どう？　大ピンチ、乗り切った、よ。"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 42,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしが星南に勝つ可能性。\n1パーセント、超えた？"
+      "text": "ただいま、プロデューサー。"
     },
     {
       "index": 43,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "とんでもない。いまのライブが\nできるなら、もっと、もっと――"
+      "text": "おかえりなさい、広さん。"
     },
     {
       "index": 44,
       "type": "dialogue",
       "speaker": "広",
-      "text": "もしかして……\n1.2パーセントくらいいった？"
+      "text": "どう？　大ピンチ、乗り切った、よ。"
     },
     {
       "index": 45,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "2パーセントはありますよ！"
+      "speaker": "広",
+      "text": "わたしが星南に勝つ可能性。\n1パーセント、超えた？"
     },
     {
       "index": 46,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "ようやく……命を賭けられる程度の\n数字になりましたね。"
+      "text": "とんでもない。いまのライブが\nできるなら、もっと、もっと――"
     },
     {
       "index": 47,
       "type": "dialogue",
       "speaker": "広",
-      "text": "おー……"
+      "text": "もしかして……\n1.2パーセントくらいいった？"
     },
     {
       "index": 48,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "月並みですが。本当に……\n素晴らしいライブでした。"
+      "text": "2パーセントはありますよ！"
     },
     {
       "index": 49,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "あなたは、見事、\n十王星南を倒せるだけの神格を得た。"
+      "text": "ようやく……命を賭けられる程度の\n数字になりましたね。"
     },
     {
       "index": 50,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "owlをはじめとする、実力派アイドルが\n集うフェスで、実力を示した。"
+      "speaker": "広",
+      "text": "おー……"
     },
     {
       "index": 51,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "これでまた、篠澤広に魅了された\nファンが大きく増える。"
+      "text": "月並みですが。本当に……\n素晴らしいライブでした。"
     },
     {
       "index": 52,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "プロデューサー……今度はわたしが、\n無茶ぶりをする番。"
+      "speaker": "プロデューサー",
+      "text": "あなたは、見事、\n十王星南を倒せるだけの神格を得た。"
     },
     {
       "index": 53,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "『篠澤広』と『わたし』のズレを、\nどうするつもりなのか、教えて。"
+      "speaker": "プロデューサー",
+      "text": "owlをはじめとする、実力派アイドルが\n集うフェスで、実力を示した。"
     },
     {
       "index": 54,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "いま、すぐ、ここで。"
+      "speaker": "プロデューサー",
+      "text": "これでまた、篠澤広に魅了された\nファンが大きく増える。"
     },
     {
       "index": 55,
       "type": "dialogue",
       "speaker": "広",
-      "text": "（……困った顔、してくれる、かな？）"
+      "text": "プロデューサー……今度はわたしが、\n無茶ぶりをする番。"
     },
     {
       "index": 56,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "アイドルが陥る希望と適性のズレを、\nP科ではこう呼びます。"
+      "speaker": "広",
+      "text": "『篠澤広』と『わたし』のズレを、\nどうするつもりなのか、教えて。"
     },
     {
       "index": 57,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "『アイドルのジレンマ』と。"
+      "speaker": "広",
+      "text": "いま、すぐ、ここで。"
     },
     {
       "index": 58,
       "type": "dialogue",
       "speaker": "広",
-      "text": "あれ……\nもしかして、解決できちゃう？"
+      "text": "（……困った顔、してくれる、かな？）",
+      "inner_voice": true
     },
     {
       "index": 59,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "owl先輩は、信頼できる仲間と認め合う\nことで、ズレを許容していた。"
+      "speaker": "プロデューサー",
+      "text": "アイドルが陥る希望と適性のズレを、\nP科ではこう呼びます。"
     },
     {
       "index": 60,
       "type": "dialogue",
-      "speaker": "広",
-      "text": "プロデューサーが……\nたくさん、たくさん、褒めてくれる？"
+      "speaker": "プロデューサー",
+      "text": "『アイドルのジレンマ』と。"
     },
     {
       "index": 61,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "そんなことはしませんよ。"
+      "speaker": "広",
+      "text": "あれ……\nもしかして、解決できちゃう？"
     },
     {
       "index": 62,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ぶー……じゃあどうするの？"
+      "text": "owl先輩は、信頼できる仲間と認め合う\nことで、ズレを許容していた。"
     },
     {
       "index": 63,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "先ほど、おふたりの話を聞いて\nいましたが、owlさんは……"
+      "speaker": "広",
+      "text": "プロデューサーが……\nたくさん、たくさん、褒めてくれる？"
     },
     {
       "index": 64,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "詩と歌に強いこだわりがあるようです。\nそれらへの承認欲求も。そんな彼女が、"
+      "text": "そんなことはしませんよ。"
     },
     {
       "index": 65,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ぶー……じゃあどうするの？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先ほど、おふたりの話を聞いて\nいましたが、owlさんは……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "詩と歌に強いこだわりがあるようです。\nそれらへの承認欲求も。そんな彼女が、"
+    },
+    {
+      "index": 68,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "『アイドルのジレンマ』を物ともせず、\n現状に満足しているのは――"
     },
     {
-      "index": 66,
+      "index": 69,
       "type": "dialogue",
       "speaker": "広",
       "text": "素敵な仲間に認められているから……\n……だけじゃ、ない？　……あっ。"
     },
     {
-      "index": 67,
+      "index": 70,
       "type": "dialogue",
       "speaker": "広",
       "text": "先輩のこだわりを褒めてくれる\nファンが、増え続けている、から？"
     },
     {
-      "index": 68,
+      "index": 71,
       "type": "dialogue",
       "speaker": "広",
       "text": "『変わり者』のファンが、仮に……\n全体の1割しかいなくても。"
     },
     {
-      "index": 69,
+      "index": 72,
       "type": "dialogue",
       "speaker": "広",
       "text": "ファンの総数を増やせば、\n『変わり者』の数は増えていく。"
     },
     {
-      "index": 70,
+      "index": 73,
       "type": "dialogue",
       "speaker": "広",
       "text": "もっとメジャーになる。\nこれが『アイドルのジレンマ』の解法。\n合ってる？"
     },
     {
-      "index": 71,
+      "index": 74,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "緩和策その1です。すべての\nケースに適用できるわけではない。"
     },
     {
-      "index": 72,
+      "index": 75,
       "type": "dialogue",
       "speaker": "広",
       "text": "わたしのケースには？"
     },
     {
-      "index": 73,
+      "index": 76,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "そもそも、あなたを『可愛い』と思って\nいるファンは、たくさんいますよ。"
     },
     {
-      "index": 74,
+      "index": 77,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "美しすぎるがゆえに、可愛いという\n意見が目立たないだけです。"
     },
     {
-      "index": 75,
+      "index": 78,
       "type": "dialogue",
       "speaker": "広",
       "text": "ほんとに？　わたし……みんなから、\nかわいいアイドルだって、思われてる？"
     },
     {
-      "index": 76,
+      "index": 79,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "もちろん。疑うのなら、もっともっと\n可愛らしい曲も歌いましょう。"
     },
     {
-      "index": 77,
+      "index": 80,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "世界中が、女神のような篠澤広を、\n愛らしいと讃えるように。"
     },
     {
-      "index": 78,
+      "index": 81,
       "type": "dialogue",
       "speaker": "広",
       "text": "………………もう。"
     },
     {
-      "index": 79,
+      "index": 82,
       "type": "dialogue",
       "speaker": "広",
       "text": "そろそろ先輩のライブ、はじまるから。\n……手をつないで、一緒に観よ。"
+    },
+    {
+      "index": 83,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

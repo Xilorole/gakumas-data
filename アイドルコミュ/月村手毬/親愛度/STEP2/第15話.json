@@ -1,0 +1,359 @@
+{
+  "session": "temari_15",
+  "title": null,
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:10.394811+00:00",
+  "line_count": 58,
+  "needs_review": 4,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "今日、私たちが挑むオーディションは、\n『QUARTET』。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ついに……燐羽との勝負。\nプロデューサー……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "オーディションがはじまる前に……\n聞いてくれますか？　私たちの話を。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "中等部ナンバーワンユニットと\n呼ばれていた……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "『SyngUp!』が解散した、当時の話を。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あの頃、私の実力は、\nふたりと比べて、ずっと劣っていた。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私のせいで、\nふたりは本気を出せなくて"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "それどころか、いつもフォローして\nもらってばかりで。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "なんとか追いつこうと……\n無理をして、止められて。"
+    },
+    {
+      "index": 10,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "text": "…",
+      "needs_review": true,
+      "inner_voice": true
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "――余計なことしないでくれる？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "text": "私たちに、上手くは言えないけれども\n新しい音楽を感じました。",
+      "needs_review": true
+    },
+    {
+      "index": 14,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私に歌とアイドルを教えて\nくれた人には、吐られてばかりでした。",
+      "needs_review": true
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "解散を切り出したのは、\nそんなときです。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ふたりの足を引っ張るのは、\nもう嫌だったから。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "大喧嘩になって……いえ、私が\n一方的に怒鳴っていただけですね。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "美鈴は止めてくれたけど、\n燐羽は解散に乗り気で。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "解散ライブをすることになりました。\nでも……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "解散を巡った口論を撮影されていた。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私が原因で解散するって、\nSNSで広まっちゃいました。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "かなり炎上して――……当時は、\nいまよりも有名だったので。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "けど……私への批判は、\nすぐ下火になったんです。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "燐羽が――……その、\nもっと激しく炎上したので。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『SyngUp!』解散を……\n月村手毬を非難する方々に向けて、"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "動画で、非常に……\n過激な発言を繰り返したそうですね。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そのせいで、解散の原因は\n月村手毬じゃなかったのかもって。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そう言われるようになりました。\n燐羽は――……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "月村手毬の悪評のほとんどを、\nむりやり奪っていったんです。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "私を『いい人』みたいに言うの、\nやめてくれない？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "賀陽燐羽を美化しすぎ。恥ずかしくて\n聞いていられないんだけど。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "燐羽……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ハァ……アイドルなんか中等部で\nやめるつもりだったから。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "最後に、\n言いたいことを言ってやっただけ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "その結果、私に脅迫状が届いて、\n解散ライブは中止になって、"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ファンにも学園にも迷惑を掛けて。\n最悪の形で『SyngUp!』は終わった。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "学内外で、私たちの評判は\n最悪になった。どこでも腫れ物扱い。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "多くの人から嫌われちゃったわね――"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "――ああ、せいせいした。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "じゃあ、なんでアイドルやめてないの。\nなんで961プロに移籍したの。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "なんで高等部に内部進学したの――\nアイドルやる気がないのなら！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "教える必要ある？　あなたごときに。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "は？\nいつまで上から物を言ってるわけ？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ライブ観たよ――ひっどいザマ。\n見る影もないね。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "まさか、あれで私に勝つつもり？\n笑っちゃうんだけど。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……手毬のくせに。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ちょっと会わないうちに、\n口が上手くなったじゃない？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ただの事実だよ。だって私は、\n憧れのアイドルに歌を教わった。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなた《《ごとき》》に負けるわけない。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "………………ふふ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "燐羽……約束して。\n今日、私が勝ったら――"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ちゃんと、最後まで、喧嘩しよう。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……ええ、いいわ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "もうとっくにアイドルなんて\nやめたつもりでいたけど。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "そんなにいじめて欲しいのなら、\nお望み通りー",
+      "needs_review": true
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "大勢の前で、\n泣きべそをかかせてあげる。"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

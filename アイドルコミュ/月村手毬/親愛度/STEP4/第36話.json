@@ -1,0 +1,316 @@
+{
+  "session": "temari_36",
+  "title": null,
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:12.967411+00:00",
+  "line_count": 51,
+  "needs_review": 2,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "『Hatsuboshi IDOL FESTIVAL』――"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "初星学園一のアイドルを読める大祭は、\n今冬より生まれ変わった。",
+      "needs_review": true
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "アイドルの頂点『{一番星|プリマステラ}』を生み出す\n世界有数のイベントにじゃ！！！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "アイドルの頂点『{一番星|プリマステラ}』を生み出す\n世界有数のイベントにじゃ！！！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "選び抜かれた精鋭たちよ！\n見事な激闘であった。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "そして……ご来場の方々。\n長らくお待たせした。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "これより――\n{『一番星』|プリマステラ}授与式を執り行う。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "『Hatsuboshi IDOL"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "『Hatsuboshi IDOL FESTIVAL』"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "『Hatsuboshi IDOL FESTIVAL』\n優勝者――"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "月村手毬！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――はい。"
+    },
+    {
+      "index": 18,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "現{『一番星』|プリマステラ}――十王星南！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "はい！"
+    },
+    {
+      "index": 21,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "月村手毬さん。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたは、ずっと私にとって\n理想の後輩だったわ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "十王星南を追い落とさんと、\n誰よりも向上心を持ち、闘志を燃やし、\n走り、飛び、歌い続けてきた。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "初星学園の黄金世代を象徴するような\n存在だった。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あらためて感謝を。ありがとう――"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――一番星の歌姫さん。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私だけの力じゃありません。\n多くの人たちに、ファンに……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ライバルに、プロデューサーに……\n支えられてここまできました。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私こそ、あらためて感謝を。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ありがとうございます、\nもっとも偉大な{『一番星』|プリマステラ}。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "幼い私が憧れた宝物を、\n頂点の称号にしてくれましたね。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "たったいまから、あなたのものよ。\nあなたが背負い、護っていくものよ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あいにく護るつもりなんかありません。\nさらに攻めて、高みを目指すので。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私の代でしてみせますよ――\n『世界一のアイドル』の称号に。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたって最高に生意気ね。\n理想的な後輩だけど……フフ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "―アイドルとしては、忌々しいわ。",
+      "needs_review": true
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いつでも挑んできてください。\nこれからいくらでも機会があります。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――そうする。楽しみね。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "さあ、《《手毬》》。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "会場の皆さまが、\nあなたの言葉を待っているわ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――――――――――――――――――"
+    },
+    {
+      "index": 44,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……ふっ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――皆さん。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "{『一番星』|プリマステラ}月村手毬です。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "…………困ったな。\n言葉が出てこない。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "もう、私が伝えたいこと、ぜんぶ……\n歌に込めてしまいましたから。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "伝わっていますよね、きっと。",
+      "inner_voice": true
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……ありがとう。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "これからも伝えていきます。\n{『一番星』|プリマステラ}として"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "学園一のアイドルとして。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたが応援して"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どこまでも飛んで行って――"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "歌います！　太陽よりも高いところで！"
+    },
+    {
+      "index": 57,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

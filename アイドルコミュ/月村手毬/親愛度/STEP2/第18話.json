@@ -1,0 +1,397 @@
+{
+  "session": "temari_18",
+  "title": null,
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:10.731075+00:00",
+  "line_count": 65,
+  "needs_review": 1,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ただいま、プロデューサー！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お帰りなさい、月村さん。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "無事、賀陽燐羽さんと\n仲直りできたようですね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あれ、なんでもうしってるんですか？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ネットで拡散されている動画を\n見ました。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "え　……",
+      "needs_review": true
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ばっちり映っていましたよ。\n大勢の前で……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "賀陽さんに全力の泣き落としを試みる\n月村さんの姿が。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "な、な、なっ……！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "（ぜんぶ見られてたなんてぇ〜〜〜！\nは、恥ずかしすぎるぅ〜〜〜〜〜！！）"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "はっ！　……もしかして、まずい？\nその……私のイメージ的に。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プランBまで崩壊させるとは……\nやってくれましたね。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサーのことだから……\n……プランCもあるんだよね？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この件の反響がどうなるか不明なので、\n臨機応変に対処していきます。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "もうちょっとわかりやすく言って。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "流れで！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "行き当たりばったりってことですか！？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いままで俺は……計画性に欠ける\nプロデュースをする者たちを……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "軽く見ていたんです。しかし……\n今回の件で……深く反省しましたよ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼らにも……やむにやまれぬ事情が\nあったのかもしれない……！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサーとして、\n1つ成長しましたね。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村さんのおかげです。\n本当にありがとうございました。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どういたしまして。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "えっと……いま、美鈴と\n『FINALE』で勝負する約束を\nしてきたんですけども。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……いけそう？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "う……ん……ん……どう、でしょうね。\n2位から4位までが僅差なので。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "なんで弱気なんですか！　ひとりは\n私だよね？　他に誰が残りそうなの。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "極月学園の白草四音さんと、\n初星学園の倉本千奈さんです。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "！？　倉本って……あぁ……そっか、\n最近テレビとかで活躍してるから。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "強敵だ……\nもう落ちこぼれだなんて、言えないね。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本グループの力を使ってずるい……\nそうは言わないんですね？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "売り出される側の難しさは、\nよくわかっているつもりですから。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "正当なアイドル活動の結果だと\n思います。彼女の実力だと。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "同感です。巨大なスポンサーからの\n断り切れぬ莫大な支援……"
+    },
+    {
+      "index": 35,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女のプロデューサーも、きっと\nご苦労をされていることでしょう。"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "他人のことはいいよ。\n大事なのは、私が\n『FINALE』に出られるかどうか。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プランCを構えつつ……\n『今日』の反響を待ちましょう。"
+    },
+    {
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサぁ〜〜〜〜〜！\n見てください、このランキング！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おお……上がっている……\nなぜ……？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "なんで不思議そうなんですか！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "準備していた作戦が、完全に\nグチャグチャになったので……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "予測も分析も後手後手に\nなっているんです……！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "もうっ、しっかりしてください。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ファンの方々は……いま、私のことを\nどう思っているんでしょうか？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "凄まじいライブと、とんでもない素行を\n交互に見せつけられているわけで。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……きっと、俺と同じ気持ちでしょう。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "それって？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村手毬から、目が離せない。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……いいのか悪いのか、\nよくわからないんですけど……"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ともかく――これで出られます、\n『FINALE』に！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "美鈴との、決戦です。\nようやく……ここまで来ました。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あの子、私に言ったんです。\nようやくこっちを見たって。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "二度とよそ見はさせないって。\n――――――――――どっちが。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "こっちの台詞なんですよ……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "誰より傲慢で、いつも上から見下ろ\nして、悪気なんかちっともなくて。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "4年目にして……\nようやく同じ高さで向き合えた。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……作戦がすべて崩れたいま、\n言えることは1つだけです。"
+    },
+    {
+      "index": 61,
+      "type": "choice",
+      "text": "最高のライブを"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "はいっ！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "のんびりあくびをしているライバルを\n抜き去って――認めさせてみせます。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私こそが、あなたのライバルだと！"
+    },
+    {
+      "index": 65,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

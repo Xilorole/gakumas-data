@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.284983+00:00",
+  "exported_at": "2026-12-09T15:23:08.973304+00:00",
   "line_count": 36,
-  "needs_review": 0,
+  "needs_review": 1,
   "lines": [
     {
       "index": 1,
@@ -17,7 +17,7 @@
       "index": 2,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……なんとかなった…………………"
+      "text": "……なんとかなった………………"
     },
     {
       "index": 3,
@@ -41,7 +41,8 @@
       "index": 6,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ふふふ……いまのわたしは、\n春のわたしとは違う。"
+      "text": "ふふふ……いまのわたしは、\n春のわたしとは違う。",
+      "needs_review": true
     },
     {
       "index": 7,

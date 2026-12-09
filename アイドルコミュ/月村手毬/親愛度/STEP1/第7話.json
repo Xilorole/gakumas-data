@@ -1,0 +1,407 @@
+{
+  "session": "temari_7",
+  "title": null,
+  "idol": null,
+  "comm_type": null,
+  "exported_at": "2026-12-09T15:23:13.544731+00:00",
+  "line_count": 67,
+  "needs_review": 1,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――{producer}です。\n月村さん、どうしました？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサー、\nなんで電話にすぐ出ないの？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私、今日、オフなんだけど。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたのプロデューサーは\nいまも仕事中です。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "なんの仕事？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "学園内で出回っている\n月村手毬の悪い噂。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのうち、真実でないものは\n消しておこうかと。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "（私のために、\nそんなことまでしてくれてるんだ）",
+      "inner_voice": true
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "（ありがとう……プロデューサー）",
+      "inner_voice": true
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでですね……\n月村さんに伺いたいのですが。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もしかして、出回っている悪い噂。\nぜんぶ本当のことだったりします？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私、噂が嘘だなんて\n一言もいってないよ"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "…………クラスメイトに\nひどい言葉をかけたというのも？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どの件かわからないけど、私が\n言いそうな台詞なら、言ったと思う。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……後日相談しましょう。\n早めに知ることができてよかった。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "うん。お疲れ様、プロデューサー。"
+    },
+    {
+      "index": 17,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なにか言い忘れたことでも\nありましたか？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサー……その……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "怒ってる？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "怒っていませんよ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……怒ってるでしょ？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "怒っていませんよ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ほんとに？　怒ってる気配がするよ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本当です。まったく怒っていません。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……ならいい。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……なんだったんだ）"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……ベンチで少し休もう）"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "text": "（……ベンチで少し休もう）",
+      "needs_review": true
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "あの……大丈夫ですか？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お気遣いありがとうございます。\n大丈夫ですよ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "text": "お疲れのご様子ですね。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "仕事で辛いことがあったんです。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "text": "まあ……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "text": "そんなときは、\nゆっくりと、休みましょう。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "text": "ここはいい場所ですよ。\n暖かくて、気持ちよく眠れます。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたは……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "秦谷美鈴と申します。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "月村手毬……まりちゃんの親友です。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よく知っています。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『SyngUp!』の映像は、\nすべて拝見しました。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……それは……ふふ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "素敵でしょう。\n自慢の仲間たちなんですよ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃんの\nプロデューサー……ですね。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あの子は、どうですか？\n元気に、していますか？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本人に、直接聞いてみては？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それが……喧嘩中で……部屋も、\nクラスも、別れてしまいましたし……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（月村さんと同じことを言っている）"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とても元気にしていますよ。\n……気になりますか？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ええ……ちゃんと\nご飯を食べているのか……"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "部屋の掃除をしているのか……\n朝、起きられているのか……"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "寝ぐせをつけたまま\n登校しているんじゃないか……"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたし、心配で、心配で\n心配で、心配で――――"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……眠くなってきました。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……本当に心配していますか？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "もちろんです。\n先日のライブを、見ましたから。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……あれですか。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "やっぱり……あの子は、\nひとりではだめだと思うんです。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あの、プロデューサー。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "『SyngUp!』を、\nプロデュースしませんか？"
+    },
+    {
+      "index": 64,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "多すぎる……考えることが……"
+    },
+    {
+      "index": 67,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

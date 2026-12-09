@@ -3,7 +3,7 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.269260+00:00",
+  "exported_at": "2026-12-09T15:23:07.558998+00:00",
   "line_count": 52,
   "needs_review": 0,
   "lines": [
@@ -23,13 +23,13 @@
       "index": 3,
       "type": "dialogue",
       "speaker": "一同",
-      "text": "うわあ……………………"
+      "text": "うわぁ……………………"
     },
     {
       "index": 4,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ふふ……さすがのわたしも………‥\nちょっとキレそうだった。"
+      "text": "ふふ……さすがのわたしも……\nちょっとキレそうだった。"
     },
     {
       "index": 5,
@@ -47,7 +47,7 @@
       "index": 7,
       "type": "dialogue",
       "speaker": "一同",
-      "text": "うわぁ～～～～～～～～～♡"
+      "text": "うわぁ〜〜〜〜〜〜〜〜〜♡"
     },
     {
       "index": 8,
@@ -155,7 +155,7 @@
       "index": 25,
       "type": "dialogue",
       "speaker": "広",
-      "text": "（あのひとは、すこしだけ\nためらってから……＊"
+      "text": "（あのひとは、すこしだけ\nためらってから……）"
     },
     {
       "index": 26,
@@ -185,7 +185,7 @@
       "index": 30,
       "type": "dialogue",
       "speaker": "広",
-      "text": "（そんなしちゅえーしょんに、どきどき\nしていたからかもしれない……"
+      "text": "（そんなしちゅえーしょんに、どきどき\nしていたからかもしれない……）"
     },
     {
       "index": 31,
@@ -257,7 +257,7 @@
       "index": 42,
       "type": "dialogue",
       "speaker": "広",
-      "text": "（それだけじゃない。\nごともあろうに＃……）"
+      "text": "（それだけじゃない。\nこともあろうに……）"
     },
     {
       "index": 43,

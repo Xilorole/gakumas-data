@@ -3,15 +3,15 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-09-18T15:50:50.261656+00:00",
+  "exported_at": "2026-12-09T15:23:11.733357+00:00",
   "line_count": 95,
-  "needs_review": 0,
+  "needs_review": 1,
   "lines": [
     {
       "index": 1,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "プロデュ～～～サァ～～～！！\nどういうことですか！？"
+      "text": "プロデュ〜〜〜サァ〜〜〜！！\nどういうことですか！？"
     },
     {
       "index": 2,
@@ -176,13 +176,14 @@
       "index": 30,
       "type": "dialogue",
       "speaker": "撫子",
-      "text": "ほ〜っほっほっほっほっほ♪"
+      "text": "ほ〜っほっほっほっほ♪"
     },
     {
       "index": 31,
       "type": "dialogue",
       "speaker": "撫子",
-      "text": "……っくぅ～～～～〜〜～～！"
+      "text": "……っくぅ〜〜〜〜〜〜！",
+      "needs_review": true
     },
     {
       "index": 32,
@@ -200,7 +201,7 @@
       "index": 34,
       "type": "dialogue",
       "speaker": "撫子",
-      "text": "以前の藍井撫子とは一味も二味も\n違いますわ～ッ！"
+      "text": "以前の藍井撫子とは一味も二味も\n違いますわ〜ッ！"
     },
     {
       "index": 35,
@@ -223,7 +224,7 @@
       "index": 39,
       "type": "dialogue",
       "speaker": "撫子",
-      "text": "手毬お姉さまぁ～～～〜～～！！！\n覚えていらっしゃいませぇ～～～！！！"
+      "text": "手毬お姉さまぁ〜〜〜〜〜〜！！！\n覚えていらっしゃいませぇ〜〜〜！！！"
     },
     {
       "index": 40,
@@ -246,7 +247,7 @@
       "index": 43,
       "type": "dialogue",
       "speaker": "黒井",
-      "text": "札など不要。『SyngUp！』が\nまとめて手に入るのだからな。"
+      "text": "礼など不要。『SyngUp!』が\nまとめて手に入るのだからな。"
     },
     {
       "index": 44,
@@ -341,7 +342,7 @@
       "index": 59,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "手毬ぃ～～、\nずいぶん疲れているみたいじゃない？"
+      "text": "手毬ぃ〜〜、\nずいぶん疲れているみたいじゃない？"
     },
     {
       "index": 60,
@@ -418,7 +419,7 @@
       "index": 75,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "あなたと一緒に。美鈴のとなりで。\n『{一番星|あのひと}』に、憧れた。"
+      "text": "あなたと一緒に。美鈴のとなりで。\n{『一番星』|あのひと}に、憧れた。"
     },
     {
       "index": 76,
@@ -442,7 +443,7 @@
       "index": 79,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "——なら、よかった。"
+      "text": "――なら、よかった。"
     },
     {
       "index": 80,
@@ -466,7 +467,7 @@
       "index": 84,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "──燐羽。もう1回、お手本お願い。",
+      "text": "――燐羽。もう1回、お手本お願い。",
       "in_flashback": true
     },
     {
@@ -490,20 +491,19 @@
       "index": 88,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "次が最後だから！　あと1回だけ！\nお願ぁ～～～～～い♡",
+      "text": "次が最後だから！　あと1回だけ！\nお願ぁ〜〜〜〜〜い♡",
       "in_flashback": true
-    },
-    {
-      "index": 89,
-      "type": "scene_transition",
-      "text": ""
     },
     {
       "index": 90,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "お土産に録音するから、\nもう1曲歌ってくれるよね？",
-      "in_flashback": true
+      "text": "お土産に録音するから、\nもう1曲歌ってくれるよね？"
+    },
+    {
+      "index": 91,
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 92,
@@ -521,7 +521,7 @@
       "index": 94,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "——燐羽。"
+      "text": "――燐羽。"
     },
     {
       "index": 95,
