@@ -39,7 +39,9 @@
   --sidebar-w: 320px;
   --maxw: 820px;
 
-  --font: "IBM Plex Sans", "IBM Plex Sans JP", "Hiragino Sans",
+  /* ゲームと同じ IBM Plex Sans JP を先頭に置く。欧文の IBM Plex Sans を前に置くと、「…」「―」などが
+     欧文の字形（ベースラインに寄った狭い点）になり、ゲームの表示と変わる。英数字は JP 版も同じ字形。 */
+  --font: "IBM Plex Sans JP", "Hiragino Sans",
     "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo,
     system-ui, -apple-system, "Segoe UI", sans-serif;
 }
