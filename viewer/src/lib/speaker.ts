@@ -14,21 +14,21 @@ export interface SpeakerColor {
 
 const vivid = (hue: number): SpeakerColor => ({ hue, chroma: 1 });
 
-// [プレートの短い名前, フルネーム, 名前の色, プレート左端の実測色]。
-const IDOLS: [string, string, SpeakerColor, string][] = [
-  ["咲季", "花海咲季", vivid(354), "#fb5061"],
-  ["手毬", "月村手毬", vivid(196), "#25b3e8"],
-  ["ことね", "藤田ことね", vivid(51), "#f4d41c"],
-  ["燕", "雨夜燕", vivid(248), "#8573fb"],
-  ["麻央", "有村麻央", vivid(298), "#c05dc4"],
-  ["リーリヤ", "葛城リーリヤ", { hue: 177, chroma: 0.4 }, "#cfe2e1"], //（白に近い）
-  ["千奈", "倉本千奈", vivid(29), "#fb891e"],
-  ["清夏", "紫雲清夏", vivid(95), "#8bda54"],
-  ["広", "篠澤広", vivid(187), "#00bcd4"],
-  ["星南", "十王星南", vivid(38), "#f7a925"],
-  ["美鈴", "秦谷美鈴", vivid(217), "#6ca2f7"],
-  ["佑芽", "花海佑芽", vivid(10), "#f44b2a"],
-  ["莉波", "姫崎莉波", vivid(329), "#f97dbd"],
+// [プレートの短い名前, フルネーム, 名前の色]。行末はプレート左端の実測色。
+const IDOLS: [string, string, SpeakerColor][] = [
+  ["咲季", "花海咲季", vivid(354)], // #fb5061
+  ["手毬", "月村手毬", vivid(196)], // #25b3e8
+  ["ことね", "藤田ことね", vivid(51)], // #f4d41c
+  ["燕", "雨夜燕", vivid(248)], // #8573fb
+  ["麻央", "有村麻央", vivid(298)], // #c05dc4
+  ["リーリヤ", "葛城リーリヤ", { hue: 177, chroma: 0.4 }], // #cfe2e1（白に近い）
+  ["千奈", "倉本千奈", vivid(29)], // #fb891e
+  ["清夏", "紫雲清夏", vivid(95)], // #8bda54
+  ["広", "篠澤広", vivid(187)], // #00bcd4
+  ["星南", "十王星南", vivid(38)], // #f7a925
+  ["美鈴", "秦谷美鈴", vivid(217)], // #6ca2f7
+  ["佑芽", "花海佑芽", vivid(10)], // #f44b2a
+  ["莉波", "姫崎莉波", vivid(329)], // #f97dbd
 ];
 
 const KYOKUGETSU: SpeakerColor = { hue: 240, chroma: 0.15 }; // #525262
@@ -46,12 +46,6 @@ const SPEAKER_COLOR: Record<string, SpeakerColor> = {
   撫子: KYOKUGETSU,
   極月学園のアイドル: KYOKUGETSU,
 };
-
-/** アイドルのフルネーム → ゲームでのそのアイドルの色（アイドルでなければ null）。
- *  場面転換の印を、ゲームと同じくその話のアイドルの色で塗るのに使う。 */
-export function idolPlateColor(fullName: string | undefined): string | null {
-  return IDOLS.find(([, full]) => full === fullName)?.[3] ?? null;
-}
 
 export function speakerColor(name: string | undefined): SpeakerColor | null {
   if (!name) return null;
