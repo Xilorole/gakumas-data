@@ -136,4 +136,22 @@ describe("groupSegments", () => {
       "dialogue",
     ]);
   });
+
+  it("話の先頭・末尾の場面転換は出さない（間のものは残す）", () => {
+    const st = { type: "scene_transition" } as const;
+    const segs = groupSegments([
+      line(0, st),
+      line(1, { speaker: "A" }),
+      line(2, st),
+      line(3, { speaker: "A" }),
+      line(4, st),
+      line(5, st),
+    ]);
+    expect(segs.flatMap((s) => s.groups.map((g) => g.type))).toEqual([
+      "dialogue",
+      "scene-break",
+      "dialogue",
+    ]);
+    expect(groupSegments([line(0, st)])).toEqual([]);
+  });
 });

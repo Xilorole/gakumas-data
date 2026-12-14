@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useManifest } from "./hooks/useManifest";
 import { useHashSelection } from "./hooks/useHashSelection";
 import { useTranscript } from "./hooks/useTranscript";
@@ -25,6 +25,11 @@ export function App() {
 
   const entry = selectedPath ? (byPath.get(selectedPath) ?? null) : null;
   const transcript = useTranscript(entry ? entry.path : null);
+
+  // 別の話へ移ったら先頭から読めるよう、ページの先頭へ戻す（前後ボタン・一覧・URL のどれでも）。
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }, [selectedPath]);
 
   const onSelect = (path: string) => {
     select(path);

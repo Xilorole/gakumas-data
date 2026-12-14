@@ -7,8 +7,8 @@
   background: var(--border);
 }
 
-/* 線の中央の印: 点 3 つ（ゲームの場面転換の画面と同じ形）。色は線と同じ静かな色にして、
-   本文より目立たせない。外側の余白（地の色）で線を切る。 */
+/* 線の中央の印: 点 3 つ（ゲームの場面転換の画面と同じ形）。色は線と同じにして、
+   線より濃く見せない。外側の余白（地の色）で線を切る。 */
 .mark {
   display: flex;
   align-items: center;
@@ -20,8 +20,7 @@
   width: 4px;
   height: 4px;
   border-radius: 50%;
-  background: var(--text-muted);
-  opacity: 0.7;
+  background: var(--border);
 }
 
 /* 回想(FlashbackBlock)の内側: 線・点ともセピア調。余白は FlashbackBlock の背景に合わせる
@@ -33,5 +32,5 @@
   background: var(--flashback-bg);
 }
 .flashback .mark i {
-  background: var(--flashback-text);
+  background: var(--flashback-border);
 }

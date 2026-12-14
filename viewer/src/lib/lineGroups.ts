@@ -38,8 +38,15 @@ export interface Segment {
  * scene_transition は回想状態を変えない（in_flashback は台詞行にのみ付き、scene_transition には
  * 付かない。回想の中の場面転換でセグメントを割って箱を分断しないため）。
  * 各セグメント内は groupLines と同じ規則（選択肢は単独・連続する同一話者はまとめる）。
+ * 話の先頭・末尾の scene_transition は出さない（区切りは前後の本文を分けるもの。録画の
+ * 最後の暗転がほぼ全話の末尾に入っている）。
  */
-export function groupSegments(lines: Line[]): Segment[] {
+export function groupSegments(all: Line[]): Segment[] {
+  let start = 0;
+  let end = all.length;
+  while (start < end && all[start].type === "scene_transition") start++;
+  while (end > start && all[end - 1].type === "scene_transition") end--;
+  const lines = all.slice(start, end);
   const segments: Segment[] = [];
   let run: Line[] = [];
   let flashback = false;
