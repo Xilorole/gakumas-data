@@ -1,0 +1,366 @@
+{
+  "session": "bsauto_ume_31",
+  "share_id": "ume_31",
+  "title": null,
+  "idol": "ume",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:22.027414+00:00",
+  "line_count": 60,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "見てくださいましたか……\nプロデューサーさん。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "これが花海佑芽の……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "『つよつよ最強エクササイズ』だぁ！！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "………………拝見しました。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あれあれぇっ！？\nむすっとしてるーっ！？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "どういう意味ですかそのリアクション！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "良かったんですか！？\n悪かったんですか！？　どっち！？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『この顔の意味』ですか……それは……"
+    },
+    {
+      "index": 9,
+      "type": "choice",
+      "text": "とても良かった"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ほっ……よかったーっ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "じゃあなんで\nむすっとしてるんですか！？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "失礼しました。動揺のあまり、\n上手く伝えられなかったようです。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さんはなにも悪くありません。\nとても良かった。\n素晴らしいパフォーマンスでした。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "喜んでいいんですねっ？　ヤッター！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『つよつよ最強エクササイズ』……\n最強のライバルに贈る歌。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『花海咲季が花海佑芽に贈る歌』だと、\nそう解釈していたのですが。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしはこう《《も》》解釈しました。\n『つよつよ最強エクササイズ』は……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "花海佑芽が！　最強のライバル\n花海咲季に贈る歌なんですっ！！！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうきたかと膝を打ちましたよ。\nあなたの解釈にも……\nそれを引き出した楽曲にも。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{作曲家|コンポーザー}、十王星南、花海咲季……\nこの曲に関わったすべての方々に、\n最上級の称賛を捧げます。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "《《やってくれたな》》！！！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あはっ、悔しそう〜♪"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "悔しいですから。まったく……\n悩みが増えてしまいましたよ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『つよつよ最強エクササイズ』は、\n佑芽さんにとってまさしく、\n最強のアイドルソング。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんの勇ましい声が\n聴こえてくるようです……"
+    },
+    {
+      "index": 26,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽！　この曲で挑んできなさい！！！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "最強のあなたに勝って、\nわたしが頂点に立つわ！"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "花海佑芽が、\n『つよつよ最強エクササイズ』を歌い、\n『H.I.F』で、花海咲季と対決する。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それが《《運命だった》》かのように……\n思えてきます。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさん。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あなたがこれからなにを言うのか、\nわかりました。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしの答えはもう決まってます。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……答え合わせをしましょうか。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『グースーピー』。\n『The Rolling Riceball』。\n――花海佑芽の大親友たち。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『つよつよ最強エクササイズ』。\n――最強のライバルに贈る歌。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そして……\n『真っ白いページと水彩の主人公』。"
+    },
+    {
+      "index": 39,
+      "type": "choice",
+      "text": "どの楽曲で挑みますか？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしは――――"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "『真っ白いページと水彩の主人公』で\n挑みますッ！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "みんなみんな、\n大大大好きな親友ですけれど……"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "『H.I.F』に挑むのは、\nこの子とがいいんです。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんの意志に反するとしても？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃんはこう言っています。\n最強のあたしで挑んで来いって。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お望み通りにしてやりますよ！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "『真っ白いページと水彩の主人公』は、\nあたしと一緒に、\nどんどんどんどん強くなって……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "星まで届く歌なんです。\n運命にだって負けません。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "よーくしってますよね、\nプロデューサーさんっ？"
+    },
+    {
+      "index": 50,
+      "type": "choice",
+      "text": "ありがとう"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お礼を言われるようなこと、\nなにもしてないです。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしはあたしの意志と勘で、\n一番素敵な選択をしただけ……"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "さあっ、当初のプラン通り、\nこれで勝ちに行きましょう！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい……！"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最後の『{選抜試験|セレクション}』では、\n強力なライバルと当たります。\n決して前哨戦だと気を抜かないように！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "言われるまでもありません。\nなんたって次の相手は――"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "千奈ちゃんと広ちゃんですから！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "すごいアイドルになったふたりに、\n教えてあげるんです。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "これがいまのあたしだぞって！"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

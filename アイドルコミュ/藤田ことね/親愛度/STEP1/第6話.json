@@ -1,0 +1,484 @@
+{
+  "session": "bsauto_kotone_6",
+  "share_id": "kotone_6",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:02.637688+00:00",
+  "line_count": 79,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "朝の仕事は〜、寮のお掃除ぃ〜っと。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ま〜たしても超肉体労働だしさぁ〜。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサぁ〜、\nまーじ勘弁してよねぇ〜。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ、麻央寮長、\nおはようございまぁーす！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "おはよう、ことね。\n朝早くからお疲れ様。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ありがとうございまっす！\n朝練、頑張ってください！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ことねちゃん、おはようございます。\nお掃除ありがとう。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おはよ〜ございます、莉波先輩！\n今日も綺麗っすねぇ〜♪"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "副会長",
+      "text": "……おはよう。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……！　おはようございます！\n副会長！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "副会長",
+      "text": "藤田――貴様、ここ数日、\n寮の清掃を任されているそうだな。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいッ！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "副会長",
+      "text": "丁寧な仕事だと、皆が感心していた。\nこの調子で励め。――ではな。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいッ！　あざッす！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ふぅ〜っ……急に出てくんなよナ〜。"
+    },
+    {
+      "index": 16,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れ様です、藤田さん。\nいかがですか、新しい仕事の調子は？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "肉体労働ばっかりで、自分がアイドル\nだって忘れちゃいそ〜で〜っす。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この仕事を選んだ理由は、\n体力作りができることと、"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "学内評価が上がりやすいことと――"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "前のと同じじゃないですかぁ〜。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――賃金が高いこと。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "え？　マジですか！？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "非常に割のいい仕事です。苦学生救済の\n意図があるのだと聞きました。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "へぇ〜っ、そうだったんですね！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "さっすがプロデューサー！\nあたし、信じてました！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "数秒前まで、\n不満いっぱいだったようですが。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えっへへー、気のせいですってぇ〜♪"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……話を戻しましょう。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さんには、明日以降も寮の清掃を\n続けていただくわけですが――"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "1つ、課題を設けます。\n今後のために必要な布石です。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "課題……？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "寮に住んでいる生徒全員と知り合い、\n交流を持ってください。期限は一月――"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんなの、もうできてますよぉ？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――え？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "寮に住んでる子たち全員と\n顔見知りになってぇ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "仲良くできそーなのとは\n友達になってぇ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "無理めの子とも\n挨拶くらいはする感じでぇ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "先輩らには\nなるべく気に入られるよーにぃ〜――"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――って、コトですよね？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "課題をすでにクリアしていると。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はい、たぶん。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "課題を出される前に『それ』を\nやろうと思った理由を聞いても？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしが成り上が――じゃなくて……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "夢を叶えるのに、\n役に立つかもナ〜って。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "先輩たち、すごい人ばっかりですし？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "同級生だって、\nこれからすごくなるかもですしぃ？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "気に入られたり、好かれといたら、\nいいことあるかもーって。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "人間かんけーのトラブルも減りますし、\n悪いコトなーんにもないですよね。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だったら、1円もかかんないし、\n《《やり得》》かなって。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なるほど、頼もしいですね。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この先、\nずいぶん楽をさせてもらえそうです。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "え〜？　ステージにいない\nときのコト、褒められてもなぁ〜。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "個人的な考えですが……\nアイドルの実力は、"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ステージ上のパフォーマンスだけでは\n計れないと思っています。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はあ。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さんは、必ず素晴らしい\nアイドルになるでしょう。……しかし。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "世界一の歌姫にも、世界一のダンサー\nにも、きっとなれはしない。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "や、そんなの知ってますケド。\nじゃー、どーしろと？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "誰よりも『一緒に仕事をしたい\nアイドル』を目指しましょう。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それが、大金持ちに\n成り上がる近道です。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……言いましたっけぇ、あたしの夢。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "何度も言いかけていました。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ですかぁ。……ヒきました？"
+    },
+    {
+      "index": 65,
+      "type": "choice",
+      "text": "いいえ、健全な夢だと思います"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……ふ〜ん。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（やっぱりこの人、あたしのコト\n好きすぎて目が曇ってんな）",
+      "inner_voice": true
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さん。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はひっ！？　な、なんですかぁ？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次の仕事は、ライブです。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お、おおぉぉ〜〜〜！　ついにっ！",
+      "inner_voice": true
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先ほどは、ああ言いましたが。\nステージで輝くのが、アイドルの本分。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今回の仕事で体力を付けて、\n全力のライブをお願いします。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もっちろんです！"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしぃ、自分を褒めてもらうのが\nだぁ〜〜〜〜〜い好きですからっ♪"
+    },
+    {
+      "index": 76,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "想定以上に高いコミュニケーション\n能力……いい武器になりそうだ。"
+    },
+    {
+      "index": 79,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

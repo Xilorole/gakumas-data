@@ -1,0 +1,371 @@
+{
+  "session": "bsauto_rinami_15",
+  "share_id": "rinami_15",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:33.235049+00:00",
+  "line_count": 60,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いよいよ、『QUARTET』ですね。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "相手は、やはり極月学園の白草四音。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "客観的に見て、彼女の実力は、\nたしかに圧倒的です。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが、姫崎さんが本来の力を\nステージで出し切れば――"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっと、勝てると信じています。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……大丈夫。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "この日のために、やれるだけの\n努力はしてきたと思う。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ファンのみんなの応援に、\nしっかり応えてみせるよ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……姫崎さん。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "震えていますね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "え？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あ、れ……ほんとだ。\n気付かなかった……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……おかしい、な……\nどうしよう……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "落ち着いて。\n呼吸を深く。ゆっくりと。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……すー、はー……すー……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}くん。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "えっと、最近はしてなかったけど、\nあれ、してもいいかな？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あれ？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お姉さんスイッチ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――わかりました。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……なでなで。\n……なでなで。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。震え、止まった。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "もう、大丈夫。\n普段の調子に、戻れたと思う。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのようですね。\n安心しました。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "へぇ、ちゃんと『QUARTET』まで\n上がってきたんですね。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……！？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "本当に目障りな……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "アイドルとして、二度とステージに\n立てないように――"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "徹底的に潰して、\n公開処刑して差し上げましょう。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――白草四音。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』のステージは、あなたの\n鬱憤を晴らす場ではありません。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんなパフォーマンスは、\n誰の心も打つことはできない。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……いちいち癇に障りますね。\nフフ、まあいいでしょう。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたのプロデューサーとしての\n将来は、ここでお終いなのですから。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……え？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "フフ、これをご覧なさい。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……！？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "『みんなのお姉さんアイドルに\n　スキャンダル発覚！』"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "『担当プロデューサーと熱愛中！？』"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたが無様に負けた姿と同時に、\nこの映像を配信してあげましょう。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "盗撮したレッスン風景のコラージュと、\n雑な編集映像ですね。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こんなフェイクを、姫崎さんの\nファンが信じるとは思えません。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "そうだとしても、ファン以外の方は、\n信じちゃうかもしれませんねぇ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――っ、あなたは――"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――{producer}くん。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……姫崎さん？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私ね、いま――すっごく、\n怒ってる……かも。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私のことは、まだいいよ。\nでも、ね――"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くんまで\n巻き込むのは、うん……"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "やっぱり、許せないや。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……――"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――四音さん。\nあなたには、絶対負けない。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ううん。絶対勝つよ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "弟を守るときのお姉ちゃんは――"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "世界で一番、強いんだ。"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

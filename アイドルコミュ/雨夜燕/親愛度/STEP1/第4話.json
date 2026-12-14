@@ -1,0 +1,332 @@
+{
+  "session": "bsauto_tsubame_4",
+  "share_id": "tsubame_4",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:14.399373+00:00",
+  "line_count": 54,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "さあ、レッスンを始めるぞ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "気合が入っていますね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "当然だろう！\n星南を叩き潰すと決めたのだから！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、今日から雨夜さんには、\n『カッコいい』を作ってもらいます。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ほう……カッコいい、か。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日までのレッスンでは、\n小さな欠点を潰してきました。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次は、『可愛い』を作れないという\n大きな欠点を、武器に変えます。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なんだかこれまでの私のアイドル人生を\n否定されている気分だ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "確かに向いてないかもしれんが、\n私だってやれと言われればできるぞ！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――ほら、可愛いでしょ？"
+    },
+    {
+      "index": 11,
+      "type": "choice",
+      "text": "はい"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "うわとは何だァ！？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "意外と頑張ってますね。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様はまさか、私を煽るために\nプロデュースしているのか？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "冗談はさておき、\nやればできるのは分かります。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも普段やらない理由は、『可愛い』が\n得意じゃないからですよね。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "む……まあ、な。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "普遍的な女性アイドルのイメージに\n囚われる必要はありません。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたはもっと尖っていい。\nそれを納得させる実力もある。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だから……カッコいいアイドルか。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜燕に対する世間の印象は、"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "歌もダンスも一級品で隙がなく、\nビジュアルも凛々しく、美しい――"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ま、まあ悪い気はせんな。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南にいつも負けている人。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "上げてから落とすなァ！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "人には適性があります。\nそれを活かしたアイドル像を作りたい。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とはいえ、決めるのは雨夜さんです。\nあなたは、どうなりたいですか？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私は、星南に勝てればそれでいい。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……分かりました。"
+    },
+    {
+      "index": 30,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ビジュアルトレーナー",
+      "text": "じゃあ、『カッコいい』を作る\nレッスンを始めていくわよ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "はい。\nよろしくお願いします。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ビジュアルトレーナー",
+      "text": "まあ、燕ちゃんは自己流で、\n結構できてるんだけど、"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "ビジュアルトレーナー",
+      "text": "あえて補強するなら、こういう技術ね。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "この映像は？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ビジュアルトレーナー",
+      "text": "アメリカで活躍中のアイドル、\n白草月花ちゃんのライブ映像よ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "…………月花か。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ビジュアルトレーナー",
+      "text": "カッコいいアイドルとして有名でね、\nファンサの仕方も――"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――見えているぞ。ちゃんとな。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ビジュアルトレーナー",
+      "text": "そうそう、こんな感じで、\n超カッコいいのよ〜〜〜！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ふむ……なるほど。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ビジュアルトレーナー",
+      "text": "ただカッコいいだけじゃなくて、\nちゃんと色気があるでしょ？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そうですね。\nまあ、私には造作もないですが。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ビジュアルトレーナー",
+      "text": "あら、自信ありそうじゃない。\nじゃあ、燕ちゃんもやってみてくれる？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いいでしょう。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "見えているぞ！！　ちゃんとな！！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ビジュアルトレーナー",
+      "text": "お、応援団みたいに\nなっちゃったわね……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フッ……我ながら、完璧な出来だな。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ビジュアルトレーナー",
+      "text": "これは……腕が鳴りそうね。"
+    },
+    {
+      "index": 50,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『カッコいい』を作る技術の習得に、\n少し苦戦しているようだ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とはいえ、問題なのはそこではない。\n早めに手を打つ必要がありそうだ。"
+    },
+    {
+      "index": 54,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

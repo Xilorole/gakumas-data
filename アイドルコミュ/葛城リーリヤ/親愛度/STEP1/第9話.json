@@ -1,0 +1,335 @@
+{
+  "session": "bsauto_lilja_9",
+  "share_id": "lilja_9",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:12.773627+00:00",
+  "line_count": 55,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "text": "――ファーストライブ当日。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ついに来ましたね、この日が。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい……こ、こんなに、\nお客さんが入っているなんて。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "緊張しますか？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そう、ですね……。\n胸は、どきどきしてます。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それはこれまでに懸けた時間と、\n気持ちの重みです。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "決して、悪いものじゃない。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ずっと、ここを目指して\n練習してきました。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "夢にまで見た舞台だから、\n今は、楽しみたいと……思ってます。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……下手でもいいとか、\n慰めは言いませんからね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……分かってます、\nセンパイの言いたいことは。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "とにかく今の自分の精一杯を、\nみんなに見せてきます。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい？"
+    },
+    {
+      "index": 16,
+      "type": "choice",
+      "text": "いつも通りに"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……はい！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――センパイ。\nわたしは、アイドルになります！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……！\n葛城さん……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――見ててください、わたしのこと。"
+    },
+    {
+      "index": 21,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――葛城さん！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ、センパイ……。\nど、どうでしたか……？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "今のわたしにできる、\n精一杯だったんですけど……。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ああ、でも……あれも間違えたし、\nこれも間違えてたし……ううう……。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "素晴らしいパフォーマンスでしたよ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ほ、本当ですか？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ。なぜなら観客はみんな、\n楽しそうに笑っていたじゃないですか。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんの頑張る姿が、\nみんなの心に届いた証です。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "気づいているかもしれませんが、\nあの子も、観客席にいましたよ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……はい。\nステージから、見えました。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんの心にも、\nちゃんと届いてくれたでしょうか？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっと、届いてますよ。\n葛城さんの歌には、その力がある。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイ……。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……とはいえ、確かに、\nミスはたくさんありましたが。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "で、ですよね……。\nごめんなさい……。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサー失格ですね。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "え、ええっ！？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんの強い意志を見込んで\nプロデュースを決めました。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが、実際には葛城さんの前に\n立ちはだかる壁は高く、厳しい面も\nあると……そう感じていました。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも、間違っていました。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんは、俺が思っていたよりも、\nはるかに素晴らしいアイドルです。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それは、センパイのおかげです。\nわたしひとりじゃ、何もできなかった。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "こんなわたしを、センパイが\nここまで連れてきてくれました。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だから、その……本当に、\nありがとうございました、センパイ。"
+    },
+    {
+      "index": 54,
+      "type": "choice",
+      "text": "これからも一緒に\n頑張りましょう"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あはは、そうですよね……。\nでも、これがわたしの気持ちだから。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "これからもよろしくお願いします、\n――センパイ！"
+    },
+    {
+      "index": 57,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "みんな笑顔のいいライブだった！\n彼女は素晴らしいアイドルだ！"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

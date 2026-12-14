@@ -1,0 +1,417 @@
+{
+  "session": "bsauto_ume_29",
+  "share_id": "ume_29",
+  "title": null,
+  "idol": "ume",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:21.296291+00:00",
+  "line_count": 68,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふぅっ……！\nあっ、プロデューサーさん！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "いらしていたんですね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れ様です、佑芽さん。\n調子はいかがですか？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふっふっふっふ…………"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "歌いづらいですぅ〜〜〜〜〜〜〜！！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はっはっはっ……そのようですね！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "笑い事じゃないですよぉ〜〜！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "クッソ〜！　ちょっと前までは、\nあんなに歌いやすかったのに……！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしのためにあるような歌だって\n思ってたのにぃ〜！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "仕方がありません。あなたはあまりにも\n早く成長しすぎてしまった。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "無邪気に姉の背を目指す、\nアイドルの卵はもういない。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うぅ〜……"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "幼きころ、大切にしていた靴が\nいずれ履けなくなってしまうように。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまのあなたは『グースーピー』を\n歌いこなせなくなってしまったんです。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "――それでも。あたしは……\nこの曲が大好きです。これからも\n歌っていきたい素敵な曲なんです。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "宝箱に入れて、押し入れの奥に\nしまい込んでしまいたくはないです。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "――どうしたらいいでしょうか。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もう一度、解釈し直しましょう。\nいまの『花海佑芽らしい曲』に！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そして、\nいまの『花海咲季に挑む曲』に――"
+    },
+    {
+      "index": 20,
+      "type": "choice",
+      "text": "進化させましょう！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "！？　……はいっ！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これからすることは、その助けに\nなるでしょう。――賀陽さん。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "はぁい♡　うーめ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "燐羽ちゃん！？\nなっ……なにしにきたの？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ふふ……これ、なーんだ？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ああぁ〜ッ！？　お姉ちゃんが出場する\n『VisuaL master』のチケット！！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ええ……三大マスターオーディションの\nひとつ、『VisuaL master』。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "咲季お姉ちゃんと\nプロアイドルたちとの対決。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "きっと観ることができるはずよ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "花海咲季の新曲――\n『Try it now』を。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "『Try it now』…………\n歌ってくれるかな。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あの曲が、お姉ちゃんの力に\nなってくれるかな。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "当たり前じゃない。\n愛する妹からのプレゼントだもの。"
+    },
+    {
+      "index": 34,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしね、いま……星南先輩と一緒に、\nお姉ちゃんの新曲を作ってるんだ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "大好きなライバルのために、\n愛をこめて、贈り物をするんだ。"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "楽しみね。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "私の想いが詰まった曲……\nどんなふうに仕上げてくれたのかしら。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あ〜〜っ！！\n手柄を独り占めしようとしてる！！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ふふっ、そんなつもりはないわ。私、\n後からちょっと口出ししただけだもの。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "一緒に観にいきましょう。\n――無敵の咲季お姉ちゃんを。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うんっ！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "楽しんでくれたかしら！\nこのわたしのステージを！！",
+      "in_flashback": true
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うわ……うわ……あ……！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "歴戦のプロアイドルをなぎ倒して優勝。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……すっごい。\nぞくっとしちゃう。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "だよね！　だよねぇ〜〜〜〜〜！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "急かされてしまうわね。あんなに\n激しく燃える姿を見せられたら。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "早く助けてあげなくちゃって……\nそう思うわ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "必要ないよ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "閃光のように輝いて、\n燃え尽きるべきだから？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしのライブで、\n何度だって火を点けるから！！！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "燐羽ちゃんは引っ込んでて。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あっそ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ナマイキ言っちゃって。\nそれでこそ私の妹よ。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あぁ〜！\nすぐ髪の毛くしゃってする〜！！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ってか妹じゃないし！！！！！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "はいはい……ふふふ。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ねぇ、佑芽。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あなた、いまなら歌えるんじゃない？\n『グースーピー』。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "最新のお姉ちゃんを……\n見せつけられちゃったからね。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "さっそく試してみよう。\n付き合ってくれる？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "厳しくダメ出ししてあげる。\nそれがお望みなんでしょう？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うん。お姉ちゃんぶるなら、\nちゃんとやってよね。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "よぉ〜っし！\n覚悟しろよぉ、『グースーピー』！！"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "すぐに仲直りしてやるからなぁ！！"
+    },
+    {
+      "index": 70,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "session": "bsauto_china_2",
+  "share_id": "china_2",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:47.837423+00:00",
+  "line_count": 53,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふぅ……ふぅ……ひぃ〜……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さん、お疲れさまでした。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "プロデューサー、いかがでしたかっ！？\nこれが……わたくしの実力ですわ！"
+    },
+    {
+      "index": 4,
+      "type": "choice",
+      "text": "論外です"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふふふ……そうでしょうとも！\nもちろん、わかっておりますわっ！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしの実力では、まだまだ\nステージに立てるレベルではないと。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "だからこそ、これからレッスンを、\nがんばらなければっ！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "前向きですね。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そうでなければ、他のアイドルの\n皆様に失礼ですもの。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "きっとわたくしは、この初星学園に、\n倉本の人間だからこそ……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "入学を許されたのです。\n……コネ入学ですわ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "実力だけで評価されていたなら、\n落ちていたと？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、運動おんちですし、\n歌も下手ですし……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "アイドルの才能があるとは、\nとても思えませんもの。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは違います。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……えっ？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "顔合わせの後、倉本さんの調査を\n念入りに進めてきましたが……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王学園長が、倉本家に忖度をして、\nあなたの入学を認めるとは思えません。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……そ、そうなのでしょうか？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さんは才能を認められて\n入学試験に合格したのだと思います。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "決して、コネ入学などではありません。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……信じますわ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ありがとうございます、\nプロデューサー！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしには、アイドルとしての\n才能がありますのねっ！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん歌唱やダンスについては、\nまだまだ実力不足です。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もしかすると、そちらの才能は\nあまりないかもしれません。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うう〜っ！　どっちですのぉ！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "混乱させてしまいましたね。\n……結局のところ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルの実力とは、どれだけ\n人に好かれるか、で決まります。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "人に……好かれる？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドルとは、世界でもっとも\n好かれている人間のことですから。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "歌やダンスの巧みさは、\n重要ではあっても、本質ではない。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "よ、よく、わかりませんわ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さんには、人に好かれる才能が\nありそうだ、ということですよ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えええ……っ！　わ、わたくしに……\nそんな……っ！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "も、もう！　口がお上手ですのね、\nプロデューサー！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さて……倉本さん。これから本格的に、\nあなたをプロデュースしていきますが。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はい。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その前に、\n初対面をやり直そうと思います。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "プロデューサー？\nそれは……どういう？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたには、\nアイドルの才能があります。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……っ！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本家からの依頼がなかったとしても。\n成功報酬がなかったとしても。"
+    },
+    {
+      "index": 44,
+      "type": "choice",
+      "text": "あなたをプロデュースさせてください"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お許しいただけますか？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　ぜひ！　ぜひ……！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "プロデューサー……いいえ、先生！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "どうかなにも知らないわたくしに、\nご指導ご鞭撻のほど――"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "よろしくお願いいたしますわっ！"
+    },
+    {
+      "index": 50,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さあ、倉本さんを\n立派なアイドルに育てていこう。"
+    },
+    {
+      "index": 53,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

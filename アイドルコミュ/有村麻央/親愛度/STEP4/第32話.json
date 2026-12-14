@@ -1,0 +1,525 @@
+{
+  "session": "bsauto_mao_32",
+  "share_id": "mao_32",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:19.427397+00:00",
+  "line_count": 86,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――有村。{『選抜試験』|セレクション}は、\n無事に突破したようだな。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "今回の『{選抜試験|セレクション}』は、\nかなり厳しかったけどね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……ふっ、まったくだ。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南がトップアイドルになって、\n初星の生徒たちに火がついた。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "この状況こそ、\n星南の願ったことなのだろうな。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……あれ？　燕、その袖の刺繍……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ん、ああ……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "まだ付けててくれたんだ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ふん……まあ、験担ぎだな。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "これを付けているときは、\n調子がいい気がするんだ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ふーん。じゃあ、\n本戦の衣装にも付けてあげるよ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "燕のイメージに合わせて、\n黒くてカッコイイ……クワガタとか。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "誰が付けるか、馬鹿者。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "次に会うのは、本戦だね。\n――負けないよ、燕。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……有村。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "似合っているぞ、そのジャケット。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとう。"
+    },
+    {
+      "index": 19,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『{選抜試験|セレクション}』突破、\nおめでとうございます。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次はいよいよ本戦ですね。\nこの調子で勝ち進みましょう。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はい、ありがとうございます。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "フォトブックの製作も\n順調に進んでいます。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今、収録する写真の選定を\nしているのですが――"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、これ、『N.I.A』のときの、\nミニライブの写真ですね。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……懐かしいなあ。\n最初はお客さん全然いなかったけど、\nだんだん増えていったんですよね。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "こっちは大阪のライブだ。\n久々に地元に帰って、楽しかったな。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、これ、お好み焼きを\n嗜んでるときの写真ですね。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "これは寮の歓迎パーティーですね。\nプールに花火カラオケに、\n肝試しに、流しそうめん……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "みんな楽しんでくれてよかった。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こうして見ていると、\n麻央さんが慕われているのが、\nよくわかりますね。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "歌やダンスの技術は、\nもちろん大事ですが――"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルにとって一番大切なのは、\n愛されること、なのだと思います。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……そうですね。\nみんなとレッスンさせてもらって、"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "みんなそれぞれに、\n愛される魅力があるんだって、\nよくわかりました。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "課題を用意した甲斐がありました。\nその調子で励んでください。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今度の休日には、遊園地で\n撮り下ろしのグラビア撮影を行います。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "当日は『H.I.F』本戦で着る、\nステージ衣装を着用してもらいます。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "わ、勝負衣装ですね、\n楽しみです！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それと、フォトブックのタイトルも\nそろそろ考えておいてください。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……タイトルですか。\nうーん……難しいですね。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もし浮かばないようでしたら、\nこちらで案を考えておきます。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最高のフォトブックにしましょう。"
+    },
+    {
+      "index": 44,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央寮長、お掃除おわりました。\n確認お願いしまース。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "さすが、ことねは手際がいいね。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "まー、アルバイトで慣れてますし。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "最後に、清掃箇所を指さし確認、と。\n……うん、バッチリだね。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ご褒美に飴ちゃんをあげよう。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おー、やったー！\n……って、あたしは小学生か！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "パイン味は好きかな。悪いけど、\nメロン味は切らしてしまってね。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "じゃあ、パイン味で。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……麻央先輩って、\nどうして寮長になったんですか？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ん？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "寮長の仕事って、めんどそーですし、\n時間もとられるじゃないですかぁ。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あんまり、やりたがる人、\nいないんじゃないかなーって。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……恩返し、かな。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "恩返し？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "うん。寮の先輩たちには、\nずっとお世話になってきたからね。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクや莉波が1年生のときから、\n相談に乗ってくれたり、\n面倒をみてくれて――"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "上級生の先輩たちが、\nすごくカッコよくみえたな。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……そーですよね。麻央先輩たちにも、\n1年生のときがあったんですよね。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なんだか、不思議な感じだナー。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、燕も星南も、\n今はしっかり者にみえるけど、"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "1年生の頃は、ことねたちと、\nそんなに変わらなかったよ。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "莉波先輩は？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "莉波は1年生の頃から、\nしっかり者だったかな。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "デスヨネー。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……この寮とも、もうすぐお別れか。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "星南も、こんな気持ちなのかな……"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南会長？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクにとってのこの寮が、きっと――"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "星南にとっての初星学園なんだ。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "生徒会長として、{『一番星』|プリマステラ}として――\nずっと初星の生徒を見守ってくれた。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "{『一番星』|プリマステラ}の称号を、\nトップアイドルと同等にしてくれた。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それも……恩返し、なんだと思う。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "素敵なアイドルたちを育んできた、\nこの初星学園への。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……じゃあ、あたしたちも、\n恩返ししなくちゃ、ですね。会長に。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "認めてくれたんです、あの人が。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしの一番大好きなアイドルが。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしに、アイドルの才能があるって。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "最初のスカウトには、\nちょーっと、戸惑いましたケドぉ……"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、あんなに情熱的な星南は、\n初めて見たよ。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――隣に立ちたいです、あの人の。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ああ。それが、一番の恩返しだね。"
+    },
+    {
+      "index": 86,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "session": "bsauto_saki_30",
+  "share_id": "saki_30",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:46.814026+00:00",
+  "line_count": 73,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "咲季！！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様の挑戦、しかと受け取った！！！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私にとって人生最後の{『選抜試験』|セレクション}！！\n雨夜燕が相手になってやる！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "相手にとって不足なし！\nよろしくお願いします、《《燕》》先輩！！"
+    },
+    {
+      "index": 5,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――そういうわけで。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "燕先輩の説得に成功したわ！\nプロデューサー！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "素晴らしい成果です。\nあなたに託して正解でした。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "えへへぇ〜♡　あなたの信頼には\n応えないといけないもの〜♡"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――勘違いするなよ、プロデューサー。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私はあくまで、咲季を信頼して\n話に乗っただけだ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様にプロデュースされてやるつもりは\nない。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――そちらこそ。\n勘違いしないでいただきたい。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺がプロデュースするのは、\n生涯でただひとり、花海咲季だけです。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "！？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これはあくまで同盟であり、\nそれ以上でも以下でもない。\nそうお考えください。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "上等だ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "さすがは咲季のプロデューサー。\nなかなかいかれているじゃないか。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふぇへへぇ……♡\nそれほどでもありますけどぉ〜♪"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "シャキッとしろ。あらためて同盟の条件\nについて確認するぞ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "はいっ！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "プロジェクト{『星屑』|スターダスト}。\nやつらしいネーミングセンスだな。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "同盟期間は、\n3回目の『{選抜試験|セレクション}』直前まで。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それまでは一緒に特訓を――そして。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "最後の『{選抜試験|セレクション}』で\n決闘というわけだ。問題ない。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南と同じメニューが\nできるよう計らってくれるのだろう。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それなら私も、全力で貴様を鍛えよう。\nいままで言ったことはなかったが。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ずっと気になっていた。\n骨のあるやつが入ってきたとな。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしもです。素晴らしい先輩がいると\n気になっていました。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フッ……お互い、いい機会だった\nのかもしれんな。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "よし、まずは貴様の実力を\nすべて見せてもらおう。"
+    },
+    {
+      "index": 32,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――だいたいわかった。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "さすがのパフォーマンスだ。プロ相手に\n競り勝っただけのことはある。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "伸びる余地があるでしょうか？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "無責任なことは言えんが。私にも、\nしてやれることがありそうだ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "手本を見せてやろう。\nよく見ておけ、咲季。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――雨夜燕の\n『Wildest Flower』を。"
+    },
+    {
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そんな……"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どうだ？　言っておくが、\n完成度の低さは勘弁してくれ。\nはじめて歌った曲なんだ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……わたしと、\nなにが違うんでしょうか？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "言葉にするのは難しいが……\n私のライブを観たことはあるか？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "もちろんです。何度も拝見しました。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そうか。ならばわかっただろう。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いまの『Wildest Flower』は、\n『私らしい』ものになっていたはずだ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "丁寧な技術と荒々しさを同居させ、\n見得を切る。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それが《《いまの雨夜燕》》だ。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "………………………………………………"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "楽曲に拠らない個性……！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……言語化が上手いな。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私が伝えたかったのはまさしくそれだ。\nいまの賀陽燐羽からでは、\n決して学べないものでもある。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "で、星南は……ひとに教えるのが\nあまり上手くないからな。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なにを言っているかわからないときが\nよくあります。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……否定できん。話がそれたな。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "これまで貴様は、楽曲に自分を合わせ、\nあるいは自分に合った楽曲を歌い、"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "素晴らしいライブをいくつも\n生み出してきたのだろう。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それだけでは……\n足りないんでしょうか？"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "アイドルは奥が深い。\n色々なやり方がある。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様も見ただろう？\n花海佑芽の『ENDLESS DANCE』を。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "バケモノじみた身体能力による、\n超人のような幕間パフォーマンスを。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "『うめチャレンジ』です。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "アレはとても真似でき――なに？\nうめちゃ？　なんだって？？？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "{『一番星』|プリマステラ}花海佑芽による、\nアクロバティック・パフォーマンスの\n正式名称ですっ！！！！"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ファンなら常識なので、\n二度と間違えないでくださいね。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そ、そうか……すまん。\nとにかく、ええと……"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あれがアイドル・花海佑芽の個性……\nなんですね。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あれほどわかりやすいのも\n珍しいがな。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ようは……誰にも真似できない、\n花海咲季ならではのもの。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それを身に付ければ……"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いや。貴様はすでに持っている。\n私にできるアドバイスは――――"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――自分の魅力を知れ、花海咲季。"
+    },
+    {
+      "index": 75,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

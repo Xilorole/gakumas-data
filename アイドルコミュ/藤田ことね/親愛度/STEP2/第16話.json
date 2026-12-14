@@ -1,0 +1,286 @@
+{
+  "session": "bsauto_kotone_16",
+  "share_id": "kotone_16",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:56.232428+00:00",
+  "line_count": 46,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサぁ〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "藤田ことねちゃん、大勝利〜ですッ！！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おめでとうございます、藤田さん。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "極月学園の精鋭を……\n優勝候補のアイドルたちを……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "見事、蹴散らしましたね。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "エヘヘ……♪"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "実はぁ……ぜぇ〜んぜん、\n実感ないんですよねぇ〜。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "本番直前まで、\n色々考えてたはずなのに。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "オーディションのステージに\n上がって、みんなの前で踊ってたら……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いつの間にか……競い合ってること、\n頭から抜けちゃってました。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのファンとか、誰かの\nファンとか、もう関係なくなってて……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "会場に来てくれた人たち……\nライブを観てくれてる人たち……"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "嬉しそうに笑ってて、\nきらきらして、綺麗だなって。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのおかげなんだぞ！\nって、誇らしくて。そうしたら――"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もっともっと、みんなにステージを\n楽しんで欲しくなってきて。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "わくわくして、ドキドキして、\n無我夢中で――……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ふと気付いたら、\nあたしの出番は終わってて。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なんか、勝ってました。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんか、勝ってましたか。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そうなんですよ。\nまずいですよねぇ……こんな感想。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おっきめのライブですし……\nインタビューとかあったりして。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "正直に答えたら怒られそぉ〜〜。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さん。"
+    },
+    {
+      "index": 24,
+      "type": "choice",
+      "text": "楽しかったですか？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なら、それでいいんです。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……いいんですかね。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいんですよ。あなたが正直に語った\nそのスタンスこそが――"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田ことねの可愛さを、\n大きく引き出した。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……照れくさすぎて、\n冷静になってきました。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "え？　あのあの、きょ、今日のあたし、\nぶっちゃけスゴくないですか？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "…………勝っちゃったんですけど。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なにをいまさら。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "比類なきアイドルの才能がある。\n最初からそう言っていたでしょう。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "でも……いや、えぇ……？\n夢じゃないかな？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{『一番星』|プリマステラ}を倒すのなら、これくらいは\nやっていただかなくては。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "話になりません。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……星南先輩と同じコト言ってるし。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さて――優勝候補に勝ったんです。\n『格付け』が変わりますよ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……なんの話ですか？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "超格上に勝ち……敵地を粉砕し、\nファンを根こそぎ奪い取り、結果。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』ランキングが\n急上昇しました。――どうぞ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――――――――――うあ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この調子で頑張りましょう、\n優勝候補の……藤田ことねさん。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "は、はいぃぃ……"
+    },
+    {
+      "index": 46,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "session": "bsauto_kotone_23",
+  "share_id": "kotone_23",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:58.201363+00:00",
+  "line_count": 58,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さん。『H.I.F』本戦への\n出場が決まりましたよ。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おっし……おっし！　まずはおっけー。\nセェ〜〜〜〜〜フ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんなに緊張していたんですか？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いやだって、あたし{選抜試験|セレクション}\n受けてないですし……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "定期公演と『N.I.A』で続けて結果を\n出したではないですか。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これで選ばれないなんてことは、\nさすがにあり得ません。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "わかってはいるんですけどぉ〜〜〜〜！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "これまで……そーゆー……なにかに\n選ばれるのとか、縁なかったんで。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ネットでも、藤田ことねの優勝は\nまぐれ〜とか……言われてますし。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "せっかく選ばれた『H.I.F』で\nもしも活躍できなかったら……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『N.I.A』に参加したアイドルたちに……\n応援してくれたファンたちに……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "どんな顔して謝ればいいのか\nわかんないですし。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さすが藤田さんですね。この期に及んで\n自己評価を下げているとは……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なんですか、その……しょーがない\nやつだナ〜、みたいな優しい笑み。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいですか、藤田さん。\nトップアイドルをくだし、"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』で優勝したあなたは、\n素晴らしいアイドルです。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……はい。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "主観的に見て、\n世界一可愛いアイドルですし、"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "客観的に見ても、全宇宙でトップ\nクラスなのは間違いない。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……はぃぃ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もぉ、真顔でガンガン褒めまくるぅ……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "準{『一番星』|プリマステラ}、準『トップアイドル』。\nそれが藤田ことねの正当な評価です。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "世論ではなくプロデューサーの言葉を\n信じてください。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！！　信じまぁす♡"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よろしい。その上で、言って\nおきましょう。現在あなたは――"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『H.I.F』の優勝候補ではありません。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もちろん承知の上でっす。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "この前は、あたしと星南先輩の\n頂上決戦だって言ってくれましたけど。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "状況、変わりましたもん。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "十王星南が……伝説のアイドルたちを、\nババーンとド派手に薙ぎ払って、"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "トップアイドルになりましたもんっ！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "正真正銘の頂上決戦。\nその意見はいまも変わりません……が。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "優勝候補は、トップアイドル・十王星南\nただひとりです。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……ふふっ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "嬉しそうですね。先ほどまで\n自信がなさそうにしていたのに。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "や、どーなんですかね。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサーのべた褒めで、\n自己肯定感はばっちり上がって……"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だけど憧れに手が届いたなんて、\nそこまでは自信なくて。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "最高のライブができる予感があって。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『N.I.A』の優勝をまぐれだって\n言ったやつらを、"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "全員あたしのトリコにしてやれるって、\nそーゆー自信はめちゃあって。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それでも星南先輩に勝つ自信なんて\n……やっぱないんですけども。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "超自信があって、超自信がない。\n両方なんですね。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そーなんですよー。\n困っちゃいますよねー。やーでも。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "この状況がしっくりくるってゆーか。\n望むところってゆーか。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしがやりたかったのって、\nこれなんですよ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしが、憧れの《《星南ちゃん》》に、\n挑むんです。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "アイドル活動に勝負を持ち込むのは、\n藤田ことねちゃんとしては……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "違うんですけどね。……ちゃんと、\n直前になったら忘れるので。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "しっかりファンだけを見て、歌うので。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "本番がはじまるギリギリまでは……\nあのひとだけを見つめていたいんです。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……『H.I.F』当日までの短い期間で、\nできることは少ない。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ベストコンディションで挑めるように\n――と、助言するつもりでしたが。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まったく問題なさそうですね。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "素敵なプロデューサーと、\nライバルのおかげです。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ただぁ……あたし、\nすっごく落ち込みやすいんでぇ……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "毎日！　思いっきり！\n甘やかしてほしいでぇ〜〜〜っす♡"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

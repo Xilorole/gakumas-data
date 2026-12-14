@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:11.400324+00:00",
-  "line_count": 113,
-  "needs_review": 1,
+  "exported_at": "2026-12-14T05:54:06.943283+00:00",
+  "line_count": 112,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -422,8 +422,7 @@
       "index": 70,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "さっそくミーティングを\nはじめましょう――でもその前に。",
-      "needs_review": true
+      "text": "さっそくミーティングを\nはじめましょう――でもその前に。"
     },
     {
       "index": 71,
@@ -477,12 +476,6 @@
       "index": 79,
       "type": "choice",
       "text": "ダメです"
-    },
-    {
-      "index": 80,
-      "type": "dialogue",
-      "speaker": "美鈴",
-      "text": "きっと盛り上がると……思うんです。"
     },
     {
       "index": 81,

@@ -1,0 +1,125 @@
+{
+  "session": "bsauto_lilja_16",
+  "share_id": "lilja_16",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:05.615092+00:00",
+  "line_count": 19,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイ……！\nや、やりました……！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "合格おめでとうございます。\n素晴らしいパフォーマンスでした。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "なんだか……いつもの自分以上の\n力を発揮したような気がします……。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "きっと……ファンのみんなが、\n応援してくれたおかげです。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……もちろん、センパイも。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんは、ファンの応援を、\n自分の力に変えられるんですね。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……はい。今日は特に、\nみんなに力をもらった気がします。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも、喜んでばかりでは\nいられませんよ？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "オーディションに合格した以上、\n次はライブなんですから。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そ、そうですよね……。\n本番……緊張してきました……。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "特別公開オーディションでも\n力を発揮できたんですから、大丈夫。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ファンの応援に力をもらった分、\nその感謝を伝えてあげてください。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……感謝、を……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんを応援してくれた人たちが、\n葛城さんを待っています。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……はい！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "今のわたしにできる、最高の\nパフォーマンスを、みんなに……！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。それがファンに対する、\n最大の恩返しですから。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "頑張ります……！\n葛城リーリヤ、行きます！"
+    },
+    {
+      "index": 19,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

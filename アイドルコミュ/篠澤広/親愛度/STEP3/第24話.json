@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:22:49.694361+00:00",
+  "exported_at": "2026-12-14T05:53:53.933623+00:00",
   "line_count": 82,
-  "needs_review": 5,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -17,8 +17,7 @@
       "index": 2,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "おかえりなさい、広さん。\n――どうでしたか？",
-      "needs_review": true
+      "text": "おかえりなさい、広さん。\n――どうでしたか？"
     },
     {
       "index": 3,
@@ -323,8 +322,7 @@
       "index": 53,
       "type": "dialogue",
       "speaker": "広",
-      "text": "――",
-      "needs_review": true
+      "text": "――――――――――――――――――"
     },
     {
       "index": 54,
@@ -377,8 +375,7 @@
       "index": 63,
       "type": "dialogue",
       "speaker": "広",
-      "text": "………………………………………………",
-      "needs_review": true
+      "text": "………………………………………………"
     },
     {
       "index": 64,
@@ -414,8 +411,7 @@
       "index": 69,
       "type": "dialogue",
       "speaker": "広",
-      "text": "はぁ……ふぅ……ふふ……\nowl先輩……もっとかわいくなってた。",
-      "needs_review": true
+      "text": "はぁ……ふぅ……ふふ……\nowl先輩……もっとかわいくなってた。"
     },
     {
       "index": 70,
@@ -493,8 +489,7 @@
       "index": 82,
       "type": "dialogue",
       "speaker": "広",
-      "text": "あくまぁ……っ。",
-      "needs_review": true
+      "text": "あくまぁ……っ。"
     },
     {
       "index": 83,

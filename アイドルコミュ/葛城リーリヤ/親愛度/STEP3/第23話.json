@@ -1,0 +1,358 @@
+{
+  "session": "bsauto_lilja_23",
+  "share_id": "lilja_23",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:07.599489+00:00",
+  "line_count": 58,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――コッペリア第1幕。\nスワニルダのヴァリエーション。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "明るく元気で愛らしい村娘を、\nその全身を使って表現している。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "もしわたしが人形であったなら、\n誘いに乗って踊り出してしまうような、"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それほどの――"
+    },
+    {
+      "index": 5,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "よし、今日はここまでだ。\n各自、ストレッチは欠かさずにな。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自主トレにも付き合っていただき、\nありがとうございます。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "なに、ふたりがダンスに力を入れている\nのは、歓迎すべきことだからな。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "いつでも呼びつけてもらって構わん。\n空いている時は付き合うぞ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ふぃ〜、今日も疲れたぁ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "紫雲さん、今日はほぼ完璧でしたね。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "サンキュ〜♪\nあたしも自信ついてきたよ！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……………………むぅ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "（……なんで、もやもやするんだろ？）"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤ、どうかしたの？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっ！？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……あ、その、ミスばっかりしちゃった\nから、ちょっと、悔しくて……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あ〜、まあ今日のダンス、\n難しかったもんね。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ちょっとずつ上手くなっていけば、\nいいじゃん？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "でも、清夏ちゃんは、\n最初からできてたよね？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そうでもないよ？\n細かいリズムミスはあったし…"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すみません、紫雲さん。\n少しふたりで話をさせてもらえますか？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん、分かった。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ダンスに限れば、紫雲さんは別格です。\n比べるものではありませんよ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……はい。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最近はダンスレッスンを頑張って\nいますが、何か理由があるんですか？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だって……センパイが……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺が？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんばっかり、褒めるから……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "！？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんみたいに、上手に踊れたら、\n褒めてくれるかなって……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "えーと……その、紫雲さんばかり\n褒めていたのは、すみません。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トラウマ克服中の彼女に、\nネガティブな言葉をかけたくなく……"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "別に、そのぐらい分かってます。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（か、葛城さんが……怒っている！）"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "このままじゃ……わたしとユニットを\n組もう、なんて……言えません。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "足を、引っ張っちゃいますから。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですね。確かに、ダンスでは、\n紫雲さんには届かない。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも、葛城さんには別の能力がある。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしの『燃えるシチュ◎』で、\nあのダンスに並び立てるんでしょうか？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……いえ、それとは別の能力です。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "能力は、ひとりひとつなんじゃ！？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんなルールはありません。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしの第二の能力……聞きたいです！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こちらは葛城さん自身を補正する\n精神的なものではなく、"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もっと具体的な、アイドルとしての武器\n――あるいは性質と言えるでしょう。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わくわく……！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どういう能力だと思いますか？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うっ……ぜんぜん分かりません。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、宿題としましょうか。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "え……？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたが打ち負かした人なら、\nその能力を体感しているはずです。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……だ、誰ですか？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ヒントは、ここまでです。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……センパイは、いじわるです。\n清夏ちゃんには優しいのに……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この宿題が終わったら、\nたくさん褒めてあげますから。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……約束ですよ？"
+    },
+    {
+      "index": 59,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

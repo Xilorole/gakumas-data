@@ -1,0 +1,478 @@
+{
+  "session": "bsauto_china_21",
+  "share_id": "china_21",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:48.324024+00:00",
+  "line_count": 78,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ごきげんよう、先生！\n本日もよろしくお願いいたします！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ごきげんよう、倉本さん。\nまずはおさらいをしておきましょう。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ。わたくしは、つい先日。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "『NEXT IDOL AUDITION』――\n『N.I.A』で優勝を果たしましたわ！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いまのわたくしはもはや、\n一流アイドル！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "と！　ぎりぎり！\n言えなくもないような〜〜……"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そんな状況ですわ！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "ファンを代表して、\nこの氷渡香名江が申し上げます。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "いまの千奈お嬢様は、\n立派な一流アイドルですよ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おっしゃる通りです。倉本さん。正しく\n自己評価をすることは、大切ですよ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……そうですわね。\n改めて胸を張りましょう。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、\n一流アイドルになりましたわ！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですが次なる目標、冬の『H.I.F』\nは、競技性の高い大会。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "アイドル本人の実力こそが\n重要になってきますわ。……つまり。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "倉本の力や、ファンの皆さまからの\n応援に支えられているわたくしとは、"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "とっ……ても相性が悪いということ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "優勝候補は、憧れの星南お姉さま……\nまったく勝ち目がありませんわね。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "適切な自己評価です。\nさっそく実践していますね。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うふふ♪\nさあ、どういたしましょう、先生。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですね――まずは、引き続き\nレッスンに励み、地力を付けましょう。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　もちろんですわ！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さらに、学内で知名度を上げ、好感度を\n上げ、学園の人気者になりましょう。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "――はいっ、先生！\n質問してもよろしいでしょうか？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうぞ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "人気を上げても『H.I.F』の\n審査には、影響しないのでは？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あまり影響しませんね。\nですが……すこしは影響します。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『みんなに好かれ』『応援される』――\n倉本さんの得意分野が、"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まったく無効になるわけでは\nありません。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "学内人気を高め、"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "『審査員から好感を持たれている』\n状況にしておくことは、無駄ではない。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "『千奈ちゃんに{一番星|プリマステラ}になってほしい』\nそんなムードを作っておくことは、"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "『H.I.F』でも依然として有効\nである。……ということでしょうか？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まさしくその通りです。\n『H.I.F』の審査員は、"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王学園長と十王社長を筆頭に、\n業界の識者で構成されています。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……好き嫌いでひいきなど、\n決してしない方々ですわ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "それでも、千奈お嬢様に向けられる\n大声援を無視することはできません。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "『このアイドルが好きだ』という\n自分の気持ちを、"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "完全に無視することなどできません。\nふふ……私なら、絶対に無理です。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "優勝候補として注目されておくこと。\n当日の会場で大きな声援を受けること。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『倉本千奈の武器』を、\n会場にしっかり持ち込むこと。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{『一番星』|プリマステラ}になるために、\nぜひとも押さえておきましょう。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "かしこまりました、先生。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "学内での人気を高める……むむむっ……\nどうすればいいのでしょう？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "千奈お嬢様はすでに学内外で大人気。\nそんな御方の人気をさらに高める……"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "難題ですね。お手並み拝見いたします、\nプロデューサー。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さっそく具体的な話をしましょうか。\n倉本さんには――"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{『選抜試験』|セレクション}の前にある、\n生徒会選挙に立候補して、"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次期生徒会長になっていただきます。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……えっ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えぇえぇぇえ〜〜〜〜〜〜〜〜〜ッ！？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わっ、わわわ、わたくしがっ、\n生徒会長に！？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いったいどうして、そんなお話に……？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さん。質問です。\n初星学園の生徒会長といえば？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それはもちろん、\n{『一番星』|プリマステラ}十王星南お姉さまですわ！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南さんが、次期生徒会長に内定\nした後に起こったことといえば？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "星南お姉さまによる、\n『H.I.F』連覇ですわ！"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そう。鮮烈な勝利のイメージが、\n初星学園全体に残っている。そして、"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あらゆる役職には、前任者のイメージが\n付いて回るんです。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ま、まあ……星南お姉さまの次に、\n生徒会長になる方は、大変ですわね……"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたですよ。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふわぁ！？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次期生徒会長に内定すれば、\n倉本さんの人気はさらに上がります。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『十王星南』と同等の活躍を\n期待されるようになるでしょう。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ひっ、ひぇ……ひぇぇ……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生……その、生徒会長……"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "なりたくないですわぁ〜〜〜〜〜〜！"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "……プロデューサー。お嬢様を\n怖がらせないでいただけますか？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "挑戦する前に、\n知っておくべきことです。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{『一番星』|プリマステラ}になれば、これまでとは\n比較にならない重圧がかかります。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "なら……次期生徒会長になるくらいで、\n臆するわけにはまいりませんわね。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "お嬢様……"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生の考えた方針ですもの。\n信じますわ。これが最善なのだと。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "挑むべきことに挑み、\n成すべきことを成しますわ。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "だって……わたくしは。自ら\n一流アイドルと名乗ったのですから。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生！　香名江！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、生徒会選挙に\n立候補いたしますわ〜〜〜〜！"
+    },
+    {
+      "index": 79,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

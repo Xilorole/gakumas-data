@@ -1,0 +1,374 @@
+{
+  "session": "bsauto_sumika_1",
+  "share_id": "sumika_1",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:59.363858+00:00",
+  "line_count": 61,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "事前情報はこんなところか……\nよし、スカウトに行こう。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "――遅いぞ、そこ！\nもっと自分を限界まで追い込め！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "走り込みは重要な基礎レッスン！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "アイドルに最も必要なのは、最後まで\n踊りぬく体力だからな！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うへぇ……あっつくるしー。\nやってらんないってまったくもー。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたは参加しないのですか？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "んー？　ダルいしサボりー。\nあんたは？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{producer}と言います。\nプロデューサー科のものです。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "マ？　すっげーー！\n初めて見た！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "じゃあさ、Pっちがここにいるのは、\n誰か目当ての子がいるってこと？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まあ、そんなところです。\nというか……Pっち？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うん。プロデューサーだからPっち♪\n……駄目？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、別に構いませんが。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "やった♪　――へへっ、Pっち、\nけっこー優しーじゃん！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そーだ！　そんなPっちにお薦めの\n生徒を教えてあげよーっ！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あそこで頑張って走ってる女の子、\n見えるよね？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの子は？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしのカノジョ〜。\n可愛いっしょ？　――なーんて。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "友達なんだ。\n一緒に入学したの。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……今にも倒れそうですが。\n放っておいて大丈夫ですか？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あはは……ちょっと頑張りすぎちゃう\nところがあるから、リーリヤは。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "おーい葛城！\nおまえはそのへんにしておけ！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……あ、止められましたね。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あの鬼トレーナーに止められるって、\n流石リーリヤだね〜。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ちょっぴり体力はないし、\nかなり気弱なやつなんだけどさ、"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "すごいやつなんだ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ぜったい、アイドル向いてると思う。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……あなた自身は？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルになるために、\nこの学園に入学したのでしょう？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へ、あたし？\nいやいや、あたしはいいんだって。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "見ての通りやる気とか、ないしー。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やる気のない人が、この学園の\n入試に通るとは思えませんが。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そこはほら、約束したんだよね。\nあの子と一緒に、ここに入学するって。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、ちょっとだけ頑張ったの。\nてゆーかまぁ、マグレ的な？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですか。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "てか、いいじゃん別にあたしのことは。\n目当ての子がいるんでしょ？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたですよ。\n――{紫雲清夏|しうんすみか}さん。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "………………へ？"
+    },
+    {
+      "index": 40,
+      "type": "choice",
+      "text": "あなたをプロデュースさせてください"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あ、あたしを！？\nなんで！？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "紫雲さんには才能がある。\nその才能を輝かせる手伝いをしたい。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "こ、こーんなおちゃらけてて、\nぜんぜんやる気ないやつなのに？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうでしょう。\nそうは見えませんが。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "節穴だね、Pっち。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "節穴かどうか、確かめたいのです。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "紫雲さん、最初はお試しで構いません。\n考えてみてください。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ま、別にやったげてもいーよ。\nすぐに失望すると思うけどね〜？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本当ですか？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "とりあえず、お試しね。\nPっち、話しててけっこー面白いから。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あ、じゃあ1個条件つけよっかな！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "何でしょう？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "その紫雲さんって呼び方やめない？\nなんか距離遠いな〜。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしはPっちって呼んでるし、\nもっと気安く呼んでよ！"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、清夏さんとお呼びしても？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "えー、さん付けかぁ〜。\n清夏っちとかでもいいんだよ♪"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……これからもよろしくお願いします。\n――清夏さん。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "はーい。やめたくなったら\nいつでもやめていいからね〜♪"
+    },
+    {
+      "index": 59,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まずは、彼女に本気だと\nわかってもらわないといけないな。"
+    },
+    {
+      "index": 61,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

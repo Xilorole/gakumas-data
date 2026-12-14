@@ -1,0 +1,368 @@
+{
+  "session": "bsauto_rinami_24",
+  "share_id": "rinami_24",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:35.715594+00:00",
+  "line_count": 60,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "ふんふーん♪　ふふふーん♪"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "あ、やっと泣きやんでくれた。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "え？　もっとお歌を歌って？\nふふ……いいよ。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "《《きみが笑ってくれるまで》》、\nお姉さんがお歌を歌ってあげる。"
+    },
+    {
+      "index": 5,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "お姉ちゃーん。スイカ食べるー？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん……ありがと。\nでも、もうすぐお昼ご飯だから。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "汐莉ちゃんは、なに食べたい？\n私の作れるので。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "うーん……ピザかなー。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ピザは作れないよ。\nあ、トーストのやつでいい？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "違うよー。ピザを注文するの。\nお姉ちゃんは休んでてよ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "汐莉ちゃん。小学生が、\n変な気を回さなくていいの。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "それに……何かしてたほうが、\n気がまぎれるんだ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "お姉ちゃん……"
+    },
+    {
+      "index": 16,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "父",
+      "text": "莉波。心配かけてすまなかった。\n大事なライブのときに――"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ううん。ライブはまたあるし、\nぜんっぜん、大丈夫だよ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "母",
+      "text": "経過を観るから、\n1週間は安静にって。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "母",
+      "text": "お母さん、しばらく\n病院に通うことになるから――"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん、大丈夫。家のことと、\n汐莉のことは私に任せて。"
+    },
+    {
+      "index": 22,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "お姉ちゃん。アイドルの学校って、\nどんな授業があるの？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "普通の授業のあとに、\nレッスンの時間があるんだよ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "レッスンって、どんなことするの？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うーん。歌を歌ったり、\nステップの練習とか、いろいろ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "へー。なんか、楽しそーだなー。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "毎日だと、けっこうキツいんだよ。\nすぐ足が痛くなるし――"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（……レッスン、休んじゃった）",
+      "inner_voice": true
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（最近は、ほとんど毎日、\n追い込みレッスンしてたから）",
+      "inner_voice": true
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……メッセージ、溜まっちゃってる。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "生徒会のお仕事、大丈夫かな……"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "『お父さんは大丈夫かい？\n授業のノート、あとで送るよ』"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『ご家族が大変だったわね』"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『生徒会の仕事は私たちに任せて、\n体と心をしっかり休めてちょうだい』"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "『莉波お姉さまの分のお仕事は、\nわたくしがしっかり引き継ぎますわ』"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "星南会長、千奈ちゃん……"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "……お姉ちゃん？\nいま、玄関鳴らなかった？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……え？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ほんとだ。荷物かな……？"
+    },
+    {
+      "index": 44,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "どなたですかー……って、"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――ええっ、\n{producer}くん！？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "遅くなってすみません。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "飛行機のチケットが、\nなかなか手配できず……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "こ、こんな田舎までわざわざ！？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――当然です。\nあなたのプロデューサーなので。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "えっと、お姉ちゃん……？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "その人ってもしかして……"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あ、うん、私の――"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "彼氏さんだああああああっ！"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ち、違うよっ！\n{producer}くんは私の――"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "弟くんだよ。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "…………え？"
+    },
+    {
+      "index": 58,
+      "type": "choice",
+      "text": "プロデューサー\nです"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "えええええええええっ！？"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "session": "bsauto_tsubame_20",
+  "share_id": "tsubame_20",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:11.697689+00:00",
+  "line_count": 67,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん。\n『NEXT IDOL AUDITION』、\nお疲れ様でした。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……本当に、疲れたな。\n精根尽き果てるとはこのことか。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自分のレッスンに、後輩の指導、\n対極月学園の戦略考案、"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "営業やライブ、オーディションに、\n通常の授業や生徒会業務――"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まさに{八面六臂|はちめんろっぴ}の活躍でしたね。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私ひとりでやったわけではない。\n貴様や星南と一緒に成し遂げたのだ。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "光栄です。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんは今回、大きく成長しました。\n俺の予測をはるかに超えて。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "おい貴様……私が月花に勝つと\n信じていたんじゃないのか？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん、信じていましたよ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも果たし状を送った当初は、\n流石に厳しいだろうと思っていた。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なぜそんな相手に果たし状を\n送っているんだ貴様は……"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんを成長させるなら、\nそのへんの敵では意味がないんですよ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "現時点では絶対に勝てない。\nそのレベルの強敵を用意したかった。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フン……過程は気に食わんが、\n貴様の目論見は大成功というわけだ。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんの努力あってのことですが、\n結果としてはそうなります。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんは技術的な成長だけではなく、\n理想とするアイドル像も掴みました。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……そうだな。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "これまでは曖昧なままだった。\n曖昧なままで問題なかった。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だが極月の連中を相手にしているうちに\n考えるようになった。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "アイドルとは何なのかを。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "進むべき道を見つけたことが、\n白草月花を超える最後の鍵でしたね。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――改めて、言いますね。\n最高のライブでした、本当に。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "う、うむ……そう何度も褒められると、\n流石に照れ臭いな。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドルを打ち破ったのは、\nまぐれでもなんでもない。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの実力です。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……どうだかな。\n月花のやつが万全だったとは限らん。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だとしても、勝ちは勝ちです。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "まったく実感が湧かんな。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これから周囲の扱いが変わりますよ。\n十王さんに勝った時と同じように。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だとしても、目標は変わらん。\n私はまだ{『一番星』|プリマステラ}ではない。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。夏の『H.I.F』で、\n十王さんに勝ちましょう。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "自信がある。\n今の私は、あいつの隣に立っている。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですね。雨夜さんは今回、\n初星のNo.2という印象を明確に覆した。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フッ、そうだろう？\n今の私は、やつと同格のライバルだ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "頂点であることを強いられた\nあいつの重荷を――"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私も一緒に、背負ってやれる。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "違います。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……なに？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんが勝ったのは白草月花ですよ？\n十王さんよりも格上だ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "世間は『N.I.A』の結果を見て、\n雨夜さんが初星の頂点だと思っている。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ふ、ふざけるな！\n私が星南に勝ったのは一度だけだぞ！？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルが成長する以上、\n評価されるのは直近の結果ですよ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フン……世間は見る目がないようだな。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "確かに直近の実績は私の方が上だ。\n貴様のおかげでな。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありがとうございます。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だが、十王星南の真価は\nこんなものではない。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "必ず『H.I.F』ではさらに成長して、\n私の前に立ちはだかる。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "信頼しているんですね。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "当然だろう？\nやつは宿命のライバルだからな。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それに、『H.I.F』に出場するのは、\nやつだけではない。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "誰もが腕を磨いているはずだ。\n私も、強くなり続けなければならん。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "協力しろ、プロデューサー。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……貴様はやることなすこと\nぶっ飛んでいる大馬鹿者だが――"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それらすべてが私のためであることは、\n……分かっている。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "不器用な私には、貴様の力が必要だ。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろんです。\n加速し続ける暴れ馬の手綱を握る――"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "振り落とされそうで大変ですが、\nこんなに楽しい仕事はない。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "誰が暴れ馬だ！？\n貴様の方が暴れているだろう！？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ、そういえば、果たし状の件の\n説教を忘れていたな……！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、そういうことで。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "待て！　逃げるなプロデューサー！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ど、どうせ明日も会うというのに、\n無駄に逃げ足の速い……"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……さあ{『一番星』|プリマステラ}を獲りに行くぞ、\nプロデューサー。"
+    },
+    {
+      "index": 65,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様がいなければ、\n私は空に輝けんからな。"
+    },
+    {
+      "index": 67,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "session": "bsauto_mao_29",
+  "share_id": "mao_29",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:18.449937+00:00",
+  "line_count": 86,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "麻央先輩、本日はどうぞ、\nよろしくお願いします。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "よろしく、麻央。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "こちらこそ、よろしく。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふたりとも、今日は\n時間をとってくれてありがとう。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いいえ。わたくしたちこそ、\n3年生の先輩にご指導頂けるなんて、\nとっても光栄ですわ！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、誰かに教えることは、\n一番の勉強になるからね。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクもキミたちから、\nたくさん学ばせてもらうよ。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まあ、わたくしたちから……？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "3年生の麻央が、わたしたちに\n学ぶこと、あるかな？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "もちろん。ふたりの活躍は、\n寮でも噂になっているよ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "今回の『H.I.F』の台風の目に\nなるかもしれないって。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そんな噂が！？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "この前、千奈の出てたネットの番組、\n再生数がすごいことになってるよね。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈が奇跡の珍回答を連発した、\nアイドルのクイズ番組。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わ、わたくし、\n真面目に答えただけですわ〜！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、そうなんだけど、\n千奈のリアクションが可笑しくて。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクにも、星南や燕にもない、\n千奈だけの魅力だよ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "麻央、わかってる、ね。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "広も、なんか……\n神秘性っていうのかな？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "不思議な魅力があるって、\nファンがどんどん増えてるよね。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "篠澤さんは、ファンの方々に、\n女神様と呼ばれていますわ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ、じつは最近、\nアイドルの力を自在にコントロール\nできるようになった。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ええ？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……見てて。\nはあああああああああああああ……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……っ！？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "どう？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……えーと。ボクは星南みたいに、\nアイドルのパワーは見えないけど、"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "パワーアップしてるのは、\nなんとなくわかるよ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、楽しみだな。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "今日はふたりのアイドルの魅力、\n勉強させてもらうよ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "よろしくお願いします！"
+    },
+    {
+      "index": 32,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……ふぅ、ふぅ……\nも、もう、限界ですわ〜！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "おっと、大丈夫！？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "はぁ、はぁ……\n麻央、厳しい。好き。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ご、ごめん。ボク、熱中すると、\n周りが見えなくなる癖があって。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふたりとも、入学した頃より、\nすごく上達したよね。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "広も体力がついてきて、\n倒れなくなったし。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふぅ、ふぅ……佑芽と一緒に、\n特訓してるおかげ、かな……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、今日はそろそろ、\n切り上げようか。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "本日はご指導、\nありがとうございました、麻央先輩。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ああ。またよろしく頼むよ。"
+    },
+    {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ふわぁっ！？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ま、まおっち先輩が倒れてる！？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "大変、先生を呼びに行かないと！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ん……清夏、リーリヤ……？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "千奈と広とレッスンしていてね、\nちょっと、クールダウンしてたんだ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そ、そーですか……\nなんかほわほわーってしてますけど。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "平気平気。それじゃ、\nよろしく頼むよ。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "よろしくお願いします！"
+    },
+    {
+      "index": 52,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "やっぱり、清夏は\n足先の表現がとても綺麗だね。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "劇団にもバレエを習ってる子は\nけっこういたけど、\n清夏のが一番綺麗だよ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……も、もー、そういうところ……"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "なにか綺麗に見せるコツがあるのかな？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "んー、そーですねぇ。\n足の甲を意識して、\n指先を開くようにするといいかも。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "足の甲……ん、こんな感じ？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そーそー、いいですよー。\nもー少しいけますか？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ぐ……あ、足つっちゃうかも……"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "無理しないでください、\nあたしに掴まって。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、ありがとう、清夏。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……っ、清夏ちゃんが王子様で、\n麻央センパイがお姫様……！？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "リーリヤ、どうしたの？\n――おいで。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "は、はいっ！"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "（やっぱり、王子様……！）"
+    },
+    {
+      "index": 67,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……驚いたよ。\nリーリヤ、すごく成長しているね。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんと咲季ちゃんに、\nレッスン付けてもらっているんです。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "普段のレッスンのあとに？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい。わたしは、みんなよりも、\n才能がない、かもしれないけど……"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "言い訳には、したくないから。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "リーリヤ……"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（そのひたむきなキミの心が、きっと、\nファンの心に火を灯すんだろうね）",
+      "inner_voice": true
+    },
+    {
+      "index": 75,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さん、お疲れ様でした。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうですか、課題のほうは？"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――はい。後輩のアイドルたちと、\nレッスンさせてもらって、"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "学ぶこと、たくさんありました。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "千奈も広も、清夏もリーリヤも、\nみんな、それぞれの魅力があって、"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "みんな、違う色の光を放ってる。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "前に本で読んだんですけど――"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "{蛍石|フローライト}は、中に含まれる元素によって、\n輝く色を変えるそうです。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "みんなの光を受け取って、\n反射して――"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクらしく、輝いてみせますよ。"
+    },
+    {
+      "index": 86,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

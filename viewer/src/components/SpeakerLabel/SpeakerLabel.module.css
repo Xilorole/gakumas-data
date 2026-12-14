@@ -2,7 +2,7 @@
   line-height: 1;
   font-weight: 700;
   font-size: 0.86rem;
-  color: hsl(var(--spk-hue, 187) 62% 42%);
+  color: hsl(var(--spk-hue, 187) calc(62% * var(--spk-chroma, 1)) 42%);
 }
 
 /* プロデューサー（右寄せ）: 名前も吹き出しと同じく右端へ。 */
@@ -13,9 +13,9 @@
 /* ダーク時は明度を上げる（OS 設定 / 手動 dark の両方） */
 @media (prefers-color-scheme: dark) {
   :global(:root:not([data-theme="light"])) .name {
-    color: hsl(var(--spk-hue, 187) 70% 68%);
+    color: hsl(var(--spk-hue, 187) calc(70% * var(--spk-chroma, 1)) 68%);
   }
 }
 :global(:root[data-theme="dark"]) .name {
-  color: hsl(var(--spk-hue, 187) 70% 68%);
+  color: hsl(var(--spk-hue, 187) calc(70% * var(--spk-chroma, 1)) 68%);
 }

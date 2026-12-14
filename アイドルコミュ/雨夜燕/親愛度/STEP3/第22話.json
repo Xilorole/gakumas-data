@@ -1,0 +1,587 @@
+{
+  "session": "bsauto_tsubame_22",
+  "share_id": "tsubame_22",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:12.183838+00:00",
+  "line_count": 96,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ど、どうした藤田。\n珍しくそんなに慌てて……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "副会長は知ってたんですかぁっ！？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……星南のアイドル引退の件か？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そうに決まってるじゃないですか！！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "…………ああ。\n私は、少し前に聞いていた。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "どうして止めなかったんですか！？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "止めたに決まっている。\nだが、あいつは考えを曲げなかった。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "…………どうして。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "らしくないですよ！\n副会長はそれでいいんですか！？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "会長がアイドルじゃなくなっても！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いいわけがないだろう！\nだが、あいつは私から逃げたんだ！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしは、諦めたくないです！\n会長に、アイドルを続けてほしい！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "藤田……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "副会長！\n協力してくれませんか！？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……………………"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "分かりました。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なぜ貴様が答える！？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さんと協力して、十王さんを\nアイドルに復帰させましょう！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ちょ、待て待て！\n何を勝手に話を進めている！？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あいつの決意は固いぞ。\nそれができたら苦労はしない。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "諦めるのは早いですよ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんなら、十王さんの心に\n再び火を灯せるはずです。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……どうだかな。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "{『一番星』|プリマステラ}をトップアイドルの称号に\nする……それが今のあいつの夢だ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だが、その称号を手にする役目は、\n自分が育成したアイドルに譲るらしい。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あいつはもうアイドルではない。\nプロデューサーとして前を向いている。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんなの、本音なわけないでしょ！！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もちろんプロデューサーとしての夢が\nあるのは嘘じゃないと思いますけど……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "トップアイドルは誰かに譲るなんて、\n《《星南ちゃん》》が言うわけない！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "藤田……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……そうか。\n星南のファンだったな、お前は。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ、エト、それは……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ〜、もう！　そーですよ！\n副会長にも負けるつもりはありません！",
+      "inner_voice": true
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "しかしだな……\n私に何ができると言うのだ？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "随分と腑抜けた問いですね、\n雨夜さん。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "プロデューサー？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "幼馴染の心ひとつ救えないで、\nなにがアイドルですか？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今一度思い出してください。\nあなたが自分で見出した理想を。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……ライブをしろと言うのか？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王さんがアイドルを諦めて、\nプロデューサーに専念した理由は、"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんとの実力差を見て、\n勝てないと判断したからです。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それ自体、懐疑的だがな。\n本当に星南は私に勝てないのか？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "会長は、アイドルとしての能力が\n数値で見えるって言ってましたけど……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ、\nアイドルパワーとかいう戯言のことか。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺は、それが戯言とは思いません。\nでも――数値がすべてじゃない。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルには、数値では測れない魅力\nというものが確かにある。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……そうだな。\n貴様の言う通りだ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私とて、別に星南のアイドルとしての\n技術《《だけ》》に憧れたわけではない。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしも同じです！！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だったら示してやればいい。\n数値以外の、可能性を。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――だからライブ、というわけか。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。十王さんただひとりに向けた、\nライブを開催しましょう。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "数値に表せないアイドルの魅力――\n仮に、『スター性』と呼びましょうか。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……あいつに{希望|それ}を示せ、と？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ちょ〜と、待ったぁ！！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "その役目って、\nあたしでもできますよね！？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。\nもちろん可能性はあります。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だったら、あたしにやらせてください！\n絶対、会長の心を救ってみせます！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では……勝負しましょうか。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ちょっと待て！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんと藤田さん、\nどちらが十王さんの心を救えるか――"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ライブで対決して決めましょう。\nそれなら文句ないですよね？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はい！\nやってやりますよ！！"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "おい！　勝手に話を進めるな！"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "じゃあ、やりたくないんですか？"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "む…………"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "幼馴染を救う役目を、\n藤田さんに任せてもいいんですか？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いや、それは……"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そこで迷ってるような人には、\n負けませんから！"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ええい、分かった！"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南のヒーローになる役目を懸けて、\nライブをしようじゃないか！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そ〜来なくっちゃ！"
+    },
+    {
+      "index": 75,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――それで、どう戦う？\n今の藤田はかなり厄介だぞ。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。彼女は『N.I.A』を経て、\n成長しています。油断は禁物です。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それと、もうひとつ言っておきますが、\n勝つだけでは意味がない。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なんだと？"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大事なのは、そのライブで\n十王さんの心を救えるかどうか、です。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうじゃなかったら、\n負けても納得できないでしょう？"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "確かにな……\nでは、どうする？"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今の雨夜さんなら、《《限定条件下》》で\n『スター性』を発揮できるはず。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "もったいぶらずに言え。\n限定条件下とは、なんだ？"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――誰かを助けたいという気持ちが、\n雨夜さんを強化します。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "四音の時のように……か？"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの時のあなたには、\n説明できない魅力が備わっていた。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは『スター性』の一種です。\n今回も条件は一致します。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だが、『N.I.A』のライブでは、\n星南の心を救えなかった。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あれは十王さんに向けたライブでは\nありませんからね。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "{標的|ターゲット}が違うということか？"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王さんの最大のファンである雨夜さん\nだからこそ、届けられるものがある。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "というわけで、\nまずは発動条件を整えます。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……分かった。\nまずは貴様の指示に従おう。"
+    },
+    {
+      "index": 96,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "session": "bsauto_saki_13",
+  "share_id": "saki_13",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:42.125704+00:00",
+  "line_count": 44,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー、現状を共有させて。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "最近の活動を通じて、\n順調にファン投票数が伸びているわ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "卑下も誇張もなく、わたしは\nベストを尽くせていると思う。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だけど……このままじゃ\n佑芽には勝てない。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あの子のアイドルとしての実力は、\nわたしよりもず〜っと上なんだから。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "前回の勝負のときと、姉妹の\n実力差は変わっていないと思います。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふんっ、そりゃあね！\n必死に食らいついているもの。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だけど、あの勝利は……"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "まぐれとは呼びたくないけど……\nいつでも出せる力じゃない。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "どうして勝てたのか、\n自分でもわからないの。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だから……なんとかしないと。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "格上のライバルに勝った\nあの日のわたしを……"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "何度でも、出せるように。\nいいえ……それじゃ足りない。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あの日の自分を、超えなくちゃ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、このままベストを\n尽くす日々を続けましょう。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ファンを増やし『N.I.A』ランキングを\n伸ばし、人気アイドルになりましょう。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それで……いいのかしら。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたし自身のなにかが、\n変わるわけじゃ……ないのに。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "変わりますよ。目に見えないだけで。\n咲季さん向けに言うなら……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ファンの皆さんは、アイドルにとって、\n外付けの筋肉のようなものなんです。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……なにその変なたとえ。\nもう……笑っちゃったじゃない。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――なら、《《筋トレ》》をがんばらないとね。"
+    },
+    {
+      "index": 23,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そういえば、プロデューサー。わたし、"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "他の学園のアイドルたちについて、\nよく知らないのよね。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "オーディションで競い合ってみて、\n興味が出てきましたか？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "まぁね。油断できない相手……\nだとは思う。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしに勝ちうるようなヤツが\nいるなら、知っておきたいわ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これを。他校の調査レポートです。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ありがとう。ふふん、\nさすがわたしのプロデューサーね。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふむふむ〜、わたしのライバルに\nなりそうな強敵は――"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "極月学園の生徒が多いのかしら。\n確か……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "複数のプロダクションが出資して\n設立した新しいアイドル養成校よね。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "理事長は961プロの社長でもある\n黒井崇男氏。彼が才を認めたという、"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "極月学園の精鋭とは『N.I.A』で\n幾度も戦うことになるでしょう。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "へえ……ずいぶん高評価じゃない。\nあなたがそこまで言うなんて――"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "面白くなってきたわ。『N.I.A』……\n改めて、一筋縄じゃいかないみたいね。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "相手にとって不足なし！　まとめて\n成長の糧にしてやろうじゃない！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……なに笑ってるのよ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんと出会ってから……\nずっと苦境に立っているのに。"
+    },
+    {
+      "index": 41,
+      "type": "choice",
+      "text": "楽しいな、と"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……わたしもよ、プロデューサー。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "楽しみましょう、このピンチを！"
+    },
+    {
+      "index": 44,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

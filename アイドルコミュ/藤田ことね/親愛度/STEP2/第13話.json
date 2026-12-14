@@ -1,0 +1,519 @@
+{
+  "session": "bsauto_kotone_13",
+  "share_id": "kotone_13",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:55.485375+00:00",
+  "line_count": 85,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "会長、プロデューサーの出張について、\nなにかしってますよね？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私のことは……\n星南と呼んで頂戴、ことね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……星南会長。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "星・南。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "…………星南先輩。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "まぁいいでしょう。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサーの出張について……\n……だったわね。"
+    },
+    {
+      "index": 8,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田家の家計に、\n不自然な点があったんです――……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "しかし、\n詳細な足取りまではつかめず――……"
+    },
+    {
+      "index": 11,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――秘密よ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えぇ〜〜〜！　ずるいですよぉ！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……プロデューサーも、\n『言えない』と言っていたでしょう。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "でもぉ……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そう長く話したわけではないけれど……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたのプロデューサーは、\nすごい人よ。なにせ、この私に……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことねを手に入れるのを\n諦めさせたのだもの。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ふたりがどんな会話をしたのか、\n怖くて聞けないんですけど！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "勝負をしたのよ――どちらがより、\n藤田ことねを愛し、導けるのかを。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "聞いてないのに話し始めるしぃ！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "やめてくださいよー、本人のいない\nトコで気持ち悪い勝負すんのぉ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "途中までは接戦だったのよ？\nプロデュース{計画|プラン}だって――"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だから聞きたくないですって！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "とゆーか、プロデューサーが\nすごいのなんて――"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしがイッチバン\nよくわかってますから♪"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なら、信じて待ちなさい。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……はい。そーします。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私からも聞いていいかしら？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサーの方針について……\nあなたはどう思っているの？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "方針って……例のアレですよね。"
+    },
+    {
+      "index": 32,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さんには『N.I.A』を通して、\n一気に実力を付けてもらいます。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{『一番星』|プリマステラ}を獲って、大きく名を上げ、\n残りの半年で学費を稼ぐためにです。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ひぇっ！　こッ――\nこのタイミングでその話しますぅ！？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……フフ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "確かにことねは、私にとっての希望で、\n{『一番星』|プリマステラ}の後継者候補。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "比類なき才と世界一の可愛さを誇る、\n初星学園の救世主。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "だけどそれは、あくまで来年以降の話。\n今年ではないの。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "彼女の成長のためになら、\nどんな協力も惜しまない。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "けれど、勝利だけは譲れないわ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今年の初星学園を背負うのは、\n私……十王星南なのだから。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたの考えがわからないわ――\nいまのことねに勝ち目はない。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "だからこその『N.I.A』への\n参加なのでしょう？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "夏に私を倒す――以外の手段で、\nことねの名を上げる手段。次善の策。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次善の策を用意したことは\n否定しません。しかし……"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さんが順調に成長すれば、\n十分な勝ち目があると見ていますよ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はぇぇッ！？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……さすがに私を……\n低く見積もりすぎじゃないかしら？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そちらこそ、ベストコンディションの\n藤田ことねを甘く見過ぎです。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女は、1年生で\n{『一番星』|プリマステラ}を獲ります。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのままトップアイドルにまで\n成り上がる。――必ず。"
+    },
+    {
+      "index": 53,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "え、えぇ〜っとぉ……プロデューサー\nってば、相変わらず――"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのことを好きすぎて\n目が曇ってんナ〜って。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そう……よね。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だけどあたし、プロデューサーを\n信じるって決めたんで。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だから――――…………"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "言わないの？\n十王星南に、勝ってみせると。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "や〜、重いんですよねぇ……"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……学園一のアイドルに、\n勝てるビジョンが見えない？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そうじゃないんです。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……本人を前にして、\n言い辛いんですけども。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし、十王星南の古参ファンなんで。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "えっ？　……初耳なのだけど。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そりゃ……隠してましたもん。\n古参って、数年前とかじゃないですよ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ちっちゃい星南ちゃんが、\nテレビで踊ってた頃からしってます。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そ、そうっ……あの仕事を……\nみんな忘れているでしょうに……"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "中等部時代、なんの忖度もなく\n下積みやらされてたのも見てきました。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "高等部に進学した星南先輩が――\n一気に駆け上がっていく姿も。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "スッゴイ先輩方を蹴散らして\n{『一番星』|プリマステラ}になるところも。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし、ずっと、見てきました。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……そう。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "空で輝くずっと前から、\n十王星南はあたしの{星|スター}でした。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だから……これを言うの、重いんです。\nすごく、すごく、重くって、怖いです。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "でも言いますね。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし……星南先輩を倒して、\n{『一番星』|プリマステラ}になってみせます！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――――――――――――――――"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（……なんて《《重い》》。彼女の境遇は……\nことねがアイドルを目指したのは……）",
+      "inner_voice": true
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……来年じゃあ、ダメなのね。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南先輩、卒業しちゃって……\nもういないじゃないですか。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "…………受けて立つわ、ことね。\n――――――私のすべてで。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサーの大言壮語を、\n現実にしてみなさい！"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいッ！！",
+      "inner_voice": true
+    },
+    {
+      "index": 85,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

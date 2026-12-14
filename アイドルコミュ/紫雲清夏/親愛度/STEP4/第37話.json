@@ -1,0 +1,561 @@
+{
+  "session": "bsauto_sumika_37",
+  "share_id": "sumika_37",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:07.008459+00:00",
+  "line_count": 92,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――叶ったね、約束。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "最高のライブだったなぁ……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……そうだね。\n本当に、楽しかった。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ここまで来れたんだね、あたしたち。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "たった1年で、約束が叶うなんて……\nびっくりだよね。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ねぇ、清夏ちゃん。\nこれから先は、どうするの？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ぜんぜん考えてなかった。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、理想の自分で在り続けるために、\nこれからも頑張るだけ……かな。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……リーリヤは？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしはね、清夏ちゃんのおかげで……\nちょっとずつ分かってきたんだ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "自分がどんなアイドルになりたいのか。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そっか。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "応援するね、リーリヤのこと。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ありがとう、清夏ちゃん。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤと一緒に頑張った半年間、\nあたし……ほんとに、楽しかったよ。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……うん。\nわたしも……幸せだった。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……あの人が待ってるよ。\n行ってあげなよ、清夏ちゃん。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "え、でも……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしは、後で合流するから。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ありがと、リーリヤ。\n行ってくるね！"
+    },
+    {
+      "index": 21,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっち！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おめでとうございます、清夏さん。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おや、葛城さんは？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "後で合流するって。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですか。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へへっ、あたしたちのライブ、\nどうだった？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最高でした。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本当に……これ以上なく。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "よかった……嬉しい。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それから、ありがとうございます、\n清夏さん。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺のわがままを、叶えてくれて。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どーいたしまして♪"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ちゃんと{『一番星』|プリマステラ}になったよ。\nリーリヤにも……勝てた。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "正直、勝てると思ってなかったんだ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だって、隣で踊ってるリーリヤは、\n本当に頼もしかったから。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤはあたしの隣で、\n眩しいぐらいに、輝いてた。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、あたしも頑張れたんだ。\n……それなのに、あたしが勝った。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっと葛城さんにとっての清夏さんも、\n同じように見えていたと思いますよ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そう、なのかな？\n……そうだったらいいな。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしの方こそ、ありがとう。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤと一緒に『H.I.F』の\nステージに立ちたいってわがまま、"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――叶えてくれたね。\nそして、優勝まで導いてくれた。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "約束しましたから。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ありがとう、Pっち。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "感謝の気持ちが止まらないや。\nあたし今……とっても幸せだよ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしを見つけてくれて、\n声をかけてくれて、ありがとう。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしのことを、諦めないで\nいてくれて、ありがとう。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ずっとあたしを支えてくれて、\n傍にいてくれて、ありがとう。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ふたりで強くなろうって言ってくれて、\nありがとう。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "頼らなくて、抱え込んだあたしを\n助けてくれて、ありがとう。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしを幸せなアイドルに\nしてくれて……ありがとう。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どういたしまして。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも……まだまだ道は続きますから。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "…………うん。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ねぇ……ちょっとだけご褒美を\nもらっても、いいでしょ？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺にできることなら。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "今からちょっとの間だけ、\nあなたはプロデューサーじゃない。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "普段は言えない本当の気持ちを、\nあたしに教えてほしいな。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なるほど……"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へへっ、Pっちの本音を聞ける\nチャンスは逃さないよ〜！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですね。俺の本音か。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……本当は、魔法使いみたいな\nプロデューサーになりたいんだ。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも、そう上手くはいかなくて、\nちょっとずつしか前に進めなくて、"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "君の心に土足で踏み込むことも、\n君の嘘に気づけないこともあった。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……気にしてたの？\nそれは、あたしが悪いのに……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "違う。俺が悪いんだ。\n俺の未熟の証明なんだ。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本当はいつも、この選択が正しいのか\nどうか疑い続けている。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサーなんて向いてないって、\n諦めようと思ったこともある。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あるんだ、Pっちも。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも、心が折れそうになる度に、\n君のライブが俺に勇気をくれた。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "…………そ、そうなんだ。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "君が踊っている姿を見ていると、\nもっと頑張ろうって思える。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のライブを観て、改めて思った。\n魔法使いにはなれなくても――"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "君に相応しい人間になりたい。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へぁっ！？"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……以上です。\n忘れてください。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "…………そ、そっか。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……悪いけど、ぜったい忘れないよ。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしのライブが、Pっちに勇気を\n与えられたんだとしたら――"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――それってさ、あたしが\nなりたい自分になれた証明だもん！"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "教えてくれてありがとね、Pっち！\nめっちゃ嬉しかった！"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……目標達成できたなら、何よりです。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、まだまだ終わりじゃないよ！"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしはもっともっと上手になって、\nもっとたくさんのお客さんの前で、"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "さいっこうのライブをしたいんだ！"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっち、あたしを支えてくれる？"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろんです。"
+    },
+    {
+      "index": 89,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へへっ♪　よ〜し！\n明日からまた、レッスン頑張るよ！"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、これから先もずっとずっと、\nあたしのこと、幸せにしてね！"
+    },
+    {
+      "index": 92,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

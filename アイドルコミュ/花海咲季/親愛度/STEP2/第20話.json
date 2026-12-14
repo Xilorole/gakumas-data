@@ -1,0 +1,454 @@
+{
+  "session": "bsauto_saki_20",
+  "share_id": "saki_20",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:44.092291+00:00",
+  "line_count": 74,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー……ただいま。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おかえりなさい、咲季さん。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "見た？　いままでで一番……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "たくさんの人たちが、\nわたしを応援してくれていたわ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いつの間にこんな……\nじゃ、ないのよね。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "この大会がはじまってからずっと、\nファン投票数に一喜一憂して。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ランキングで競い合ったりもして。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ファンが増えてるって……\nわかってはいた、つもりだった。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ぜんぜんわかってなかったわ――"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こんなにも増えた花海咲季ファンたちの\n前で歌って、どうでしたか？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……泣きそうだった。\nライブ中、ずーっと。……いまも。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ファンは外付けの筋肉で、\n勇気の源で……実力を示す指標で。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "トップアイドルってなんなのか、\n少しだけ……わかった気がする。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "聞いた？　わたしのこと\n『咲季様〜』って。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あいつら……ちょっと前まで、\n敵だったくせに。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "今日はわたしの背を押して……\n佑芽に勝つための力をくれた。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そうよ。わたしが格上のライバルたちに\n勝てたのは……ファンのおかげ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "たくさんのファンと出逢わせてくれた、\nプロデューサーのおかげ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "花海咲季のファンたちが聞いたら、\n皆、違うと言うでしょう。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ファンの応援も、\nプロデューサーの手腕も。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すべて咲季さんの、実力のうちです。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……お礼くらい言わせなさい。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ありがとう、プロデューサー。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ありがとう、わたしのファンたち！！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "見てなさい！　何倍にもして、\nお返ししてやるんだから！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "次のライブで！　次の次のライブで！\nその次だって――……………………"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ねぇ…………プロデューサー。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたし……この大会を通して、\n大切なものをつかんだと思う。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "格上のライバルたちと、劣ったままで\n闘える武器を見つけたと思う。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』への参加が、\n大きな糧になったようですね。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "多くのファンを得、莫大な経験を得、\nアイドルとしての武器を得た。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今回のプロデュースは大成功です。\nなのに、なにか不安なことでも？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "お見通しなのね。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いつまでファンにライブを届けられる\nのか……って、考えちゃって。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたし……佑芽に負けたら、もう、\n二度と立ち直れないのに。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "確信があるの。一度でも負けたら、\nずっと張り詰めていた糸が切れるって。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "せっかく見つけたわたしの武器も、\n砕けて折れて、直らないって。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自分で言っていましたよ。\n一度も負けなければいいと。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "もちろんそのつもりよ！\n絶対に勝ってやるわ！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だけど……ずっと、\n最後まで……続くと思う？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いつかは負けます。必ず。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "はっきり言うわね！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "以前からそう言っています。我々の道は\n同じでも、思惑はズレていると。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "何度負けようと、最終的に……すべての\nアイドルに勝てば、それでいい。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そ〜だったわね。\nそんなふざけたこと、言ってたっけ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "けど、実際どうするのかしら……\nプロデューサー？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "このわたしは、妹に負けたら、\nそ〜れはもう無残な有様になるわよ！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "何度も言うけど――\n絶ッ〜対！　立ち直れないわよ！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "糸が切れて心が砕けて、\n目から光が消えちゃうんだから！"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自信満々に言う台詞ですか。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いいから聞かせて。絶対に負けられない\n勝負に負けて――"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "倒れて起き上がれなくなった\n花海咲季を。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……あなたは、助けてくれる？"
+    },
+    {
+      "index": 54,
+      "type": "choice",
+      "text": "勝手に復活\nするでしょう？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なっ……"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんは、情けない台詞を口に\nしているときが、一番格好良いですね。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……二度と立ち上がれないって……\n言ってるでしょ……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "立てないのなら這ってでも進むのが\n花海咲季です。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "武器が折れようと、魂が砕けようと、\nそのまま闘うのが花海咲季です。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――――――――――――――――"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そしてきっと、《《その方が強い》》。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんの心配もしていません。万が一、\n億が一、花海咲季がそこで終わるなら。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一緒に終わりましょう。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……本気で言ってる？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "花海咲季以上のアイドルはいない。\n夢を続ける意味がない。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "…………っとに。\n信頼が重いったら。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "自分でも知らなかったわ――……\nわたしって、そんなやつなのね。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ、そんなやつなんです。\n敵じゃなくて本当によかった。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……わたしもよ。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたが敵じゃなくて、\n本当によかった。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたと最初に出逢ったアイドルが、\nわたしでよかった。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー。あなたは、\nわたしのベストパートナーよ。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "覚悟しなさい！\nもう……逃がさないんだからねっ！"
+    },
+    {
+      "index": 74,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

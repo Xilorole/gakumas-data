@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T18:06:53.152689+00:00",
-  "line_count": 92,
-  "needs_review": 4,
+  "exported_at": "2026-12-14T05:53:54.177021+00:00",
+  "line_count": 90,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -116,8 +116,7 @@
       "index": 20,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……恐縮。……はぁ〜……ふぅ〜……",
-      "needs_review": true
+      "text": "……恐縮。……はぁ〜……ふぅ〜……"
     },
     {
       "index": 21,
@@ -165,13 +164,6 @@
       "index": 28,
       "type": "scene_transition",
       "text": ""
-    },
-    {
-      "index": 29,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "もちろん。あなたは……とても誠実に\n答え",
-      "needs_review": true
     },
     {
       "index": 30,
@@ -266,8 +258,7 @@
       "index": 45,
       "type": "dialogue",
       "speaker": "広",
-      "text": "素敵な歌詞だとは思ってた、けど。\nあまり気にしたこと、なかった。",
-      "needs_review": true
+      "text": "素敵な歌詞だとは思ってた、けど。\nあまり気にしたこと、なかった。"
     },
     {
       "index": 46,
@@ -309,13 +300,6 @@
       "type": "dialogue",
       "speaker": "広",
       "text": "『わたし』は『アイドル』の\n一構成要素にすぎない……"
-    },
-    {
-      "index": 53,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "あなたは、そ",
-      "needs_review": true
     },
     {
       "index": 54,

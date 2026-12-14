@@ -1,0 +1,416 @@
+{
+  "session": "bsauto_saki_1",
+  "share_id": "saki_1",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:40.887553+00:00",
+  "line_count": 68,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "事前情報はこんなところか……\nよし、スカウトに行こう。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あらっ、プロデューサー科の人が、\nわたしに御用？"
+    },
+    {
+      "index": 4,
+      "type": "choice",
+      "text": "あなたをプロデュースさせてください"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "もー、その台詞は聞き飽きたわ。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ま、仕方ないけどね！　わたしが\n魅力的すぎるのが悪いんだから！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたのことは調べてきました。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "役に立てるはずです。\n他のプロデューサーよりも。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ほんとにー？　じゃあ、質問ッ！\nなんでわたしをプロデュースしたいの？"
+    },
+    {
+      "index": 10,
+      "type": "choice",
+      "text": "可愛いから"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わ、わかってるじゃない！"
+    },
+    {
+      "index": 12,
+      "type": "choice",
+      "text": "美しいから"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "えへへ……ま、まぁね〜〜〜〜♪"
+    },
+    {
+      "index": 14,
+      "type": "choice",
+      "text": "学業成績が\nいいから"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふへっへへへ……♡"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "………あなたに決めちゃおっかな。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、この書類に判子を。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "うん！　拇印でいい？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――ん？　って、ちょ、ちょちょちょ、\nちょぉ〜っと待ったぁ！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なにか？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なんかよくわからないけど\nダマされている気がするわ！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんなことは。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なくても！\nもう少しだけ試させなさい！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうぞ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "運動神経抜群、容姿端麗、学業優秀！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "入学試験で首席を取って\n向かうところ敵なしのこのわたし！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "{花海咲季|はなみさき}には悩みがあるわ！\nそれはなに！？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "本当にわたしのことを\nわかってるなら、答えてみなさい！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……あなたは、負けず嫌いな人だ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そのとおりよ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とてもとてもとてもとても、\n負けず嫌いで――"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自分が一番でなければ\n気が済まない人だ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "うんうん、合ってる合ってる。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勝つための努力を惜しまず。結果、\n多くの競技で成果を残してきた人だ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そうね。――で？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんなあなたはいま……\n『このままでは負ける』と思っている。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……は？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……………………なんですって？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なぁんですってぇ〜〜〜〜〜〜〜〜！！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "このわたしが！！\nこの花海咲季が！！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そんな弱気なことを\n考えてるっていうの！？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうです。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "………………！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふんっ、大当たりよ！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "本当に……わたしのことを、\nよく調べてきたのね。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしは勝つのが好き！\n負けるのが大ッ嫌い！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だけどこのままじゃ、\n絶対に負けたくない相手に――"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "絶対に負けたくないことで、\n負けちゃうの！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなた――いいえ、プロデューサー。\nわたしは、どうすればいいのかしら？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですね……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたは多才な人だ。\nたとえばアイドル以外の道も――"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ベーっ！　イヤよ！\n夢ができたんだもの。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "世界一のアイドルになる\nって決めたんだもの。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だから、もう逃げない。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "負けるとわかっていても？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "うんっ！　文句ある？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――――いいえ、まったく。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなた、わたしの\n役に立てるって言ったわよね？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ならさ、\n悪あがきに付き合ってくれない？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お断りします。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふぇっ！？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたに弱気は似合いません。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勝つための手伝いなら、喜んで。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ぐぬぬ……！　このわたしに対して……\n言ってくれるじゃない！"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いいわ！　今日からあなたは、\nわたしのプロデューサーよ！！"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "見てなさい！\nぜ〜ったいに勝ってやる！"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしはあの子の、\nお姉ちゃんなんだから！"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "熱い想いに負けないよう\n全力でサポートしよう！",
+      "in_flashback": true
+    }
+  ]
+}

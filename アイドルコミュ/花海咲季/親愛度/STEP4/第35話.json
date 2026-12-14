@@ -1,0 +1,357 @@
+{
+  "session": "bsauto_saki_35",
+  "share_id": "saki_35",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:48.043770+00:00",
+  "line_count": 58,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さん。ついにこの日が来ましたね。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしたちが、夢を叶える日よ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "………………………………………………"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふふ……どうしたの、黙っちゃって。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "思い返していました。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたと出逢ってから、\nいままでのことを。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いつもはわたしの台詞なのに、\n今日は先に言われちゃった。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "たまにはいいでしょう？\nやり返しても。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そうね、許してあげる。じゃあ聞くわ。\nわたしとの日々、どうだった？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたは――……"
+    },
+    {
+      "index": 11,
+      "type": "choice",
+      "text": "とんでもないアイドルでした"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あら、どういう意味？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺の夢を、二度も塗り替えてしまった。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "二度目は……"
+    },
+    {
+      "index": 15,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プランをすべて破棄します。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あの日のことね。……一度目は？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はじめて会った日のことを……\n覚えていますか？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "何度目かしら、このやり取り。\nもちろん、覚えているわ――……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "何度も、何度も……思い出して。\nそのたびに、発見があるの。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いまならわかる。\nあなたの手が震えてたこと。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "素のあなたよりもずっと、\n声が固かったこと。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたって……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしが、会ったばかりのころに\n思っていたような、\n完璧ですごいプロデューサーじゃあ、"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なかったわね。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "気付かれてしまいましたか。\n実はそうなんです。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "担当アイドルに、\nよく思われたいばかりに、\n思い切り背伸びをしている……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ちょっぴり執着の強い、\nただのプロデューサーなんです。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ちょっぴり？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ、ちょっぴりだけ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ほんとにぃ〜？　ほんとうは？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はは、《《このくらい》》……いいや、\n全身で表現しても足りません。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "うわ……そんなになんだ。\nあっ、そう……ふふふ……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そんなにたくさん……\nどこでひろってきたの？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたとはじめて会ったあのときです。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よく調べてきたはずだったのに……\n間近で見たあなたは……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "予想よりも、素敵だった？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。予想よりも、ずっと強がりで、\n切実で……必死でした。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この手でトップアイドルを育てたい。\nかたく誓った俺の夢は……\n花海咲季《《で》》塗りつぶされてしまった。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……そう。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それで、わたしは……\nあなたにとって。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "生涯でただひとりの、担当アイドルに\nなっちゃったんだ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あれは失言だと、プロデューサーなら、\n誰もがそう言うでしょうね。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "担当アイドルに、\n不要な重荷を背負わせたと。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "違うわ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたがわたしにかけてくれた想いは、"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "アイドルを輝かせる、\n期待っていうのよ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "夢を見せた責任、とってあげる。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "もう強がりじゃない。\n悪あがきでもない。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "無敵のトップアイドルを目指した\n花海咲季も。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたと共に不敗を歩んだ花海咲季も。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "妹に負けて泣き続けた花海咲季も。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いままで歌ってきた楽曲も。\nファンからもらった想いも。\n積み重ねてきたなにもかもが……"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ぜんぶここにある！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "見ていなさい――――"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "トップアイドルの誕生を！！"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

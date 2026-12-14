@@ -1,0 +1,460 @@
+{
+  "session": "bsauto_saki_28",
+  "share_id": "saki_28",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:46.057332+00:00",
+  "line_count": 76,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー！　準備はいいかしら？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "冬の『H.I.F』に向けた\nミーティングをするわよ！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろんです、咲季さん。\nさっそくはじめましょう。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "まずはここまでのおさらい。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "夏の『H.I.F』で、\nわたしは佑芽に敗北した。"
+    },
+    {
+      "index": 6,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "花海佑芽は、ついに花海咲季を\n追い越して――"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "本物のアイドルになった。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "十王星南さえも撃破して……\n学園一のアイドル、\n{『一番星』|プリマステラ}になった。"
+    },
+    {
+      "index": 10,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "現在、花海佑芽さんは\n世界中のアイドルファンから、\nこう認識されているようです。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドルの領域に\n足を踏み入れたと。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "えへへ〜♡　自慢の妹よ！\n佑芽……本当にすごい……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "けどね、あの子が羽ばたいていくのを、\n黙って見ているなんてできないわ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしはあの子の、お姉ちゃんで……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ライバルだもの！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "従来のプランをすべて破棄し、\nもう一度挑むために、\n準備をしてきましたね。"
+    },
+    {
+      "index": 18,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロジェクト{『星屑』|スターダスト}を発動するわ！"
+    },
+    {
+      "index": 20,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "星南や燐羽と同盟を組んで……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "打倒{『一番星』|プリマステラ}を掲げ、\n特訓に励んできた。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "星南はトップアイドルとして復権して、\nわたしは――"
+    },
+    {
+      "index": 24,
+      "type": "choice",
+      "text": "限界を超えた"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……いまなら、もう一度、\n{『一番星』|プリマステラ}に挑む資格があるかしら。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "弱気なことを。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたの前だもの。\nもう、強がったりしない。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "聞かせて。いまのわたしは……\nあの子に届く？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろんです。つい先日、\n証明したばかりでしょう。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "花海咲季は、歴戦のプロアイドルが相手\nだろうと渡り合える。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そうね、わたしは、\nわたしの限界を超えた。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "もう伸びないって悩んでいた\nあの頃よりも、ずっと強くなったわ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――まだ足りない。届きはしても、\n勝てはしない。そうでしょう？"
+    },
+    {
+      "index": 34,
+      "type": "choice",
+      "text": "はい"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "はっきり言うじゃない。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの前でごまかす必要はない。\nいまの咲季さんは、\n歴代{『一番星』|プリマステラ}にも負けはしない。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでも、依然として『H.I.F』の\n優勝候補ではありません。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "{『一番星』|プリマステラ}花海佑芽と、\nトップアイドル十王星南の一騎討ち。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "世間では、\nそうみなされているでしょうね。\n実際、このままだとそうなるわ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "状況確認は終わりよ。\nプロデューサー――"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "さあ、どうしましょうか？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "楽しそうですね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いいえ……怖いし、苦しい。\n……油断したら、涙が出そう。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だけど、もう、迷いはない。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたがいるもの。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしを応援してくれる、\nファンがいるもの。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "約束したでしょう。あなたの選択を、\n正解にしてみせるって。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしはわたしの意志で、\n『やる』って決めた。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いまはもうどこにもいない、\n『無敵の花海咲季』に勝つって決めた。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なら、笑って進むしかないじゃない。\nそれがベストを尽くすってことよ。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでこそ――不屈のアイドルです。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勝たせてみせます。今度こそ。\n俺のプロデュースで！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それでこそ、わたしの相棒よ！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "さぁ、{『選抜試験』|セレクション}が始まるわ！"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "新たなトップアイドルと、\n最強の{『一番星』|プリマステラ}が揃った\n今冬の『H.I.F』は、"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "夏よりずっとハイレベルな\n大会になるでしょう。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "{『選抜試験』|セレクション}だってきっと同じ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だからこそ、わたしにとって\n最高の追い込みレッスンになる！"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いまのままじゃ勝てないのなら、\n本戦までに勝てるようになるだけよ！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さん。またしても……\nプロデューサーの台詞を……\nほとんど言ってしまいましたね。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なに言ってるのよ！　こんなのは\n当たり前の前提じゃない！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "さ、続きをどうぞ♪"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まったく……あなたというひとは……\nでは、お伝えしましょう。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "我々は、本戦までに、具体的に\nなにをして、なにを成すのか。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『無敵の花海咲季』になくて、\nあなたにはあるものを鍛えます。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あいつにはなくて、わたしにはある。\nそれって――……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あぁ、わかったわ。簡単なクイズね。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "最高のパートナーである……\nあなたのことでしょう？"
+    },
+    {
+      "index": 69,
+      "type": "choice",
+      "text": "いいえ"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺が共にいる以上、《《そうではない》》\n花海咲季に負けるわけにはいきません。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "我々が共に育ててきた楽曲、\n『Wildest Flower』は、"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "当初のプランで準備していた楽曲とは\nもはや別物。つまり――……"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "『Wildest Flower』こそが、\nわたしがわたしである証。\nあなたと共に在るわたしの証。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "『不屈の花海咲季』の歌。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "この楽曲を鍛え上げて――\nもう一度頂点へと挑むわ！"
+    },
+    {
+      "index": 76,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

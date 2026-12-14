@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:07.122494+00:00",
+  "exported_at": "2026-12-14T05:53:57.119924+00:00",
   "line_count": 72,
-  "needs_review": 4,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -17,8 +17,7 @@
       "index": 2,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "――いけませんわ、花海さん。",
-      "needs_review": true
+      "text": "――いけませんわ、花海さん。"
     },
     {
       "index": 3,
@@ -77,8 +76,7 @@
       "index": 12,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "大舞台であんなことを\n言い放った『{一番星|プリマステラ}』は、\n歴代ではじめてでしょう。",
-      "needs_review": true
+      "text": "大舞台であんなことを\n言い放った『{一番星|プリマステラ}』は、\n歴代ではじめてでしょう。"
     },
     {
       "index": 13,
@@ -334,8 +332,7 @@
       "index": 57,
       "type": "dialogue",
       "speaker": "広",
-      "text": "――今夜だけ。",
-      "needs_review": true
+      "text": "――今夜だけ。"
     },
     {
       "index": 58,
@@ -395,8 +392,7 @@
       "index": 67,
       "type": "dialogue",
       "speaker": "広",
-      "text": "――トップアイドルになる、よ。",
-      "needs_review": true
+      "text": "――トップアイドルになる、よ。"
     },
     {
       "index": 68,

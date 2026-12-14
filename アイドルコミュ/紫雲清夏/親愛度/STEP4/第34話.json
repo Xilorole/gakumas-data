@@ -1,0 +1,428 @@
+{
+  "session": "bsauto_sumika_34",
+  "share_id": "sumika_34",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:06.255514+00:00",
+  "line_count": 70,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "text": "『H.I.F』本戦当日。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "つ、ついに……！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "当日、だね……\n流石に緊張してきた〜。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "今日、すべての結果が出るんだね……。\n約束を叶えられるかどうかも。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "お、おなか痛い……。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ちょ、リーリヤ！\nリラックスリラックス！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あら、『REVERSI』じゃない。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "会長！？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ラ、ラスボス……！？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……ラスボス、良い響きね。\n確かに……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "世間を味方につけたあなたたちは、\n物語の主人公なのでしょう。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "でも、残念ながら、その物語の結末は\n悲劇になってしまうわ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なぜなら、私が四連覇するからよ！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……そうはさせません。\nだって、ハッピーエンドが好きなので。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "会長に勝って、あたしたちは\n優勝しますよ！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……清夏、リーリヤ。正直に言えば、\nあなたたちはノーマークだった。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "能力はあっても、やる気が薄い。\nやる気はあっても、能力が足りない。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "正反対なふたり……モノになるのは、\nきっと私が卒業した後になる。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そう思っていたけれど……\nたった1年で、ここまで来た。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それは、Pっちのおかげです。\nあたしたちだけじゃ無理でした。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……そうみたいね。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私とはプロデュース方針が違うけれど、\n先輩として尊敬しているわ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――何をしている、星南。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あら、燕。あなたに勝った期待の星たち\nと話をしていたのよ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あっ、副会長！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ようやく本戦だな、紫雲。\nこの日を楽しみにしていたぞ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南を超え、お前たちにも勝つ！\nやることはそれだけだ！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ、気合が入っているわね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "優勝するのは、あたしたちですよ！\nね、リーリヤ！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うん……！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "星南センパイも燕センパイも、\nすごいアイドルだって分かってます。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それでも、わたしたちは負けません！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ククク……良い度胸だ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ、本番を楽しみにしているわ。"
+    },
+    {
+      "index": 36,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "おっはよ〜、Pっち！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おはようございます、清夏さん。\n気合十分といった雰囲気ですね。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うん！\nさっき、会長たちと話してたから！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ところで、葛城さんは？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ちょっとひとりで集中したいって。\n……気を遣ってくれたのかも。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なるほど。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "今から本音を言うね。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "昨日は、怖くて眠れなかった。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "もうなにも怖くないって……\nこの間まで、そう思ってたのに。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なりたい自分を見つけて、\nやっと『H.I.F』に挑めるのに……"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "失敗したら、どうしよう。\n約束、叶えられなかったらどうしよう。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そんなことばかり頭の中を巡って、\n今もちょっとだけ手が震えてる。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたし、ちゃんと変われてるのかな？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。\nもう、あの時の清夏さんではない。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "こんなに怖がってるのに？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでも、あなたは今ここにいる。\n怖がりながらも、前を向いている。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "人はそれを勇気と呼びます。\n恐怖がなければ、勇気は生まれない。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "他者を勇気づけられるのは、\n恐怖を持っている人だけです。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そっか。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そして、あなたはひとりじゃない。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そう言ってくれると思ってた。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "じゃあさ、ちょっとだけでいいから。\n手、握ってくれる？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……………………"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ふふっ、ありがと。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うん……なんか、大丈夫になってきた。\n勇気が出たって言うのかな？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたし、支えられてばっかりだね。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やりたいことをやっています。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん、分かってる。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、あたしも、あたしが\nやりたいことをやるね。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……清夏さん。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なに？"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "頑張れ。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん！！"
+    },
+    {
+      "index": 70,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

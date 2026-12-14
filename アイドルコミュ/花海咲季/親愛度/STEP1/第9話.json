@@ -1,0 +1,511 @@
+{
+  "session": "bsauto_saki_9",
+  "share_id": "saki_9",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:50.011522+00:00",
+  "line_count": 84,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いよいよ\n勝負の日がやってきましたね。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "調子はいかがですか、咲季さん。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "も、もももも、モチロン！\n万全にききき、決まってるわっ！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まったくそうは見えませんが。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "フフフフ…………"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "こんなに勝機の薄い状況で、佑芽と\n勝負するのは……生まれて初めて。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "見てよ。手……震え、止まらない。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……あの子、いつも、\nこんな気持ちだったのかしら。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あー怖い……怖い、怖いわ……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "もしも負けたら、わたしはもう……\n頼れるお姉ちゃんじゃなくなっちゃう。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あの子はわたしなんか追い抜いて、\n夢に向かって走っていって……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "負けたやつへの興味は失せて……\n二度と振り向いてくれなくなる。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "もうダメよ……\nなにもかもおしまいだわ……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "前言撤回します。\n万全のようですね。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "どこ見て言ってるのよ！！！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん、あなたの笑顔を。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふんっ！\n笑うしかないでしょ、こんなの！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "すごく怖くて……泣きそうで……\nでも、同じくらい嬉しいんだから。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さん。\nあなたを、ずっと見てきました。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いつも自信満々で、必死に弱気を\n押し殺して、虚勢を張り続けて……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "妹への見栄と意地でここまできた、\n負けず嫌いで情けない、姉の姿を。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "大事なステージ直前に、\nぼろくそ言ってくれるわね！！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "感動していたんです。\n今日のあなたは、いままでで――"
+    },
+    {
+      "index": 24,
+      "type": "choice",
+      "text": "一番強い"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なにそれ、意味わかんない。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……でも、ありがと。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー、そこで見ていて。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "このわたしの、一世一代の悪あがきを！"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽！　今日もわたしの勝ちよっ！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ぬぐぅぅうぅぅ〜〜〜〜〜〜〜〜！！\n今度こそ勝てると思ったのにぃ〜〜っ！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あまぁい！　考えが甘すぎるわっ！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "この超天才美少女アイドル花海咲季が、\n妹に負けるわけないでしょ！！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "は〜〜〜っはっはっは！\nあ〜〜〜っはっはっはぁ！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ぐや゛じすぎるぅ〜！！！\nそんなに勝ち誇ることないじゃん！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふっ、ふふふっ……\n勝者の特権を味わっているだけよ！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あーっ楽しいわ！　佑芽の自信を\n叩き潰すの、す〜っごく楽しい！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "性格わるぅうぅ〜〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……でも。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃん、やっぱりすごい。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "当然でしょ？\nあなたのお姉ちゃんだもの。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うん……次こそは負けないからね！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "今日よりずっとすごいあたしになって、\nリベンジしてやるぅ！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あらそ。ふふ、期待してるわ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "べーっ！！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふぁぁ〜〜〜〜〜〜〜〜〜〜。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "勝て……………たぁ…………っ。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れさまでした、咲季さん。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……プロデューサぁ……わたし……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "歌も、ダンスも……なにもかも、\nぜんぶ佑芽に負けてたわよね。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……なんで勝てたんだろう？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルの実力は、技術や外見のみで\n決まるものではありません。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "他のすべてで負けていても、\nたった1つの要因で覆ることもある。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いままでのわたしと、いまのわたし。\nなにがどう違うっていうの？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "1つだけ\n言えることがあるとするなら。"
+    },
+    {
+      "index": 64,
+      "type": "choice",
+      "text": "今日はあなたの方が、\n魅力的なアイドルだった"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そ、そうっ……わたしの方が……"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……あまり覚えてないの。ひたすら\n必死に……悪あがきをしただけで。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "我ながら無様な勝利だったわ。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勝ちは勝ちです。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "成長途上のライバル相手に、\nギリギリの辛勝でしたが。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ねぇプロデューサー？　わたしを\n慰めてるの？　それとも煽ってる？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "両方です。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "もう！"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次は、より厳しい戦いになります。\n奇跡を起こさねば勝てないほどの。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そーね。勝てば勝つほど、\nわたしの勝ち目は薄くなっていく。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……H.I.Fでぶつかる頃には、\nどうなっているかしら。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まだ、一度も負けない\nつもりですか？"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふふん、もちろんよ。一度でも\n負けたら、立ち直る自信ないもの！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自信満々で\n情けない台詞を言いますね。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサーは、\nそういうわたしがいいんでしょ？"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……咲季さんは、言いましたね。\n自分は早熟で、妹は大器晩成なのだと。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ええ。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ふと思ったんです。このまま大金星を\n獲り続ければ、どうなるだろうと。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もしかすると、あなたこそが……"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ばかね！　先のことなんて\nわかるわけないじゃない！"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ですね。\nだから勝負は面白い。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そういうコトよ、プロデューサー♪"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "一緒に確かめましょう。\nわたしたちの未来を！"
+    },
+    {
+      "index": 88,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今回のプロデュースを振り返ろう。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いい勝負だった。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんはアイドルとして、\nさらに大きく羽ばたくだろう。"
+    },
+    {
+      "index": 92,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

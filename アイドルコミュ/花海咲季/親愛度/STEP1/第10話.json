@@ -1,0 +1,532 @@
+{
+  "session": "bsauto_saki_10",
+  "share_id": "saki_10",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:41.130398+00:00",
+  "line_count": 88,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さん。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……………………なに？\n……気が散るんだけど。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日は日曜日で仕事もなく、\n完全オフだとお伝えしたはずですが。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なぜそんな……\n鬼気迫る形相で勉強を？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "………うっ……うぅっ……ひぐっ……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……昨日、期末試験の結果が\n掲示されたでしょう？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "実技抜きのテスト結果が\n一覧できるあれですね。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それが……いったい……？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふぐぅぅ……！！\n聞いてよプロデューザぁー……！"
+    },
+    {
+      "index": 10,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あっ！　佑芽ぇ〜、何位だった？\nまさか追試じゃないでしょうね〜？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふふっ、\nもしそうならわたしが教え――――"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "え！？　広ちゃんが1位なの！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "そうみたい。…………佑芽に、\nちゃんとやれって言われたから。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "がんばった。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "すっご〜〜〜〜〜〜〜〜〜〜い！\nお姉ちゃんに勝っちゃうなんて！！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "！？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そうだっ！　お願い広ちゃん！\nいまから勉強教えて！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "追試を1回でクリアしたいんだ〜！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "いいよ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ありがとう〜♪\n――あれ、お姉ちゃん？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "あ、2位の人だ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "にっ……！？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃん！　あたしこれから、\n広ちゃんに勉強教えてもらうんだ〜。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そ、そう。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ばいばい、2位の人。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "う、う、う……………………"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽ぇ〜〜〜〜〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――ということがあったのよ！！\nぐぬぬぬぅ〜……！　あの女ぁ……！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "敗者の前で勝ち誇るなんてぇ〜！\n人間として最低だと思わない！？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "他人のことを言えませんよね。\nしかしなるほど……それで勉強を。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（自室でやればいいのに）"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ぐすっ……絶対……ぜったい次の\n中間テストでリベンジしてやるぅ……！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さん。少し外に出ませんか？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "えっ……？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "気分転換です。オフの日は、\n頭も休めてもらわないと困ります。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……んん……そうするわ。\nでも、あと少しだけ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "午前中はこのまま続けさせて。\nルーティンだから……ぐすっ。"
+    },
+    {
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ん〜〜〜〜〜っ、いい天気。\n走りたくなるわね！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日は控えてください。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わかってるわ。\n全力で休むのも練習のうちよ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんは、普段、休日になにを？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "午前中は勉強して。午後からは\nなにもせず休んでる。今日と同じね。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "友達と遊んだりは？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "しないわ。誘われたこともない。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……あれ。もしかしてわたしって……\n友達がいない……？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっと誘いにくいからでは？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "鍛練と食事と休憩以外なにもない\n生活を目撃されているでしょうし。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……なんか引っかかる言い方ね。\nまぁでも、納得したわ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "こぉ〜んなに可愛くて賢くて\n性格もいいわたしが、"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "みんなから遠巻きにされているなんて、\nありえないもの！"
+    },
+    {
+      "index": 54,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そういえば……咲季さん、\n大切なことを聞き忘れていました。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたが世界一を目指す理由です。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしたち姉妹の両親のことは、\n知ってる？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "両親ともに有名なアスリートで、\n引退後も各方面で活躍している、と。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ほとんど家に帰ってこないのよね、\nあの人たち。いつも忙しいから。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "祖父母が面倒を見てくれてたんだけど、\n物心ついた頃からずぅーっと……"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしと佑芽は、\nふたりで過ごすことが多かったの。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あの子、昔からわたしに懐いていて、\nわたしのことが大好きで……"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "自分のお姉ちゃんを、\n誰よりもすごいって思い込んでた。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ほら、わたしってなんでもできるし？\n子供にしては、しっかりしてたから。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "逆にあの子は、子供っぽくて、\nあまり器用じゃなかったから。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "よく馬鹿にされてね。いつもわたしが\n怒って、助けて……喧嘩になって。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そんなある日、わたしの悪口を\n言ったやつに、佑芽が怒ったの。"
+    },
+    {
+      "index": 68,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしのお姉ちゃんは、\n世界一すごいんだからぁ！"
+    },
+    {
+      "index": 70,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……まさか……それが？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "妹を嘘つきにするわけには、\nいかないじゃない？"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "嘘を本当にしてやろうって……\nそう決めたの。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それで『世界一のアイドルになる』\nですか。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "紆余曲折あってね。\nこれが最後の悪あがき。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……もしもダメだったら。\nわたしがあの子に負けたら……"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "昔からの勘違いが、ようやく解ける。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そしたらわたしも夢から覚めて……"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽の専属トレーナーでも\n目指そうかしら。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "無理ですね。咲季さんは、\nそんなに潔くありません。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そうそう、わたしってば潔く――\nって、そんな風に思ってたの！？"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さっき泣きながら復讐を誓って\nいたのは誰でしたっけ？"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ぐぬぬ……ったく……弱気でいるのが\n馬鹿らしくなってくるったら。"
+    },
+    {
+      "index": 84,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふんっ、そこまで言うなら、\n自分の言葉に責任持ちなさいよ。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だから……その……ようするに……\nいいかしらっ、プロデューサー！"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "諦めの悪いわたしに、\n最後まで付き合いなさいよねっ！"
+    },
+    {
+      "index": 88,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

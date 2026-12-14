@@ -1,0 +1,513 @@
+{
+  "session": "bsauto_lilja_22",
+  "share_id": "lilja_22",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:07.352544+00:00",
+  "line_count": 85,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あれ？　リーリヤ。\nお疲れ〜。こんな時間までレッスン？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんこそ。\n今、ダンスの確認してたよね？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ま、ちょっとだけね！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ちょっとだけ、なんて時間じゃないよ？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うっ…………はい。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ふふっ、一緒に帰ろう？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "（わたしとユニットを組もうって、\n言わなきゃ……！）"
+    },
+    {
+      "index": 8,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "この前の{選抜試験|セレクション}のこと、聞いたよ。\n1位だったんだね。おめでとう。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ありゃ、バレちゃったんだ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "冬の『H.I.F』の出場資格を貰えるまで\n内緒にしようと思ってたのにな〜。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "まーた隠しごとしてる。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そんな目で見ないでよ〜！？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……だって、『N.I.A』優勝に比べたら、\n大したことないし。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤは、すごいよ。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ありがとう、清夏ちゃん。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "（よ、よし、言うぞ……！）"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしもね、ちょっとずつだけど……\n踊れるように、なってるんだ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "まだ不安はあるけど……\n立ち止まったままじゃいられないから。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "………………えっと、"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わ、わたしにできることなら、\n何でも言ってね！？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ううん、大丈夫。\n傍にいてくれるだけで、力になるよ！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だったら……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どしたの？　リーリヤ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……も、もしよかったら、\nセンパイに、相談してみない……！？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "（ま、まずはそこからだよね！）"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……センパイって、\nリーリヤのプロデューサーさん？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うん！　センパイなら絶対、\n清夏ちゃんの力になってくれるよ！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そ、そこまで言うなら……"
+    },
+    {
+      "index": 30,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ど、どうでしょうか！？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいですよ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "え、ホントに？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それなら、しばらくは一緒に\nレッスンをしてもらいましょうか。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "はーい♪\nプロデューサーさん、サンキュ〜！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……葛城さん。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そ、そんな目で見ないでください！\n分かってますから……！"
+    },
+    {
+      "index": 38,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "はぁ、はぁ……どうかな？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "さっき説明した通り、\n現状は《《こんな感じ》》、なんだけど……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（トラウマ克服のきっかけは、\nすでに自分で掴み始めている……）"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（これなら、手助けするだけでいい）"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "な、なんでじろじろ見てるの……？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………センパイ？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……失礼しました。\n少し、考え事をしていまして。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "紫雲さんの現状は承知しました。\nトレーナー陣にも相談して対応します。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ありがとね、助かるよ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでは、本格的にレッスンを\n始めていきましょうか。"
+    },
+    {
+      "index": 50,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "text": "1か月後。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "いえーい、最後まで踊り切れた！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どうどう？　プロデューサーさん。\nあたし、すごくない？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。\n流石ですね、紫雲さん。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でしょ〜！？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "………………むぅ。"
+    },
+    {
+      "index": 57,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤのプロデューサーさん、\nすごいね！"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なんか踊る時、明らかに\n体が軽くなってる気がするし！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うん。\nよかったね、清夏ちゃん。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あれれ？\nリーリヤ、なんか元気なくない？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そ、そうかな？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あっ……心配しなくても、\nセンパイは取らないから、大丈夫だよ？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そ、そんな心配してないよっ！"
+    },
+    {
+      "index": 65,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はぁ、はぁ……。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "う〜ん、ターンのとこ、もうちょい\nキレ出した方がいいかなぁ〜？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "いいじゃないか、紫雲。\n最近はやる気があるようだな。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "いろいろありまして〜！\n引き続き、ご指導よろで〜す！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "葛城は少しミスが多いな。\n紫雲を手本にしてみるといい。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "は、はい……！"
+    },
+    {
+      "index": 73,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "やっぱり、すごいね……清夏ちゃんは。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へへっ♪\nありがと！"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……どうすれば、清夏ちゃんみたいに\nなれるかな？"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしみたいになる必要なんてないよ。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤは、リーリヤでしょ？"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――――――"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "でも、わたしは……"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あなたと一緒に踊りたい。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "…………えと。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "じゃあさ、ダンスレッスン\nもっと頑張ってみる？"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしも手伝うから。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……い、いいの！？"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたし……頑張るね！"
+    },
+    {
+      "index": 87,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

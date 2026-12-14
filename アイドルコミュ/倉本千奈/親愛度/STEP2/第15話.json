@@ -1,0 +1,201 @@
+{
+  "session": "bsauto_china_15",
+  "share_id": "china_15",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:46.607919+00:00",
+  "line_count": 32,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "藍井さん！\nあなたにお話がありますわ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "あ〜ら、初星学園のおちびちゃん\nじゃありませんの。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "わざわざ挨拶にくるなんて殊勝だこと。\nあたくしのサインでも欲しいのかしら？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ、ぜひいただきますわ！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "お〜っほっほっほっほ！　もうっ、仕方\nありませんわね！　1枚だけですわよ♪"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わぁっ、ありがとうございます！\n――ではなくっ！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あ、あやうく本来の目的を\n忘れるところでしたわ。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "藍井さん！　買い占めた\nグッズを返してくださいませ！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "うふふっ――イ・ヤ・デ・ス・わっ♡"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もちろんそうおっしゃると\n思いましたわ。ですがっ！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "こちらには先生から\n授かった秘策がありますの！"
+    },
+    {
+      "index": 12,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生〜！　わたくし、\nどうしたらいいでしょうか〜！？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまから言う通りにお願いすれば、\nきっとお友達になれますよ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "さすが先生ですわ！\nそんな魔法の言葉をご存じだなんてっ！"
+    },
+    {
+      "index": 16,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "ぷぷーっ、秘策だなんて！　どぉ〜ぞ、\nやってみればよろしいですわ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　では――"
+    },
+    {
+      "index": 19,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "………………………………………………"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "…………なにがお望みですの？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（やりましたわ、先生っ！）",
+      "inner_voice": true
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（先生のアドバイス通りにしたら、\nお話を聞いていただけそうですわ！）"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしの望みは、グッズが\nしかるべき方々に届くこと。そして、"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あなたと正々堂々、アイドルとしての\n力を競い合うことですわ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "……………………それだけですの？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それだけですわ！　あっ、\nもう1つだけお願いが！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしが勝ったら、\nどうか訂正してくださいませ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いまのわたくしは、もはや\n五流アイドルなどではありません。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、と〜っても立派な――――"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "二流アイドルですわっ♪"
+    },
+    {
+      "index": 32,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

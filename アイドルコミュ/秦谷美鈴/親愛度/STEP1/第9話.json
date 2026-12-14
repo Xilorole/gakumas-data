@@ -1,0 +1,469 @@
+{
+  "session": "bsauto_misuzu_9",
+  "share_id": "misuzu_9",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:31.258690+00:00",
+  "line_count": 77,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……すぅ……すぅ……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さん、そろそろ起きてください。\n時間ですよ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……ありがとうございます、\nプロデューサー。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふぁ……ぁ……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……念のために聞きますが。\nいまの状況は把握していますか？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "もちろんです。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "今日は……わたしのライブ当日。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃんが観にきてくれると\n約束した、大切な日です。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ちゃんと、わかっていますよ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "わかっていて、その余裕ですか。\n……さすがですね。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "余裕……とは、すこし違います。\n知っているだけです。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "肩の力を抜いた方が、\nわたしらしく歌えると。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、安心して見ています。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい……ゆるりと\nご覧になってください。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしの想いを歌に込めて……\n伝えてきます。"
+    },
+    {
+      "index": 16,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ただいま戻りました、プロデューサー。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れ様でした、秦谷さん。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしの想い、伝わりましたか？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "魂が震えるほどに。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……なら、よかった。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしなりに……ほどほどに……\nがんばった甲斐が、ありました。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……………………………………"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "さぼってばかりだったくせに、と。\nそう言いたそうなお顔ですね。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "察しただけです。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さんは、プロデューサーに\n『言って欲しいことがあるのでは』と。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……ふふ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "だめですよ、プロデューサー。\n察したことを明かしてしまっては。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "せっかく欲しい言葉をいただいても、\n効果が半減ではありませんか。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっと、この先。あなたが\nアイドルとして輝くほどに……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの努力を称える者は、\nいなくなるでしょう。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "存じています。\nですから、プロデューサー。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そのぶん、褒めていただけますか？"
+    },
+    {
+      "index": 42,
+      "type": "choice",
+      "text": "よく、がんばりましたね"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい！"
+    },
+    {
+      "index": 44,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "美鈴！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "――まりちゃん。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "観てたよ、一番前で。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "伝わってきた……すごく。\n美鈴の気持ちが。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "その……私。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ああ、もう。\n……だめだ。上手く言えない。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "大丈夫ですよ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃんの気持ち、\nわかってますから。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "歌で、伝わってますから。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……それでも。言葉にさせて。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あの……その、さ。美鈴――――"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "がんばったね。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "――――――――え。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたし……そんなこと\nありません。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃんの歌を聴いて……\nそう、したくなった、だけで。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "また面倒なこと言い出した。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "がんばったんでしょ？\nわかるから。認めなよ。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……うん。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ふん、やっぱり。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いいんじゃない？\nのんびりしたい人が、がんばったって。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "うん…………！"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "な、なに泣いてるの。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "知りません……！\nまりちゃんなんか……嫌いです。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あっそ。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――私は好きだけど。美鈴のこと。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふぇっ！？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "てか、最初からやりなよ。ばか。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ちょ、ちょっと……！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "――――ああ、もう。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……プロデューサー？"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "担当アイドルの涙を見て\n笑うなんて、趣味が悪いです。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ちゃんといましたね。\nあなたの努力を、認めてくれる人が。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……はい。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふたりめ、です。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたし……今日が、\n人生最高の日かもしれません。"
+    },
+    {
+      "index": 82,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "レポートをまとめなおそう。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さん。本当に……\nよくがんばりましたね。"
+    },
+    {
+      "index": 85,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

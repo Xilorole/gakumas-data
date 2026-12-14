@@ -1,0 +1,366 @@
+{
+  "session": "bsauto_kotone_14",
+  "share_id": "kotone_14",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:55.734554+00:00",
+  "line_count": 59,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あの〜……なんでミーティングの\n場所が、星南先輩の部屋なんですかね。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサーがいないと、\n教室を使えないからよ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "生徒会室でもよかったんじゃ……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことねは生徒会メンバーじゃないもの。\nフフ……公私混同はできないわ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "生徒会をアイドル事務所化している人が\nなんか言ってる……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ともあれ……いらっしゃい、ことね。\nようこそ私の部屋へ……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……いちいち言動が不審なんだよナ〜。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "さあ……どうぞ……奥まで入って頂戴。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なんでカギ閉めました！？\n……って。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――――――――――――――――――"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "か、会長？　な、ななな、\nなんですか……コレ……？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ああ、見つかってしまったようね。\nそれは――――"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "お気に入りのアイドルグッズを\n飾る祭壇よ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのグッズばっか\nなんですけどォ！？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "当然でしょう？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "当然じゃないぃぃ！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（プロデューサー！　やっぱり誤解じゃ\nなかったんじゃねーの！？）"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（あたしこの家から\n無事に帰れんのかな……）",
+      "inner_voice": true
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ちょうどいいわ。ことね、祭壇の\n台座からパックを取ってくれる？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……こ、これっすか？\nなんか、トレカの袋みたいな……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "生徒会主導で売り出しているグッズ\nなの。それは第1弾・倉本千奈パック。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ランダム封入されているアイドルの\n生写真をコレクションするもので……"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "第3弾を藤田ことねパックにしよう\nという企画が上がっているのよ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うわー……プロデューサーと\n星南先輩が組むと……こーなるんだぁ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今日のミーティングは、\nこのグッズについての相談と――"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うわ！　モニターが出てきた！？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『N.I.A』で競い合うライバルたちに\nついて説明するわ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "映像に注目して頂戴。ことねが\n『N.I.A』の制覇を目指すにあたって、"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もっとも大きな障害となるのが、\n極月学園のアイドルたちよ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "藍井撫子、白草四音……\n極月学園のトップがこのふたり。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ひとまずの優勝候補といっていいわ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おぉ〜……星南先輩、\nちょっとプロデューサーみたいっすね。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そ、そぉ？　……嬉しいわ。\nコホン……説明を続けるわね。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "極月学園は、かなり『N.I.A』に\n力を入れていて……"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "各メディアを使った強力なプロ\nモーション施策を行っているの。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "初星学園をライバル視している……\nって噂は聞いてます。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、どうしても極月学園から\n優勝者を出したいのね。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いつもの手口なのだけど……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "要所となるオーディションには、\n精鋭を複数人送りこんでくるのよ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "大々的なプロモーションで増やした\n極月学園のファンを引き連れてね。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うわ露骨……絶対勝てないじゃん……\nそんなの……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "近々開催される公開オーディション\n『QUARTET』は……まさしく。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "極月学園の巣窟……難攻不落の\n魔城と化していることでしょう。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "コワ〜。参加する人、気の毒っすね〜。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことね。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "《《蹴散らしてきなさい》》。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……………………は。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はえぇぇッ！？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "これはプロデューサーの\n意志でもあるの。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "{『一番星』|プリマステラ}に追いつくんでしょう？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "せめて……このくらいはやって\nもらわなくちゃ、話にならないわ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "う……ぐ……ぐぅ〜〜〜〜〜！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "確認しますケドぉ……\nそいつら優勝候補なんですよね？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、いまのあなたと同格がひとり。\n超格上がひとり。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "加えて、完全な{敵地|アウェー}での勝負よ。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……適切な難易度の試練でしょう？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うお〜〜無茶振りしてくるやつが\nふたりになったぁ〜〜！　や……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "やってやりますよチクショー！！！"
+    },
+    {
+      "index": 59,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

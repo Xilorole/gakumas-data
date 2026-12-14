@@ -1,0 +1,507 @@
+{
+  "session": "bsauto_sumika_33",
+  "share_id": "sumika_33",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:06.007813+00:00",
+  "line_count": 83,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "やっほ〜、Pっち。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうしました？\n今日は休養日のはずですが。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "2ndライブの反響はどうかな〜って。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "上々ですよ。\n清夏さんも実感があるのでは？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん。\n声かけてくれる人も増えたし。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたがなりたい自分になったことで、\n最後のピースが揃いました。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "思い出アタックも、{秘密|トラウマ}の告白によって\nさらなる効果を発揮するでしょう。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あとは『H.I.F』本番で、\n最高のライブをするだけ、だよね。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その通りです。\n……なぜ浮かない顔を？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……まあ、大した話じゃないんだけど。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "クラスのみんなと話してる時にさ、\n言われたんだ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ふたりで約束を叶えて、優勝する。\nとっても素敵な夢だけど――"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――{『一番星』|プリマステラ}になれるのは、\nひとりだけだよねって。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは……はい。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ユニットで優勝しても、\n{『一番星』|プリマステラ}はひとりだけです。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたし……ぜんぜん考えてなかった。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤとの約束を叶えるんだって、\nそればっかりで……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……………………"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんは、{『一番星』|プリマステラ}に対して\nどういう感情を抱いていますか？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "う〜ん……まあ、なれたらいいなぁとは\nもちろん思ってるけど……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "今は、優勝がいちばん大事で、\nあんまり強い気持ちはないかなぁ……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしたちが優勝してさ、\n最高にハッピーな気分なのに……"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしが{『一番星』|プリマステラ}になっても、\nリーリヤが{『一番星』|プリマステラ}になっても、"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どっちも、複雑な気持ちになりそう。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんは、葛城さんのことを\n競い合うライバルではなく、"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "手を取り合って進む仲間だと、\nそう捉えているんですね。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――では、清夏さん。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺のわがままを聞いてもらえませんか？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっちの……わがまま？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。清夏さんのプロデューサーとして\nではなく……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺個人のわがままです。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……いいよ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっちは、あたしのわがまま、\n聞いてくれたからね。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしも、聞いてあげる。"
+    },
+    {
+      "index": 36,
+      "type": "choice",
+      "text": "『一番星』になってください"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――――――――――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そっか。\n仕方ないなぁ、Pっちは。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "分かった！\nそのわがまま、叶えてあげる！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "約束する、Pっち。\nあたし、{『一番星』|プリマステラ}になるよ！"
+    },
+    {
+      "index": 41,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ねぇリーリヤ、ちょっといい？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "どうしたの？　清夏ちゃん。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あのね、リーリヤに\n伝えておきたいことがあって。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしたちの目標は、『H.I.F』で\n優勝することじゃん？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、あたしたちが優勝したとしても、\n{『一番星』|プリマステラ}になれるのは、片方だけ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "もちろん優勝が最優先だけど……\nあたしは、{『一番星』|プリマステラ}になりたい。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……リーリヤは、どう？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……もちろん、わたしも\n{『一番星』|プリマステラ}になりたいよ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんはユニットの仲間だけど、\nライバルでもあると思ってる。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "今は、清夏ちゃんに引っ張られてばかり\nのわたしだけど……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ぜったい、追い抜いてみせるから。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤはそう言うだろうな〜って、\n思ってたよ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……わたしは、ちょっと意外かな。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんは、{『一番星』|プリマステラ}にこだわる\n性格には、見えないから。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "…………それは。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "言わなくても大丈夫だよ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……それぐらい、分かってるから。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……………………"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしはずっと、あの人にもらって\nばかりで……何も返せてない。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あの人は……あたしのことを\n幸せなアイドルにしてくれたから。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、あたしもね、\nあの人を幸せにしてあげたいんだ。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ふふっ、恋する乙女は強いってこと？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ちょっ、明言しないでよ……\n急に恥ずかしくなってくるんだケド……"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ほとんど言ってるのと同じだよ。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……だ、だよね。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ちょっとだけ、羨ましいな。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……もし、わたしの方が、あの人に\n出会うのが早かったら、"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "今頃、どうなってたんだろう。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "案外、今と同じような状況に\nなってるかもしれないよ？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ふふっ……そうかもね。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "どんな道を進んだとしても、\n約束に続いてるって信じてる。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "一緒に、空に手を伸ばそう……！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "もちろん！\nふたり一緒なら、ぜったい飛べるよ！"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしたちは仲間でライバル。\nだから――"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "手を取り合いながら、競い合う。\n……そういうことだよね？"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どっちが勝っても恨みっこなし、だね！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うん……！"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そうと決まったら、\nさっそくレッスンを……！"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ちょ、リーリヤ！？\n今から寝るトコでしょ！？"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うおおおおおお〜！\nやるぞ〜！！"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "深夜テンション！？\n近所迷惑だってば〜！！"
+    },
+    {
+      "index": 83,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

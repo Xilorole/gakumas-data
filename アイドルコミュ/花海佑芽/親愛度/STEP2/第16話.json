@@ -1,0 +1,345 @@
+{
+  "session": "bsauto_ume_16",
+  "share_id": "ume_16",
+  "title": null,
+  "idol": "ume",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:17.847701+00:00",
+  "line_count": 56,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "ほう、まさか姉妹揃って\n燐羽に勝つとは……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "まずはおめでとうと言っておこう、\nプロデューサー。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "極月学園としては面白くない結果だが、"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "お互いに益のある舞台だったとも\n言えるのではないかね？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "961プロにとっての利益とは、\n賀陽さんに関わる件でしょうか？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "ふっ……あえて言うならば……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "私は常に、アイドル業界の\nさらなる躍進のために動いている。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この業界に身を置くものならば、\n皆、そうではないでしょうか。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "――クッ、ハハ！　ハハハハ！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "学生とはいえ、\nもっと社会を学ばねばな。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "さて、プロデューサー。\n君たちの実力はよくわかった。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "花海佑芽を連れて、\n961プロへ来るがいい。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お断りします。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "なぜだ？　不満があるなら聞いてやる。"
+    },
+    {
+      "index": 15,
+      "type": "choice",
+      "text": "役職が……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "御社は『プロデューサー』を\n採用していないのでは？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "『プロデューサー』の肩書が、\nそんなに重要かね？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とても。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "ほう……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "まあいい。\nこの話は……また日を改めるとしよう。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "君たちが正しい選択を\nすることを期待している。"
+    },
+    {
+      "index": 22,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "どぉ〜〜〜だっ！\nあたしの勝ちぃ〜〜〜〜！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ええ……あなたの勝ちね。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あ〜っ！　ぜんっぜん悔しがってない！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたし、燐羽ちゃんの\nそういうところキラ〜イ！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "私、アイドルじゃないもの。\nアイドルに負けたところで、ねえ？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ぐぬぬぬぬ……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "私は……あなたのこと、結構好きよ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えっ……？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "言ったでしょう。\nあなたのファンだって。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あれって、本気だったんだ……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……あなたたち姉妹が、\nもっと早く現れてくれていたら……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……よかったのに。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "それって、どういう……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ゴホン！　あなたは私に勝った。私の\nファンを奪って、ランキングを上げた。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "いまなら……咲季お姉ちゃんに\n届くかもしれない。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "燐羽ちゃんのおかげだよ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "大嫌いな敵に、こんなことを言うの……\n奇妙な感じがするけど。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ありがとう。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "どういたしまして。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……気が向いたらで、\nいいんだけど、さ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……その……私のファンを……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "こんな私をいまだに慕ってる……\nあのバカな連中を……お願い。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "――わかった。\n大切に預かっておくね！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふっふっふっふ……\n返して欲しかったら〜♪"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "アイドルに戻って、\n取り返しに来るがいい〜ッ！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "…………ハ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あなたたち姉妹って……\n本当……最高ね。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ぇ――――…………"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ちゅっ♡"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あ、あ、あぁ…………………………ッ！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ま、また！　やったなぁ！！！！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ふふ、ライブ……がんばって♡"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "燐羽ちゃんのえっち〜〜〜〜〜っ！！"
+    },
+    {
+      "index": 56,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "session": "bsauto_sena_33",
+  "share_id": "sena_33",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:56.670893+00:00",
+  "line_count": 79,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "text": "トップアイドル・十王星南、\n『DANCE MASTER』制覇。\n『三冠』達成――"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "text": "そのニュースは、\nアイドル業界に激震をもたらした。"
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "六大オーディション『三冠』達成。\nそして、"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "三大マスターオーディション全制覇。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "私が間違っていたと\n認めざるを得ないな。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "プロデューサーごっこと言ったことを\n詫びよう。撤回する。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "プロデューサー兼トップアイドル。\nこの道こそが十王星南に相応しい。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ありがとうございます。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "不満そうだな。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたを悔しがらせたかったので。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "それは難しい注文だ。\n君は私の想像を上回る成果を上げた。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "喜ばしいことだ。おめでとう。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "………………………………………………"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（……このひと、やっぱり\nプロデューサーと似ているわね）",
+      "inner_voice": true
+    },
+    {
+      "index": 16,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――ということがあったのよ〜〜〜〜！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなた、どう思う！？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "我々の目標は達成されました。\n喜びましょう。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサー？　私はね、\n対話型AIのような回答を\n期待したわけではないのよ？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王社長をぎゃふんと言わせたかった\nのはわかりますが……先日の約束自体。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どちらに転んでも、彼にとって\n損のないものだったんです。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私たちが失敗すれば、\n彼の意向に従うしかなくなるし。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私たちが成功すれば、\n100プロにとって利益になる。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……なんだかずるいわ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "機嫌を直してください。あなたは、\nトップアイドルですら達成困難な偉業を\n成し遂げたんです。その上……"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの十王社長に過ちを認めさせ、\n謝罪の言葉まで引き出した。\n溜飲を下げてもいいと思いますよ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……そうかしら。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自慢の担当アイドルです。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "気分が上向いてきた……ふふっ、\n我ながら扱いやすいアイドルね。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "素直に喜んでおくわ。\n祝福の言葉をお願いね。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "全担当アイドル及び、\n自分自身の『{選抜試験|セレクション}』突破。\nそして『三冠』達成。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最高の結果です。\nおめでとうございます、星南さん。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ありがとう、プロデューサー。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "さあ、気を取り直して本戦に向けた\nミーティングをしましょう！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本戦に残ったライバルですが……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まずは順当に雨夜燕さん。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "まあ、当然出てくるわよね。\n単純な{数値|ステータス}なら、\n初星学園No.1の難敵よ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "続いて、花海咲季さん。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "予告通り……来たわね。\n他人とは思えない、もうひとりの私。"
+    },
+    {
+      "index": 41,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "憧れのひとから教わりました。\n最愛のライバルからも、\n思い知らされました。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "アイドルはアイドルを導ける。\nライバルはライバルを導ける。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ともに走る強敵こそが、\nわたしを燃やしてくれるんです。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "今日は、火の玉になったつもりで\n先輩方に挑みました！"
+    },
+    {
+      "index": 46,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "花海咲季。いまや彼女は、\n六大オーディション『歌道場』の\nタイトルホルダー。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "振り返ってみれば、六大オーディション\nのうち、5つを初星アイドルが\n制覇する結果となった。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……とんでもないことになったわね。\n寒気がしてきたわ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『おまえが言うな』という言葉が\n聞こえてきそうです。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……冷静になると……自分でも\n信じられないもの。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "この浮かれた気分を……\n『自信』と呼んでいいのかどうか。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことねの気持ちがよくわかるわ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南がトップアイドルになった\nあの瞬間。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "初星学園のインフレーションが\n始まったんです。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そうね……私たちが望み、\n私たちが叶え、私たちの想像を\n超えていった。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "麻央と莉波が、あんなに素敵な再始動を\n魅せてくれるなんて……嬉しかったわ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "燕と咲季が、意気投合して殻を破る\nなんて、思っていなかった。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "千奈や佑芽が、アイドル業界を席巻し、\n『H.I.F』本戦に選抜される。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そんな未来を思い描けた者が、\nこの世界にどれだけいるかしら。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ごく一部の親族、友人……そして、\nあなただけは信じていたはずだ。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサーなのだから。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、もちろんよ。\n信じていたし、信じているわ――"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私の可愛い担当アイドルたちは、\n十王星南に届きうるって。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたのプロデューサーとしては、\n届いてもらっては困るんですけどね。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことねにいたっては……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "とてつもない潜在能力を秘めていると、\nわかってはいたけれど……\nまさかあれほどとはね。フフフ……"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "抱えていた問題が解決して、\nベストコンディションにまで回復して、\nようやく《《まともな敗北》》を経験して……"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "再起して、成長していった。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "万全の仕上がりよ。\n自信を持って断言できる。\n十王星南を超えていると！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自信満々に弱気なことを\n言わないでください。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いいのよ。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私のことは、\nあなたが信じてくれるでしょう？"
+    },
+    {
+      "index": 74,
+      "type": "choice",
+      "text": "もちろん"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南は、必ず勝ちます。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……ええ、\nあなたの期待に応えてみせる。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "人生最後の『H.I.F』……"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "4連覇で卒業しましょう！"
+    },
+    {
+      "index": 79,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:32:45.696828+00:00",
+  "exported_at": "2026-12-14T05:54:12.104521+00:00",
   "line_count": 85,
-  "needs_review": 2,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -149,8 +149,7 @@
       "index": 31,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "はぁっ……はぁっ……はぁっ……！",
-      "needs_review": true
+      "text": "はぁっ……はぁっ……はぁっ……！"
     },
     {
       "index": 32,
@@ -445,8 +444,7 @@
       "index": 80,
       "type": "dialogue",
       "speaker": "美鈴",
-      "text": "あなたに話しても、よろしいですか？",
-      "needs_review": true
+      "text": "あなたに話しても、よろしいですか？"
     },
     {
       "index": 81,

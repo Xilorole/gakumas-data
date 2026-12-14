@@ -1,0 +1,590 @@
+{
+  "session": "bsauto_rinami_31",
+  "share_id": "rinami_31",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:37.690270+00:00",
+  "line_count": 96,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ええっと、ここ……だよね……\n……緊張するなあ。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "た、たのも〜……たのも〜。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "あら、学外の方ですの……って、\nあ、あ、あなたは〜〜〜〜〜っ！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あなたは……撫子ちゃん？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "ちゃんって呼ぶなーっ、ですわ！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "初星学園の方が、\nなーにをしにきましたの？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "もしかして、スパイですの〜？\n皆の衆、であえであえ〜！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ち、違うよっ、私は――"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "なんですか、騒々しい。\n……おや、あなたは？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……っ、白草四音さん！？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "姫崎莉波、なぜここに……？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ああ、もしかして――\n極月に寝返るおつもりなのですかぁ？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "え？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ふふふ、あの憎たらしい\nプロデューサーには煮え湯を\n飲まされましたが、"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "お前だけなら、まあいいでしょう。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "偽物のお姉さんであることを認め、\n私の下に付くのなら、"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "私への数々の非礼は\n水に流して差しあげましょう。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "まあ、四音お姉様、\nお優しいですわ〜！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "え、ええっと……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "愚妹、なにをしている？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ヒッ！？　げ、月花姉様……？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あ、月花さん。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――待たせたな、姫崎。\nMVの打ち合わせで遅くなった。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……私の名前、\n覚えててくれたんですね。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "当然だ。完全体でなかったとはいえ、\nお前は『N.I.A』で私を下した。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "名を覚えるのに、\n相応しいアイドルだ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……っ、まぐれで勝っただけでしょう！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "愚妹。貴様、私の推している\nアイドルを愚弄するのか？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ひっ……！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "油を売っている暇があるなら、\nダンスレッスンでもしていろ！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "い、いきますよ、撫子！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……月花さん。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ぐ、愚妹とか、妹にそんな言葉、\n使っちゃだめだよ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "愚妹なのは事実だろう。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ファンを楽しませる\nアイドルの本道を外れ――"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "天与の才能と恵まれた環境を\n無駄にする愚か者が。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "愚妹のことはいい。\nこの私に、助言を請いに来たのだろう？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "は、はい……\n教えてほしいんです。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "星南会長と、互角の\nトップアイドルのあなたに。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "言っておくが、《《今の》》十王星南は、\n私を凌駕しているぞ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "そんな化け物に、本気で挑む気か？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "トップアイドルに、なりたいんです。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "……――"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ク、クククッ……\nいいぞ。お前は本当に、推せる。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "『N.I.A』のときは、\nまだ未熟な雛鳥と思っていたが、"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "立派な鶏になったようだな。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ニ、ニワトリ……？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "私は教えるのは得意ではない。\n――勝手に学べ"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがとうございます！"
+    },
+    {
+      "index": 51,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ワン、ツー、スリー、フォー！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（すごい……）",
+      "inner_voice": true
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（『N.I.A』のときは、本気を\n出せなかったって、言ってたけど――）",
+      "inner_voice": true
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（あんなに激しいダンスなのに\n指先まですごくきれい――）",
+      "inner_voice": true
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（これが、本気の月花さんなんだ）",
+      "inner_voice": true
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（私にないもの……\n私が、学ばなきゃいけないもの）",
+      "inner_voice": true
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（スタイリッシュなダンス？\n力強いボーカル？）",
+      "inner_voice": true
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（――ううん。そうじゃない、\nこの人は、《《それだけじゃない》》）"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（つま先から指先まで、\n表現の精度が、すごく高いんだ）"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（表情もポーズも、\nどこから見られても美しいように――）"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（《《全身でファンサをしてるんだ》》）"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（それって、きっと――）",
+      "inner_voice": true
+    },
+    {
+      "index": 64,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "貴重なレッスンを見せてくださって、\nありがとうございました。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "なにか得るものはあったか？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "はい。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――そうか。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "また来るがいい。\n暇なときは付き合ってやる。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "はい、よろしくお願いします。"
+    },
+    {
+      "index": 71,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……あれ、\n{producer}くん！？"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さん！？　どうして、ここに？"
+    },
+    {
+      "index": 74,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なるほど。白草月花に、\nアドバイスを――"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "トップアイドルの月花さんに、\n私にないものを、\n教えてもらおうと思ったんだ。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なにか、掴むことはできましたか？"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "前の私だったら、\nただ圧倒されてただけだと思う。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "月花さんのダンスは、\n指先のひとつひとつに、\n見る人へのメッセージがこめられてて。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "どこから見られても完璧でいよう、\n見てくれる人を楽しませようって\n意識を隅々まで感じたんだ。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――それって、《《愛だなって》》。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ファンのみんなへの愛。\n楽曲への愛。スタッフさんへの愛。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "アイドルへの、愛。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いい学びを得てきたようですね。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それを感じ取ることができたのは、\n姫崎さんがアイドルとして、\n成長したからだと思います。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "表現のしかたは、アイドルによって\nそれぞれ個性がありますが……"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。一番、大事なこと。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……それで、\n{producer}くんは、\nどうしてここに？"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "極月学園との打ち合わせです。\nなかなかタフな交渉でした……"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "もしかして、例のプランのこと？"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ。お楽しみに。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お疲れ様です。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ねえ、せっかくだし――\n今日はふたりで帰ろうね。"
+    },
+    {
+      "index": 96,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

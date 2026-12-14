@@ -1,0 +1,695 @@
+{
+  "session": "bsauto_sumika_31",
+  "share_id": "sumika_31",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:05.511902+00:00",
+  "line_count": 116,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "う〜ん……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "悩んでるみたいだね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "むずかしいな〜って。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたし、自分で言うのもなんだけど、\n強くなったと思うんだ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっちとリーリヤのおかげで、\nなりたい自分に近づいている。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、近づけば近づくほど、\nそれが何なのか分からなくなる。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "遠くにあった時は、\nはっきり見えていた気がするのに……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ごめんね、めんどくさい相談して。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ううん、今まではわたしが清夏ちゃんに\n頼ってばかりだったから……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "頼ってもらえるのは、嬉しいよ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ありがと、リーリヤ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……なりたい自分になるって、\n難しいんだね。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "…今までは、誰かが期待した自分を\n演じてばかりだったから……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ねぇ、リーリヤはこんなふうに\nなりたいな〜ってイメージはある？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしは……ええと、とにかく、\nアイドルになりたくて……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それ以外のことなんて、\n考えたこともなかったけど……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……強いて言うなら、\n清夏ちゃんの理想と似てるかも？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "みんなに勇気を与えられるアイドルに、\nなれたらいいなって思う。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤも、そうなんだ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "でも……プロデューサーさんは、\nもっと具体的な話をしてるんだよね？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "つまり……どういう方法で、\nファンに勇気を与えるのか。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うん、そーゆーことだと思う。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "きっと、清夏ちゃんらしいやり方が、\nあるんじゃないかな？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしらしいやり方、かぁ……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――――――――"
+    },
+    {
+      "index": 26,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "今度はあたしが、あたしみたいな子の\n力になれたらいいなって。"
+    },
+    {
+      "index": 28,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だからリーリヤの信頼に応えられる\n強いあたしにならないと！"
+    },
+    {
+      "index": 30,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "いっつも、ひとりで抱え込んで、\nわたしには、何にも話してくれない！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……本当のあたしなんてね、\nただの臆病な弱虫なんだよ、リーリヤ。"
+    },
+    {
+      "index": 33,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "まさか――ダンスなら、誰にも負けない\nとでも思っていたのか？"
+    },
+    {
+      "index": 35,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "やだ〜！\nダンスレッスンしたいよ〜！"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ファンの期待に応えるのは大事。\nそれは、間違いない。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "でも自分を殺したら……輝けない。"
+    },
+    {
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なりたい自分になってください。"
+    },
+    {
+      "index": 42,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……………………あ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――なんか、分かった気がする！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっ、清夏ちゃん！？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっちのところに行く！\nリーリヤも一緒に来て！"
+    },
+    {
+      "index": 47,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "答えは見つかりましたか？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっち、あたし――"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "気づいたんだ。なんで自分がずっと、\nダンスにこだわってたのか。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "昔、バレエで活躍してたから……\nみんながあたしのダンスに期待する。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ダンスを失ったら、何も残らない。\nみんなの期待に応えてあげたい。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……だから、ダンスにこだわってた\nのかなって、そう思ってた。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも……そうじゃない。\nあたしがダンスにこだわったのは、"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――踊るところを見せたかったから。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "昔、右膝を大怪我して、\nトラウマを抱えていたあたしでも、\n立ち直れるって示したかったから。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "その姿を見せることで、\nみんなを勇気づけたかったから。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "つまり、あたしはね――"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "『ダンスで勇気づけられるアイドル』に\nなりたいんだと思う。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なるほど。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そのための手段として――"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "トラウマを抱えていたことを、\nみんなに話したい。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっ……！？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……この前のプロフィールムービーも\nそうですが、"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今まで、膝の怪我でバレエを辞めた話\nには、何度か触れたことがあります。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも、トラウマの話をしたことはない。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……この秘密を話したら、\nあたしのイメージは変わっちゃうよね。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "確かに、これまで築き上げてきた\n紫雲清夏という幻想は揺らぐでしょう。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……だよね。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だけど、"
+    },
+    {
+      "index": 71,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "もう自分から目を逸らす気はないよ。\n受け入れた上で、嘘をつくの。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "その嘘が本当になるまで、ね♪"
+    },
+    {
+      "index": 74,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これまで歩んできた道のりが、あなたの\n嘘を、少しずつ本当に変えています。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……え？"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だから、もう幻想は崩れません。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そう、なのかな？"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。\nあなたは強くなりました、清夏さん。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……じゃあ、告白していいんだね？"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……あなたがトラウマと戦っていた\nことをファンが知ったなら、"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっと、ステージの上で踊るあなたの姿\nを観て、勇気づけられるでしょう。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん。\nそれができる自分に、なりたいな。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "良いアイドル像ですね。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしがこの答えに辿り着くって、\n分かってたんでしょ？"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、ボーカルやビジュアルを\n鍛えた方が良いと分かってるのに、"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ダンスを強化する道を選んだ。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まさか。\nエスパーじゃありませんから。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ほんとかなぁ……？"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも、辿り着いた答えを聞いたら、\n清夏さんらしいなと思いました。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……なれると思う？"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なれますよ、今の清夏さんなら。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そして、あなたが歩む道を照らすのは、\nプロデューサーの仕事です。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……へへっ、そっか。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "じゃあ、これからもよろしくね！\nあたしのプロデューサー♪"
+    },
+    {
+      "index": 96,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次の{『選抜試験』|セレクション}ですが、\n非常に厄介な敵と当たります。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それってもしかして……"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "学園No.2の実力者、\n生徒会副会長の雨夜燕さんです。"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ええっ！？\n燕センパイと対決……！？"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なんか、そんな気がしてた〜！"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夏の『{選抜試験|セレクション}』で負けたリベンジを\n果たしましょう、清夏さん。"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ダンスを強化し、目指すアイドル像を\n見つけた今の清夏さんなら、"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "副会長が相手でも、負けません。"
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん！"
+    },
+    {
+      "index": 106,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そして、葛城さんもついています。"
+    },
+    {
+      "index": 107,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "が、頑張ります……！"
+    },
+    {
+      "index": 108,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "最近ね、頭の中にダンスの改善案が\nいくつも浮かんでくるんだ！"
+    },
+    {
+      "index": 109,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そうだ。あたしのダンスと、\nリーリヤのビジュアルを活かして……"
+    },
+    {
+      "index": 110,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイデアがいろいろとあるようですね。\nさっそく試してみましょうか。"
+    },
+    {
+      "index": 111,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そーだね！\nリーリヤ、付き合ってくれる？"
+    },
+    {
+      "index": 112,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うん、もちろん。"
+    },
+    {
+      "index": 113,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次の『{選抜試験|セレクション}』を突破すれば、\n『H.I.F』本戦出場が決まります。"
+    },
+    {
+      "index": 114,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "気合を入れていきましょう。"
+    },
+    {
+      "index": 115,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "はい！"
+    },
+    {
+      "index": 116,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

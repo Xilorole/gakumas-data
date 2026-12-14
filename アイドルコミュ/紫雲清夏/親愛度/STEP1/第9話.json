@@ -1,0 +1,412 @@
+{
+  "session": "bsauto_sumika_9",
+  "share_id": "sumika_9",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:08.488004+00:00",
+  "line_count": 68,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "text": "――ファーストライブ当日。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "…………"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうかしましたか？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ど、どうもこうもないよ！\nライブなんて聞いてないんだけど！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "言いましたよ、さっき。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "フツー前もって言うでしょ！？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "緊張してレッスンに身が入らなくなる\nかもしれないと思いまして。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それにしたって……急じゃない？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんが乗り越えることを\n信じてましたから、計画してました。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それは嬉しいんだけどさ〜。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "てか、見てよPっち！\nお客さんめっちゃ入ってるんだけど！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですね。\n緊張してますか？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そりゃするっしょ〜。\n踊れなかったらどうしよ……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今までやったことを思い出して。\n清夏さんならできます。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――うん。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ありがと、Pっち。\nなんか、いける気がしてきたよ！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "スタッフ",
+      "text": "紫雲さん、そろそろ出番です。\n準備は大丈夫ですか？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あ、はいはーい！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――清夏さん。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なぁに？　Pっち。"
+    },
+    {
+      "index": 22,
+      "type": "choice",
+      "text": "ちゃんと、\n見てますから"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――うん！　見ててね！\nPっちが感動するライブにしてあげる！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "行ってくるね！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……さて、観客席に行きますか。"
+    },
+    {
+      "index": 26,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん、こんにちは。\n来てくださったんですね。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "大切な親友の晴れ舞台ですから。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしはライブ未経験なので、\n……悔しい気持ちもありますけど。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "でも、それ以上に、嬉しいです。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あの……清夏ちゃんを支えてくれて、\n本当に、ありがとうございます。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺は何もしていませんよ。\n清夏さんが、頑張ってきた結果です。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "始まるみたいですね。"
+    },
+    {
+      "index": 34,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "みんなー！\n今日は来てくれてありがとー♪"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "全力で歌っていくから、\nみんなもちゃーんとついてきてね〜！"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃん……すごい……。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありがとうございます、葛城さん。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "え……？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんがここまで来れたのは、\nあなたがいてくれたおかげです。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "脆さを抱える清夏さんが強くなったのは\n葛城さんとの約束を守るためだ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……あの約束に支えられているのは、\nわたしも同じです。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしも、必ず追い付きます。\n次はここじゃなくて、隣に立つために。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……いつか来るその日のことを、\n楽しみにしています。"
+    },
+    {
+      "index": 52,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あ、Pっち！\nどうだった！？　あたしのライブ！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最高のライブでした。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "やった♪　へへっ、あたし的にも、\nけっこー手応えアリって感じなんだ！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから……よかったな。へへへ……\nうん……あ、あれ……？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さん……？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ゴ、ゴメン……なんか、おかしいね？\n目にゴミが入っちゃったな……"
+    },
+    {
+      "index": 59,
+      "type": "choice",
+      "text": "泣いてもいいんですよ",
+      "in_flashback": true
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっち……あたし、嬉しいんだ。\nあの時、諦めなくてよかったぁ……"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ぜんぶ、Pっちのおかげ。\nありがとね。ありがと……"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんの力になることができて\n俺も嬉しいです。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さっきのライブを見て、感じました。\n清夏さんをプロデュースしてよかった。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ほんとに？\nよかった。なんか、安心したな。",
+      "in_flashback": true
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっちに、あたしを選んでよかったって\nそう思ってもらえるように、"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "今日のライブ、頑張ったんだ。\n――だから、嬉しい。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "信じていました。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そして今日、確信しました。\n清夏さんなら、もっともっと輝けます。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん！　もっと見せてあげる！\nPっちに、あたしの魅力を！"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "もっともっとレッスン頑張って、\nもっとたくさんのお客さんの前で、\n最高のライブ、披露してあげるから！"
+    },
+    {
+      "index": 71,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "急なライブでも、本当に素敵な\nパフォーマンスだった！！"
+    },
+    {
+      "index": 74,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "session": "bsauto_sena_4",
+  "share_id": "sena_4",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:57.901050+00:00",
+  "line_count": 80,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ごきげんよう、初星学園の皆さん。\n十王星南よ。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私の生配信を\n観てくれてありがとう。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今日は、私が個人的に注目する\n期待の1年生と対談をするわ。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "さ、いらっしゃい。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "1年1組、藤田ことねです！\nよろしくお願いします！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "こちらこそ、よろしく――ことね。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ようやくあなたと、ゆっくり話せる\n機会がきたわね。嬉しく思うわ。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "こ、光栄でっす！\nちなみにこの生配信、"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ゲストは事前に、\nタブレットを渡されてましてぇ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしだけが視聴者のコメントを\n確認できるようになってます。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あら、そうなの？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ、現時点でスデに、視聴者からの\nコメントがたくさん届いてますよ〜。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ものすっっごいプレッシャーで、\nいまにも押しつぶされそうでっす！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "へえ……どんなコメントが\n届いているのかしら。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おまえは何者なんだよ！　っていう、\nあたしへのキツいお言葉とかですね。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "全校生徒の皆さん。彼女は藤田ことね。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私が才能を見いだした、\n初星学園の救世主よ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ぎょええええええええ〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "な〜んでそ〜ゆ〜シャレにならない\n冗談を言っちゃうんですかぁ！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……そう、冗談だと思われていたのね。\nこれを観ている人たちも、同じかしら。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なら、全校生徒の前で誓いましょう。\n私の言葉に、一切の嘘がないことを。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――うぇ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もちろん、いまのあなたは\nまだまだ未熟だけれど。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私は信じているの。\nあなたが誰よりも……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "強く輝く星に成長すると。\nそしていつか……私に代わって、"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "学園を背負って立つアイドルに\nなってくれることをね。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "え、あ、う……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "や、きゅ、急に……\nどうしたら、いいか。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんな……褒められたの……\n生まれてはじめてで。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……うれしいです。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……そんな顔をされたら。\n私まで照れてしまうわ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "え……っとです、ね！　な、なんか変な\n雰囲気になっちゃったんで、"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "気を取り直して対談を進めますけども！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "どうして、1年生と対談しよう――\nなんて企画を始めたんですか？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "これは企画の発案者ではなく、\nあくまで私の考えだけれど……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたたちから\n学ぶものがあると思ったからよ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "学ぶもの……ですか？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そう。いまの私にはない、\nアイドルとしての魅力。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "数値では表せないなにか。私ですら\nはっきりとは視えない、星の輝き。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それを、あなたから学びたいの。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "会長にはなくて、あたしにはある。\n……数字では表せないなにか。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それって、もしかして……"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あら、心当たりが？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いえ、ただ……みんながまだ知らない\n十王星南の魅力なら……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし、知ってますよ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "えっ？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ♪　それではココで、\n某所から入手した映像を流しまーす♡"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ちょっ、聞いてないのだけど？？？\nなに？？？"
+    },
+    {
+      "index": 49,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ごっ、ごきげんようっ、\n初星学園の皆さん！　十王星南よっ！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ハァ……だ、ダメね……\n緊張で上手く声が……"
+    },
+    {
+      "index": 52,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ンン゛っ！？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "こ、こここ、ことね……？\nなに？　これは？？？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "1時間前の映像です。あの、なんで\nこんなに緊張してたんですか？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おっきなライブとか、テレビ出演とか、\nさんざんやってきてますよね？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "動画配信は初挑戦だもの！？\nしかも生放送で、台本もなしで……！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "幻滅させるわけにはいかないから、\n絶対に失敗できないし緊張するし……"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――そうではなくて！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ど、どうして、こんな……\nプロデューサーの仕業ね〜〜〜！？"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――――あたし、知りませんでした。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……えっ？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "会長って、歌もダンスも超上手くて、\nすっごく綺麗で冷静でカッコよくて。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "完全無欠のアイドルだと\n思ってたんです。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……それは。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そうあろうとしているだけよ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私は、アイドルだから。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はい。……はじめて知りました。\nアイドルじゃない会長もいるんだって。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ステージから下りたら、\n人間に戻るんだって。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんなふうに考えたら……"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "会長のコト、\nいままでより好きになりました。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "きっと、みんなも。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "…………どう反応していいか、\nわからないわ。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "みんなの知らない\n十王星南の魅力は……"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "アイドルではないときの……私？"
+    },
+    {
+      "index": 76,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "数値では表せないアイドルの魅力。\n皆の知らない十王星南の魅力。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女自身が見つけなければならない。"
+    },
+    {
+      "index": 80,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

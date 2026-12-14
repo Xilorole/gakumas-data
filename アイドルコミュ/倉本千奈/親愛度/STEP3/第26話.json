@@ -1,0 +1,620 @@
+{
+  "session": "bsauto_china_26",
+  "share_id": "china_26",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:49.549555+00:00",
+  "line_count": 102,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "お、お姉さま方が敵になって\nしまわれるなんて……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "とんでもないことになりましたわ〜〜！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ。落ち着いて、千奈。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈帝国の美少女軍師であるわたしは、\n当然、このような事態を予想していた。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "広ちゃんずっとノリノリだね。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "篠澤さんっ、あるのですか？\nこの窮地を切り抜ける秘策が……！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "佑芽に、ライブ中の星南を鉄球で\n狙撃させろって心の張良が言ってる。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "大惨事ですわ！！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "星南先輩、動き速いから、\n避けられちゃうんじゃないかな。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "本気で検討しないでくださいませ。\nもう……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そもそも……\n生徒会の上級生の皆さんが、"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "他の候補者を応援する、\nというだけでしょう？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そんなに恐れるようなことですか？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いつもながら秦谷さんは\n恐れしらずですわね……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "確かに試験のような、点数や勝敗が\n付くようなものではありませんけれど。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "応援ライブの盛り上がりに差が\nあれば、きっと投票にも影響しますわ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "今回のルールだと『同日のライブで\n一番目立つ』のがとっても大事。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "幸い、上級生のライブ日程は\nわかってる、から。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はっ！　なるべくその日を\n避ければいいのですわね！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……ふふ。千奈はいつも、\n《《最初は》》そういう。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "選挙関連のライブが催される期間は、\n投票日前日までの1週間。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしたちの陣営から、\n誰をどの日に配置するかが重要。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "篠澤さん。わたし……短い期間に\n何度もライブをしたくないです。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "そういうと思った。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "美鈴は初日に配置して、燕にぶつける。\n燕より、ステージを盛り上げられそう？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい、大丈夫です。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "美鈴のあとで、佑芽も同じ日に\nライブをする。2対1で燕に挑もう。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……ひとりで十分なのに。わたし、\n甘く見られているのでしょうか……？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "美鈴ちゃん！　あたしとも、どっちが\n盛り上げられるか勝負しようよ！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それはいい考えです。\nでは、この配置でもいいですよ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "続いて2日目。生徒会メンバーは\nいない。佑芽が応援ライブをする。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "3日目。莉波が出てくる、から、\nわたしと佑芽がふたりで迎え撃つ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "がんばろうね！　広ちゃん！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "4日目は佑芽、5日目は佑芽、\n6日目は佑芽がライブをする。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "6日連続ライブ！　やったー♪"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "美少女軍師篠澤さん！　花海さんを\n酷使しすぎじゃありません……？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "なんの問題もない。\nぜんぶ佑芽でおっけー。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "張良ならそうする。わたしもそうする。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "広ちゃん……！\n信頼！　してくれてるんだね……！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしだって花海さんの勝利を\n信じておりますわ！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですけれど！　この大きすぎる功績に！\nいったいなにをお返しすれば……！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ちなみに……今回の選挙戦に参加して\nいるメンバーが、"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "来年の生徒会ってことで合ってる？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もちろんそのつもりですわ。皆さまが、\n引き受けてくださるのならば。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "なら、いい役職を佑芽にあげて。\nかいけ……いや……書記、とか。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "広ちゃんいま、あたしの役職、\n『会計』って言おうとしてやめた？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "気のせい。千奈、どうかな？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それなら……花海さんには、\n次期副会長になっていただきますわ！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "おぉ〜〜……あたしが、副会長にっ！？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……倉本さん。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "人事を決めるのなら、わたしに話を\n通していただかないと。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そ、そうでしたわね……\nいかがでしょうか、秦谷さん。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ええ、構いませんよ。\n佑芽さんが副会長、いいと思います。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈、もしかして……すでに実権を\n美鈴に奪われている？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "影の生徒会長って……素敵だと\n思いませんか？　仕事がなさそうで。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "は、秦谷さんには……引き続き\n会計監査をお願いしたいですわ……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……もう。そんな顔で頼まれては、\n断れません。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "さすが、わたしが見込んだ方です。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "きさまらぁ〜、まだ応援ライブのお話が\n終わっていないのだぞぉ〜。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "もう副会長になりきってる。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "えっと、じゃあ、最終日。\n星南が出てくる、から。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "佑芽と千奈で、ふたりがかり。\n引き分けに持ち込めれば――"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "――――いいえ。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それではいけませんわ。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "乗り気になってくださっている\n花海さんには申し訳ございませんが。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "最終日は、わたくしひとりで、\n星南お姉さまに挑みますわ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "たとえ敵わなくとも。\nそれで選挙が不利になろうとも。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "次の生徒会長はこのわたくしなのだと、\n知らしめなければいけませんわ。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしを知った上で、星南お姉さまと\nはっきり見える形で……比較した上で、"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それでもわたくしが良いのだと……\n或いは、倉本千奈には任せられないと。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "選んでいただくのです。皆さまに。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "――ほら、ね。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈はぜったい、そういうこという。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わかっていましたよ。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ね〜。――ダメだなんて、\n言うわけないよ。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしたちは、とっくに選んでる。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたこそが、\n{次世代|わたしたち}の生徒会長です。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "皆さん……！"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしは……次期生徒会長を\n目指すものとして――"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "理想の生徒会長に挑んでまいりますわ！"
+    },
+    {
+      "index": 81,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "text": "――応援ライブ・最終日。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さあ、倉本さん。ついに始まりますよ。\n{『一番星』|プリマステラ}との対バンが。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "せ、先生！　本番直前にプレッシャーを\nかけないでくださいませ！"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうはいきません。\nこんなチャンスは二度とない。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "現時点で『H.I.F』に挑んでも、\n十王星南には勝てないでしょう。\nしかし――"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "選挙でなら、勝ち目があるかも……と。\nそうおっしゃりたいのでしょう？"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい！　今日は十王星南との対バン\nですが、選挙の相手は彼女ではない。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こちらが有利な状況で！\n全校生徒と学園長の目の前で！"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "《《本番》》前に、一度勝っておきましょう！\nふっふっふ……これは大きいですよ。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生……こういう展開になること、\nわかっていらしたのでしょう。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですからそんな、悪戯が大成功した\nお子様のようなお顔を……"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、お見通しですのよ。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それだけではありません。\n信じているからですよ――"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日の倉本千奈が、十王星南に見劣り\nしない素晴らしいライブをすると。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "点数の付かない今回のステージなら、\n総合評価でなく、\n好感度と印象のみでの勝負なら、"
+    },
+    {
+      "index": 97,
+      "type": "choice",
+      "text": "勝ってくれるでしょう？"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……いままでで一番、\n難しい課題ですわね。"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "――先生っ！"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、自信がありますの！\n約束しますわ――"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "勝ってくると！"
+    },
+    {
+      "index": 102,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

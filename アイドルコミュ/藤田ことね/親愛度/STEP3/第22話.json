@@ -1,0 +1,443 @@
+{
+  "session": "bsauto_kotone_22",
+  "share_id": "kotone_22",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:57.957634+00:00",
+  "line_count": 72,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……このライブが終わったら、\n伝えようと決めていた言葉があるわ。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "初星学園に通う……全校生徒へ。\n私の、いとしいライバルたちへ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "この私を――"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『一番星』を目指しなさい！！！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "アイドルの頂点は――"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたたちの夢は、ここにある！"
+    },
+    {
+      "index": 7,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うわ…………ぁ……星南先輩……\nほんとになっちゃった……"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "トップアイドルに！！！！！"
+    },
+    {
+      "index": 10,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ふはぁ…………\nトップアイドル……誕生の瞬間……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ハハ……\n一生の記念じゃん……あんなの。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ごめんなさいプロデューサー……\nさっきから、涙、止まんなくて。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――会っていかなくていいんですか？\n新たなトップアイドルに。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……いまは無理です。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……星南先輩の顔見たら、\n抱きついちゃいそうなんで。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{『一番星』|プリマステラ}――いや、\n{『一番星』|トップアイドル}十王星南。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あれが、藤田ことねのライバルですよ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――はい。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あのひとは……\nあたしにこう言いました。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "{『一番星』|プリマステラ}を……\n学園一のアイドルじゃなくて。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "トップアイドルの称号にしたいって。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "世界の頂点に挑んでくるわ……って。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そしたら、これですよ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ったくもぉ……ったくもぉ〜〜〜〜〜！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南せんぱぁい！\nだぁ〜〜〜〜〜〜〜〜〜い好きぃっ！！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "本人の前では絶対言えないんで、\n聞いてくださいプロデューサー！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "十王星南は……\nずっと昔から、子供の頃から……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのスターなんです！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それで……それでいまは……\nあたしのライバルなんですよっ！",
+      "inner_voice": true
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "聞きますよ。いくらでも。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おっ、いーんですか〜？\nそんなコト言っちゃって〜。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし今日、推しがトップアイドルに\nなったんですよ？？？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "満足するまで、何時間かかるか、\nわかんないですよぉ〜？？？？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "構いません。重要なミーティングを\nしているのと同じですから。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南こそが、今回のプロデュースに\nおける最終目標です。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――はい。です、よね。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし……次の『H.I.F』で、\nあのひとと……競い合うんですよね。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "エヘヘ……ヘヘ……ヘヘ…………"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そっかぁ〜〜〜〜〜〜〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いつの間にか……藤田ことねは、\nそんなところまで、きてたんですねぇ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なにをいまさら。\nトップアイドルにまで勝っておいて。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまや藤田ことねを、トップアイドルと\n呼ぶ者さえいるというのに。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサーは違いますよネ？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろんです。\nあなたはトップアイドルではない。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これからなるんでしょう？\n十王星南を倒して。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "さっすがあたしのプロデューサー。\nいつだって欲しい言葉をくれるぅ〜〜♪"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "トップアイドルになった十王星南を\n追い越して――"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしはトップアイドルに\n成り上がるんです。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "アッハ！　自信ねぇ〜〜〜〜〜〜〜ッ♪\nテンション上がるぅ〜〜〜〜〜〜〜〜♪"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もーこれ……やば、どーしましょーね。\n自分で自分がわかんないです。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お酒なんて飲んだことないけど……\n酔っぱらうってこんな感じなのかも。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ハァ……だめだ……また涙出てきた。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……見ましたよね、\n星南先輩のライブ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "誰もがしってる伝説のアイドルたちと\n……堂々と渡り合って。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "トドメの勝利宣言！！！！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "かっけぇって！！！\nシビれるってェ〜〜〜〜〜〜〜〜〜♪"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドル関係のコミュニティ……\nどこもその話題でもちきりですよ。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "でしょ〜ね！　でしょ〜ね〜！\nめっちゃ大荒れしてますけど――"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――誇らしい気分です。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "これが初星学園の{『一番星』|プリマステラ}なんだぞ、\nって。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしの推しで、スターで……\nライバルなんだぞ、って。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』の優勝ライブ……あの日、\nあの瞬間。藤田ことねは確かに、"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南を超えていた。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "きれ〜に、抜き返されちゃいましたね。\n一気に突き放されたって感じです。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……悔しい気持ちもあるんですけど。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんなのどーでもよくなるくらい\n嬉しいです。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それでこそ――――"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしの星南おねーちゃん！"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『H.I.F』は、憧れのひととの\n初共演なんですよ！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "やれることぜぇ〜んぶやって、\n挑みましょう！",
+      "inner_voice": true
+    },
+    {
+      "index": 72,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

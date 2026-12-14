@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:09.843547+00:00",
+  "exported_at": "2026-12-14T05:54:03.483905+00:00",
   "line_count": 34,
-  "needs_review": 1,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -29,8 +29,7 @@
       "index": 4,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "…………………\n……言われてみれば……そうですね。",
-      "needs_review": true
+      "text": "………………………………………………\n……言われてみれば……そうですね。"
     },
     {
       "index": 5,

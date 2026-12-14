@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:10.394811+00:00",
-  "line_count": 58,
-  "needs_review": 4,
+  "exported_at": "2026-12-14T05:54:04.721247+00:00",
+  "line_count": 57,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -70,20 +70,14 @@
       "index": 11,
       "type": "dialogue",
       "text": "…",
-      "needs_review": true,
       "inner_voice": true
     },
     {
       "index": 12,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "――余計なことしないでくれる？"
-    },
-    {
-      "index": 13,
-      "type": "dialogue",
-      "text": "私たちに、上手くは言えないけれども\n新しい音楽を感じました。",
-      "needs_review": true
+      "text": "――余計なことしないでくれる？",
+      "inner_voice": true
     },
     {
       "index": 14,
@@ -94,8 +88,7 @@
       "index": 15,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "私に歌とアイドルを教えて\nくれた人には、吐られてばかりでした。",
-      "needs_review": true
+      "text": "私に歌とアイドルを教えて\nくれた人には、叱られてばかりでした。"
     },
     {
       "index": 16,
@@ -341,8 +334,7 @@
       "index": 56,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "そんなにいじめて欲しいのなら、\nお望み通りー",
-      "needs_review": true
+      "text": "そんなにいじめて欲しいのなら、\nお望み通り――"
     },
     {
       "index": 57,

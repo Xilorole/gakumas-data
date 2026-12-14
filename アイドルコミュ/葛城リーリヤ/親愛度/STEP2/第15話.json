@@ -1,0 +1,265 @@
+{
+  "session": "bsauto_lilja_15",
+  "share_id": "lilja_15",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:05.371841+00:00",
+  "line_count": 42,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……あれ、センパイ？\nどうしたのでしょうか？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんがちゃんと休んでいるか、\n様子を見に来ました。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そ、そんなに疑わなくても……。\nちゃんと、寮でのんびりしてます。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……心配なんです。\nまた無茶していないかと。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "は、反省したので……！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……あ、センパイ。\nよかったら、これ、食べてください。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これは……シュークリーム？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "その、やることがなかったので……\nお菓子を作ったりしてました。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありがたくいただきます。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "足の具合はどうですか？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっと、まだ走ったりとか、\nジャンプしたりは、難しい……です。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "でも、もう普通に歩くのは大丈夫です。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それならよかった。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今はきっちり休養して、\nまたリスタートしましょう。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい……！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……でも、やっぱり、何もできないのは\n不安、ですね……。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "こうしている間も、他のみんなは、\n頑張ってるって思うと……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……葛城さん。\nちょっとこれを見てください。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……なんでしょうか？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "フォロワー",
+      "text": "怪我しちゃったって、本当？\nゆっくり休んでください！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "フォロワー",
+      "text": "頑張っている葛城さんが好きです。\nでも、頑張りすぎにはお気をつけて。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "フォロワー",
+      "text": "今は、安静にしてほしい。\n治ったら、また元気な姿を見せてね。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "フォロワー",
+      "text": "大好きです！\nずっと待ってます！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "フォロワー",
+      "text": "いつも応援しています。\n自分の体を、大切にしてくださいね。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "これ、は……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんのファンからもらった\n応援の言葉です。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ファンの人たちが、わたしに……？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうです。みんな、\n葛城さんの復活を待っています。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんとまた会える日を、\n楽しみにしています。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……嬉しいです。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "こんな、わたしを……\n応援してくれて、ありがとう……。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "怪我を治して、ステージに立って、\nその感謝を伝えてあげてください。"
+    },
+    {
+      "index": 33,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "text": "1週間後。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――葛城さん、準備は万全ですか？",
+      "in_flashback": true
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい……！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "念のため、足首の様子はどうですか？",
+      "in_flashback": true
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ばっちり、です……！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "じゃあ、心配はいりませんね。",
+      "in_flashback": true
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "待っていてくれたファンの期待に、\n応えてあげてください。",
+      "in_flashback": true
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい……！\n今のわたしの、精一杯を……！"
+    },
+    {
+      "index": 42,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+{
+  "session": "bsauto_mao_12",
+  "share_id": "mao_12",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:14.017513+00:00",
+  "line_count": 119,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……はあ、はあ……ふう。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "初星学園、有村麻央です。\n応援よろしく！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "女の子A",
+      "text": "あの、握手とか、\nしてもらえますかっ！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "喜んで。わざわざ\n足を止めてくれてありがとう。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "女の子A",
+      "text": "すっごくお可愛いお姿なのに\nバッチバチにカッコよくてぇ〜、"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "女の子A",
+      "text": "あたし、ファンになっちゃいましたっ！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "女の子B",
+      "text": "ノートにサインもらえますかぁ〜？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "かまわないよ。キミの名前は？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "女の子B",
+      "text": "初星学園中等部の池田まなですっ！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "中等部の子か。それじゃあ、\nキミもアイドル科を目指してるの？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "女の子B",
+      "text": "はいっ！　さっきの先輩のライブ、\nほんっとーに最高でした！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "女の子A",
+      "text": "あの、よかったら、\n一緒に写真も、いいですかぁ〜？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "もちろん。プロデューサー、\n写真をお願いできますか？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "女の子A",
+      "text": "ありがとうございますっ！"
+    },
+    {
+      "index": 15,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れ様でした、麻央さん。\nお水をどうぞ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとうございます。\nふぅ……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今回はSNSのみの告知でしたが、\n盛況でしたね。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "こんなに集まってくれるなんて、\nボクも驚きました。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "投票数も順調に伸びています。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、ミニライブのこと、\n話題になってるみたいですね。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "カッコいいボクと、可愛いボクを、\n代わる代わる魅せていく。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "『プリンス麻央イリュージョン』\n大成功ですね！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、計算通りって顔してますよ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――ある程度は。\n結果は予想以上ですが。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "丁寧なファンサービスなど、麻央さんの\n魅力は動画では伝えきれないので、"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ファンの方と直接触れあう機会を多く\n設けたほうがいいと考えました。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクもファンの人たちと\n交流できるのは嬉しいです。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "SNSや動画での拡散も、\nこちら側が発信するよりも、"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ファンの方に自発的に広めて\nいただくほうが効果的ですからね。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、さっきのミニライブの映像、\nもうアップされてますよ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ミニライブを地道に繰り返していけば、\n投票数も伸びていくはずです。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "普段のレッスンもあるので、\nご負担をかけてしまいますが……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふっ、平気です。体力には\nけっこう自信がありますからね。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "さあ、次のライブの現場に\n行きましょう！"
+    },
+    {
+      "index": 36,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでは、今日は\nゆっくり休んでください。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとうございました、\nプロデューサー。また明日。"
+    },
+    {
+      "index": 39,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（……ふぅ。ミニライブとはいえ、\nさすがに疲れたな……）",
+      "inner_voice": true
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（早く寮でシャワーを浴びて、\n……ん、あれは？）",
+      "inner_voice": true
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はぁっ、はぁっ、はぁっ……"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（……リーリヤ？\nこんなに遅くまで……）",
+      "inner_voice": true
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……あっ！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "リーリヤ、大丈夫！？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……麻央……センパイ……。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……足、傷めたりしてない？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ありがとう、ございます。\nぜんぜん……平気です。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "こんな時間まで走り込みを？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……はい。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "『N.I.A』を勝ち抜く、には……\n体力が……大事、だから……。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "リーリヤ……"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "意気込むのはわかるけど、\n怪我をしたら、元も子もないよ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミはまだ1年生なんだから、\n無理はせずに――"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "アイドルに、なりたいんです。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……そうか。すまない。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "1年生だからとか、\nそんなのは、関係なかったね。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "麻央センパイ……。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "でも、暗くなってからの練習は\n危ないから、ほどほどにね。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "は、はい……。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "とりあえず、今日はもう、\n寮に戻ろうか。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……はい。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……リーリヤは、\n本当に頑張り屋さんだね。",
+      "in_flashback": true
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしは……みんなと比べて、\n才能がないから……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そのぶん……いっぱい、\n努力しなきゃいけないんです……。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……才能か。",
+      "in_flashback": true
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクには会長みたいな能力はないから、\nはっきりとはわからないけど、さ――",
+      "in_flashback": true
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "憧れに向けてずっと努力できるのは、\nすごい才能だと思うよ。",
+      "in_flashback": true
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……あ、ありがとう、ございます。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……あの、麻央センパイ。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "麻央センパイの\n憧れのアイドルって……"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "どんなアイドルなんですか？"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ボク？",
+      "in_flashback": true
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ん、ボクは……ね――",
+      "in_flashback": true
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "王子様になりたいんだ。",
+      "in_flashback": true
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "今度は――誰にも似てない、\nボクらしい王子様に。",
+      "in_flashback": true
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（……さて、夕食をとって、\n課題曲も聴き込まないと……）",
+      "inner_voice": true
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……あれ、ことね？"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ、麻央寮長。\nおはよーございまぁーっす！"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……いや、夜だけど。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "珍しいね、ことねがこの時間に\n寮に戻ってるなんて。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "今日はたしか、アルバイトの日\nじゃなかった？"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……あー、じつはですねー。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし、『NEXT IDOL AUDITION』に\n参加するコトにしたんでぇ。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ここしばらくは、シフトを\n調整してもらってるんです。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "アイドルとしてステップアップする、\nビッグチャンスですからねー。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "やるからにはぁ、\nぜぇ〜〜〜ったい、勝ちたいんで！"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……そうか。\nことねも『N.I.A』に……"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、なにかボクに、\n手伝えることはあるかい？"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……え？"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "寮の掃除当番は代われるし、よければ、\nレッスンパートナーにもなるよ。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "『N.I.A』は一度経験してるからね。\nアドバイスできることも少しは――"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あー……ん、んん〜とぉ……\nそぉ〜デスねぇ〜……"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そのぉ、先輩のお気持ちはぁ、\n大変とっても嬉しいんですケドぉ……"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……ん〜……"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央先輩、1年生の後輩に\nかまってる場合じゃないと思います。"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……え。"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だって、麻央先輩は、\nもう3年生で――"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "この『N.I.A』って、すっげー、\n大事なチャンスじゃないですか。"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "後輩の面倒をみてる\n暇があったらぁ、"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "自分のレッスン優先してください\nって感じですしぃ――"
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……あたしも『N.I.A』で競い合う\nライバルってこと、忘れてません？"
+    },
+    {
+      "index": 106,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 107,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "まー、咲季みたいにライバルを\n育ててる変な奴もいますけどぉ……"
+    },
+    {
+      "index": 108,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それとも、麻央先輩にとっては、\nあたしなんて眼中にない感じです？"
+    },
+    {
+      "index": 109,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ことね、ボクは――"
+    },
+    {
+      "index": 110,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……――"
+    },
+    {
+      "index": 111,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……悪かった。"
+    },
+    {
+      "index": 112,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そうだね。『N.I.A』では、\nキミもボクのライバルだよ、ことね。"
+    },
+    {
+      "index": 113,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "で・す・よ・ねぇ〜！"
+    },
+    {
+      "index": 114,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしだってぇ、一応、\n背負ってるモン、あるんでぇ〜？"
+    },
+    {
+      "index": 115,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央先輩にも、咲季にも手毬にも、\n誰にも負ける気ないですしっ。"
+    },
+    {
+      "index": 116,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ああ。ボクも負ける気はないよ。"
+    },
+    {
+      "index": 117,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ステージで当たったら、\n全力でぶつかるからね。"
+    },
+    {
+      "index": 118,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！　そのときはぁ〜、\n対よろですっ、麻央先輩♪"
+    },
+    {
+      "index": 119,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ありがとう、ことね。\n甘かった気持ち、引き締まったよ。"
+    },
+    {
+      "index": 120,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ライバルに教えられる。\nこういうことですね、プロデューサー。"
+    },
+    {
+      "index": 121,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

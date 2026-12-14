@@ -3,9 +3,9 @@
   "title": "進化したお弁当、気になる / もうひとりの妹？",
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:09.408781+00:00",
+  "exported_at": "2026-12-14T05:54:02.507816+00:00",
   "line_count": 19,
-  "needs_review": 1,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -82,8 +82,7 @@
       "index": 13,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "もちろん！\nいいよね？　お姉ちゃん！",
-      "needs_review": true
+      "text": "もっちろん！\nいいよね？　お姉ちゃん！"
     },
     {
       "index": 14,

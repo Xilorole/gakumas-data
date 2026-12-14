@@ -1,0 +1,320 @@
+{
+  "session": "bsauto_saki_11",
+  "share_id": "saki_11",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:41.623446+00:00",
+  "line_count": 52,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "『NEXT IDOL AUDITION』。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それがわたしの、次の目標？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうです。咲季さん――"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドルになるために、\n必要なものがわかりますか？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "歌やダンスの実力！\n外見や性格の美しさ！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "強靭な肉体と精神もすっごく大事よ！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "うんっ、わたしには\nすべてが備わっているわね！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だけど……それに負けないくらい\n大事なものがある。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしのことを\n好きでいてくれるファンたちよ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だからこその、\n『N.I.A』出場なのね。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "面白いじゃない。今回、\nわたしたちが目指す場所へは……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ファンを増やさなくちゃ\nゴールできない。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いいえ、スタートラインにすら\n立てはしないわ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ファン投票のランキングが\nあるのもいいわね〜♪"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "挑みがいがあるじゃない！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ありがとう、プロデューサー。\nとっても素敵な目標ね！"
+    },
+    {
+      "index": 17,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃん！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "あの話は聞いた！？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふっふっふっふ……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふ〜っふっふっふっふ〜〜〜〜〜〜！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "『N.I.A』！！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "おっもしろそ〜〜〜〜〜〜〜〜〜っ！！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "アイドルにもインターハイ\nみたいなのがあったなんて！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "他校の強敵たちと競い合う大会よ！\n腕が鳴るわ！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "絶好の腕試しになりそうだね！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "アイドルとしてステップアップする\n絶好のチャンスよ！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "大勢のアイドルファンに、\nわたしの魅力を知らしめて。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "一気にファンを\n増やしちゃおう！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽！！　どちらがより\nたくさんのファン投票を獲得するか！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "どちらが『N.I.A』ランキングで\n上の順位を取るか！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "勝負だね、お姉ちゃん！！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ええっ、オーディションに\nばんばん参加して、"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "『N.I.A』を、わたしたち\n姉妹の大会にしちゃいましょう。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そしたらきっと、\n一気に有名になるわよ〜〜〜♪"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃん、あたしが言ったこと……\n忘れてないよね？"
+    },
+    {
+      "index": 38,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "今日よりずっとすごいあたしになって、\nリベンジしてやるぅ！"
+    },
+    {
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ええ、もちろん。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ちょうどいい舞台なんじゃない？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うん……！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "オーディションにたくさん合格して、\n素敵なライブでみんなを楽しませて。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしを好きになってくれる\nファンをいっぱい増やして――"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "今日よりすごいアイドルになるよ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そしたらさぁッ！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あの日以来の直接対決ね。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "『N.I.A』の最終日にある\n最大の公開オーディション……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "『FINALE』で会いましょう、佑芽。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "――うんッ！"
+    },
+    {
+      "index": 52,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "session": "bsauto_saki_7",
+  "share_id": "saki_7",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:49.518963+00:00",
+  "line_count": 78,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー！　こっちよ！\n早く行きましょ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そう言われても……\n走る咲季さんに追いつくのは……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "もう！　なっさけないわね！\n早くしないと始まっちゃう！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "今日は\n佑芽のファーストライブなのよっ！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "うぅ……まだ始まらないのかしら。\n楽しみすぎて胸が破裂しそう。",
+      "in_flashback": true
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だから早く着きすぎだと\n言ったではないですか。",
+      "in_flashback": true
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "妹の晴れ舞台だもの、許されるなら\n夜明け前から並びたいくらいだったわ。",
+      "in_flashback": true
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "むー……それにしても悔しいわね〜。\n佑芽に先を越されるなんて。",
+      "in_flashback": true
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あーっ悔しいわ！　悔しすぎて\n暴れ回りたいくらい！",
+      "in_flashback": true
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やめてください。楽しみなのか\n悔しいのか、どっちなんです？",
+      "in_flashback": true
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "両方よ！　ねえプロデューサー！",
+      "in_flashback": true
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしのファーストライブは\nどうなってるの！",
+      "in_flashback": true
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もう少し先です。",
+      "in_flashback": true
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なんでよっ！",
+      "in_flashback": true
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そういう\nプロデュース計画ですから。",
+      "in_flashback": true
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ぐぬぬ……もどかしいわね。",
+      "in_flashback": true
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "花海さんのプロデューサーは、\nせっかちな方のようですね。",
+      "in_flashback": true
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽に、プロデューサーが\n付いたっていうの？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だと思います。前回のオーディションで\n目立っていましたから。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "むぅ……わたしに無断で\nそんなヤツが……",
+      "in_flashback": true
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――っと、ライブが始まるわね。",
+      "in_flashback": true
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "頑張りなさい、佑芽……！",
+      "in_flashback": true
+    },
+    {
+      "index": 26,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（ライブが終わるや否や、\nステージに大歓声が降り注いだ）",
+      "in_flashback": true
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "みなさぁーーーーん！\nありがとうございましたぁ！",
+      "in_flashback": true
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "…………やるじゃない。",
+      "in_flashback": true
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……ねぇ、プロデューサー。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "聞かせて。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしと佑芽、どちらが上？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "花海さんの方が上です。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルとしての心技体、華に貫禄。\nすべてが咲季さんを上回っています。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ありがと、正直に答えてくれて。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ウソついてたら、\nぶっ飛ばしてたわ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "思ったよりも、動揺していませんね。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "動揺？　するわけないじゃない。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "何度も何度も\n……繰り返してきたことだもの。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "言ったでしょ？　あっという間に\n追いついてくるって。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "来るべき時が来たって……\n……それだけよ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ね。佑芽は……\nこのあと、どうなると思う？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のライブで、学内外での\n知名度が一気に上がりましたから。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すぐにでも動きがあると思います。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "動きって？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女をトップアイドルにしたい。\nそう願う人々が現れるということです。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そうよね。あの子にもわたしと同じく\nプロデューサーがいて。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そして今日、たくさんの人たちが、\nあの子を好きになった。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "みんな、嬉しそうに笑ってたわ。\nあなたも……わたしまで。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――――あれがアイドルなのね。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……素敵なライブだった。ほんとに。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "確かに素敵なライブでした。\n未来のトップアイドル――"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その記念すべきファーストライブに\n立ち会ったのかもしれません。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "うん……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――それで、《《あなたはどうしますか》》？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "どうするって……いつもどおりよ。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "帰ったらシャワーを浴びて、\nストレッチをして、食事をして。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "寝て起きて練習するわ。\nそれがなに？"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ライバルの躍進に触発されて、\nより厳しい特訓を望んだりは？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "するわけないでしょ。\n一緒に考えたじゃない。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしに合った\n最適なトレーニングプランを。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それを続けるよりも\n効果のある特訓なんてないわ。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのとおりです。……わきまえていて、\n助言するのが難しい人ですね。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なによそれ。褒めてるの？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ、さすがは咲季さんです。\n焦らずベストな日々を過ごしましょう。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そーする。……でも、もう1つだけ\n聞いてもいい、プロデューサー？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……………………………………"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……ベストな日々を過ごした先で、\nわたしは勝てるの？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勝てます。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "入学してから、今まで……\nちっとも……成長していないのに？"
+    },
+    {
+      "index": 73,
+      "type": "choice",
+      "text": "咲季さんは、\nきちんと成長していますよ"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それは…………"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そうね……うん、今日も明日も、\nやるべきことをやりましょう。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽のおかげで！　やる気出たもの！\nああもぉ〜〜〜〜〜〜〜〜〜〜〜っ！"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "やるだけやってやろーじゃないっ！"
+    },
+    {
+      "index": 78,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "焦っているようだが……\nさすがは咲季さんだ。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ついに咲季さんを超えてきた。\nまだまだ伸びるだろう。"
+    },
+    {
+      "index": 82,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

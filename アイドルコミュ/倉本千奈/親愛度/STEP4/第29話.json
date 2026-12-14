@@ -1,0 +1,517 @@
+{
+  "session": "bsauto_china_29",
+  "share_id": "china_29",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:50.278442+00:00",
+  "line_count": 85,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでは、改めてはじめましょう。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『H.I.F』優勝候補、\n倉本千奈のプロデュースを！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "よろしくお願いいたします！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まずは、現在の十王星南さんについて、\n説明をお願いします。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "お任せくださいませ！\nうふふ……先生、よろしいのですわね？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "筋金入りの十王星南ファンである\nわたくしが、"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "つい先日巻き起こった『十王星南』\nフィーバーについて語ってしまっても！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ぜひ、存分に語ってください。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "かしこまりました！　そう……\nあれは数日前。初星学園の講堂にて。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "星南お姉さまが！\n伝説のアイドルの皆さまと共演し！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "一夜にして、\nトップアイドルになったのですわ！！！"
+    },
+    {
+      "index": 12,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "初星学園に通う……全校生徒へ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "この私を――"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『一番星』を目指しなさい！！！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "アイドルの頂点は――"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたたちの夢は、ここにある！"
+    },
+    {
+      "index": 18,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふぁぁぁぁぁぁ〜〜♡"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "思い出すたびに！　感動のあまり！\n涙があふれてぇ……っ！！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "聞いてくださいませ！　先生！\n星南お姉さまの素晴らしさを！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いざ！　初星学園の頂点が、\n世界の頂点へと挑む――"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "新たなお姉さま伝説の幕開け\nですわ〜〜〜〜〜♪"
+    },
+    {
+      "index": 24,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はぁ……はぁ……はぁ……ふぅ。\n息が……切れてしまいましたわ……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一気に語りすぎですよ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "とても……聞いていただきたかったの\nです。胸から溢れるこの気持ちを。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "限度があります。\nこれ以上はのどを痛めますよ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……また、お話、\n聞いていただけますか？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん。さ、すこし休憩しましょう。\nそれからミーティングの続きです。"
+    },
+    {
+      "index": 31,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "こほん……失礼いたしました。\nもう大丈夫ですわ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "たくさん語ってしまいましたが……\n要点はひとつ。『H.I.F』には――"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "トップアイドルになった星南お姉さま\nが、出場してくるということッ！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もはや{『一番星』|プリマステラ}になるためには――"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "トップアイドルを……\n超えなければなりません。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "声に元気がなくなってきましたよ。\nさっきまでの威勢はどうしました？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "だって……せんせぇ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "星南お姉さまの大ファンとしては！\n本当に嬉しい素敵な出来事なのですが！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、つい先日！\nやっと、やっと……\n『H.I.F』で……！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "{『一番星』|プリマステラ}に……お姉さまに……\n挑む覚悟を決めましたのよ……？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "なのに！　一夜にして！\n挑む相手がグレードアップっ！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "{『一番星』|プリマステラ}から\nトップアイドルにぃッ！？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いくらなんでも勝てるわけ\nありませんわ〜〜〜〜〜〜〜！？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おやおや……ついさっきまで、\nあんなに覚悟を決めていたのに……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "呆れないでくださいませぇ！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あれは次期生徒会長・倉本千奈の{仮面|ペルソナ}。\nしょせんハリボテにすぎませんわ……！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですけれども！　わたくし、\n逃げるわけにはまいりません……！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（倉本さんの情緒が……はげしく上下に\nいったりきたりしている……）"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生っ……！\nわたくし、どうすれば……！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "結論からいうと、ごくわずかに……\n勝ち筋はあります。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "本当ですの！？　そっ、それは……\nいったいどのような……？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "生徒会選挙に臨む際に立てた、\n我々の作戦を覚えていますか？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もちろんですわ。学内外での\n知名度を上げ、人気を上げ、"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "『H.I.F』での\n優勝候補になろう、と。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "本戦に『倉本千奈の武器』を\n持ち込もう、と。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたは期待に応えてくれた。\nその結果、《《学外》》では――"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまだ倉本千奈が『H.I.F』の\n優勝候補だと見られています。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そっ、そうなのですか！？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "テレビタレント・倉本千奈の人気と\n知名度は、それだけのものなんです。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしのステージの上での実力は……\n{『一番星』|プリマステラ}の腰！　高く見積もって！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "『H.I.F』のルールでは、{選抜試験|セレクション}\n突破も確実ではないと思いますわ！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お見事な自己評価です……が。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "が……な、なんですの？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』で優勝し、次期生徒会長と\nなったあなたは、学内でも――"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{『一番星』|プリマステラ}十王星南を倒せる可能性が\nあるとしたら、倉本千奈くらいだろう。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "多くの生徒たちから、\nそう思われているようですよ。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まぁっ……なんということでしょう。\n皆さまの目は……節穴ですわ……"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうなるように仕向けたのは、\n我々です。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そういえば……しましたわね……\nそんなお話を……ミーティングで……"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "作戦大成功ですね。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "選抜の過程でも、本戦でも、多少は\n有利な状況に持ち込めるはず。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "従来の十王星南が相手なら、\n5パーセントほどの勝ち目が\nあるでしょう。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そんなに！？　さすが先生ですわ！"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いまの……トップアイドルになった\n星南お姉さまが相手なら？"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "1パーセント以下……でしょう、ね。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "んまあ！　思ったより高いですわね！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もう……あとすこしだけ、\n上げましょう。そして――"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これから、『H.I.F』に向けた\n我々の方針――他のアイドルなら\n怒り出すような方針を、お伝えします。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……ごくっ。お聞かせくださいませ。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生のお言葉なら、\nどんなものでも受け入れますわ。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――――まぐれ勝ちを狙います。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "かしこまりました！　この倉本千奈！\nしてみせますわ！　星南お姉さまに！"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "会心のまぐれ勝ちを！！！！"
+    },
+    {
+      "index": 85,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

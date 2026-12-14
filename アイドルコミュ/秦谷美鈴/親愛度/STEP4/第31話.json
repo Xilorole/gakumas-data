@@ -1,0 +1,616 @@
+{
+  "session": "bsauto_misuzu_31",
+  "share_id": "misuzu_31",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:28.300290+00:00",
+  "line_count": 102,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まぁ…………………………………………"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "さすが……なんて言葉では、\n到底表せないわね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――それでこそ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ふたりとも。ご感想は？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "星南会長……\nよく勝ちましたね、あの方に。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フッ、フフフ……フフフフッ♪"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "1年以上前の話よ。それだけの時間が\n経っていたら、お互い別人でしょう。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もっとも……当時の下馬評でも、\nあのひとは優勝候補で。\n私は有象無象のひとりだった。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "勝ち目なんてまるでなくて。\nそれでも、自分が負けるなんてカケラも\n思っていなかった。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "勢い任せに、がむしゃらに。\n自慢の楽曲を携えて……\n{『一番星』|プリマステラ}に挑んだの。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あの夏の経験が、\n十王星南の血肉になった。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたたちにとって、私との日々が、\nそうであればいいと思うわ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "失敗は成功のもとと言いますが。\n成功の方がもっと成功のもとなんです。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "敗北から得られる経験なんて、\n二度とほしくはありません。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "失礼な美鈴の代わりにお礼を\nさせてください。\n夏は、勉強になりました。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "二度と負けるつもりはありません。\n負けを恐れることもしません。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "去年のあなたと同じように、\n今年のあなたに挑みます。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "…………あなたって本当にいい子ね。\n理想的な後輩よ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしはどうですか？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "手のかかる悪い子。\nそのぶん可愛いけれど。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ。ふふふ……わたしに負けた後も、\n同じ台詞が言えるかどうか。\n見ていて差し上げますね。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "嬉しい申し出をありがとう。けれど……\n今日のあなたが挑むのは、\n私ではないでしょう？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "無謀な挑戦よ。\n去年の私よりも、ずっと、ずっと。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "う〜ん。プロデューサーは……\nどう思いますか？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日はしょせん非公式の場。勝っても\nトップアイドルにはなれません。\nですから……"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "安心して、勝ってきてください。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい！"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "たまたまこのミニライブに居合わせた\nラッキーなみんな！盛り上がってくれて\nアリガトぉ〜！めっちゃウレシーよぉ〜"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "今日は非公式ライブってことであたしを\n急かす者は誰もおらんてわけでちょい長\nめに喋っちゃうぞありがたく思えーそも"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "そもなーんでトップアイドルであるこの\nあたしがいきなりライブやんのって話\nだけどそれには深いわけがあってぇ〜！"
+    },
+    {
+      "index": 33,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……MC長くない？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "よく息が続きますね……"
+    },
+    {
+      "index": 36,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "てわけでいまね事務所のうざい先輩方が\nみーんな海外出張中でぇ！ウマイんだ！\n空気が！あたしに文句言えるやつぁ誰も"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "いねぇッ！『王！』『100プロの！』\nもはやそー言っても過言じゃないよねあ\nいつらもーずっと戻ってこなくていいの"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "に〜タイトルぜ〜んぶあたしがもらっと\nいてあげるからさぁ〜日本のコトはこの\nあたしに！最優秀新人賞アイドルの――"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "『shu-ca』ちゃんに\n任せておきな！！！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "わははははははははははは！！\nふぁ〜ははははははははは！！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "さぁ〜テンション上がってきたゾ〜！\n次は今後のあたしが順番にぶっ倒して\nいく先輩方の恥ずかしい暴露バナシ！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "しちゃおっかなぁ〜〜〜〜♪"
+    },
+    {
+      "index": 44,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いやMC長くない！？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いつ息継ぎしているんでしょう……？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なにも変わっていないわ……あの……\n痛い目に遭うまで際限なく増長していく\nところ……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "トークの内容があやうくなってきたな。\nそろそろ止めてきてくれないか。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "かしこまりました。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー、\nでは、いってまいります。"
+    },
+    {
+      "index": 51,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "メジャーデビューしてイチバン良かった\nことのひとつは、なんといっても。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "あたしをアマチュア扱いして、\n軽んじてた連中を、実力で黙らせて\nやれたことなんだよね。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "エリートぶってた3組のボケナスどもを\nプチプチ潰していくのはサイコーに\nエキサイティングな体験だったぜっ！"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そんなに楽しいのなら、わたしも……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしたちを甘く見ている先輩を、\n実力で黙らせて差し上げますね。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "うおっとぉ〜、キミらもたいがい\n先輩への敬意が足りないよねぇ。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "生意気な後輩に、\n『舐めた口きいてスイマセンでした』\nって謝らせてやりたーい。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "なんて生意気な先輩。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そのお言葉を、そのままお返しします。"
+    },
+    {
+      "index": 62,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "どうですか、先輩。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私たちの後輩を、\nご覧になった感想は？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "星南…………よくあの子らに勝ったね。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフフッ……驚いたでしょう。\n立場上、大きな声では言えませんが……"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "紙一重でした。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "こいつらがアイドル候補生扱いで\nオーディションにエントリーして\nくるのって、超卑怯じゃない？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "プロデューサー、\n貴重な現場の意見だぞ。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "うちの秦谷さんが強すぎて\n申し訳ございません。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "『{選抜試験|セレクション}』でも他のアイドルを\n圧倒しているそうだな。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "今後『H.I.F』のルールには見直しが\n必要だろうと考えている。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "しょせんは老人が独断で決めたものだ。\n{瑕疵|かし}は正さねばならない。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "いやー……スゴかった。マジびっくり。\n……ン？　エ……？\nいやいやいや……そ、そんなわけ……"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "どうしました？"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "あの……星南。あたし……………………\n…………………勝ってるよネ？"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ふっ……ふふ……ご自分では、\nどう判断されたんですか？"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "勝ってる！　はず！　たぶん……\nギリで……いやっ、さすがに？\n一年生に負けるわけ……ないじゃん？"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ただいま戻りました。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "ひいっ！？"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "十王社長はどう思われますか？\nライブの勝者が、誰なのか。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "非公式の場だ。\n審査をするつもりはない。だが……"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "美鈴さん、手毬さん。\n舐めた口きいてスイマセンでしたぁ！"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "はぁ……心を入れ替えて鍛え直すよ……\n今後、キミたちがプロにきたら――"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "誠心誠意、ぼこぼこにするネッ☆"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "担当アイドルの増長期は、\n最高の形で終わったようだ。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "これならば……\n今後も良い結果が出せるだろう。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "プロデューサー、君に感謝を。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こちらこそ。『H.I.F』に向けて、\n最高の追い込みレッスンになりました。\nそれに……"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南への復讐。その第1弾を\n果たすことができました。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "――本人は嬉しそうだが。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "元『SyngUp!』VSトップアイドル。\n君たちの健闘は、\n大きな話題になるだろう。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "『H.I.F』のいい宣伝になった。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "結果の決まりきった、星南一強の大会。\nそうではないと証明できたのだから。"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "先輩！　この後お時間ありますか！？"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "教えていただきたいことが、\nたくさんあるんです。ぜひ……"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "えー……おまえらをこれ以上\n強くすんのヤダぁ……"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "アッ申し訳ございません……\nお役に立てて光栄です……"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ありがとうございます――先輩♪"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日の出会いと経験は、\n秦谷美鈴にとって\n得難い血肉となるでしょう。"
+    },
+    {
+      "index": 104,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

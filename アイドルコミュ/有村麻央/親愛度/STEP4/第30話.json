@@ -1,0 +1,506 @@
+{
+  "session": "bsauto_mao_30",
+  "share_id": "mao_30",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:18.942525+00:00",
+  "line_count": 83,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央、『{選抜試験|セレクション}』お疲れさま。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとう。\n莉波も、お疲れさま。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "みんな、すごかったね。\n燕ちゃんも、1年生の子たちも。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ああ。夏の『H.I.F』のときより、\n全体のレベルが上がってる。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "上級生として、\n負けるわけにはいかないね。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。そうだね。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央は今、1年生の子たちと一緒に\nレッスンしてるんだよね。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ああ、プロデューサーの課題でね。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "みんなのアイドルの魅力を、\n直接学ばせてもらってるんだ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うんうん。それ、わかるかも。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私も生徒会で、\n千奈ちゃんや佑芽ちゃん、\n美鈴ちゃんと一緒にお仕事してきて、"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "みんなのいいところに、\nちょっとずつ影響されてるなって。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、なるほどね。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "じーっ……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "莉波、どうしたの……？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私とのレッスンは、ないのかなーって。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……あはは。\n莉波のアイドルとしての魅力は、\nよくわかってるからね。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ふふ、そっか。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "もちろん、声をかけてくれれば、\nいつでもレッスンの相手になるよ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん、ありがとう。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……麻央。\n私がここまでこれたのは、\n麻央のおかげだよ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "『N.I.A』で負けちゃって、\nすごく悔しかった……けど、"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央の『FINALE』のステージと、\n優勝ライブを観て――"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "アイドルになりたい気持ち、\nもう一度、思い出したんだ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……莉波。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央のアイドルの魅力、\n一番よく知ってるのは、私だよ。"
+    },
+    {
+      "index": 27,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "有村先輩。今日はレッスン、\nよろしくお願いします。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "よろしくお願いします。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "こちらこそ、よろしく。\nふたりの歌、学ばせてもらうよ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "任せてください。歌は自信あります。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……まりちゃんの歌い方は、\nあまり参考にしないほうが、\nいいと思いますけど。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、ライブのときの手毬、\nすごくカッコいいよ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そ、そうですか？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ほーら、美鈴。\n有村先輩に褒められたよ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……――"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "でも私、歌だけじゃなくて、\nパフォーマンスも頑張りたいんです。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "今日はステージでの表現とか、\nいろいろ教えてください。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ああ。手毬はとても真面目だし、\n演劇なんかも向いてると思うよ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ほんとですか？　それって、\n私が女優すぎるってことですか？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "え……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "有村先輩。まりちゃんは褒めると、\nすぐ真に受けるので。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "美鈴、子供扱いしないで……！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……あはは。それじゃ、\nレッスンをはじめようか。"
+    },
+    {
+      "index": 45,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "〜♪"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……すごいな。\nステージでの手毬の歌い方って、\nまるで魂を削ってるみたいだ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あんなものじゃ、ありませんよ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "中等部の頃のまりちゃんは、\n本当に……大変でした。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふたりは冬の『H.I.F』には、\n出場しないんだよね。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミたちの実力は、\n初星でもトップレベルだと思うけど。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "今のわたしたちには、\n先にやるべきことがあるので。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……有村先輩。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "――先輩は、憧れが、\n見えなくなってしまったとき、"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ずっと追いかけていた光が、\n消えてしまったとき――"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "――どうしますか？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクは……光を、灯すよ。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "もし目の前が真っ暗になっても、\nボクの中に、まだ光はあるから。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……強いんですね、有村先輩は。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "見失ったときもあったよ。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクの中の光を見つける、\nきっかけをくれた人がいたんだ。"
+    },
+    {
+      "index": 63,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プロデューサー、相談ってなんですか？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんのファンに向けて、\nフォトブックを製作したいと思います。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一冊まるごと、アイドル有村麻央の\n魅力を凝縮した写真集です。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクのフォトブック……\n嬉しいです！"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なぜ『H.I.F』前のこの時期に、\nと思われるかもしれませんが、"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これは、冬の『H.I.F』を\n勝ち抜くための策でもあります。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "どういうことですか？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "フォトブックには、\n《《今の》》麻央さんの憧れと、\n理想の姿を表現します。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "今のボクの理想の姿……"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これまでの麻央さんの\nセルフイメージは――"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "可愛いとカッコイイを融合した、\n『Fluorite』の衣装に\n込められていた。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今回は、更に一歩進めた、\n麻央さんの憧れを表現してください。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "目指したい理想を、\n目に見える形にすることで、\nセルフイメージが明確になるでしょう。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "なるほど。自分のイメージを、\n客観的に見ることで、"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "アイドル有村麻央のことを、\nボク自身がより深く理解できる。\n……そういうことですね。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "理解が早くて助かります。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "普段のレッスンの様子や\n日常風景も収録しますので、"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今の麻央さんの表現したい、\nアイドルとしてのイメージを、\nしっかり考えてみてください。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はい、楽しみにしてますね！"
+    },
+    {
+      "index": 83,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

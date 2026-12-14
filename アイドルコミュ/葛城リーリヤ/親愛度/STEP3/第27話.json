@@ -1,0 +1,448 @@
+{
+  "session": "bsauto_lilja_27",
+  "share_id": "lilja_27",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:08.584763+00:00",
+  "line_count": 73,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――わたしは曇天を裂く白き光。\n止まない雨はなく、明けない夜はない。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "展開……{『葛城結界』|ブレイブリー・エリア}。\nいや、発動の方がいいのかな……？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうしました？　葛城さん。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっと、必殺技を使う前の口上を\n考えていて……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイは、\nどっちが良いと思いますか？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どっちでも良いと思いますが……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そもそも、その口上はいったい\nどのタイミングで使うんですか？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "もちろん入場前です。\nお客さんの前では言いませんよ？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ルーティーンの1種ということですか。\nまあ、それなら……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "必殺技の練習を始めてから、\nなんだかすごく調子が良いんです。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんが成長している証ですよ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイも、そう思いますか？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本格的なビジュアルレッスンを受けて、\n雰囲気が洗練されてきていますよ。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それは、つまり……？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……とても可愛いです。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えへへ……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "最近はセンパイが褒めてくれるので、\n自信がついてきました！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……それは良かった。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイ？\nなんだか顔が赤いような……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "何でもありません。\nそれより――"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――隣に立つ自信は、つきましたか？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしからも、そのお話をしようと\n思っていたところでした。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……清夏ちゃんと一緒のステージ。\nいつか必ず叶えたい約束でした。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "でも、いつかなんて言い続けるのは、\nただ逃げているだけ、だから――"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "今年の『H.I.F』で、約束を叶えます！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今の葛城さんは、もはや通常状態でも\n必殺技を発動可能ですが――"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『燃えるシチュエーション』は、\n必殺技の効果を増幅させると思います。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "バフってことですね……！\nどのくらい増幅するんですか？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "100倍です。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "す、すごい……！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……まあ、喜んでるならいいか）"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そういった条件を積み重ねて、\n何とか葛城さんの勝ち目が見えてくる。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "勝率は、何パーセントぐらいですか？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですね――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "高めに見積もって、1％でしょうか。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……燃えてきました。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（その絶望的な状況こそが、\n葛城さんの勝率を引き上げる）"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（矛盾しているようだが、それが\n葛城さんというアイドルの性質――）"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんにはわたしから提案します。\n今度こそ！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よろしくお願いします。\n朗報を待っていますよ。"
+    },
+    {
+      "index": 44,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あれ、リーリヤ？\nもう帰ってたんだね、ただいま〜！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "おかえりなさい、清夏ちゃん。\nご飯、もうできてるよ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "やたっ！　うれし〜！\n……って、豪勢すぎない！？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ちょ、ちょっと作りすぎちゃって……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ちょっとってレベルじゃないよ！？\nな、なんかイベントある日だっけ……？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ううん、そういうわけじゃなくて……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "と、とにかく！　清夏ちゃん！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "は、はい！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "お話があります。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "え、何！？\n怖いんだけど！？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ま、まさか、あたしと一緒の部屋に\n住むの、嫌になったとか……！？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そんなわけないでしょ。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……じゃあ、何の話なの？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "冬の『H.I.F』のことなんだけど……"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんも、出場するよね？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "う、うん……もちろん！\nリーリヤにだって、負けないよ！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしも、清夏ちゃんに負けたくない。\n……でも、それ以上に。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あなたの、隣に立ちたい。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……！"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしたちが憧れた『H.I.F』で、\nあの日の約束を果たしたい。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だから、一緒に優勝しよう！"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……リーリヤ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それって、つまり……"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うん。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃん。\nわたしと、ユニットを組んで――"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――同じ夢を見てください。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そんな告白されたら、さ。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "断れるわけ、ないじゃん。"
+    },
+    {
+      "index": 73,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

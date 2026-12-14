@@ -1,0 +1,267 @@
+{
+  "session": "bsauto_mao_16",
+  "share_id": "mao_16",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:15.001318+00:00",
+  "line_count": 43,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さん。『QUARTET』トップ合格、\nおめでとうございます。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとうございます、\nプロデューサー。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ステージのボク、どうでしたか？"
+    },
+    {
+      "index": 4,
+      "type": "choice",
+      "text": "最高に\n可愛かったです"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふっ、よかったぁ。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "このあとは、いよいよ、\n『FINALE』ですね！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ。今の麻央さんの調子なら、\n優勝も――"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……な、なぜ……\nなぜだああああああっ！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あ、ありえない……\nこのボクが、負ける……など……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あ、があああああああああっ！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――白草四音。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミのパフォーマンスは、\nたしかに、完璧だった。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "だけど、キミは――"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ファンのことも、アイドルのことも、\n好きじゃないよね。それに――"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミ自身のことも。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……っ！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "お前に、なにがわかるっ！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……わかるよ。\nボクがそうだったから。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクもずっと、憧れの姿になれない\nボクのことが嫌いだったから。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "わかるものか……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "生まれた瞬間から、\n絶対に勝てない強者と――"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "圧倒的な才能と、常に比べられ続ける\nあの劣等感を――"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "四音……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "嫌いなんだよ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "お前のように、意地汚く足掻く、\n諦めの悪いアイドルが！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だから、あなたと同じ場所に\n引きずり下ろしたい、と？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんは、あなたとは違います。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……っ！？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんは、夢への道を閉ざされても、\n別の道を探して、足を踏み出した。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "苦しんで、もがいて、\n暗闇の中で歩き続けてきたんです。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プロデューサー……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……行きましょう。\nあなたのファンが待っています。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……うん。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……っ、あ、有村麻央……！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "叶うわけが、ない……\nトップアイドルなんて……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "せいぜい、無様に足掻けばいい……\nお前の夢が踏みにじられるところを、"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "見届けてやろう……\nフ、フフフ……あはははははっ！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ああ。キミはそこで、\n見上げているといい。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクが一番星になるところをね。"
+    },
+    {
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "……ほう、四音が負けたか。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "戯れに足を伸ばしてみたが、\n面白い雛鳥がいるようだな。"
+    },
+    {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

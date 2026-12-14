@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:22:49.916815+00:00",
+  "exported_at": "2026-12-14T05:53:54.431440+00:00",
   "line_count": 83,
-  "needs_review": 3,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -76,8 +76,7 @@
     {
       "index": 12,
       "type": "dialogue",
-      "text": "…",
-      "needs_review": true
+      "text": "篠澤広がライブをします。\nこれから、ここで。"
     },
     {
       "index": 13,
@@ -95,8 +94,7 @@
       "index": 15,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "よかったですね。\nowl先輩の直前ですよ。",
-      "needs_review": true
+      "text": "よかったですね。\nowl先輩の直前ですよ。"
     },
     {
       "index": 16,
@@ -126,8 +124,7 @@
       "index": 20,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ぐううううううう………………",
-      "needs_review": true
+      "text": "ぐううううううう………………"
     },
     {
       "index": 21,

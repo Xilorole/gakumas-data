@@ -1,0 +1,367 @@
+{
+  "session": "bsauto_saki_4",
+  "share_id": "saki_4",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:48.778118+00:00",
+  "line_count": 60,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "以上で、トレーニングプランの\n打ち合わせを終わります。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "では、私はこれで失礼する。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ありがとうございました、\nトレーナー！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "なあに、期待の新入生の\n助けになったなら、なによりだ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "まぁ、私が口出しをするまでも\nなかったかもしれんが。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "さすが元アスリート。トレーナー\nとしての知識まで持っているとはな。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いえ、まだまだです。これからも\nご指導をお願いします！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "もちろん。厳しくやらせてもらう。"
+    },
+    {
+      "index": 9,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ん〜〜〜っ！　実りある時間だったわ！\nすっごく勉強になった！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "アイドルとしてのトレーニングは、\nやっぱりプロに聞くのが一番ね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ご機嫌ですね。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そりゃあねぇ〜、\n好きでやってることだもの。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "自分を鍛えて、力を付けて、\n目標に向かって進んでいくのって、"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "すぅ〜〜っごく、楽しいじゃない？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "同感です。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そうよね！　ふふっ……わたしは、\nアイドルとしては痩せすぎらしいから、"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "食事メニューはこんな感じに――\nちょっと見てくれる？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "拝見します。……食事といえば。\n咲季さん、昼食はとりましたか？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "まだよ。実はね……\nお弁当を用意してきたの！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "一緒に食べましょ、\nプロデューサー！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいんですか？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "むしろ食べてもらわなきゃ困るわ。\n余らせても仕方ないもの。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では遠慮なく。"
+    },
+    {
+      "index": 25,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "いただきます！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……こ、これは…………"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "どう？　美味しそうでしょ〜？\nわたしの手作りなのよ！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……こっ……個性的な……\n献立ですね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この……緑色の……\nなにかは……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "マメとニンジンとピーマンのペースト。\n佑芽の大好物なのよ〜、これ♪"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "こっちは蒸した鶏ささみを、\nペーストにしたやつでぇ〜。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――ぜんぜん食べてないようだけど、\nどうかした？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、いただきます！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふふ〜、どう？　美少女アイドルの\n手料理のお味は？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とても……美味しい……かと。\nただ……飲み物が欲しくなりますね。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そう言うだろうと思って！　はいっ！\n気が利くアイドルよね、わたしって。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "の、飲み物……？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "うんっ！\nどうぞっ、プロデューサー♪"
+    },
+    {
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ごちそうさまでした。とても栄養\nバランスの整った食事でしたね。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんたちは、\nいつも……こういったものを？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ええ、わたしたち姉妹は、ずーっと\nわたしの手料理を食べてきたの。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そうして成果を\n出し続けてきたのよ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "納得しました。そのストイックさが、\n成功の秘訣なのだと。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "え？　ストイック？　なにが？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なんでもありません。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんは、\n今後も、花海さんの食事を？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "うん、そのつもりよ。最高の環境で、\nすくすく育って欲しいもの。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ライバルなのに？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ライバルで、妹だもの。\n誰よりも大切にするわ。当然でしょ？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは……はい、当然ですね。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あら、もしかして――\n佑芽に嫉妬しちゃった？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "安心しなさい。わたしって、\n気が利くアイドルなの。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサーのぶんのお弁当も、\nちゃーんと作ってあげる！"
+    },
+    {
+      "index": 56,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トレーナー顔負けの知識量だな。\nその上、料理上手……でもある。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "栄養満点の食事で、花海佑芽さんも\n実力を伸ばしてきているようだ。"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

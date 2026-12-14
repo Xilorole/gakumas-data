@@ -3,16 +3,15 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:22:49.035658+00:00",
+  "exported_at": "2026-12-14T05:53:52.463595+00:00",
   "line_count": 19,
-  "needs_review": 2,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "篠澤さん、我々が参加する\nオーディションは――――",
-      "needs_review": true
+      "text": "篠澤さん、我々が参加する\nオーディションは――――"
     },
     {
       "index": 2,
@@ -47,8 +46,7 @@
     {
       "index": 7,
       "type": "choice",
-      "text": "はい",
-      "needs_review": true
+      "text": "はい"
     },
     {
       "index": 9,

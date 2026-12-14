@@ -1,0 +1,448 @@
+{
+  "session": "bsauto_lilja_24",
+  "share_id": "lilja_24",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:07.843556+00:00",
+  "line_count": 74,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "う〜ん……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしが持っている能力って、\nいったい何だろう？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "手毬ちゃんの歌とか、\n清夏ちゃんのダンスみたいな、"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そういう分かりやすい能力じゃない\nことは分かってるけど……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どしたの？　リーリヤ。\nこんなところでうんうん唸って。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃん！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "え、な、何！？"
+    },
+    {
+      "index": 8,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なるほどね〜。\nつまりアイドルとしての武器、か。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんは、どう思う？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "う〜ん……どう言えばいいかな……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤはさ、応援したくなるんだよ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "したく、なる……？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "声質も、雰囲気も、表情も、仕草も、\nその全部から、勇気をもらえる。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "う、う〜ん……？？？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あはは、ピンとこないよね！\nあんまり言語化得意じゃなくってさ〜。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ま、ヒント出されてるじゃん。\nその人のところに行ってみたら？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "心当たりはあるんでしょ？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うん……あんまり行きたくないけど。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "大丈夫だって！\n誰のことかは分からないけどさ、"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "《《ここにいる》》のは、\n優しい人ばっかりだし！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そ、そうだよね！"
+    },
+    {
+      "index": 23,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "text": "〜極月学園〜"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――と、いうわけなんです！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……………………は？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "教えてください。\nどうして、あなたに勝てたのかを！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あ、あなた……\nわざわざ私を煽りに来たんですか？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ち、違います！\nどうしても、知りたくて……！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ふざけるのも大概にしなさい。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うっ……やっぱり、駄目ですよね……。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "そもそも、この私に勝っておきながら\n『H.I.F』では敗北するなんて……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "私の評価まで落ちるでしょうに。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっ、わたしの『H.I.F』の結果、\nなんで知ってるんですか？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "…………風の便りに聞いただけです。\nあなたのことなんて、興味ありません。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……そう、ですか。\n実は、ボコボコにされちゃって……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だから、成長しないといけないんです。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そのためには、わたしが持っている\n能力の把握が必要みたいで……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなた、自分がどういうアイドルなのか\n分かっていないのですか？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい……そうなんです。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "とにかく頑張れば何とかなると思って\nいる、思考停止した愚か者。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたのような人間が本当に嫌いです。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うう……反論できない……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "私はなぜこんな女に……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……はぁ。\nまあ、いいでしょう。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "私に勝ったあなたが無様を晒している\nのは、許し難いですからね。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ほ、本当ですか！？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "――まず、前提として。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたはまだ、能力がどうこう言う\n段階に辿り着いていません。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっ……？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "レッスン室に来なさい。\n身の程を教えてあげましょう。"
+    },
+    {
+      "index": 52,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はぁ、はぁ……"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "――なんてお粗末なパフォーマンス。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "本番同然の実践型レッスン、\n初星学園ではやらないのですか？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そういうわけではないですけど……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "自分が何回ミスをしたか\n分かっていますか？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ろ、6回？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "明確なミスだけで、11回です。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "お手本を見せてあげましょう。"
+    },
+    {
+      "index": 61,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "す、すごい……！\n難しい曲なのに、ミスひとつない……。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "『H.I.F』本戦級のアイドルなら、\nミスがないなんて当然のことですよ？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そ、そうなんだ……。\n詳しいんですね、別の学校なのに。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……ただの一般常識です。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "とにかく、\nまずは最低限の水準に達しなさい。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "今のあなたが能力を自覚したところで、\nどちらにしろ使いこなせない。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "話はそれからです。いいですね？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "は、はい……！"
+    },
+    {
+      "index": 70,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "text": "翌日。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "今日も、よろしくお願いします！"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "………………は？"
+    },
+    {
+      "index": 74,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

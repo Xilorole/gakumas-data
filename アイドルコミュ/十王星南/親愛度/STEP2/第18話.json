@@ -1,0 +1,359 @@
+{
+  "session": "bsauto_sena_18",
+  "share_id": "sena_18",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:52.471764+00:00",
+  "line_count": 58,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "うぅ……ん、落ち着かないわ。\n心配で心配で仕方ない。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さすがの星南さんも、\n平常心とはいきませんか。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "無理もありません。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これから始まるのは、トップアイドル\n同士の一騎打ちなのですから。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……ことねと千奈のオーディション、\nもう終わった頃かしら。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "………………失礼しました……\n勘違いしていたようです。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本番直前に、後輩の心配を？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "違うわね。私は『担当アイドル』の\n心配をしていたの。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なら、仕方がありませんね。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そうでしょう？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "結果を確認しないんですか？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……なかなか勇気が出なくて。\nもう、笑わないで頂戴。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "わかりますよ。\n俺も、プロデューサーですから。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ただ、いまは本番に\n集中していただきたいですね。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "だから、そうしたいのは\nやまやま……だけ……れど……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ども〜♪"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "えぇ！？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』の優勝者を\n呼び出しておきました。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さん、\nあとはよろしくお願いします。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あっはい……行っちゃった。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南先輩のプロデューサー、なんか……\nスゴい雰囲気ありますよね。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "アレは……なんでもお見通しで\n不気味というのよ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――ではなくて！\nことね、あなた……どうして？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南先輩のプロデューサーが、\nあたしたちに、"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "優勝者が決まったら、\nすぐ来て欲しいって。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "きっと星南先輩の力になるからって。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ほらね？　……なんでもお見通しで\n不気味でしょう？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おかげで駆け付けられました。\nその……えっと……ですね。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "優勝しましたよ！\n星南プロデューサー！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――おめでとう、ことね。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "これで……\n一緒に優勝ライブ、できるわね。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサーちゃんが\n勝てば、でしょ？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "必ず勝つわ。しらなかったかしら？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "{『一番星』|プリマステラ}は、\nトップアイドルにも負けないのよ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そーゆーところなんだよナ〜……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "え？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ずっと隠してたんですけど……\nもう言っちゃいますね。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "初めて好きになったアイドルは、\n十王星南ちゃんです！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "えっ？　えっ？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ず〜っと昔からファンでした！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "超古参ファンってコトですよ！\nうわ〜いまさら言うの恥ずかし〜！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そ、そう――……だったの。\nじゃあ、あの番組を？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "2歳年上の……ちっちゃなアイドルが\n歌って踊るのを、毎週観てました。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "夢中になって、\nテレビにかじりつくようにして。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ずーっと見てましたよ。番組が\n終わってからも、長い下積み時代も……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もちろん{『一番星』|プリマステラ}になった、\nあの瞬間も。あたし、見てました。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "じゃあ、まさか……まさかあなたが\nアイドルを目指したのは……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なんてこと…………"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――そんな顔、しないでください。\nいまのあたしを見てください。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "十王星南と出逢ったおかげで、ほら――\nこんなに立派なアイドルになりました。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "これなら……なってあげられそーです。\n十王星南の、ライバルに。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたね……本番直前に……\n泣かせないでくれる……？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "しっかりしてくださいよもぉ〜〜！\nハ〜ッ、ったくぅ……"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "アイドルを初めて見たその日から、\nあんたはあたしの憧れなんだ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "がんばれ！　あたしのスター！！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "！　ええ――――\n観ていなさい、私のスター。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたのライバルが、\nトップアイドルに勝つところを！"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

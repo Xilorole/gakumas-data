@@ -1,0 +1,654 @@
+{
+  "session": "bsauto_lilja_29",
+  "share_id": "lilja_29",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:09.085072+00:00",
+  "line_count": 108,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ちょっとタイミングずれたかなぁ……？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ん〜、そうだね。\nもうワンテンポ早く、かな？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん、紫雲さん。\nお疲れ様です。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あっ……センパイ！\n見に来てくれたんですね……！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。\nレッスンの調子はどうですか？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっと……最初はソロとユニットで\nぜんぜん違うから、戸惑いましたけど、"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "レッスンを重ねていくうちに、\n慣れてきました……！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "今のあたしたち、良い感じだよね〜♪\nいま修正してるのも、細かいトコだし。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは何よりです。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ところで、センパイ。\nそちらの機材はなんでしょうか？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これは撮影用の機材です。\nおふたりにご相談なのですが――"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おふたりのレッスン風景を、\n配信してもいいでしょうか？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "えっ！？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ど、どういうことでしょうか……！？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "レッスン室にカメラを設置して、\n撮影した映像を配信します。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……それって、わたしたちは普通に\nレッスンをすればいいのでしょうか？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "てか、せっかく配信するんだったら、\nファン向けに雑談した方がよくない？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "順を追って説明します。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先日、葛城さんと紫雲さんのユニット\n『REVERSI』を発表しましたね。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい！　SNSのプロモーション映像、\nカッコよかったです……！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "分かる！\n評判も良かったよね〜！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん好評なのは良いことです。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とはいえ他の『H.I.F』優勝候補と\n比較すると……反応が少ない。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……そうなんですね。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "現状、おふたりのファンは、\nそれぞれのソロ活動のファンです。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これからユニットのファンを\n増やしていかないといけません。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのためには、おふたりの関係性を\n周知する必要があります。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしたちの関係性を……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "周知する……？？？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。\nそのためには――"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あれこれ説明するよりも、自然体の\nおふたりを見てもらう方が早い。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……なるほど。\nだから、レッスン配信なんだね。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "手段は他にもありますが、\n残念ながら予算は限られています。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その点、レッスン配信なら学園の機材を\n借りるだけで実施できる。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でもさ〜、それほんとに需要あるかな？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……レッスンしてるだけの配信なんて、\nつまらないんじゃ……？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "同じことをやり続けるチャンネルは、\nそれなりに需要があります。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "人が何かを上手くなっていく過程に、\n興味がある人は多い。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あ〜、なんか分かるかも。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしも、毎日ギターの動画をあげてる\nチャンネルとか見てるし。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "方針としては、そんな感じですね。\nいかがでしょう？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どーする、リーリヤ？\nあたしは面白そうかなって思うけど。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……レッスンを見られるのは、\nちょっと恥ずかしいですけど……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイと清夏ちゃんがそう言うなら、\n緊張するけど、頑張ります……！"
+    },
+    {
+      "index": 45,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はぁ、はぁ、はぁ……"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ごめん、清夏ちゃん。\nもう1回だけ付き合ってくれる？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それはいいけど、大丈夫？\nオーバーワークはよくないよ〜？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――うん、分かってる。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ぜったい、無理はしないから。\nでも、ギリギリまで頑張りたいんだ。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "頑張ることは、わたしの取り柄だから。\nそこを失ったら駄目だと思う。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "…………もう。\nしょーがないな〜、リーリヤは。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんを付き合わせてるのは\n申し訳ないと思ってるけど……"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "約束を叶えるんでしょ？\n遠慮する必要なんかないよ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ありがとう、清夏ちゃん。"
+    },
+    {
+      "index": 56,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "text": "1週間後。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "例のレッスン配信ですが、\n少しずつ視聴者が増えてきました。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "視聴者層はおふたりのファンと、初星\n学園箱推しの方がほとんどですが、"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最近はふらっと配信にやってきた人も、\n定着している傾向にあります。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ただレッスンしてるだけなのに、\n不思議ですね……。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしたち、特に面白い話とか\nしてないのにね〜？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "頑張っているおふたりを見ていると、\n応援したくなるんですよ。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……センパイも、そう思いますか？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。俺自身がそう感じたから、\nレッスン配信に踏み切ったんです。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えへへ……そうだったんですね。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あの……センパイ。\n配信にたくさんコメントがついてて、"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたし、そのコメントを見ていると、\n頑張る元気をもらえるんです。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だから、配信を観てくれてる人たちに、\n感謝の気持ちを伝えたくて……"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "良いねっ、それ！\nあたしも賛成！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、さっそく準備しましょう。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ありがとうございます……！"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっと質問がたくさん来ると思います。\n答えてあげてくださいね。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい……！"
+    },
+    {
+      "index": 75,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "み、皆さん……！\nこんにちは！"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "か、葛城リーリヤと……！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "紫雲清夏で〜す♪\nあたしたちふたりで――"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "『REVERSI』です！"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "いつも、わたしたちのレッスンを\n見てくれて、ありがとうございます！"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "今日は応援してくれるみんなと、\nお話ししたいな〜って思ってるんだ。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "よかったら、たくさん質問してね！"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わっ……！\nコメントが一気にたくさん……！"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ええと……じゃあ、数が多そうな質問\nから答えますね……！"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ふたりは、どういう関係なの？\nこれがいちばん多いかな？"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ま、それが一番気になるよね〜！"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "じゃあ教えてあげよう！\n実はあたしたち、幼馴染なんです！"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤの故郷のスウェーデンで\n出会って、友達になったんだよ！"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ふふっ、みんな驚いてるね。\nでも、嘘じゃないんです。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "今から説明しますね。\nスウェーデンにいたわたしたちが、"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "どういう経緯で初星学園に入学して、\n一緒にユニットを組んでいるのか。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ちょっと長くなるかもしれないけど、\nみんなにも知ってほしいんです。"
+    },
+    {
+      "index": 93,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――そこで、約束しました。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ふたりで一緒に、\nアイドルになろうって。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "いつか一緒に……\nあのステージに立とうって。"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "その約束を叶えるために、\nわたしたちはユニットを組みました。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしたちがあの日憧れたステージは、\n『H.I.F』の優勝ライブだった。"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、冬の『H.I.F』優勝が\nあたしたちの目標なんだ！"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………無謀な挑戦だって思う人も、\nたくさんいると思います。"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしたちが目指しているステージは、\nとっても高い場所にあって――"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "本当は手が届かないんじゃないかって、\nわたしも……ずっと思っています。"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "でも、それは前提だから――"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――諦める理由には、ならない。"
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "みんなの応援コメントは、わたしたちに\n頑張る元気をくれるんです。"
+    },
+    {
+      "index": 106,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だから、わたしたちが頑張るところ、\nこれからも見ててください。"
+    },
+    {
+      "index": 107,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "よろしくお願いします……！"
+    },
+    {
+      "index": 108,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

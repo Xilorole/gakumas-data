@@ -1,0 +1,661 @@
+{
+  "session": "bsauto_mao_23",
+  "share_id": "mao_23",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:16.980678+00:00",
+  "line_count": 109,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（……ボクとしたことが、\n感情的になってしまったな……）",
+      "inner_voice": true
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（で、でも、プロデューサーだって、\n反省すべきところはあると思う……）"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……謝ろう。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "え？　カードが使えない？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ん？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "げ、現金ですって……？\nそんなもの、持っていませんが……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "……え、食い逃げ？　警察？\nま、待ってください……私は――！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……四音？　なにしてるの？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あ、有村麻央！？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "フ、フフフ……探しましたよ！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 13,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（麻央さん、一体どこへ……）"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 16,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "{producer}くん？\n誰か探しているんですか？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あさり先生……"
+    },
+    {
+      "index": 20,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "……うーん。有村さんですか。\n見かけていませんねー。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですか。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "もしかして、担当アイドルと\n喧嘩しちゃいましたか？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "喧嘩はしていません。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ただ、俺が――\nボケナスのドアホだっただけです。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "珍しいですねー。\nきみが落ち込んでいるの。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "よろしい。学生は、\n悩むのも大事なお勉強です。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "あさり先生が、\nお話を聞いてあげましょう。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんを探さないと……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "有村さんを見つけても、\n喧嘩の原因が解決してないと、\nまた同じことになりますよ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……はい。"
+    },
+    {
+      "index": 32,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "メイド",
+      "text": "スペシャルビッグパフェおふたつ、\nお待たせいたしましたー♪"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……――"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ここは前にプロデューサーと\n一緒に来たことがあってね。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "季節のフルーツのスペシャルパフェは、\nボクのイチオシなんだ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……プロフィールでは、\n甘い物は苦手だったはずでは？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それ、去年のプロフィールだろ。\n今は更新されてるよ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……で、四音。極月学園のキミが、\nどうして商店街に？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……あなたのせいです。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "なにが！？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたのせいで、月花姉様が、\n家に居座ることになったんですよ！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "初星には、なかなか見どころのある\n雛鳥たちがいるようだ。",
+      "in_flashback": true
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "しばらくは、こっちを拠点に\n活動することにしよう。",
+      "in_flashback": true
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "えーっと、お姉さんから逃げて、\n家出してきたってこと？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "逃げたわけじゃない……！\nこれは戦略的撤退です！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……それで。\nなんでボクを探してたの？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "フン、まぐれとはいえ――\nあなたは『N.I.A』で\n月花姉様に土を付けました。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたと私がユニットを組めば、\n月花姉様を極月のトップの座から、\n引きずり落とせるかもしれません。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……は？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたと組んでやってもよい、\n――と言っているのです。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "…………はぁ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "なんですか、そのリアクションは！\nこの私が誘っているのですよ？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "悪いけど、スカウトは\n間に合っていてね。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ま、キミでもいいや。\nちょっと、ボクの話を聞いてくれよ。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "はぁ？　この私が、どうして\nあなたの話を聞かなければ――"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "いいだろ、そのくらい。それとも、\n立て替えたたこ焼きの代金――"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……ぐっ……\nまあ、いいでしょう。"
+    },
+    {
+      "index": 62,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "へえええ……\nあのプロデューサーと喧嘩ですかぁ。\nそれはそれは、愉快ですねぇ。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……嬉しそうだね。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "べつに喧嘩したわけじゃないよ。\nただ……"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "わかりませんねぇ。\n100プロに移籍できるのなら、"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "学生のプロデューサーなど、\n切り捨ててしまえばいいでしょう。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "プロデューサーもファンも、\n所詮は成り上がるための道具です。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……相談する相手を間違えたよ。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ふん、あなたにはわからないでしょう。\n有村あきら……"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……四音。もしかして、さ、\nキミと会ったこと、あるのかな？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……――"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "私が子役をしていた頃、一度だけ、\n共演したことがあります。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ごめん。覚えてなくて。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "そうでしょうね。当時のあなたは、\n有名な子役で――"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "私は事務所に入ったばかりの、\n有象無象でしたから。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あの時、あなたは私に言ったんです。\nトップスターに。王子様になるのだと。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたが子役を辞めたと聞いて、\n嬉しかったんですよ。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたも所詮は、\n私と同じだったのだと。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "そう思っていたのに――\nあなたはアイドルの道に転向した。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "苛つきましたねぇ……\n無駄なのに、無意味なのに、\n無様に足掻くその姿が――"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミ自身を見ているようだった？"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……――"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "四音、キミとボクは案外、\n似たもの同士なのかもしれないね。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……っ、知った風な口を……"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミも、憧れの人がいるんだろ。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……はぁ？　急になにを――"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "その人みたいになりたいのに、\n憧れの姿には、全然届かなくて。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そんな自分のことを、否定して、\nどんどん嫌いになってしまって。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ファンのことも、アイドルのことも、\nまっすぐに見れなくなって。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……やめろ。不愉快だ。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ボクの話だよ。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あのとき、プロデューサーと\n出会えなかったら――"
+    },
+    {
+      "index": 95,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自分のことを嫌いな人は、\nアイドルにはなれません。"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクは――\n今のボクを、好きになれますか？"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――なれます。\n俺があなたを、好きにならせます。"
+    },
+    {
+      "index": 99,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……そうだよね。約束したんだ。"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……なんですか急に？\n惚気話など聞きたくは――"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "四音、ありがとう。\nキミに相談してよかった。"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "はぁ？　なんですか？\n勝手に自己完結しないでください。\n私の誘いは――"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "悪いけど、キミとユニットを\n組むことはできない。"
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……なっ！？"
+    },
+    {
+      "index": 106,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "四音。ほんとはまだ、\nアイドルを好きでいたいんだろ。"
+    },
+    {
+      "index": 107,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "だったら、キミ自身のことを、\nちゃんと好きになるといい。"
+    },
+    {
+      "index": 108,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……なんて、ボクが偉そうに\n言えた立場じゃないけど――"
+    },
+    {
+      "index": 109,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "どこへ行くのですか？"
+    },
+    {
+      "index": 110,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ああ。ちょっと――\n《《殴り込みにね》》。"
+    },
+    {
+      "index": 111,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

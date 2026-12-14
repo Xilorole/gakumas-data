@@ -1,0 +1,485 @@
+{
+  "session": "bsauto_mao_7",
+  "share_id": "mao_7",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:21.629904+00:00",
+  "line_count": 79,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はあっ、はあっ、はあっ……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さん、お疲れ様です。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、プロデューサー……\nレッスン、見ててくれたんですか？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい、ダンスも歌唱も、\nさすがのパフォーマンスでした。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とくに芯の通った強い声質は、\nあなたにしかないオンリーワンです。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとうございます。じつは、\nボクも手応えを感じているんです。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "これまでのボクは、カッコイイ自分を\n演じることにばかり意識が向いていて、"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "楽曲とちゃんと向き合ってこなかった。\n……そのことに気付いたんです。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "楽曲のイメージに寄り添わずに、\nボクの理想を押しつけてしまっていた。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……今は、違いますね。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はい。無理に演じるのをやめて、\n素直に楽曲に向き合ったら、"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "歌詞が、すっと入ってきて――"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "まるで、自分の言葉のように、\n自然体で歌えるようになったんです。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "数週間前とは、\n表現力が見違えるようでした。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとうございます。\nプロデューサーのおかげです。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あの……\nこれまでは、本当に真剣には、"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "アイドルでいることに、\n向き合えてなかったのかなって……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクなりに本気で挑んだつもりでした。\nだけど、やっぱりどこかに、"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "王子様でいたころの、\n未練があったんだと思います。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――でも、初めて、\n歌うのが楽しいって、思えた。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "大勢の人に、こんなに素直に、\nボクの気持ちを伝えることができる。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――アイドルって、素敵だなって。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんな素敵なアイドルをプロデュース\nできるのは、最高の喜びです。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……め、面と向かって言われると、\nちょっと、恥ずかしいですね。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……こほん。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "じつはここに立ち寄ったのは、\n麻央さんに渡す物がありまして――"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……渡す物？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ここで話すのもなんですので、\n学食にでも行きましょう。"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんは、たしか\nブラックコーヒー派でしたね。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……え？　あ、えっと……\nじつは、コーヒーは苦手なんです。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ほら、コーヒーってなんとなく、\nカッコイイ感じがするじゃないですか。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "だから、みんなの前ではずっと、\n苦いのを我慢していて……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "本当は、お砂糖もミルクも、\nたっぷり入れたいし、"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "苦いコーヒーよりも、甘いカフェオレ\nのほうが好きなんです。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なるほど。\nでは、カフェオレを。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それで、プロデューサー、\nお話っていうのは……"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。先日撮った、宣材写真が\n完成したので、お見せしようと――"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "わざわざ、ありがとうございます。\n……っ、これがボク！？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "わ、ぁ……！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ、よく撮れていると思いますが、\nなにか問題があれば……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "いえ、ボクが可愛い格好してるのが、\nなんだか恥ずかしくて……"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とても自然な表情が出ていて、\n麻央さんの魅力が伝わると思います。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクって、こんな表情もするんだ……\n……知らなかったな。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このポートレートと歌の音源を持って、\n本格的に営業をかけていきます。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとうございます。\nあの、歌のことなんですけど……"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "歌い方も、可愛い感じに\n変えたほうがいいですか？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、その必要はありません。\n先ほども言いましたが――"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの芯の通った声質は、\nあなただけのオンリーワンです。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "可憐な外見に、カッコイイ歌声――\nそのギャップは、あなたの武器です。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ギャップ、ですか……\n苦いコーヒーに、甘い砂糖みたいな？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうです。可愛いとカッコイイ、\n相反する要素が引き立て合うことで、"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの持つ本来の魅力を、\n届けることができるはずです。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……わかりました。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それから、もう1つ、\nご相談があるのですが――"
+    },
+    {
+      "index": 56,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ステージ衣装、ですか……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい、そろそろステージでの仕事も\n本格的に稼働していくので――"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これまでとは違う、新しい麻央さんを\nイメージした衣装にしたいなと。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……なるほど。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このポートレートを\nデザイナーさんにお渡しして、"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "デザイナーさんのイメージに\nお任せすることも可能ですが――"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……いえ、ボクがイメージを考えます。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それがいいと思います。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……う、ん……\n新しいボクのイメージか……"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "これまでのボクとは違う、\n……可愛いイメージ？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "でも、何か……"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あの、プロデューサー……"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクらしさって、なんでしょう？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……答えることはできますが、それは、\n他人の答えでしかありません。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "厳しいようですが――"
+    },
+    {
+      "index": 73,
+      "type": "choice",
+      "text": "麻央さん自身で見つけてください"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……そう、ですよね。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まだ、時間はあります。\n次のステージまでに、"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "たくさん悩んで、\nあなたらしさを見つけてください。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……は、はい！"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。",
+      "in_flashback": true
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今の麻央さんなら、きっと\n自分らしさを見つけられるはずだ。",
+      "in_flashback": true
+    }
+  ]
+}

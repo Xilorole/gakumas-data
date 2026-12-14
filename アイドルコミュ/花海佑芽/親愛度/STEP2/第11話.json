@@ -1,0 +1,293 @@
+{
+  "session": "bsauto_ume_11",
+  "share_id": "ume_11",
+  "title": null,
+  "idol": "ume",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:16.616077+00:00",
+  "line_count": 47,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "『NEXT IDOL AUDITION』――\nそれがあたしの、次の目標なんですね！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうです。佑芽さん――"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんを倒すために、\n必要なものがわかりますか？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "アイドルとしての、\n圧倒的な数値ですッ！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その通り。そして、アイドルとしての\n数値には、いくつかの種類があります。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "歌やダンスの上手さとか――\nそういうのですか？　えっと……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "筋力とか、体力とか、肺活量とかも\n重要なんですよね。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "他にもありますよ。アイドルにとって、\nとても重要な数値が。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんだと思いますか？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "それって……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "え…………え…………えっと。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――ファンの数です。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……ほ、ほー……ファンの数ですか……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "実はあたしも、そーなんじゃないかなー\nって思ってました！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』は、参加するアイドルたちが\nファンを奪い合うのがルール。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一気にファンを獲得するには、\nうってつけのイベントです。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "おぉ〜っ！　なんだか\nバトルロイヤルみたいな響きですねっ！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたし、楽しみになってきましたよ！\nプロデューサーさんっ！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――話は聞かせてもらったわ！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お――お姉ちゃん！？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽！　『NEXT IDOL AUDITION』――\nこのわたしも参戦するわ！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ホント！？　やったぁ〜〜〜〜〜〜！！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "次の勝負は『H.I.F』になるかと\n思っていたけれど……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "こんなに面白そうな大会があるなら、\n出ないワケにはいかないもの！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽！　『N.I.A』で勝負よっ！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "望むところだよ、お姉ちゃん！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサーも、それでいいわね？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ここで良くないと言ったら、佑芽さんの\nモチベーションがダダ下がりです。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ただ、1つだけ条件を。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あら、なにかしら？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おふたりの直接対決は、\n最終日までお預けにしましょう。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えぇ〜〜ッ！　なんでですか！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "大会期間中、\nたくさん勝負ができると思ったのにぃ！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さんは、この大会で……\n必ず咲季さんに勝ちます。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "宿命のライバル同士の決着は、\n大舞台こそが相応しい。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "一理あるわね……いいわ。\nあなたの提案に乗ってあげる。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "『H.I.F』に負けないくらい\n大きな舞台で……"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "成長した佑芽と戦ってあげる！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "もちろん勝つのはわたしだけどねっ！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃん……あたしね。\nこの前、お姉ちゃんと引き分けたとき。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "すっごく悔しかったんだ。\n負けたときより、ずっと……ずっと……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "だけど……すっごく嬉しかった。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はじめて対等な勝負ができたから。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……そう。わたしも嬉しかったわ。\nあなたと……対等な勝負ができて。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "『N.I.A』の最終日にある\n最大の公開オーディション……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "『FINALE』で会いましょう、佑芽。"
+    },
+    {
+      "index": 47,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "session": "bsauto_misuzu_11",
+  "share_id": "misuzu_11",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:22.861431+00:00",
+  "line_count": 60,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー――\nご相談したいことが……！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さんが駆け込んでくるとは……\n余程のことがあったようですね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "実は――……けほ、けほっ……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……まずは深呼吸を。\nお茶をいれましょう。"
+    },
+    {
+      "index": 5,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "落ち着きましたか。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……はい。お恥ずかしいところを……\nお茶、いただきます。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……美味しい。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お茶請けもどうぞ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ、まあ……プロデューサー……\nこちらはまさか手作りで……？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサーたるもの……\nアイドルと同じ趣味を嗜むものです。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ……そんな話、\n聞いたことがありません。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "――ありがとうございます。\nすっかり落ち着きました。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どういたしまして。それで……\nなにがあったんです？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサーなら、\nすでにご存じかもしれません。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "りんちゃん――賀陽燐羽が、"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "初星学園を退学して、961プロに\n移籍してしまったんです。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（賀陽燐羽……『SyngUp!』の\nリーダーにして特待生……）"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（秦谷さんの元ユニットメンバーだ）"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃんが、とても動揺していて……\nわたしも考えがまとまらず……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "つい、ここに足が向いて……\n申し訳ございません。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とんでもない。\nぜひ一緒に悩ませてください。"
+    },
+    {
+      "index": 23,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こちらが例の件の資料です。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……りんちゃんが、極月学園に。\nいったいどうして……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女自身の動機はわかりません……が。\n961プロの思惑は明白です。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『NEXT IDOL AUDITION』に出場\nさせるためでしょう。――賀陽燐羽を。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……近日開催されるという、\nアイドル養成校同士の対抗戦でしたね。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "りんちゃんが……『N.I.A』に。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー……\n考えがまとまりました。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしも『N.I.A』に出ます。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もとよりそのつもりでしたが……なぜ？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "りんちゃんとは絶交中で、\n連絡が取れないんです。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "避けられずに会話をする方法は、\nあまり多くありません。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まさか……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "オーディション当日なら、\n逃げられないでしょう？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "オーディションの参加者であれば……\n近づくのは容易です。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……発想が怖いな）"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それだけのために……大会に参加を？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ、プロデューサー。\n心外なことをおっしゃいますね。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "《《わたしたち》》の悩みを解決するための\n行動を……それだけ、だなんて。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いいではありませんか。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "もとよりわたしを出場させる\nおつもりだったのでしょう？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ふむ……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それとも、別の案が？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――わかりました。\n出場しましょう、『N.I.A』に。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん狙うは優勝です。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そのつもりでいます。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さて……秦谷さん。\nさっそく行きましょうか。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "？　どちらに、でしょうか？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "極月学園に。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "えっ？　な、なんのために……？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "会って話したいんでしょう？\n賀陽燐羽さんと。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "オーディションまで待たずとも、\nいますぐ会いに行けばいい。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ああ……わたしのプロデューサーは……\nこういう方でした。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "担当アイドルの悩みは、\n少しでも早く軽くしたいですから。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ……それでは、いつものように……"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "道案内を、お願いします。"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

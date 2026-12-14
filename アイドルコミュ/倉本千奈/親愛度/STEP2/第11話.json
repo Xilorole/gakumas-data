@@ -1,11 +1,12 @@
 {
-  "session": "china_11",
-  "title": "第11話",
+  "session": "bsauto_china_11",
+  "share_id": "china_11",
+  "title": null,
   "idol": "china",
   "comm_type": "affection",
-  "exported_at": "2026-12-09T15:22:48.038304+00:00",
-  "line_count": 77,
-  "needs_review": 1,
+  "exported_at": "2026-12-14T05:55:45.606318+00:00",
+  "line_count": 83,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -166,8 +167,7 @@
       "index": 27,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "ふぇ、ふぇええええええ…………？\n一族の重鎮ばかりですわ〜〜〜！",
-      "needs_review": true
+      "text": "ふぇ、ふぇぇぇぇぇぇ…………？\n一族の重鎮ばかりですわ〜〜〜！"
     },
     {
       "index": 28,
@@ -381,93 +381,125 @@
     },
     {
       "index": 63,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 64,
       "type": "dialogue",
       "speaker": "千奈",
       "text": "ひとりは星南お姉さまですわね！\nふたりめはどなたでしょう？"
     },
     {
-      "index": 64,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "極月学園理事長にして、961プロ社長\nでもある黒井崇男氏です。"
-    },
-    {
       "index": 65,
-      "type": "dialogue",
-      "speaker": "千奈",
-      "text": "理事長で、社長で、プロデューサー……\nなのですか？"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 66,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "彼をプロデューサーと呼んでいいものか\n……国内有数の実績を持つ方、ですね。"
+      "text": "極月学園理事長にして、961プロ社長\nでもある黒井崇男氏です。"
     },
     {
       "index": 67,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "得意な戦術は、豊富な資金力を活用した\nメディア展開で……"
+      "type": "scene_transition",
+      "text": ""
     },
     {
       "index": 68,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "『N.I.A』との相性は、すこぶる良い。"
+      "speaker": "千奈",
+      "text": "理事長で、社長で、プロデューサー……\nなのですか？"
     },
     {
       "index": 69,
       "type": "dialogue",
-      "speaker": "千奈",
-      "text": "まぁ……強敵なのですね！\n先生、わたくし、どうすれば――？"
+      "speaker": "プロデューサー",
+      "text": "彼をプロデューサーと呼んでいいものか\n……国内有数の実績を持つ方、ですね。"
     },
     {
       "index": 70,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "たくさんテレビに出演しましょう。\n……お友達も一緒に。"
+      "text": "得意な戦術は、豊富な資金力を活用した\nメディア展開で……"
     },
     {
       "index": 71,
       "type": "dialogue",
-      "speaker": "千奈",
-      "text": "えっ……て、テレビですのっ！？"
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』との相性は、すこぶる良い。"
     },
     {
       "index": 72,
       "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "倉本さんは、バラエティ番組への高い\n適性があります。ですから……"
+      "speaker": "千奈",
+      "text": "まぁ……強敵なのですね！\n先生、わたくし、どうすれば――？"
     },
     {
       "index": 73,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "極月学園と同じく『豊富な資金力を活用\nしたメディア展開』をしましょう。"
+      "text": "たくさんテレビに出演しましょう。\n……お友達も一緒に。"
     },
     {
       "index": 74,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "あの……先生？　それって、\n黒井社長がお得意だという……"
+      "text": "えっ……て、テレビですのっ！？"
     },
     {
       "index": 75,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "そう……今回はこちらも『N.I.A』と\nすこぶる相性の良い戦術を使います。"
+      "text": "倉本さんは、バラエティ番組への高い\n適性があります。ですから……"
     },
     {
       "index": 76,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "倉本グループフルコミットの……そう、\n961式プロデュース改をお見せしますよ。"
+      "text": "極月学園と同じく『豊富な資金力を活用\nしたメディア展開』をしましょう。"
     },
     {
       "index": 77,
       "type": "dialogue",
       "speaker": "千奈",
+      "text": "あの……先生？　それって、\n黒井社長がお得意だという……"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そう……今回はこちらも『N.I.A』と\nすこぶる相性の良い戦術を使います。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本グループフルコミットの……そう、\n961式プロデュース改をお見せしますよ。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "千奈",
       "text": "先生……そんな悪いお顔をしても\nわたくし騙されませんわ。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "断れない支援への対応……\nご負担をお掛けしますわね。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生に報いるためにも……わたくし、\nテレビのお仕事をまっとうしますわ！"
+    },
+    {
+      "index": 83,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

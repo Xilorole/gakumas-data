@@ -1,0 +1,797 @@
+{
+  "session": "bsauto_tsubame_23",
+  "share_id": "tsubame_23",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:12.431654+00:00",
+  "line_count": 133,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南の心に火をつけるライブ……\nそう簡単ではないだろうな。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。ライブの構成、演出など……\n一緒に考えていきましょう。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まずはセトリについて。\n『理論武装して』は入れるとして、"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "他にやりたい曲はありますか？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――『初』。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私たちは幼い頃、初星学園のアイドルに\n憧れ、この曲の出来を競い合っていた。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どっちの方が上手く歌えるか、\nどっちの方が上手く踊れるか、"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いざ初星学園に入学し、\nこの曲を皆の前で披露した時――"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私たちふたりの出来に、\nクラスメイトは恐れ戦いていたものだ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……あいつに初心を思い出させるなら、\nこれ以上の曲はない。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、『理論武装して』\n『初』で行きましょうか。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そしてトリに、新曲を作ります。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "大盤振る舞いだな。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "歌詞は雨夜さんも協力してください。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "む……いいのか？\n歌詞を書いたことはないぞ。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "新曲は『十王さんの心に届ける』が\nコンセプトです。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王さんへの愛を、\n言葉にしてください。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "しかし……だな、"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "恥ずかしがってる場合じゃないですよ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ええい、分かっている！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では新曲については、{作曲家|コンポーサー}さんと\n打合せしながら進めましょう。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次に、演出面です。\n予算は限られていますが――"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "悪くない案だが、コストが高すぎる。\n工数を減らすなら――"
+    },
+    {
+      "index": 24,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――よし、決まったな。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "おそらく良いライブになるだろう。\n頭の中にイメージもできている。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "問題は、新曲の歌詞だ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南の心を救うには、\nなにか足りない気がする。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……少し、時間をくれないか？"
+    },
+    {
+      "index": 30,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南は……私にとって、\n昔から一緒にいる大切な友人で、"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "共に生徒会を運営する仲間で、\n背中を追い続けてきたライバルで、"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そして、憧れたアイドル。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それが私にとっての十王星南だ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……たとえ実力では上回ったとしても、\nその事実が変わるわけではない。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……私は、どうしたいんだ？"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王さんから離れて、\n外に目を向けてみましょうか。"
+    },
+    {
+      "index": 39,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……そうだな。\n《《あいつ》》の意見も聞いてみよう。"
+    },
+    {
+      "index": 41,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "text": "〜極月学園〜"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "来たか、燕。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "極月学園は警備がザルすぎるぞ。\nこうも簡単に外部の人間が入れるとは。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ふっ、お前が来るかもしれないと\n飼い主から聞いていただけだ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……ち、プロデューサーめ、\nどこまで見えている？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "はぁ、はぁ……雨夜燕……？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "頑張っているようだな、四音。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あ、あなたのせいで、私は月花姉様に\n地獄みたいなレッスンを毎日毎日――"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "何を休んでいる、四音。\nさっさとレッスンに戻れ。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ああもうっ、分かってますよ！\nクソッ、なんでこんなことに……！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "くだらん戯言ばかり言うやつだが、\nそれなりに才能はある。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "腐って投げ出さない限りは、\nそのうちモノになるだろう。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……そうか。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "それで、私に何の用だ？"
+    },
+    {
+      "index": 56,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "……なるほどな。\n十王星南め、そういう道を辿ったか。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どう思う？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "どうも何も、放っておけばいい。\n選択は個人の自由だ。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "そもそも、やつの才覚では、\nもはや私たちにはついてこれない。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "自分でそれに気づいているのだろう。\n賢明な判断だ。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "いい加減気づけ、燕。\n十王星南は、ここまでなんだ。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "それでも、十王星南にこだわるか？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "私たちの戦いを見て、心が折れる程度の\n弱者に、何を求める？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私は、星南のライバルでいることを\n……諦めたくない。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "十王星南がアイドルを辞めたら、\nお前も辞めるとでも言うつもりか？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私は……"
+    },
+    {
+      "index": 68,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "すごかった。本当に。\nふたりとも、{天高|そらたか}くで競い合って――"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "気づいたら、見えなくなってしまった。"
+    },
+    {
+      "index": 71,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ただ進み続けるだけだ。\nいつか、舞い戻ることを信じて。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "たとえ星南がいなくても、\n私はアイドルで在り続ける。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "だったら――"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――それでも、"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "諦めるのはまだ早い。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "月花、貴様の目は節穴だ！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "死にたいのか？"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "十王星南というアイドルの真価が、\nこの程度のはずがない！"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私はあいつの魅力を知っている！\nあいつはまだまだ先に進める！"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "よく分からんが……\nなにか気づきを得たようだな。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "このまま星南を置いていくのが、\n私の憧れたアイドルであるはずがない！"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "……ふっ。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "戯言を……と言いたいところだが、\n四音を変えたのはお前だからな。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "結局のところ、\nお前はそういうアイドルというわけだ。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ、助かったぞ月花。\n今に見ておけ、私たちの躍進をな！"
+    },
+    {
+      "index": 87,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ついにこの日が来ましたね、副会長！"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "感じるぞ……お前も修行を積んできた\nようだな、藤田。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "副会長の実力は分かってます。\nそれでも……負けませんからね！"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ルールは単純です。\nそれぞれライブを披露します。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "結果を決めるのはおふたり自身です。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なに？\n貴様が審査員をやるわけではないのか？"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんのプロデューサーである俺が\n審査員をしたら不公平でしょう。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自分のライブで、\n相手を納得させてみてください。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――いいだろう。"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あ、待ってください雨夜さん。\n先攻は藤田さんです。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……なぜだ？\n順番を決めた記憶はないが……"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺がじゃんけんで負けました。"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "勝手に負けるなァ！！"
+    },
+    {
+      "index": 101,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "すー、はー……"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "自信はないけど、\n上手でもないけど……"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのスターが泣いてるなら、\nあたしの歌で助けるんだ！"
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だから、あたしはここにいます！"
+    },
+    {
+      "index": 106,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしの1曲目は――\n『The Cute！！！』！"
+    },
+    {
+      "index": 107,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 108,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "（藤田……）",
+      "inner_voice": true
+    },
+    {
+      "index": 109,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "（これほどのライブを、\nできるようになっていたのか）",
+      "inner_voice": true
+    },
+    {
+      "index": 110,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "（藤田には圧倒的な才能がある。\n星南の言葉を疑っていたわけじゃない）"
+    },
+    {
+      "index": 111,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "（それでも、ここまでのものとは、\n正直……思っていなかった）"
+    },
+    {
+      "index": 112,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 113,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はぁ、はぁ……どうですか？\nこれが、今のあたしの、全力です……"
+    },
+    {
+      "index": 114,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――良いライブだった、藤田。"
+    },
+    {
+      "index": 115,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それでも、負けるわけにはいかん。\n星南を救うのは、この私だ。"
+    },
+    {
+      "index": 116,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "さあ、始めるぞ！\n刮目しておけ、藤田！"
+    },
+    {
+      "index": 117,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "これが――雨夜燕のライブだ！！"
+    },
+    {
+      "index": 118,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 119,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――ああ。"
+    },
+    {
+      "index": 120,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしの負け、かぁ……"
+    },
+    {
+      "index": 121,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "でも、負けたのに……なんだか、\n勇気をもらった気がする。"
+    },
+    {
+      "index": 122,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "これが、副会長の力なんですかね？"
+    },
+    {
+      "index": 123,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……ああ。私の勝ちだ、藤田。"
+    },
+    {
+      "index": 124,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "くやし〜〜〜〜〜〜〜！！"
+    },
+    {
+      "index": 125,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "うわぁっ！？"
+    },
+    {
+      "index": 126,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はぁ、はぁ……\nぜんぜんスッキリしねぇ……"
+    },
+    {
+      "index": 127,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "でも、あたしの負けです。\nだから、副会長に託します。"
+    },
+    {
+      "index": 128,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お願いします。\n副会長、あなたのライブで――"
+    },
+    {
+      "index": 129,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南ちゃんの心に、\n火をつけてください！！"
+    },
+    {
+      "index": 130,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――お前の想い、確かに受け継いだ。"
+    },
+    {
+      "index": 131,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あいつが本当の夢から目を背けて、\n自分を偽っているのなら、"
+    },
+    {
+      "index": 132,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私のライブで、あいつの心を\n暗闇から引きずり上げてやろう！"
+    },
+    {
+      "index": 133,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

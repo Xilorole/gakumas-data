@@ -1,0 +1,340 @@
+{
+  "session": "bsauto_rinami_16",
+  "share_id": "rinami_16",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:33.477747+00:00",
+  "line_count": 55,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――勝ったよ、\n{producer}くん！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おめでとうございます！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんのお姉さんの魅力が、\n大爆発していましたね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そんなに！？\nだ、大爆発してた？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。途中のコール＆レスポンスも、\nいいアドリブでした。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あれはね、ステージの上で、\nみんなの顔を見てたら――"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "感謝の言葉、思いっきり、\n叫びたくなっちゃったんだ。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの瞬間、流れを一気に\n引き寄せましたね。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うんっ、ファンのみんなが、\n私に力をくれたんだ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……そ、ん……な……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……なにかの間違いです。\nこの、エリートのボクが……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたのパフォーマンスは、\nたしかに圧巻でした。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが、あなた自身が心から\nステージを楽しんでいなかった。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――白草四音。\nあなたが負けたのは必然です。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……ません。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "認めない……ボクが……\nこんな雑魚アイドルに、負けるはず……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "フ、フフフ……そうだ！\nあの動画を流してやろう！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……っ！？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "今からでも、審査員の心証が\n変わって判定が覆るかも――"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "変わるわけがないでしょう。\n恥の上塗りをする気ですか？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……っ、う、うるさい！\nお前も破滅させてやる――"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっと、後悔しますよ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……はぁ、後悔？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こちらは、あの悪質動画の投稿者が、\nあなたである証拠を握っています。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "公開すれば、今後のアイドル活動に\n支障が出るでしょうね。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……そ、そんなの、\nはったりに決まって――"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はったりかどうか、試してみますか？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こちらの情報収集力は、\nすでにご存じかと。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ぐっ……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お子様相手に、あまり大人げない\nことはしたくありませんが、"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "担当アイドルを守るためなら、\nとるべき手段はとりますよ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ああああああああああああ\nああああああああっ――！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……お、覚えておけ！\n絶対に、絶対に潰してやるからなっ！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……はったりでしたが、\nどうにかなりましたね。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そうだったんだ。\n{producer}くん、\n無茶するなぁ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ちょっと、怖かったよ？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "我慢してましたよ。これでも。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……え？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お姉さんを馬鹿にされて、\n怒らない弟なんていないでしょう。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}くん。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふふっ、そっかぁ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――こほん。では、あらためて。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さん、おめでとうございます。\nよく頑張りましたね。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……がんばったよ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くんと、\nファンのみんなのおかげで頑張れた。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次は『H.I.F』に向けて、\n本格的な準備をして行きましょう。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――その前に、ライブですね。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふふっ、そうだね。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私をここまで連れて来てくれた、\nファンのみんなに感謝をこめて――"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "最っっっ高のライブにするよ！"
+    },
+    {
+      "index": 52,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "――ほう、四音を倒したか。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "戯れに足を向けてみたが――\n面白い雛鳥がいるようだな。"
+    },
+    {
+      "index": 55,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

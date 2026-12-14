@@ -1,0 +1,278 @@
+{
+  "session": "bsauto_saki_17",
+  "share_id": "saki_17",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:43.102596+00:00",
+  "line_count": 45,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ただいま、プロデューサー！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おかえりなさい、咲季さん。\n素晴らしいライブでしたね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "まぁね〜♪"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ところで。大事な\nお客様が待っていますよ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "えっ？　――あ！？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "むすー……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "う、佑芽……まだ怒ってるの？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "怒ってる。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なんで！？　わたしなんっにも\n悪くないじゃない！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたし以外の人にお姉ちゃんって\n慕われて、でれでれしてた。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "してないわよ！！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あの後、ずーっと……\nぽーっとしてたじゃん。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あ、あれは、直前に言われたことが\n気になってて……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "直前に言われたことって？"
+    },
+    {
+      "index": 15,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あなた、メッキなんてない方が素敵よ。"
+    },
+    {
+      "index": 17,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……言いたくない。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ホラなんかアヤしい〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "も〜！　どうしたら\n機嫌を直してくれるのよ〜！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "決まってるよ！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "約束通り『FINALE』で\nあたしと勝負して！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしに勝ったら、許す。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あら、なぁんだ。そんなことでいいの？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "むかっ……もう勝った気でいるな〜！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だってわたし、あなたに勝った\nやつに勝ったもの。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うぐぅっ！？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "つまぁり、あなたとわたしの間には、\n大きな実力差があるってこと！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ぐぐぐ……ッ！\nあのときのあたしとは、違うよ！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なら、それを実力で証明しなさい。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "お姉ちゃんが、受けて立ってあげる！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "言われなくてもっ！！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "今度こそあたしが勝って――"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしと仲直りしてもらうからね♪"
+    },
+    {
+      "index": 35,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――と、そんな感じで。お姉ちゃん風を\n吹かせてしまったわけだけど。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……どう思う？　プロデューサー。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "集めたデータによると花海さんには、\n『ある大きな特徴』がありますね。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "薄々なにを言うのかわかったけど……\n続きを聞かせてくれる？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんと勝負するときだけ\nさらにパワーアップします。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "知ってる〜〜〜〜〜〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "はぁ……そこがいいんだけどね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー、次の目標は\n『FINALE』よ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "覚悟を決めて、進みましょう。"
+    },
+    {
+      "index": 45,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

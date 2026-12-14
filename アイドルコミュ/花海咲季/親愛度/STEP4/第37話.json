@@ -1,0 +1,378 @@
+{
+  "session": "bsauto_saki_37",
+  "share_id": "saki_37",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:48.534776+00:00",
+  "line_count": 62,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――お待たせ、プロデューサー。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "待ち合わせをした覚えはありませんよ。\nよくここにいるとわかりましたね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふふっ、\n心にもないこと言っちゃって〜。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ここだと思ったわ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしたちが\nはじめて出逢った場所だもの。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あれから……お互い、変わりましたね。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ええ。心も体も、まるで別人。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "成長して、変質して……悪くなった\nところだってきっとある。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あんなに健康的だったのに……\n夜更かしの習慣が\nできてしまいましたね。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "前向きに考えましょう。\nアイドルの仕事は、\n夜にだってあるんだから。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "生放送に出演中、\nウトウトしなくなればいいですね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "むっ……最近のあなた、\nわたしのことをからかいすぎよ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そのうち仕返ししてやるわ。\n覚悟しておきなさい。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もうとっくに仕返しされていますよ。\n見せてくれましたね――"
+    },
+    {
+      "index": 15,
+      "type": "choice",
+      "text": "星をつかむところを"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……………………うん。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ひとけがなくてよかったわ。\nいまのあなた……すごい顔してる。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お互い様です。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "アハハ……ハァ……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "正直にいうとね。\nあまり実感がないの。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ただただ、無我夢中で……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "覚えているのは……わたしを見つめる、\nみんなの顔だけ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "観客全員が……すべてのライバルが……\n世界そのものが……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "熱く優しい炎に包まれるような……\n花海咲季らしいライブでした。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……ありがとう。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "実は、伝言をうけたまわっています。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "誰から？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これまで花海咲季が競い合ってきた、\nアスリートたちからです。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "えっ……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "観に来ていたんですよ。\n花海咲季が……頂点に挑む姿を。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……しってたわ。ステージから、\n懐かしい顔ぶれが見えたもの。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "どいつもこいつも……\n立派になっちゃってって。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "気合入った。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そっか……あいつらが……わたしに。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……じゃあ、\n聴かなくちゃあいけないわね。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "『よくも勝負から逃げやがったな』\nって、恨み言を。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では……預かった寄せ書きとともに\nお伝えします。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "寄せ書き？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ……色紙の中央に短い{総意|メッセージ}が\nぽつんと書かれているだけなので、"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "寄せ書きと呼んでいいものか\n迷いますが。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……教えて。あいつらは……なんて？"
+    },
+    {
+      "index": 42,
+      "type": "choice",
+      "text": "私たちの勝負は終わってなかった"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "………………………………………………"
+    },
+    {
+      "index": 44,
+      "type": "choice",
+      "text": "やるじゃん"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "…………ハッ……アハッ……ハ……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "また涙が出てきちゃったじゃない。\nどうしよう……止まらないわ……"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日が終わるまではいいでしょう。\n……明日からは慎まなければ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまのあなたは……"
+    },
+    {
+      "index": 49,
+      "type": "choice",
+      "text": "トップアイドルなんですから"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "トップアイドル……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "出逢った頃は……駆け出しアイドルと、\n駆け出しプロデューサーだったのに。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "もう、そんなこと……\n言えない立場になっちゃった。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "{『一番星』|プリマステラ}として、学園の頂点として、\n果たすべき責務がある。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしの夢は、今日、叶ったけれど。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "これで終わりじゃない。\nさっき約束したもの。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――先陣を切るって。"
+    },
+    {
+      "index": 57,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしは不屈のトップアイドル\n花海咲季よ！"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "喜んで飛び込んでやろうじゃない！\n怪物だらけの未知の世界に！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "さあ……一緒に見に行きましょう、\nプロデューサー。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "{『一番星』|プリマステラ}のその先を！"
+    },
+    {
+      "index": 62,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "session": "bsauto_sena_24",
+  "share_id": "sena_24",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:54.199403+00:00",
+  "line_count": 78,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いよいよ『H.I.F』が\n近づいてきましたね。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "担当アイドルたちの仕上がり具合は\nどうですか？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……もちろん万全よ。\n自慢話を聞いて頂戴、先輩！"
+    },
+    {
+      "index": 4,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことね、佑芽、千奈！　今日は、\nあなたたちに渡すものがあるわ。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "この資料って……！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もしかして……！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしの曲ですかぁ〜〜〜〜〜〜〜♪"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ……あなたたちのために作られた、\n特別な楽曲よ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "おぉぉ〜〜〜〜〜〜〜〜〜〜〜っ！！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ひょえぇぇ〜！\n嬉しいけど恐れ多いぃ〜〜〜〜〜！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あっ……ありがとうございます、\n星南お姉さま！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "どういたしまして。だけど千奈、\n言っておくけれど……この3曲。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "倉本グループからの支援を\n存分に使わせてもらったわ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まあっ、さすがお姉さまですわ♪"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "わぁ……演出イメージの動画見て！\nすっごいよ！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おっ……ふ……\nいくらかかってるんだコレぇ……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うごごご……重い情報が……\nどんどん追加されていくぅ……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことねったら。\n自分が何者か、思い出しなさい。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そうだよ〜っ！　『N.I.A』を\n制覇した期待の初星アイドル！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "藤田ことねここにあり、ですわ♪"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もちろんファンの前では、胸を張って\nこの超ゴージャスな曲を歌うってぇ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "でもいまだけ怖気づかせて！\nあと10秒だけ！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "困った子ね。なら……10秒経ったら、\nこのデモ音源も確認して頂戴。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……うっす。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "それじゃあ、ことねちゃん、\n一足先に聴かせてもらうからね！"
+    },
+    {
+      "index": 27,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……ふ、ふふ。ふふふふ………………"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ありがとうございます\nプロデューサーちゃん！！！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "この曲ならあたし、\n誰にも負けません！！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私にも？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はいっ！！\n最強でッ……つよつよですよッ！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "佑芽……あなたのそういうところ、\n本当に好きよ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（千奈は……どうかしら。\n気に入ってくれると良いのだけれど）",
+      "inner_voice": true
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "お姉さま！\nわたくしも確認できましたわっ！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まさに、わたくしのための曲……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はっきりとイメージできますわ。\nこの曲に込められた世界が。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "しみじみと感じられますわ……\n皆さまの、わたくしへの心遣いが。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "この曲ならば、わたくし、\nどんな相手にだって……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "挑んでみせますわ。勝利を信じて。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "千奈、いまのあなたはもう……\n立派なアイドルよ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "歌いこなしてみせなさい。\n倉本千奈の楽曲を。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（ふたりとも、良い気迫）",
+      "inner_voice": true
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（ことねは――……）"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "………………………………………………"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "………………くふっ♡"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "くふ……くふふふふ………………"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南プロデューサー。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "これで挑んでこいって、言うんですね。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、きっと喜んでくれると\n思ったのだけれど。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "担当アイドルの期待に、\n応えられたかしら？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "バッチリですッ♡"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いま、はじめて聴いたのに――……\nすごくしっくりくるってゆーか。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "わかるんです。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのこと……\n超理解してくれてるって。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "これは、あたしのための曲だって。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "わかる！！"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "や〜、ど〜しましょ〜ね。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "これで負けたら、星南プロデューサーに\n申し訳なさすぎですって。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ、戦う相手も私なのよ？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ハイ♪　なのでぇ――"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "恐れ多いとか、\nもう言ってらんないですネ♡"
+    },
+    {
+      "index": 64,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――全員、\n見事に楽曲を習得してくれたわ。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "断言する。最高の仕上がり具合よ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは良かった。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今度は私が、あなたに問うわ。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "担当アイドルの仕上がり具合はどう？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん万全です。\nぜひ自慢話を聞いてください。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……本人の前で、なにを自慢する\nつもりなのかしら？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "楽曲を渡したときの可愛らしくも\n頼もしいリアクションや、"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こちらの想定以上に楽曲を\n歌いこなす姿。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんなあなたを眺めるときの、\n誇らしい気持ちを伝えたいんです。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "やめなさい。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なぜ？　こちらは担当アイドルの\n自慢話を長時間聞かされたのに。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "恥ずかしくて死んでしまうわ！！"
+    },
+    {
+      "index": 78,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

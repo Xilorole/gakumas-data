@@ -1,0 +1,472 @@
+{
+  "session": "bsauto_saki_5",
+  "share_id": "saki_5",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:49.020557+00:00",
+  "line_count": 78,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃ〜ん、たっだいまーっ♪"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "おかえり佑芽。\n――って、あなたの部屋は隣でしょ？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "いいじゃん、「ただいま」って\n言いたいんだもん。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あ、勉強してる。えらい。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたね……\n同じ課題を出されたはずでしょう。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……うぐ、アレかぁ。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "トップアイドルを目指すなら\n座学も重要よ。ちゃんとやりなさい。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はぁ〜い。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ほら、こっちきなさい。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いつものように、\nマッサージしてあげるから。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うんっ、あたしも\nお姉ちゃんにしてあげる！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "っと、その前にさ。\n友達が一緒なんだ。紹介させて！"
+    },
+    {
+      "index": 13,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "初めまして、花海さんのお姉さま！\nわたくし、倉本千奈と申します！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "どうぞ千奈とお呼びくださいませ！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "こちらこそ初めまして。\n咲季でいいわ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　よろしくお願いしますわ、\n咲季さん。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ところで……花海さんの……\nお姉さま――なのですよね？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なにか言いたそうね？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いえっ！　自慢のお姉さまだと\nうかがいまして！　花海さんから……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "えぇ〜っ♡　もぉ〜、佑芽ったら、\nなに恥ずかしいこと言ってるのよぉ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いくら本当のこととはいえ！\n照れちゃうじゃない〜！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "聞いたとおりの方ですわぁ……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "でしょ？　あ、お姉ちゃん。\n実はお願いがあって――"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "お姉ちゃんに任せなさいっ！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まだなにも言ってませんのに。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "妹のお願いを断るわけないわ。\n――それで？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "千奈ちゃん、筋肉痛がひどいらしくて。\nマッサージをしてあげて欲しいんだ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ホントはね。あたしがやって\nあげたかったんだけど――"
+    },
+    {
+      "index": 30,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "え？　花海さんがマッサージを？\nぜひお願いしますわっ！"
+    },
+    {
+      "index": 32,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ひぎゃああああああ〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 34,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "――ということがあったの。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽のマッサージって、効果はあるけど\nちょっぴり痛いものね。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ちょっぴりぃ！？　いままでの人生で\nイチバン痛かったですわ！！！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "広ちゃんは毎日して欲しい――\nって喜んでくれたのに。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "篠澤さんと\n一緒にしないでくださいませ！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ご、ごめんってば！　えと、それで、\nお姉ちゃんのところに。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なるほどねー。うん！\nじゃあ順番にしてあげるわ！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "千奈、そこに座って。"
+    },
+    {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふぁ〜、かたくなった筋肉が……\n優しくほぐれていきますわぁ〜。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしの指示通りに身体を動かしてね。\nそう、そんな感じ……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "痛かったら言って。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ぜんっぜん痛くありませんわ……\n眠ってしまいそう……ぐぅ……"
+    },
+    {
+      "index": 48,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "はい！　これで終わりよ。\nあらら、寝ちゃってるわね。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "さ、次は佑芽の番。ほら、そこに寝て。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃん――"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ん？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "いつも……ありがとね。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "気味悪いわね。突然どうしたの？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしって、恵まれてるなって。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "色んなスポーツをやってきて、\n一度も大きな怪我をしなかったの。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃんのおかげだと思う。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "お互い様でしょ？　佑芽にも\nマッサージしてもらってるわけだし。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ぜんぜん釣り合ってないよ。いつも、\nあたしばっかり……色々、もらってる。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "はぁ……あなたって、\n時々そーいうこと言い出すわよね。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしはいつだって、わたしの\n思うがままに振る舞っているだけよ。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "妹がお姉ちゃんに、負い目なんて\n感じなくていいの。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "でも……"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いーい？　あなたがどーしても、\nわたしに恩を返したいっていうなら。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "いうなら？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "早く育って、\nわたしを脅かしなさい。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それが一番、嬉しいわ。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……うん。――わかった！"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ほら、早く横になる。いまは全力で、\nわたしにマッサージされるときよ。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はぁい。――ね、お姉ちゃん。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なに？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "大好き。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "知ってるわ。"
+    },
+    {
+      "index": 74,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さて、今日の振り返りをしよう。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "着実に実力を付けている。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……しかし、それ以上に\nライバルの成長は早い。"
+    },
+    {
+      "index": 78,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

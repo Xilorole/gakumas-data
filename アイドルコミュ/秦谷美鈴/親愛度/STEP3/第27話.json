@@ -1,0 +1,586 @@
+{
+  "session": "bsauto_misuzu_27",
+  "share_id": "misuzu_27",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:27.059650+00:00",
+  "line_count": 97,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いかがでしたでしょうか、\nプロデューサー。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "《《ごくごく普通の》》ライブを、\nしてきました。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……あなたはきっちり、\n全校生徒の心を真っ黒に塗り直した。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼ら、彼女らの心は、もはや秦谷美鈴で\n埋め尽くされているでしょう。\n世界中にアピールできたはずです。"
+    },
+    {
+      "index": 5,
+      "type": "choice",
+      "text": "秦谷美鈴の再始動を"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……はい。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー……このあと、\nお時間はありますか？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "一緒に……\n行きたいところがあるんです。"
+    },
+    {
+      "index": 9,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ここは……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "とっておきの、お昼寝部屋。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしとあなたが、はじめて出逢った\n……思い出の場所です。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "落ち着いた場所で、\n話したかったんです。お互いのことを。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "意外な申し出ですね。我々はすでに、\nお互いの目標達成に必要なぶんだけの\n自己開示をしています。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そうですね。契約ありきの……\n心地よい、ほどほどの距離感。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "担当アイドルとプロデューサーの、\n適度な関係。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "これはこれで良いものでしたが……\n気が変わったんです。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたが、もっと欲しいな、と。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "かしこまりました。こちらとしても、\nより精密なプロデュースをするために、\n秦谷美鈴を深く知っておきたい。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "してみましょうか。お互い、\nもう一歩踏み込んだ自己開示を。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ、いけませんよ、プロデューサー。\n最愛の担当アイドルと、\n会話をしようというときに、"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そのような言い回しは、\n相応しくありません。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "こう言うんです。どうか――"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "――あなたのことを教えてください。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "さ、どうぞ。"
+    },
+    {
+      "index": 26,
+      "type": "choice",
+      "text": "あなたのことを教えてください"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ、では……順番に。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしのなにをお知りに\nなりたいんですか？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルになる以前のあなたを。\n気になっていたんです。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷美鈴は、いつから《《こう》》だったのか。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ、含みのある質問ですね。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー、ごきょうだいは……\nいえ、お答えいただかなくても\n大丈夫です。わたし、調べましたから。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "しりませんでした……先回りして自分を\n調査されるのって、怖いんですね。\n反省しなければ……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー。わたしには……\nとっても可愛らしい\n『お姉ちゃん』がいるんです。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おや……俺の綿密な調査によれば、\n秦谷さんはひとりっ子のはず……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "反省はどうしました？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "となると……『お姉ちゃん』というのは\n月村さんのことですか？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい。秦谷家と月村家は、\n両親が仲良しで、ずっと家族ぐるみの\n付き合いをしているんです。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "物心つく前から、わたしと\nまりちゃんは姉妹のように育ちました。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "幼い頃の秦谷美鈴は、多くの早熟な\n子供がそうであるように。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "冷え冷えとした全能感に\n苛まれていました。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いまよりもずっと、世界に対して\n斜に構えた美少女だったんです。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまとそんなに変わらないのでは？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあっ、よく見てください。\nこのくもりなきまなこを。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "当時のわたしは、いまの7倍くらい\n悪い子でしたよ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とんでもないクソガキですね。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そんなわたしに、善なる心を取り戻して\nくれたのが……まりちゃんです。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……同い年の幼馴染みは……\nまるまる、ふくふく、\nころころしていて……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "とっ……っても、\n愛らしかったんですよ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "昨日のことのように思い出せます。\n目を離すとすぐに転んで泣いてしまう\n……手のかかるお姉ちゃんの姿を。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "毎日のように無邪気なトラブルを\n巻き起こして、大騒ぎになって。\nすぐに泣いて、怒って、笑って。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "自分にはなんでもできるのだと\nうぬぼれていたわたしが、"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "涙ぐんでへこたれそうになるくらい、\n大変な日々……"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とても、よく、わかります。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "世の中には、こんなにも上手くいかない\nことがあるのだな――と。これは……\n謙虚にならなきゃいけないな、と。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "彼女が思い知らせてくれたんです。\nきっとそれが、わたしがはじめて感じた\n『挫折』と『やりがい』……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "篠澤さんではありませんが……\nままならない体験は、退屈な人生に、\n彩りを添えてくれました。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "冷ややかなわたしを、あの子は……\nずっと、すぐそばで……\n騒々しくあたためてくれました。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "《《やんちゃ》》だったわたしは、手のかかる\n愛らしい姉妹のおかげで更生し……"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "すこしずつ……\nいまのわたしになっていったんです。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "聞けてよかった。いままでよりも深く、\nあなたを知ることができました。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "どういたしまして。\n今度はわたしが問う番ですね。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "{producer}さん。\nあなたは……"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "どうして、\nプロデューサーになったんですか？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "トップアイドルを自分の手で育てる。\nなぜ、そんな夢を抱いたんですか？"
+    },
+    {
+      "index": 66,
+      "type": "choice",
+      "text": "自分の力を\n試したかった"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんのことはない。\n多くのアイドルと同じです。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルのライブに触れ、\nきらびやかなステージに憧れ……"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夢をもらいました。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "《《ここ》》で仕事をしたい。\nそう思ったんです。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "聞けてよかった……"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いままでよりも深く、\nあなたを知ることができました。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたの『夢の{根源|ルーツ}』を聞いて、\nふと思ったのですが。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "もっと直接的な『叶え方』が、\nあったのではありませんか。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでは届きません。\nトップアイドルにも、その先にも。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この身ひとつでは、\n到底叶わぬ夢なんです。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だから、プロデューサーになりました。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "不思議です。ちっとも……\n妥協を語っている顔には見えません。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それはきっと、\n秦谷美鈴と出逢えたからでしょう。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしと、出逢えたから？"
+    },
+    {
+      "index": 81,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そう。あなたと出逢ったあの瞬間、\n確信できたんです。"
+    },
+    {
+      "index": 83,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この道こそが正しかった。\nプロデューサーになってよかった、と。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんの迷いもありません。"
+    },
+    {
+      "index": 86,
+      "type": "choice",
+      "text": "あなたをトップアイドルにする"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それが俺の夢です。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……………………………………まぁ。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……控えめな方。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "もっと欲張りになってもいいんですよ。\nなにを望んでもいいんですよ。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたは、秦谷美鈴にとって大切な方。\nすべてわたしが……"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……いえ、《《こう》》ではありませんね。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたの夢も、野望も、\nわたしのものです。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしたちふたりの宝物です。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "一緒に、叶えていきましょう。\nのんびりと、まどろみながら。"
+    },
+    {
+      "index": 97,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

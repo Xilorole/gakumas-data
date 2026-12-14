@@ -1,0 +1,490 @@
+{
+  "session": "bsauto_sumika_3",
+  "share_id": "sumika_3",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:05.025916+00:00",
+  "line_count": 81,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あれ？　Pっちじゃん。\nどしたの？　こんなところで。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんを探していたんですよ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "え、マジ？\nもしかしてレッスンの誘い？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうだと言ったら？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "たまにはやってあげてるじゃん。\n今日はいいかな〜。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "レッスン以外ならいいよ？\nPっちと遊んでるとけっこー楽しいし。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それなら、行きたいところがあります。\n付き合ってもらえますか？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "おっけ〜♪"
+    },
+    {
+      "index": 9,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "着きました。\nそろそろ始まりそうですね。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "テンション上がってきた〜！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、なんで急にライブ？\nま、好きだからぜんぜんいいケド。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサー科のものとして、\n調査は大事ですから。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――それより、ほら。始まりますよ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "アイドルA",
+      "text": "みんな〜！　会いたかったよ〜！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "きゃ〜〜！\nみんな、かわいいな〜！"
+    },
+    {
+      "index": 17,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ねえねえPっち！\n今こっち見てニコッとしてたよ！？"
+    },
+    {
+      "index": 19,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "良い歌だね〜。\nほんとに、なんか感動してくる。"
+    },
+    {
+      "index": 21,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "………………いいなぁ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "アイドルA",
+      "text": "みんな〜！　楽しかったよ〜！\n今日はほんとに来てくれてありがとう！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……終わってしまいましたね。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うん、楽しかったね……"
+    },
+    {
+      "index": 26,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……どうかしましたか？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あっ、ごめんねPっち。\nライブは楽しかったよ、ほんとに。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ただ、ちょっと思い出しちゃって。\nこの学園に入学する前のこと。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あははっ、なーんて、冗談冗談♪\nそんなの、あたしに似合わないよね〜。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よかったら、教えてください。\nもっと清夏さんのことが知りたい。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……Pっち、そーゆートコあるよね。\nま、別にいいケド。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――あたしさ、アイドルが好きなんだ。\n小学生の時からずっとね。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "見れば分かりますよ、そんなこと。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "まあ、アイドル科にいる時点で、\nそりゃそうでしょって話なんだけどさ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも昔は単に好きってだけで、\n憧れとか、そーゆーのは別になかった。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしの中での気持ちが変わった日は、\n今でも覚えてるんだ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "この学園のトップアイドルたちの\nライブを観に来たんだ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "感動したの。泣いてたと思う。\nみんな可愛くて、みんな頑張ってて、\nあたしに、元気を与えてくれた。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、思ったんだ。\nこの人たちみたいになりたいって。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……笑っちゃうでしょ？\nあたしにもそんな時代があったんだ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "笑いませんよ。\n笑う理由がない。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へへっ、そっか。\nPっちのそーゆートコ好きだな♪"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんが今みたいに\n真面目な話を茶化そうとするところ、\n可愛らしいと思いますよ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "は、はぁーっ！？\nウッザ！　Pっち、ウッザ！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "話の続き、聞きますよ。\nまだ終わりじゃないんでしょう？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……まあ、いいケド。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしが学園のライブに行った時ね、\n友達と一緒だったんだ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっちにも紹介したことあるよね？\nリーリヤって名前の女の子。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですね。\n親友だとお聞きしました。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、約束したの。\nふたりで一緒に、この学園に入って――"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――いつか、ふたりで一緒に、\nあのステージの上に立とうって。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "素敵な話ですね。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "夢が叶えば、ね？\nあたしはもう諦めちゃったから。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……それは、どうして？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしには、無理だからだよ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしはリーリヤとは違う。\nあそこまで真っ直ぐにはなれないよ。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "きっとあたしが遊んでいる今も、\nずっとレッスンして、頑張ってる。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ためらいがないんだ、あの子には。\n……あたしとは、大違い。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ためらうのは、悪いことじゃない\nと思いますよ。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そんなの嘘だよ。\nそれじゃ、前に進めない。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "この先、壁にぶつかる度に\nきっと、あたしは――"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "やっぱ、あたしには無理だよ。\nアイドルなんて。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですか。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ごめんねPっち。\n急に、暗い話しちゃって。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、ちょっと意外かも。\n諦めるなって、言わないんだ？"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんと出会って間もない人に\nそう言われて、気持ちが変わりますか？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……………………わかんない、ケド。\n多分、変わんないと思う。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "諦めるなと、言うのは簡単です。\nですが、あまり好きな言葉じゃない。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "相手の強さに委ねるような言葉だ。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なんか、ムズかしい話だね？\nでも……ちょっと心が軽くなったかも。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "話、聞いてくれてサンキュ。\n今度なんか奢ったげる！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "教えてと言ったのはこっちですから。\nむしろ俺が何か奢りますよ。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それじゃあたしの気が収まらないの！\n大人しく奢られときなよ？"
+    },
+    {
+      "index": 76,
+      "type": "choice",
+      "text": "自分が\n誘いましたから"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へへっ♪　よかった。\nじゃ、また今度デートだね？"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――へへっ、冗談冗談♪\nそれじゃ、また明日ね、Pっち！"
+    },
+    {
+      "index": 79,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……どうやったら、諦めることを\n諦めてくれるだろうか。"
+    },
+    {
+      "index": 82,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

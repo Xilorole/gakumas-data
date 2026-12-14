@@ -1,0 +1,351 @@
+{
+  "session": "bsauto_lilja_17",
+  "share_id": "lilja_17",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:05.861291+00:00",
+  "line_count": 57,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はぁ、はぁ……。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おかえりなさい、葛城さん。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ、センパイ……。\nただいま、戻りました。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "素晴らしいライブでしたよ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "すごく……疲れたけど、\n頑張りました。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ライブが終わった後に、みんなに、\nありがとうって言いました。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "応援してくれて、ありがとうって。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そうしたら、もっとたくさんの\nありがとうが……返ってきました。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "びっくりです。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんのパフォーマンスが、\nみんなにそうさせたんですよ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えへへ、よかった……。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "――あなた、まだいたんですね。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ、あの時の……！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（極月学園の制服……？）"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "まさか、まだ諦めず、惨めに\nしがみついているとは……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……諦めの悪さが、取り柄ですから。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "その目……やっぱり気に入らない。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "その自信は、いったいどこから？\nまさか、あの程度のライブで？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……この自信は、センパイと、\nファンのみんながくれたものです。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "理解に苦しみますね。\nその努力は、無駄だというのに。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……無駄なんかじゃ、ないです。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "へえ？　まさかとは思いますが……\n諦めなければ、夢は叶うとでも？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "叶うと思っているわけじゃ、\nありません……。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ならば、どうして無駄ではないと？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "夢を叶えるまで走り続けると、\n決めているからです。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん……"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……虫唾が走りますね。\nあなたの夢物語のような台詞すべてが。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしは、もう迷いません。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あなたの言葉に、\n振り回されたりもしない。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……ただ諦めが悪いだけ。\nアイドルとしての才能は欠片もない。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ねえプロデューサー、あなたは\nなぜ《《これ》》を選んだのですか？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "見る目がないにもほどがあるでしょう。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいんですよ、葛城さん。\n言ったでしょう？"
+    },
+    {
+      "index": 35,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――最後に笑えば、いいんです。"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……はい。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――トップアイドルになります。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "いきなり、何を……？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "何年かかったとしても、いつか……\nトップアイドルになって、証明します。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイが選んだアイドルは、\nちゃんと輝けるんだってことを！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……この女……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そういうことなので、\nさっさと立ち去ってください。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "フン……よく分かりました。\nおふたりとも、才能がないことはね。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんに対するこれ以上の侮辱は、\n許しません。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "侮辱？　ただの事実ですが……\nまあ、いいでしょう。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "次に会う時は、現実というものを\n教えて差し上げます。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ようやく行きましたか。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……はい。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あの、センパイ、次に参加するのは、\n『FINALE』……ですか？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ。そこにはきっと、\n彼女も出てくることでしょう。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "極月学園の1年生。\n白草四音。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本性はともかく、実力も人気も本物。\n手強い相手ですよ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それでも……"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "下ばかり見ているような人に、\n負けたく、ない……！"
+    },
+    {
+      "index": 57,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

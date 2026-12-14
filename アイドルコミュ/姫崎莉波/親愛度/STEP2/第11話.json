@@ -1,0 +1,298 @@
+{
+  "session": "bsauto_rinami_11",
+  "share_id": "rinami_11",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:32.240511+00:00",
+  "line_count": 48,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ええっ！？\n私が『NEXT IDOL AUDITION』に？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。『N.I.A』は『H.I.F』の\n出場権を獲得するための登竜門。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今の姫崎さんの実力なら、\n十分に戦えると判断しました。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うう、ん。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くんが\nそう言ってくれるのは、嬉しいけど……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "全国の学校から、トップレベルの\n子たちが集まるんだよね……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ほかのアイドルと直接競い合うのは、\n苦手意識がありますか。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……う、ん……そうだね。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……姫崎さん。すみません。\n少し厳しいことを言います。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの弟ではなく、アイドル、\n姫崎莉波のプロデューサーとして。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――はい。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この『NEXT IDOL AUDITION』は――\n夏の『H.I.F』の切符を掴める、"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最後のチャンスに\nなるかもしれません。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん、そうだね。\nわかってる――"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "競うのが苦手とか、そんなこと、\n言ってる場合じゃない、って。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "3年生にとって、『N.I.A』は、\n数少ない貴重なアピールの機会です。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんはめざましい成長を\n遂げていますが、"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このチャンスを掴み取れなければ、\n『H.I.F』の出場は難しいかと。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……っ！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがとう。\n……{producer}くん。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ごめんね。私のために――\n言いにくいこと、言わせちゃったね。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――わかった。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私、『N.I.A』に出場するよ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……姫崎さん。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "アイドルになる夢、諦めかけてた私に、\nきみが希望を見せてくれた。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみの想い、絶対に、\n無駄にしたくないから。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――覚悟、決めたよ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その覚悟、たしかに受け取りました。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一緒に『N.I.A』を勝ち抜いて――\n最終試験『FINALE』を\n目指しましょう。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うんっ、よろしくね。\n{producer}くん。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では早速ですが、『N.I.A』攻略の\n打ち合わせを始めましょう。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "切り替えが早い！？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まず、オーディションに\n出場する条件ですが――"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "多くのファンを獲得して、\n投票してもらう必要があります。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "投票が少ないと、オーディション\nにも参加することもできないんだね。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。より多くのファンを\n獲得するには――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんのアイドルとしての魅力を、\nこれまで以上に高める必要があります。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ここ最近は、基礎のブラッシュアップを\n重点的に行っていましたが――"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そうだね。最近はあんまり、\nきみにお姉さんらしいことしてなくて、"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ちょっと、寂しかった……よ？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……こほん。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。なので、\n今後、数週間は――"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "積極的にお姉さん力を\n高める訓練をしていきましょう。"
+    },
+    {
+      "index": 46,
+      "type": "choice",
+      "text": "お姉さん力強化週間です！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お、お姉さん力強化週間……！？"
+    },
+    {
+      "index": 48,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

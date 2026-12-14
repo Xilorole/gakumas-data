@@ -1,0 +1,522 @@
+{
+  "session": "bsauto_tsubame_14",
+  "share_id": "tsubame_14",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:09.962564+00:00",
+  "line_count": 87,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "何をやっている！？\nこの程度で『N.I.A』は優勝できん！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "基礎から鍛え直してやる！\nいいか、まずはダンスを見直すぞ！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……っ、はい。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なんだ、プロデューサー！\n私は今、忙しいぞ。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さんの育成に熱が入るのは\nいいのですが……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もう少し、口調を柔らかくしても\nいいのでは……？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様も星南も甘すぎる！\nだから秦谷がたるんでしまうのだ！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いいんです、プロデューサー。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしが、燕先輩に頼んだのです。\n厳しく指導するように、と。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……やる気があるようですね？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい。\nりんちゃんと《《約束》》してきましたから。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いいぞ、その意気だ！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、差し出がましいようですが、\n少し口を挟んでもいいでしょうか？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "燕先輩の、プロデューサーが？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ、まず歌い方の話なのですが――"
+    },
+    {
+      "index": 17,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "どうでしょうか？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……うむ、完璧だ。\n1回でミスが直るのか……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "時間は、効率的に使うべきですから。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "生意気な後輩め……\nよし、レッスンを続けるぞ！"
+    },
+    {
+      "index": 22,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――お疲れ様です。雨夜さん。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "うむ。今日も良いライブになったな。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "かなりハードスケジュールですが、\n体調は大丈夫ですか？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "心配するな。\n体調管理は怠っていない。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ちなみに隣の会場で『N.I.A』の\nオーディションがあったようですね。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "初星の生徒もいましたが、\n1位は極月学園の白草四音さんです。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "評判通りの実力というわけか。\n……む？　あそこにいるのは……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "――いつも応援ありがとうございます。\n引き続き、精進してまいりますね。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "噂をすれば、というやつですね。\nファンサービスをしているようです。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ほう、あれが月花の妹か……\n声をかけてもいいだろうか？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "構いませんが、どうして？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "今回、極月学園は敵だが、\n同じ業界にいる仲間でもある。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どういう考えを持って『N.I.A』に\n挑んでいるのか、聞いてみたいのだ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それが、私の成長に繋がるかもしれん。\n……貴様が言ったことだ。"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "白草四音。\nよかったら、少し話せるか？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……初星学園の雨夜燕ですか。\n私になにか御用でしょうか？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "オーディション1位通過と聞いた。\nおめでとう。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……どういたしまして。\n敵に称賛される理由はありませんが。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "む……やはり、そういう考えか。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "当然でしょう。\n初星と馴れ合う気はありません。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そうか……\nフッ、確かに月花の妹だな。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "なに？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "言動が似ている。\n実力があるところもな。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "――月花姉様は、関係ない。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "え……？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "私は私。\nこれは、私が身に着けた実力です。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……す、すまない。\n失言だった。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "フン……雨夜燕。\nあなたも、私が潰します。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "覚悟しておきなさい。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "分かっている……私が悪い。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "しかし……自慢の姉、というわけでは\nなさそうだな。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先日のインタビューでも、\n姉妹仲について聞かれていました。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その時は笑顔で無難な返答を\nしていましたが……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "有名すぎる姉を持つと、\n複雑な思いがあるのかもしれんな。"
+    },
+    {
+      "index": 59,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さん、花海さん、秦谷さんの\nオーディション結果が届きました。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ど、どうなった！？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "結果は――"
+    },
+    {
+      "index": 63,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "text": "倉本千奈vs藍井撫子。\n――倉本千奈の勝利。"
+    },
+    {
+      "index": 65,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "text": "秦谷美鈴vs賀陽燐羽。\n――秦谷美鈴の勝利。"
+    },
+    {
+      "index": 67,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "text": "花海佑芽vs白草四音。\n――白草四音の勝利。"
+    },
+    {
+      "index": 69,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――以上です。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "2勝1敗か。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "花海は残念だったが……\n極月の勢いを削ぐことには成功したな。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "しかし、白草四音さんだけは\n勢いを増して順位を上げています。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次のオーディションでは、\n雨夜さんと同じ枠を選んできました。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私と月花は特別枠だというのに……\n直接対決で私を潰したいようだな。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのようですね。\nすでに策も講じているようです。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ほう？　白草四音は、\nなにか企んでいるのか？"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんが秦谷さんに厳しい指導を\nしているところを撮影し、"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それを編集した動画をSNSで広める\nことで、評判を落としています。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なんだと！？"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "実力では劣っているので、\n敵の足を引っ張る方針のようですね。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なぜ貴様はそれを知っている！？"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藍井さんがわざわざ初星まで\n動画を撮りに来ていたので。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "知っているなら止めろ！！"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お茶を淹れてました。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "お茶を淹れるなァ！！"
+    },
+    {
+      "index": 87,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

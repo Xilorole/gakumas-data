@@ -1,0 +1,357 @@
+{
+  "session": "bsauto_misuzu_14",
+  "share_id": "misuzu_14",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:23.598621+00:00",
+  "line_count": 58,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……はあ。……なんてことでしょう。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "秦谷さん。なにかお悩みですの？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "倉本さん、実は――……"
+    },
+    {
+      "index": 4,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ、まりちゃん？\nこんなにお残しして……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "かぼちゃ、食べられるようになったと\nあんなに自慢していたのに……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……そうなんだけど。\nなんでだろう……このかぼちゃは無理。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "咲季が作ってくれたかぼちゃの煮物は、\n上品な甘さで美味しかったのに。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "――――――――――――――――！？"
+    },
+    {
+      "index": 10,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃんが……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "花海ファームのお野菜しか\n食べなくなっちゃったんです……"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "花海さんのお爺様が作るお野菜、\nどれも素晴らしい品質ですものね。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そういうことでしたら、花海さんに\n相談してみてはいかがでしょう。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先ほどレッスン室に\n向かうのを見ましたわ。"
+    },
+    {
+      "index": 16,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "美味しいお野菜……\n手に入ればいいのですが……あら？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "佑芽と佑芽？",
+      "text": "レッスンしてレッスンしてレッスンして\nレッスンしてぇ〜〜〜〜〜！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "佑芽と佑芽？",
+      "text": "お姉ちゃんに勝つぞぉ〜〜〜〜〜っ！！"
+    },
+    {
+      "index": 20,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あっ、美鈴ちゃん。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ノックもせずに入ってくるなんて、\nマナー悪いのね。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "フッ……なに、その顔は？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……キャラ作り、\nやめたのかと思いました。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ただの{物真似|デモンストレーション}。\nこれからするレッスンのね。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "{物真似|デモンストレーション}……\nどういう状況ですか、これ？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "見ての通り、これから\n佑芽を鍛えてあげるの。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わざわざ敵地までやってきて？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "二度と使わないと誓った《《特技》》を……\n解禁してまで、ですか？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "悪い？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "悪くはありませんが……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いつの間に……ふたりはお友達に？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "『N.I.A』のオーディションで\n知り合ったの。――ね、佑芽？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたし、燐羽ちゃんきらーい。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "しってる。……でも、個人レッスンは\nしてほしいんでしょ？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うんっ！　それが一番早く、\n強くなれそうだからね！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "燐羽ちゃん！\n例の特訓、よろしくお願いします！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "いいけど。\nその代わり、ちゃあんと見せてね。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "咲季《《お姉ちゃん》》が、妹に、\n無様に負けるところ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "んべーっ！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……だいたいわかりました、事情。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "（ああ……そうか。\n佑芽さんのことを……）",
+      "inner_voice": true
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "（最初から親しく感じていた理由）"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "（誰かさんに……\n似ていたから、なんですね）",
+      "inner_voice": true
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "な、なに？　美鈴ちゃん？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……じろじろ見るのやめてくれない？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……なんでもないです。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あれから、まりちゃんとは、\n話したんですか？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "一度も会ってないけど。\n手毬に用なんてないもの。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "呼んできましょうか？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "そんなことしたら、いますぐ帰るから。\nうっとうしいのよ、あの子――"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "燐羽。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "実は、わたし……"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "とっても怒ってるんです。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……へえ、はじめて見た。\n――で、それがなに？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ちゃんと喧嘩をしましょう。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしたち、友達なんですから。"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "session": "bsauto_ume_30",
+  "share_id": "ume_30",
+  "title": null,
+  "idol": "ume",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:21.786213+00:00",
+  "line_count": 91,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふうっ！　どうですか！\nプロデューサーさん！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "素晴らしい……無事『グースーピー』と\n仲直りできたようですね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "へへ〜♪　あたしたち、親友ですから♡"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ははっ、佑芽さんにとって楽曲は……\n大切な友人なんですね。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "以前よりもさらに力を増した\n『グースーピー』は、今後も……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "花海佑芽のライブで\n大活躍してくれることでしょう。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はいっ、もちろんですっ！\nいまの『グースーピー』ちゃんなら、"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "『真っ白いページと水彩の主人公』に\nだって負けませんよ！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（実際、現時点では『グースーピー』\nの方が上だろう……凄まじいな）"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さん。『グースーピー』は、\n制作にあたって、\n咲季さんが深く関わってくれた楽曲。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふふ……お姉ちゃんからの贈り物\nだって思ってます。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "喧嘩して、仲直りして……もっともっと\n大好きな曲になりました。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "楽曲を大切な友にする……\nアイドルとして、\n大きく成長しましたね。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えへへ〜♪"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この調子でもう1曲、\n仲を深めてみませんか？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あっ！　それってもしかして〜〜〜〜。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "『The Rolling Riceball』\nちゃんのことですか！？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい……！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "やっぱり！　ちょうどあたしも、\nあの子のことを考えてたんです。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "『グースーピー』とこんなに\n仲良くなれたんだから……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "いまなら他の子たちとも、もっともっと\n仲良しになれそうだなって！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "特に……\n『The Rolling Riceball』は。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしが、はじめていただいた曲。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "アイドル・花海佑芽の……初ソロ曲。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさんの想いが\nい〜っぱい詰まった、"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はじまりの曲なんです。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "勝った日も、負けた日も……\n楽しい時も、苦しい時も……\nずっと一緒だった心強い戦友。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしがブレイクスルーしたって\nいうなら……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "この子だって！\nできないわけがありませんっ！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "決まりですね。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はいっ！　ぜひやりましょう――"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "『The Rolling Riceball』\nのブラッシュアップを！"
+    },
+    {
+      "index": 33,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさん♪"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふふ〜♪\nいかがでしたか、今回のライブ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしの大親友、\n『The Rolling Riceball』ちゃん\nの生まれ変わった姿は！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『The Rolling Riceball』を\n発注した時、夢に思い描いていた\n花海佑芽よりも。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ずっと素晴らしかった。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "嬉しぃ〜〜〜〜〜〜〜♡"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたし、しりませんでした。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "アイドルを好きになればなるほど……\nのめりこめばのめりこむほど……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "アイドル活動で褒められたとき、\n嬉しくなるんです。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ファンの皆さんがくれる力が、\n強くなっていくんです。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なにを今更。アイドルの基本ですよ。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はい！　アイドルの基本中の基本……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "たったいま、覚えました！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あっはははははは………………"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（なんて楽しいプロデュース\nなんだろう）"
+    },
+    {
+      "index": 55,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "自分で言うのもなんですけど、\nいい物件ですよっ！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "いかがでしょ〜〜かっ！？"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（あの日の自分を褒めてやりたい）"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（あなたを選んで……本当に良かった）"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さん。心して聞いてください。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はい！　なんでしょうか！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "つい先ほど、とある方々に頼んでいた\n新しい楽曲が届きました。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えっ？　この時期に新曲ですか？\nとある方々って……"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "花海咲季さんと十王星南さんです。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えぇえっ！？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "《《佑芽さんに楽曲を提供したくて》》\n《《うずうずしている》》様子でしたので、\nこちらから話を持ち掛けたんです。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "花海佑芽と縁が深いアイドルが、\n著名な{作曲家|コンポーザー}に発注し、誕生した楽曲。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どんなものになっているのか、\n気になりませんか？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "なりますなります！\n気になりまーっす！！！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うわ〜〜〜〜嬉しぃ〜〜〜♪\nさっそく聴きましょう！\nプロデューサーさん！！"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "………………………………………………"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "わぁぁ……わぁぁぁぁ……！！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "力が湧いてくる曲ですねぇ！！！"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "曲名は『つよつよ最強エクササイズ』。\n最強のライバルに贈る歌だそうです。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃん……星南先輩…………"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしなりますッ！！\n最強のライバルに！！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ハハ……もうとっくになっていますよ。\nさあ、せっかくですから。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さっそく習得しておきましょうか。\n――最強のアイドルソングを。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はいッ！！　やったぁ♪"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "――――――――あっでも。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうしました？"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "いいんでしょうか……？　本戦まで、\n限られた時間しかないのに……"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "自由曲で歌う、\n『真っ白いページと水彩の主人公』を、\nもっと練習しなくて。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（彼女と出逢ったばかりの頃なら）"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（この質問に、ダメだと答えただろう）"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさん？"
+    },
+    {
+      "index": 88,
+      "type": "choice",
+      "text": "やりましょう"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっとこれが、勝利の鍵になる。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ほほ〜、根拠は？"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勘です。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あはっ♪\nあたしみたいなコト言ってる〜♪"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "じゃあ、佑芽さんの勘はなんと？"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "自分とプロデューサーさんを\n信じて突き進めって言ってます！"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ならよかった。意見が一致している\nなら走りましょうか。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "面白そうな方角へ！！"
+    },
+    {
+      "index": 97,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

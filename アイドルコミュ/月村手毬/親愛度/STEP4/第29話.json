@@ -3,8 +3,8 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:12.074088+00:00",
-  "line_count": 78,
+  "exported_at": "2026-12-14T05:54:08.415036+00:00",
+  "line_count": 77,
   "needs_review": 0,
   "lines": [
     {
@@ -257,12 +257,6 @@
       "index": 42,
       "type": "scene_transition",
       "text": ""
-    },
-    {
-      "index": 43,
-      "type": "dialogue",
-      "speaker": "千奈",
-      "text": "月村さぁ〜〜〜〜〜〜〜"
     },
     {
       "index": 44,

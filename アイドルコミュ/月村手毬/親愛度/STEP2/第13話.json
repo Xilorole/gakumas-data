@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T18:06:54.835047+00:00",
-  "line_count": 80,
-  "needs_review": 3,
+  "exported_at": "2026-12-14T05:54:04.228272+00:00",
+  "line_count": 79,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -46,12 +46,6 @@
       "index": 7,
       "type": "choice",
       "text": "藤田ことねさん"
-    },
-    {
-      "index": 8,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "月村さんのことを頼めそうなのは……"
     },
     {
       "index": 9,
@@ -123,8 +117,7 @@
       "index": 20,
       "type": "dialogue",
       "speaker": "極月学園のアイドル",
-      "text": "あなたたちのような\n情弱なアイドルばかりなら、",
-      "needs_review": true
+      "text": "あなたたちのような\n惰弱なアイドルばかりなら、"
     },
     {
       "index": 21,
@@ -220,8 +213,7 @@
       "index": 36,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "100プロ\nふっ、単独で初星学園に対抗できない、\n雑魚の寄せ集めでしょ。",
-      "needs_review": true
+      "text": "ふっ、単独で{初星学園|100プロ}に対抗できない、\n雑魚の寄せ集めでしょ。"
     },
     {
       "index": 37,
@@ -372,8 +364,7 @@
       "index": 61,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "（学園の仲間を助けられた、かな）",
-      "needs_review": true
+      "text": "（学園の仲間を助けられた、かな）"
     },
     {
       "index": 62,

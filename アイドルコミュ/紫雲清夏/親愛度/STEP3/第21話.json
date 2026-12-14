@@ -1,0 +1,426 @@
+{
+  "session": "bsauto_sumika_21",
+  "share_id": "sumika_21",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:02.810660+00:00",
+  "line_count": 70,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "text": "――H.I.F{選抜試験|セレクション}。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あたしが、負けた？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ダンス主軸の試験だったのに……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "何を動揺している、紫雲。\n不思議なことではないだろう？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "お前は1年生で、私は3年生だ。\n積み重ねてきた時間が違う。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "まさか――ダンスなら、誰にも負けない\nとでも思っていたのか？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それは……！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "お前の実力ではまだ『H.I.F』は早い。\n精進することだな。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……副会長が強いことは知ってた。\nでも、ダンスの技術で負けるなんて……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ダンスで負けちゃったら……"
+    },
+    {
+      "index": 12,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あたしに、何が残るの？"
+    },
+    {
+      "index": 14,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ダンスレッスンを増やしたい？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どうかな？\nダンスをもっと強化したいんだ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんのダンスは、すでに学内でも\n上位のレベルに達しています。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ボーカルやビジュアルを強化した方が、\nアイドルとしてのバランスは良くなる。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それでも。\n……お願い、Pっち。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ダンスでの敗北が響いたようですね。\n相手は学園No.2ですよ？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……しょーじき、あたしのダンスは、\n『H.I.F』でも通用すると思ってた。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、そんなに甘くないってことを\n副会長に教えられちゃった。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "バレエの技術や経験が、そのまま\nアイドルに応用できるわけではない。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドル紫雲清夏のダンスは、\nまだ学園No.2には届いていません。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……Pっちは、分かってたんだね。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "しかし、アイドルはダンスだけが\n勝負を決める世界ではない。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんはボーカルも、ビジュアルも、\nそれ以外の能力も、まだまだ伸びる。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そうだよね。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたし、アイドル1年生だし。\n足りないところ、ばっかりだよね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。未完成だからこその魅力が、\n今の清夏さんにはあります。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが、先ほども言ったように、\nダンスはすでに学内上位のレベルです。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……Pっちの言いたいコトは分かるよ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "これ以上ダンスを磨いたって、\n成長幅は小さいってコトでしょ？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "10点の技術を60点にするよりも、\n90点の技術を、95点にする方が難しい。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どんな世界でも、そういうものです。\nそれでもダンスを磨きたいと？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……やっぱり、やめた方がいいかな？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ごめん、変な提案しちゃって。\nPっちがそう言うなら、あたしは――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――やりましょう。\n清夏さんのダンスを、さらに磨きます。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "今そんな流れじゃなかったよね！？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの忌々しい副会長を叩き潰し、\n証明してやりましょう。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "紫雲清夏のダンスは、\n{頂点|トップアイドル}にも届く才能であることを！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……もしかしてPっち、\n副会長に対して、怒ってる？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ぜんぜん怒ってません。\nさあ、レッスンを始めますよ！"
+    },
+    {
+      "index": 44,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……って、ここトレーニングルーム？\nダンスレッスン室じゃなくて？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "類稀なる才能を持つ清夏さんのダンス\n――その弱点を補うためです。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "む、無駄に褒めなくていいってば……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "てか、弱点？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "率直に言えば、バランスが悪いんです。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "…………へ？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それって……さっき言ってた、\nアイドルとしてのバランスの話？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、肉体の話です。\nトレーナー陣とも相談しましたが――"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんは右足と左足の筋肉量に、\n大きな差があります。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……き、筋肉量？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "心当たりはありませんか？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "う〜ん……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "まあ、左足と杖で生活してた期間は\n結構あったけど……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それが原因のひとつでしょう。\nもうひとつは入学後のレッスンです。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トラウマのせいで、右膝に負担をかける\n動作を、無意識に避けていた。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……………………"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あるな〜。\nちゃんと、心当たりが。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんはダンスレッスン中、\n実力の割に転びやすい。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それが気になって、\n身体検査のデータをもらいました。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うわ、なんか……Pっちに\n丸裸にされてる気分なんだけど……"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "人聞きが悪すぎることを\n言わないでください。とにかく……"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この先もダンス主軸で戦っていくなら、\n体を鍛え直す必要があります。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……なんとなく予想はつくけど、\nそれって、具体的には？"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "筋トレです。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "やっぱり！\n筋トレは、やだぁ〜！"
+    },
+    {
+      "index": 70,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

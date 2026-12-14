@@ -1,0 +1,525 @@
+{
+  "session": "bsauto_ume_25",
+  "share_id": "ume_25",
+  "title": null,
+  "idol": "ume",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:20.306596+00:00",
+  "line_count": 86,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "花海トレーニングセンター。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "到着ですわ〜〜〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "千奈ちゃん、広ちゃん、\nプロデューサーさん。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ようこそ我が家へ！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "花海さん、プロデューサー。\nあらためてお礼を申し上げます。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしたちを合宿に誘ってくれて、\nありがとう。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "どういたしまして〜。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "いまさらだけど……\nどうしてわたしたち？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "佑芽の友達だから……\nだけじゃ、ないよね。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふたりを誘おうって言い出したのは、\nプロデューサーさんなんだ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "佑芽のプロデューサー、\nわたしのこと、好きなの？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "！？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろんですよ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "！？！？！？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "篠澤さんと倉本さんは、\n素晴らしいアイドルです。求めていた\n条件にぴたりと合う。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふぅ〜〜〜…………"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ、さっきから佑芽が面白い。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ひ、広ちゃんが変なこと言うからぁ！？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "後ほどあらためて、\n詳しく説明しますが……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "合宿の主目的は、『{選抜試験|セレクション}』に向けた\n特訓です。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "最新設備によるトレーニングと分析、\nプレオープンに集まった実力者たちとの\n合同レッスンは、"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "皆さんの成長に大きく貢献できる\nことでしょう〜――ですよねっ？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まぁ……プロデューサーの物真似♪\nお上手ですわ〜。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えへへ……燐羽ちゃんの影響もあって、\n最近、物真似が楽しいんだ〜。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "似ているかどうかはさておき……\n佑芽さんは真似る相手の本質を\nつかむのが上手い。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　『H.I.F』でのライブ……\nトップアイドルみたいでしたわ！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "本物のトップアイドルとお姉ちゃんには\n負けちゃったけどね！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ぐぬぬぅ……『みたい』じゃ、\n本物には勝てないのかぁ〜〜〜！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですね。物真似ではなく……\n完全に自分のものにして、\n本物を超えてください。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さんなら、それができます。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "冬の『H.I.F』までに……ですか？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{『選抜試験』|セレクション}までにです。幸い……\n見取り稽古の相手には事欠きません。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん倉本さんと篠澤さんも、\nその対象ですよ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えぇ〜っ！？　は、花海さんが、\nわたくしたちから学ぶことなんて……"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "たくさんあるよ！　そっかぁ〜〜！\nプロデューサーさん！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふたりを合宿に誘った理由、\nわかりました！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "千奈ちゃんと広ちゃんの素敵な\nところ！　全力で見習いますっ！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしの勘が大声で叫んでるんです！\nお姉ちゃんや星南先輩に勝つために……\nそれが必要なんだって！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よろしい。おふたりには、もうひとつ\n協力していただきたい案件があるの\nですが……その前に。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "会いに行きましょう。\n花海トレーニングセンターの主に。"
+    },
+    {
+      "index": 41,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "ようこそ、花海トレーニング\nセンターへ。佑芽の父です。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "自分の家だと思って、\n遠慮なくトレーニングに励んで。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……ちち？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "お兄様ではなく！？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "ありがとう。よく言われる。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "我が家では全盛期の肉体を長く\n維持するために、徹底したケアを\n行っているんだ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "たくさん本を出しているから、\nよかったらどうぞ！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わ…………これは咲季のパパ。"
+    },
+    {
+      "index": 50,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "プロデューサー。\nさっそく例の話をしてもいいかい。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろんです。よろしくお願いします。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "先日、君が提案してくれた、\n弊社の{宣伝大使|アンバサダー}に、\n佑芽を起用するってハナシだけど。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "人気もルックスも僕の方が上なのだから\n佑芽の出る幕はないよ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "むむっ……！\nいきなり初耳のお話が始まって\nあたしも困惑してるけど――"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "アイドルのトレーニング施設が\nオープンしましたよ――って、\n宣伝するんだから、"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "アイドルがやった方がいいに\n決まってるじゃん！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "なら僕がアイドルデビューしよう。\nよろしくプロデューサー。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "目が本気だあ！　もぉぉ〜〜〜〜！\nすぐ突拍子もないこと言うんだから〜！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そんなんだから古巣からも\n指導者のお仕事がこないんだよー。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "なっ……"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "こんなにカッコよくて実績があって、\n後輩選手からも慕われているのに？？？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お父さんの後輩、\n誰もうちに入会してないじゃん。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたししってるよ。\nネットのコミュニティで、"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うちがサイボーグ生産工場って\n呼ばれてるの。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "有名カフェとのコラボメニューが\n名古屋のひとたちに笑われてるの。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ここでイメージ一新しようよ！\nあたしがんばるから！"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "ぐぬぬぬ…………"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "楽しい親子喧嘩に割り込んでしまって、\n申し訳ないのですが……"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "花海トレーニングセンターの{宣伝大使|アンバサダー}。\nコンペティションで決める\nというのはいかがでしょう。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしとお父さんで……\n勝負するってことですか！？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "センターに滞在中のアイドルたちからも\n参加者を募ります。そして、\nコンペティションの様子は――"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "全国放送！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "意気投合してる……"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "いいね。プレオープンに集まった\n有名アイドルたちと、ついでに佑芽と、"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "視聴者投票で競い合う。\n面白いじゃないか。いい宣伝にもなる。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "初星学園にも負けない、\nうちの大ステージを、\n華々しくお披露目できそうだ。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈、わたしたちも出よう。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もちろんそのつもりですわ！"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えっ、ふたりも出てくれるの？\nがぜん面白くなってきた〜〜〜！"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "プロデューサーが言ってた、\n『協力していただきたい案件』って、\nこれのこと、だね。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "全員がやる気満々になる、\nとってもいい作戦。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "合宿の成果を試す、\nうってつけの舞台ですわ！"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "相手にとって不足なし！　歯ごたえ\n十分の目標ができたところでぇ〜！"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "楽しい合宿のはじまりだぁ〜〜〜〜！"
+    },
+    {
+      "index": 86,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:08.644062+00:00",
+  "exported_at": "2026-12-14T05:54:00.799622+00:00",
   "line_count": 35,
-  "needs_review": 1,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -23,8 +23,7 @@
       "index": 3,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "さすがは倉本グルーブ。\nさすがは十王星南。",
-      "needs_review": true
+      "text": "さすがは倉本グルーブ。\nさすがは十王星南。"
     },
     {
       "index": 4,

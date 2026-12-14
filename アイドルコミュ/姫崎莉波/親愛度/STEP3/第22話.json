@@ -1,0 +1,590 @@
+{
+  "session": "bsauto_rinami_22",
+  "share_id": "rinami_22",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:35.216653+00:00",
+  "line_count": 97,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "リナぽよ……\nなんか、ひさしぶり……だね。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "あ、『N.I.A』の配信、観てたよ！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "決勝のステージもリアタイして、\n友達とずっと応援してた。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ほ、ほんとに？\n……ありがとう。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "今って、レッスンの帰り？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。ボーカルのレッスン。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "……そっかぁ。\n莉波、がんばってるんだ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "カナぽよは……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "えっとね、あたしは……\n普通科に編入したんだ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……え？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "大学か専門学校に進んで、\n演出の勉強をしたいなって。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "ほら、あたし、ステージ演出考えるの、\n結構得意だったじゃん。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "アイドルが大好きで、\n初星に入学したけど、"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "自分がアイドルになるより、\n好きなアイドルを応援するほうが、\n性に合ってるって思ったんだよね。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そう、なんだ。\n新しい夢、見つけたんだね。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "莉波のこと、尊敬してるよ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "アイドルとして輝き続けるって、\n本当にすごいことだと思うから。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "あたしの分まで……って、\nあはは……それは都合がよすぎるか。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "カナ",
+      "text": "――とにかく、さ。応援してるから。\n『H.I.F』頑張って！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "う……うん、ありがとう。"
+    },
+    {
+      "index": 22,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……カナぼよは、\n新しい夢を見つけたんだ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ミホぽよも、ユカぽよも、\nみんなアイドルを辞めたのに――"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "一番の落ちこぼれだった、私だけが、\nまだアイドルを続けてる……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ううん。\n私だって、{producer}くんと\n再会できてなかったら――……"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……プロのアイドル。\nなれるのかな、私に……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "や、莉波。キミも洗濯かい？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "この季節は、どうしても、\n洗濯物が多くなっちゃうよね。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そうだね。『H.I.F』に向けて、\nレッスンもハードになってるし。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ねえ、麻央。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "うん？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央は、ずっと変わらないよね。\n憧れるアイドルのイメージって。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ああ。ボクは――\n王子様になるんだ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "大きなステージでお客さんを魅了して、\n喝采と脚光を浴びたい。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……すごいな、麻央は。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "1年生の頃から、ずっと、\n同じ憧れを追いかけ続けてるんだ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ありがとう。\nボクは、迷ってばかりだけどね。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "でも、莉波もあるだろ？\n理想のアイドルの姿――ってさ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……う、ん……そうだね。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "漠然とはあるけど、まだはっきり\nイメージしきれない、って感じかな？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "最初は……子供の頃にテレビで観た、\n歌のお姉さんに憧れて、ね――"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お父さんとお母さんに無理を言って、\n初星に入学させてもらって。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央や、燕ちゃんや、星南会長――\nステージの上で、キラキラ輝いて、\nお客さんを笑顔にしてるみんなを見て、"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "《《私も》》――って、思ったんだ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……いいんじゃない？\n莉波らしい、素敵な憧れだと思うよ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクも燕も、星南会長も――\nみんな憧れの形はそれぞれ違う。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "引け目を感じることなんて、\nないと思うよ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……麻央。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――ま、お互いがんばろうよ。\n『H.I.F』では、ライバルだけどね。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん、ありがとう。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 54,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おはようございます、姫崎さん。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……おはようございます。\n{producer}くん……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "寝不足ですか？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。じつは、\n昨日あんまり眠れなくて……"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それはよくありません。レッスン前に、\n少し仮眠をとりましょう。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……お昼寝？"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "じゃあ、今日はきみが、\n膝枕してくれるかな……？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……寝不足のようですね。\nなにか、悩みでもありますか？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ううん……大丈夫だよ。\nちょっと、夜更かししちゃっただけ。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――ではないでしょう。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よければ、話してみてください。\nそのためのプロデューサーです。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……う、ん……"
+    },
+    {
+      "index": 67,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なるほど。姫崎さんは、\n憧れる夢のかたちが曖昧なまま、"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『H.I.F』のステージに\n上がることに、引け目のようなものを\n感じている、と。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん……\nそう……なんだと思う。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんは、短期間で\n成長しすぎたのかもしれません。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "成長、しすぎた？"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。この数ヶ月の間に、あなたは\n目覚ましい成長を遂げました。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "講堂での大型ライブの成功。\nそして『N.I.A』での優勝。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その急成長に、心のほうがまだ、\n追いついていないのだと、思います。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "心が追いついてない……"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そうだね。\n春にきみと出会うまでは――"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "『H.I.F』で優勝を目指すなんて、\n考えてもいなかったから。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ずっと落ちこぼれだった私が、\n本当にトップアイドルになる資格、\nあるのかな――って。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そんなこと、考えはじめたら、\n眠れなくなっちゃって……"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですね。『H.I.F』を前に、\nいま一度、姫崎さん自身の原点を\n見つめなおしてみましょうか。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "自分自身を見つめなおす……"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これはプロデューサー科で使っている\n夢ノートです。参考までに。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "夢ノート？"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "現状の自己分析や、\n将来の目標をノートに書くことで、"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "思考を整理し、悩みや問題を、\n客観視できるようにします。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……わ、びっしり書いてある。\nあ、これって、ひょっとして――"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私のプロデュース方針……\nみ、見てもいい？"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すみません。あくまで、\nプライベートなものなので。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そっかぁ。でも、そうなんだ。\n{producer}くんも、\n迷ったりするんだね。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "迷ってばかりですよ。見かけの\n完璧さを取り繕うこともできない。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本当に、《《本物の魔法使いであればと》》、\n何度思ったことか――"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――{producer}くん。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみは、魔法使いだよ。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "下ばかり向いてた私の手をとって、\n素敵な魔法をかけてくれた。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――《《あのとき》》から、ずっと。\n私は魔法にかかってるんだ。"
+    },
+    {
+      "index": 97,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "session": "bsauto_mao_2",
+  "share_id": "mao_2",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:15.975076+00:00",
+  "line_count": 92,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ところで、プロデューサー。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "どうして、ボクをスカウト\nしようと思ったんですか？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……やはり、覚えていませんか。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……？"
+    },
+    {
+      "index": 5,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "text": "1週間前――"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……はぁ。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "みんな、どうして\nわかってくれないのかな……"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクは、可愛いアイドルになんて、\nなりたくないのに……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……すごい土砂降り。\n天気予報もあてにならないな。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "わ、すごい土砂降り！\nど、どうしよう……！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "傘、持ってこなかったよぉ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……キミ、1年生だね。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "……え？\nあ、はい……って、麻央先輩？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ん、すまない。どこかで、\n面識があったかな。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "あ、いえ……\n先輩は有名人なので。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "初星学園のリトルプリンス様\nですよね……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "その呼び方は、あんまり\n好きじゃないんだけど……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "よかったら、ボクの傘を使って。\n折り畳みだから、少し小さいけど。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "え？　でも、先輩は……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクは大丈夫だよ。\n寮までひとっ走りだから。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "……本当に、いいんですか？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "義を見て為さざるは勇なきなりってね。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "かわいい後輩が困っているんだから、\n当然のことだよ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "可愛いのは麻央先輩のほうです！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はは……\nそれじゃ、気をつけてね。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "あ、麻央先輩……！\nありがとうございますっ！"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……！）"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（彼女は……）"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（呼び止める間もなく、\n　走り去ってしまった……）"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（傘もささずに、\n　あんなにずぶ濡れになって……）"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "はあぁ……麻央先輩。"
+    },
+    {
+      "index": 35,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "小柄で可愛い、小動物みたいなのに、\n心はすっごいイケメンなんて。"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……あの、すみません。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "はい？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "失礼ですが、いま走って行った彼女と\nお知り合いなのですか？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "いえ、知り合いじゃないんですけど、\n私に傘を貸してくれて。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女は、傘をさして\nいなかったようですが……"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "そうなんです。麻央先輩、\n自分の傘、持ってないのに……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "さすが、初星学園の小公子、\nリトルプリンス様ですよね！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "リトルプリンス……"
+    },
+    {
+      "index": 46,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "text": "――翌日。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……リトルプリンス？\nああ、寮長の麻央先輩ですよぉ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央先輩ってば、\nすっごいロリ可愛い外見なのに、"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "イケメンで、カッコよくてぇ、\nとっても頼りになるんですよぉ。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ、でもでもぉ――"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "本人は背が低いこと、\n気にしてるみたいでぇ……"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "リトルプリンスって呼ばれるの、\nあんまり好きじゃないみたいなので、"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "禁句ですよ、禁句。"
+    },
+    {
+      "index": 55,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央ですか？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央には、\n本当にいつも助けてもらってて、"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "同じクラスなんだけど、\n尊敬しちゃうなぁって……"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……寮の学生の評判は、\nとてもいいようだな）"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "3年生の有村麻央さん、ですか？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "現在、アイドルとしての仕事は\nほとんどしていないはずですよ。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そう、なんですか……"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "スカウトの話があっても、\nすべて断っているんだそうです。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 66,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（ここでダンスレッスンをして\nいると聞いたが……）"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（それらしい姿は……）"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "きゃっ！"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……っ！\nどうしましたか！？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "……あ、プロデューサーさん？\nあの、足を……挫いてしまって……"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは大変です！\nいま医務室へ――"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――キミ、大丈夫かい？"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……！？"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "あ、麻央先輩……"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ちょっと見せて……\nむ……足を捻ったのか。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "立たないほうがいい。\nボクが医務室に連れて行くよ――"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "よいしょ……っと。",
+      "in_flashback": true
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "え……？\nふああっ！",
+      "in_flashback": true
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "急に持ち上げてごめんね。\n驚かせちゃったかな。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "あ、あの、先輩！？\n捻挫しただけですから……"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "アイドルにとって、足は命だろう？"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "大丈夫。キミは力を抜いて、\n楽にしてればいいから――"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "〜っ、で、でも……\nお、お姫様抱っこなんてぇ……"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はいはい、恥ずかしがらない。\nそれじゃ、行くよ！"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あ……"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（女の子を抱えたまま、\n颯爽と走り去ってしまった……）"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……有村麻央。\n初星学園のリトルプリンス、か。"
+    },
+    {
+      "index": 91,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "スカウトした理由は麻央さんに\nしっかり伝わっただろうか……"
+    },
+    {
+      "index": 94,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

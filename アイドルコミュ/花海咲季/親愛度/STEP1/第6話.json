@@ -1,0 +1,446 @@
+{
+  "session": "bsauto_saki_6",
+  "share_id": "saki_6",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:49.270871+00:00",
+  "line_count": 73,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "にひー、佑芽！\n今回もわたしの勝ちよっ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "むぅ〜〜〜〜〜〜〜！\n悔しい〜〜〜〜〜〜っ！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "前よりもずっと良くなってたわ。\n褒めてあげる。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だけど、そー簡単に\n勝たせてはあげないわよ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だってわたしは、お姉ちゃんだもの！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ぬぐぐぅ……はぁ、\nやっぱりお姉ちゃんはすごいなぁ。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "次！　次こそ勝つからね！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ええ、頑張りなさい。期待してる。"
+    },
+    {
+      "index": 9,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふう〜〜〜〜〜〜〜〜〜〜っ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さん、お疲れさまでした。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー……\nまぁ、見てのとおりよ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なんとか勝ったわ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "予想以上でしたね。花海さんが\nあそこまで成長しているとは。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あら、見る目ないのね。\nわたしの妹よ？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "失礼、そうでしたね。しかし……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの急成長の理由は、彼女本人が持つ\n大きな才能だけでは足りません。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "というと？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最高のお手本であり最高のサポーター\nでもある咲季さんが、そばにいたこと。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたこそが、花海さんを\n導き育てている。いまこのときも。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "えへへ……♡　そ、そかな……？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "照れている場合ですか。敵ですよ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そ〜なのよねぇ〜〜〜！\nどうしよプロデューサー！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしの敵が、\nどんどんどんどん成長してるぅ〜〜！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんな嬉しそうな顔で言われても……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ん、わかってる。自分で蒔いた種\nだもの。ちゃんとわかってるわ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "入学試験首席のわたしが、\n井の中の蛙だったってこともね。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "内部進学組を含めても、咲季さんは\n1年生の中では上位です。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "でも、一番じゃないわ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "上には上がいて……\n上を見上げればキリがない。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたし、舐めてたわ。\nアイドルって……すごいのね。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あー悔しいっ！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしはね、負けるのが大嫌い。\n妹以外にだって……負けたくない。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なのに今この時も、ライバルたちに\n差をつけられている気がする。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それが……すっっっっ……ごく、\n悔しくて、情けないの。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんも、成長していますよ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "足りないわ！　ちっとも足りない！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "入学前から、\nアイドルとしての体作りをしてきた。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "入学時点で首席を取って……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それから2ヶ月間、最高の環境で\n最高の練習をしてきたって信じてる。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なのに……\nわたしの成長は止まっちゃった。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "教えてプロデューサー……\nわたしには――なにが足りないの！？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やっと頼ってくれましたね。\n……実は心配していたんです。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さして役に立てていなかったので、\n信頼を失ってしまったのか、と。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサーは\nよくやってくれているわ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "すごく気が利くし、\nなんでも先回りしてやってくれるし。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしが理想的な環境で\n過ごせているのは、あなたのおかげ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "信頼なんてとっくにしてる。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "…………褒めすぎでは。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "きひひ、照れてるー。\nふふん、いつものお返しよ！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そういうわけだから。\n頼らせてもらうわ、プロデューサー。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "喜んで。――咲季さんに足りないもの、\nでしたね。こう言い換えましょう。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんにはなくて、\n花海さんにはあるもの。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "…………それは？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お姉ちゃんです。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "えっ……………わたし？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先ほども言いましたが、咲季さんの\n存在が、花海さんを強くしている。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "頼れる身内で、有能な専属トレーナー\nで、格上のライバルで……"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ちょっとー\nくすぐったいんだけど……！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんな最高のお姉ちゃんが常に、\n才ある妹のそばにいるのですから。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "無敵でしょう、それは。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そ――そっ、そんなこと言われても！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしはふたりいないのよ！\nどうしようもないじゃない！"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だからプロデューサーがいます。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "用意してみせますよ。咲季さんを\n無敵にするために、必要なものを。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……よくわかんないけど。\nこれからも、頼っていいってコト？"
+    },
+    {
+      "index": 67,
+      "type": "choice",
+      "text": "頼れる身内に\nなってみせます"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "呼ぶわけないでしょ！　ばかぁっ！"
+    },
+    {
+      "index": 69,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一度、レポートをまとめ直そう。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんは着実に成長している……\n日々、最高の努力を続けている……"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……早くなんとかしなくては。"
+    },
+    {
+      "index": 73,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

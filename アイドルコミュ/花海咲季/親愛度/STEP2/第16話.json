@@ -1,0 +1,352 @@
+{
+  "session": "bsauto_saki_16",
+  "share_id": "saki_16",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:42.861603+00:00",
+  "line_count": 57,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽！！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃん！！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "見ててくれた〜〜〜〜〜〜〜♡"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うんっ、す〜っごく、\nカッコよかったぁ〜〜〜〜〜〜♡"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしの仇、討ってくれたね！！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あったりまえじゃない！\nわたしを誰だと思っているの？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたのお姉ちゃんよ！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うん……！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れ様です、咲季さん。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー、どんな気持ち？\nあなたの担当アイドルが――"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "燐羽様をぶちのめしてやったわよ。"
+    },
+    {
+      "index": 12,
+      "type": "choice",
+      "text": "最高の気分です"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "他に言葉がありません。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ちゃんと惚れ直した？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最初から咲季さんだけです。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そう！　ふふんっ、知ってたけどね！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "――あ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "残念だったわね。\nメッキを剥がせなくて。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "――1つだけ聞かせて。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "どうして私に勝てたの？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "さあ……上手く言葉にできないわ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "それでもいい……聞かせて。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……あなたはすごいやつよ。\n歌もダンスも……それだけじゃない。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "アイドルに求められるすべての能力が、\nわたしより、ずっと上。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "普通に考えたら、\nわたしに勝ち目なんてない。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "なら、なぜ？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしがいま、掴みかけている\nなにかが……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたには、ない気がする。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "うん……それで？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "曖昧な根拠で、決めつけるようなこと、\n言いたくはないんだけど。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたはきっと――"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "私は？　なぁに？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "アイドルじゃない。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "………………………ふふ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたし、\n未来のトップアイドルだもの。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "負けないわよ。\nアイドルじゃないやつに。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それにね――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えっ？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "お姉ちゃんが仇を討つって、\n言っちゃったもの。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "妹との約束を、\n破るわけにはいかないわ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "負けられないのよ。\n誰が相手だろうとね。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "――――――――――――――――"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ひゃあ〜〜〜〜〜〜〜〜〜〜〜〜〜♡"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "――そう。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "よく、わかった。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……羨ましい。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "な、なによ……？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あなた、メッキなんてない方が素敵よ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "えっ――"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ちゅっ♡"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あ〜〜〜〜〜〜〜〜〜〜〜〜っ！？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なっ、な、な、なぁっ……！？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "またね、咲季お姉ちゃん♡"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "…………………………………………"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさん！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたし……ッ、\nあの人のことキライですっ！"
+    },
+    {
+      "index": 57,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

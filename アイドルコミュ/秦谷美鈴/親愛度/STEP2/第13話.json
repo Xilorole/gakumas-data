@@ -1,0 +1,304 @@
+{
+  "session": "bsauto_misuzu_13",
+  "share_id": "misuzu_13",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:23.353057+00:00",
+  "line_count": 49,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――ごちそうさま、美鈴。\nいつもありがとう。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "どういたしまして。最近……\n調子が良いみたいですね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "まあね。これでなんとか……\n去年の一番いい頃に戻せたかな。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あの頃よりも、すごいですよ。\nいまのまりちゃんの方が。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "調子を崩してしまうほど……たくさん\nレッスンを積んできたんですから。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そう……かな。だといいけど。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ようやくレッスンの成果を、\n万全の身体で使うことができますね。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "うん……美鈴のおかげ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "それと……あいつらのおかげ、かな。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "1年1組の皆さんですね。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしやりんちゃん抜きで、月村手毬の\nステージを成功させるなんて。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……びっくりしました。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "まぁ、そのあとで色々言われたけど。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "『無茶するな』とか……\n『仲間じゃない』とか……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ、言っていましたね。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……あまりお友達に心配を\nかけてはいけませんよ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "もちろん、わたしにも。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "約束はできないな。……私を止める？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いいえ。よく、わかりましたから。\nあれがあなたの、マイペースなんだと。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "これからも……ハラハラしながら、\n見守っていますね。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……普通に止められるより\n重いんだけど。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "狙い通りです。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "もう……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あの、さ。……燐羽と会ったんだって？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ええ、まりちゃんの様子……\n見ていられなかったので。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私は別に…………どう、だった？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ……詳しく説明しますね――――"
+    },
+    {
+      "index": 28,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "――……と、いうわけで。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "りんちゃんと\n勝負することになりました。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……なに、それ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "大丈夫ですよ。ちゃんと勝って、\n事情を聞き出してきますから。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そこじゃない！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "『SyngUp!』ナンバーワンを決める？\n私抜きで！？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あ……そこですか。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたたちって、いっつもそれ！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私だけ子供扱いして、\n上から見下ろして……！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたし《《は》》、まりちゃんを\n低く見てなんていませんよ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃんは、とってもすごいです。\nきっとトップアイドルになれる器。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ただ……"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしは、もっと、すごいんです。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "言うと思った傲慢〜〜〜〜〜〜〜！！！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……もういい。そういうやつらだって、\nわかってたし。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私も『N.I.A』に出るから。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "お望み通りハッキリさせよう。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いま、私たちの中で――\n一番上なのは誰か。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "燐羽にも、美鈴にも、\n思い知らせてやる！"
+    },
+    {
+      "index": 49,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

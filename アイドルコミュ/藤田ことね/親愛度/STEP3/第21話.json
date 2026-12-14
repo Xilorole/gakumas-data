@@ -1,0 +1,522 @@
+{
+  "session": "bsauto_kotone_21",
+  "share_id": "kotone_21",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:57.710616+00:00",
+  "line_count": 86,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "text": "――藤田家。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ふっふっふっ……ふ〜っふっふっふ……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしは藤田ことね！『NEXT IDOL\nAUDITION』の優勝者にして――"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "トップアイドルに勝った女ッ！！",
+      "inner_voice": true
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "でも、あのひとケガしてたんでしょ？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいそこだまれー！\nネガティブなことゆーの禁止！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いまお姉ちゃん\nテンション上げてんだから！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "フー……あたしは藤田ことね。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "{『一番星』|プリマステラ}にライバルだと\n認められし者……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "けっこーすごいアイドル……\n……だよね？　ねえ？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おぉい、なんか言えよぉ〜。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "えー……自分が\nだまれってゆったくせにー。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ポジティブな発言は許可する。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "『FINALE』のお姉ちゃん、\nめちゃめちゃスゴかったよ！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だべ？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "ちょ〜ぉ、可愛かった！！\n学校で友達に自慢しまくるね！！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だべぇ〜？　えへへへへ……♡"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "いまのお姉はうざ〜い。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うっさい。お姉ちゃんさぁ〜、\nずーっと考えててぇ、思ったの。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "今回あたし、ちょー頑張ったから。\nめっちゃ頑張ったから。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "素敵なご褒美が欲しいナ〜って。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "可愛い妹に褒めてもらったやん。いま。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ありがと〜、ちょ〜ウレシ〜♪\n――そーゆーんじゃなくてサァ〜。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "ちゅーしたろか？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "きっしょ。最後までハナシ聞けって。\nこれはココだけの話なんだけどぉ……"
+    },
+    {
+      "index": 27,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしがアイドル引退するまで、\n絶対恋人作らないでください！！！"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……実質告白、っぽいことしちゃった。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "はえー……どなたに？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……プロデューサー。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "んん？　彼氏なんじゃないの？\n前、電話でそーゆってなかった？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "見栄はってましたァ〜、\nなんか文句ある？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "えぇ……じゃあホントは\nどこまで進んでんの？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "手はつないだ！　辛うじて……！\n大義名分っ……言い訳アリなら……っ！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "うぉ……まじか……"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "アワれむよーな目ぇやめぇい！！！\n見とけよぉ〜、夏が終わるまでに絶対！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『名前で呼んでもらえる』よーに\nなってやるから！　これが目標だから！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "アイドルって……\nみんな恋愛強者だと思ってたよぉ……"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ハァイ、お姉ちゃんの\n恥ずかしい話を聞いたからには、\nも〜逃げられまセーン。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "計画に協力してもらいマース。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "けいかくってナニ……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "藤田家の超色々祝賀パーティに、\nターゲットを呼んだから――"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "オマエ、お姉ちゃんの恋を\nサポートしろ。な？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "えぇ〜〜〜〜〜〜〜〜〜〜ッ！？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "パーティが終わって、プロデューサーが\n帰るって言い出したら。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "泣け。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "うえぇ、あたしが？？？？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "泊まっていってぇ〜って、駄々こねろ。\nそしたらあたしが、"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "困ったやつだなぁ〜、どーしますぅ、\nぷろでゅーさぁ〜♡　ちらっ♡"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ってやるから。そしたら、\nあたしの恋がたぶん進展するから。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "アッタマわるっ。うまくいくわけない\nじゃん、そんなの……"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "ちびどもに頼みなよ……"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あいつらに演技とか無理だって！\nあんたじゃないとダメなんだって！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "一生のお願い！\nネッ？　ネッ？　ネェ〜〜？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "もぉ〜……\nしょ、しょ〜がないナァ〜〜〜……"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "text": "――藤田家超色々祝賀パーティ後。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……ただいま。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "おかえり、お姉ちゃん。\nあれ……プロデューサーさんは？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "帰っちゃった。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "うえぇ！？　迫真の演技で\nナイスパスしてあげたのに！"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "玄関先でふたりきりにしてあげた\nのに！？　なんで仕留め損ねてんの？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "妹さん演技上手いですねって\n言われた……"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "うっぉ……プロデューサーさんスゴ……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "担当アイドルの家に泊まるわけには\nいかないので帰りますって……"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "ガードかたぁい……イヤでも！"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "いい雰囲気にはなれてた……よね？\nなにかしら進展は……あったんだよね？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ねぇよ！　なぁ〜んにもナシ！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "うそでしょナニやってんの？？？\n絶好のチャンスだったじゃん！"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "言うべき台詞はわかってた。\n聞こうとはした！"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『あたしの告白\nちゃんと伝わってますよね』って？"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『あれって婚約ってコトで\nいーんですよね？』ってぇ！"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "でも聞けなかったのォ！\nへたれなお姉ちゃんでごめんなさい！"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "くっそぉ……トップアイドルには\n勝ったのに……ぜんぜんダメじゃん……"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――もういい。アイドルなのに、\n恋愛なんてしてる場合じゃなかった。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "あ、ふてくされた。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いまこの瞬間から『H.I.F』に\n集中するから。\nてか別に恋とかしてねーから！"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ちっ、誰だよ人がいらついてるトキに\n電話かけてくるバカはよぉ〜！"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――はぁい。えっ、プロデューサー？\nえぇ〜〜〜デートってことですかぁ♪"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あっ講堂？　星南先輩のライブ？\nイヤぜんぜん……オッケーです！"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "楽しみにしてまぁ〜〜〜〜〜〜〜〜す♡\nちゅっ♡　なぁんてエヘッヘヘヘ……♡"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はぁ〜……やっぱ脈アリだよねぇ……♪\n……なにその呆れた顔。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "ことねの妹",
+      "text": "いやもう……\n好きにすればいいと思うよ……"
+    },
+    {
+      "index": 86,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

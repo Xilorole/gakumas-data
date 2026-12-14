@@ -1,0 +1,612 @@
+{
+  "session": "bsauto_ume_26",
+  "share_id": "ume_26",
+  "title": null,
+  "idol": "ume",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:20.548286+00:00",
+  "line_count": 100,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふぅ……ふぅ……はっ…………ふ……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ハァ〜ッ……ハァ〜ッ……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "…………………………千奈、いきてる？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……ハァ……フゥ……\nなぜか……生き延びておりますわ……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふぅ〜〜〜〜……\nこれは……きっついねぇ〜〜〜〜♪"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まぁ……花海さんが……レッスンで\n苦しそうにしているなんて……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし……はじめて見ましたわ……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしたちと別メニューの、\n激しいフィジカルトレーニング……"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "見ているだけで気が遠くなって\nしまいますわぁ……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "望むところだよ！\nせっかく来たんだもん。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ここでしかできない特訓を、\nたっぷりやっておかなくちゃ！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "気を付けて、ね。油断するとマシンに\n殺されちゃう、かも。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "さっき、わたしもあぶなかった。\n千奈とトレーナーに叱られた。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "心臓が飛び出るかと思いましたわ！！\n気を付けてくださいませ！！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "うん……だけど、溢れるやる気は\n止められない。千奈も同じはず。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もちろんですわ！　プロデューサーは、\nこうおっしゃいました。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この特訓では佑芽さんの長所である\nフィジカルをさらに強化していきます。",
+      "in_flashback": true
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "他のアイドルには到底真似できない\nような、アクロバティックなダンスを\n身につけましょう。",
+      "in_flashback": true
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "その片鱗を、毎日、見せつけられて\nいるのですもの……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "触発されないわけがない、ね。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えへへ……これはね、\n『見取り稽古』の続きなんだって。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "トップアイドルとあたしの間には、\nまだまだ埋められない技術の差がある。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そういう、\nあたしが《《まだ》》真似できない部分を――"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "フィジカルごり押しで《《置き換え》》よう！\nそれで似たようなことはできるはず！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "――という試みなのだぁ！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "とっても頭悪いプランで好き。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "花海さんらしいですわ〜〜〜♪"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ありがとー！　……褒めてるんだよね？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "はいっ！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ならばよし。合宿を経て、\n理想のあたしに近づくぞ〜！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "圧倒的な数値で、\n勝つべくして勝つためにッ！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "――けどね。これだけじゃ……\nコンペには勝てないと思うんだ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "アイドルとしての数値を\n伸ばすだけじゃ……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "冬の『H.I.F』でも、\n勝てないと思うんだ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ、じゃあ、どうする、の？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "倉本千奈と篠澤広の『見取り稽古』を\nはじめまーす！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "言ったよね。ふたりの素敵なところを\n見習うって。実際、このままだと……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "コンペで勝つのは……プロアイドルの\n先輩方の誰かか……"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "千奈ちゃんだと思う。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ええぇっ……！？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈、佑芽の見立ては正しい。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "コンペ参加者の中で、タレントとして\n実力が一番上なのは倉本千奈。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "コンペのルールは、ひとりずつフリー\nパフォーマンスをするというもの。\nもちろん全員ライブをするはずだけど。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "視聴者投票で有利なのは千奈。\n今回の条件なら、プロアイドルと同等。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "佑芽のプロデューサーが協力してる\n佑芽のパパも有力。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしと佑芽は……ふふ、敗色濃厚。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "だよねぇ〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "おふたりとも！　そんなにプレッシャー\nをかけないでくださいませぇ！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "――ほんとのことだよ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "千奈ちゃんも、広ちゃんも、あたしを\nたくさん褒めてくれるけど。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "きっと……ほんの一歩だけ、\n早かっただけなんだよ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしたち3人、\n学園の最底辺からはじまって。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "スタートで出遅れて……\n落ちこぼれの補習組なんて呼ばれてた。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あれから季節が巡って、夏が終わって。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたし……ようやく、\nアイドルになったよ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしも。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしも……"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "遅ればせながら、アイドルとして……\nスタートラインに立ちましたわ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ほら、いつの間にか……\nまた、並んでる。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "だからさぁっ！　やろうよ！　いままで\nあたしたちができなかったこと！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "最初からアイドルだったみんなが、\n当たり前にやってたこと！"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "アイドルの話、たくさんしよう！\n他の誰かの話じゃなくて――"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "立派なアイドルになった倉本千奈と、\n篠澤広と、花海佑芽の話を！"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "{批評|レビュー}し合おう、って、こと？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先をゆく皆さまが……\nやっていたように？"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うんっ！　コツを教え合って、長所を\n伸ばし合って、短所を潰し合って。\n自分たちの経験と意見を交換して――"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "それが{研鑽|けんさん}だよねっ！"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ……ほんとうに、いまさら。\nわたしたち……"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……そんな当たり前のことですら、\nできてはいなかったんですのね。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "やろう！！！"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "最後に勝つのは、あたしだけどね！"
+    },
+    {
+      "index": 74,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "咲季と離れ離れなのに……こんなに\n楽しそうな佑芽は、初めて見るな。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "――お父さん。ちょうどよかった！\nアイドルの話しよう！　色々教えて♪"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "勉強を始めて1年に満たない、\nにわか専門家でよければ。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "上の世代のひとたちにとっては、\nスーパーヒーローだったって……\nいつも自慢してるじゃん。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "それってアイドルに通じるところが\nあると思うんだ。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "昔の話さ。若いつもりでいたけれど、\n君たちを見ていると……\n老いを実感せずにはいられないな。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "愛知の人々が言うように、\nいまの僕は、しょせん元アスリートの\nローカルタレントにすぎない……"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "ちょっと顔がいいだけの……メシマズ\nアスレチックおじさんだよ……"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ついにエゴサーチしちゃったの……？\nみんなで内緒にしてたのに！"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "ハァ〜、もう今夜はネガティブな話しか\nできそうにない……ハァ〜。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "じゃあ……代わりに……\nずっと聞けなかった話、するよ。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたし……お父さんやお母さんの期待、\n裏切っちゃった？"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "本当は……アイドルじゃない方が、\nよかった？"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "ばかだな。\n最初から期待なんてしてない。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ええぇぇえ！？"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "僕が期待するのは自分自身。それと、\n利害が一致している仲間に対してだけ。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "佑芽と咲季のことは、《《応援》》してる。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "これからは……期待して、いいよ。\nあたしはアイドルだから。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "みんなの期待に応えるのが仕事！！！"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "ハハ、じゃあ、そうだなあ――"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "元スーパーヒーローからいわせて\nもらえば、後悔のない引退なんてない。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "道中、思いっきり暴れなさい。\n夢が終わるとき、\n良い挑戦だったって強がれるように。"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はいっ！"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "花海社長",
+      "text": "敵を大切に。抜いたり抜き返されたりを\n楽しみなさい。"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はいっ！　……期待じゃなくない？\n――まあいっかあ！"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "コンペではお父さんも敵だからねっ！\nよぉぉ〜〜〜〜〜っし！"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "思いっきり暴れて――\n粉々にしてやるぞぉ！！"
+    },
+    {
+      "index": 102,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

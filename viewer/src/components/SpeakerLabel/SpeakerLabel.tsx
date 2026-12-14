@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { speakerHue } from "../../lib/speaker";
+import { speakerColor } from "../../lib/speaker";
 import { cn } from "../../lib/cn";
 import styles from "./SpeakerLabel.module.css";
 
@@ -16,8 +16,11 @@ export interface SpeakerLabelProps {
  * 目印の点は表示しない。
  */
 export function SpeakerLabel({ speaker, align = "start" }: SpeakerLabelProps) {
-  const hue = speakerHue(speaker);
-  const style = hue == null ? undefined : ({ "--spk-hue": String(hue) } as CSSProperties);
+  const color = speakerColor(speaker);
+  const style =
+    color == null
+      ? undefined
+      : ({ "--spk-hue": String(color.hue), "--spk-chroma": String(color.chroma) } as CSSProperties);
 
   return (
     <span className={cn(styles.name, align === "end" && styles.end)} style={style}>

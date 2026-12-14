@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T18:06:52.578619+00:00",
+  "exported_at": "2026-12-14T05:53:53.447868+00:00",
   "line_count": 80,
-  "needs_review": 13,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -35,8 +35,7 @@
       "index": 5,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "デートではなく息抜きです。\n{選抜試験|セレクション}が始まれば、",
-      "needs_review": true
+      "text": "デートではなく息抜きです。\n{選抜試験|セレクション}が始まれば、"
     },
     {
       "index": 6,
@@ -48,8 +47,7 @@
       "index": 7,
       "type": "dialogue",
       "speaker": "広",
-      "text": "うん、貴重な休日。大切に使おう。",
-      "needs_review": true
+      "text": "うん、貴重な休日。大切に使おう。"
     },
     {
       "index": 8,
@@ -103,15 +101,13 @@
       "index": 16,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "{『一番星』|プリマステラ}を奪るためには、\n{『一番星』|プリマステラ}を倒さなければならない。",
-      "needs_review": true
+      "text": "{『一番星』|プリマステラ}を奪るためには、\n{『一番星』|プリマステラ}を倒さなければならない。"
     },
     {
       "index": 17,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わかってる。{『一番星』|プリマステラ}十王星南……\n学園で一番、すごいアイドル。",
-      "needs_review": true
+      "text": "わかってる。{『一番星』|プリマステラ}十王星南……\n学園で一番、すごいアイドル。"
     },
     {
       "index": 18,
@@ -177,15 +173,13 @@
       "index": 28,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "実力が足りなくて、{選抜試験|セレクション}を\n受けなかったからでしょう。",
-      "needs_review": true
+      "text": "実力が足りなくて、{選抜試験|セレクション}を\n受けなかったからでしょう。"
     },
     {
       "index": 29,
       "type": "dialogue",
       "speaker": "広",
-      "text": "その通り。だから……次こそは。\n{選抜試験|セレクション}を突破して、本戦に出る。",
-      "needs_review": true
+      "text": "その通り。だから……次こそは。\n{選抜試験|セレクション}を突破して、本戦に出る。"
     },
     {
       "index": 30,
@@ -203,8 +197,7 @@
       "index": 32,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "彼女は歴代{『一番星』|プリマステラ}の中でも、\n有数の実力者です。",
-      "needs_review": true
+      "text": "彼女は歴代{『一番星』|プリマステラ}の中でも、\n有数の実力者です。"
     },
     {
       "index": 33,
@@ -357,7 +350,6 @@
       "type": "dialogue",
       "speaker": "星南",
       "text": "もちろん。あなたの現時点での実力と、\n{潜在能力|ポテンシャル}、どちらも視えるわ。",
-      "needs_review": true,
       "in_flashback": true
     },
     {
@@ -365,7 +357,6 @@
       "type": "dialogue",
       "speaker": "星南",
       "text": "篠澤広のアイドルパワーは、そうね、\n{潜在能力|ポテンシャル}を加味すると数値にして――",
-      "needs_review": true,
       "in_flashback": true
     },
     {
@@ -373,7 +364,6 @@
       "type": "dialogue",
       "speaker": "広",
       "text": "{潜在能力|ポテンシャル}には興味がない。\nいまの実力だけを視てほしい。",
-      "needs_review": true,
       "in_flashback": true
     },
     {
@@ -381,7 +371,6 @@
       "type": "dialogue",
       "speaker": "星南",
       "text": "それなら、{潜在能力|ポテンシャル}を加味しない、\nあなたのアイドルパワーは――",
-      "needs_review": true,
       "in_flashback": true
     },
     {
@@ -395,8 +384,7 @@
       "index": 62,
       "type": "dialogue",
       "speaker": "広",
-      "text": "4。",
-      "needs_review": true
+      "text": "4。"
     },
     {
       "index": 63,
@@ -500,8 +488,7 @@
       "index": 78,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "……妄想かなにかの話ですか？",
-      "needs_review": true
+      "text": "……妄想かなにかの話ですか？"
     },
     {
       "index": 79,

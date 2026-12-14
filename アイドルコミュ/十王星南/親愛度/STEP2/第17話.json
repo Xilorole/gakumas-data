@@ -1,0 +1,440 @@
+{
+  "session": "bsauto_sena_17",
+  "share_id": "sena_17",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:52.223797+00:00",
+  "line_count": 72,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサー、待たせたわね。\nさ、次の会場へ行きましょう。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ステージ衣装のままで、ですか？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "着替えていたら、佑芽のオーディ\nションがはじまってしまうもの。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やむを得ませんね。\n車は手配してありますが――"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "この距離なら走った方が早いわ。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、せめて水分補給だけでも。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ありがとう。今日は\nタイトなスケジュールになる。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ここからが本番よ！"
+    },
+    {
+      "index": 9,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "星南せんぱぁ〜〜〜〜〜〜い！\n負けちゃいましたぁ〜〜〜〜〜〜！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "佑芽、泣く必要はないわ。\n相手はトップアイドルだもの。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "それでも、やっぱり……\n負けたら悔しいですよ！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "相手がどんなにすごい人でも！\nあたしは絶対、負けたくないんです！！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……その気持ちは、\nあなたの大きな武器ね。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それで、どうだった？\nトップアイドルと勝負してみて。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "楽しかったです！\nすっごく参考になりました！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ああ〜っ！　そっかぁ〜！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "《《ああいう感じ》》でやればいいのかぁ〜！\n――って。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ああいう感じ、って。それは……\n彼女のダンス？　それとも、歌？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ぜんぶです！　うまく言えないん\nですけど……あの、《《ぐわわー》》って感じ！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "練習すれば、あたしも\nできるようになりそうです。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……そ、そう。頼もしいわね。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "この大会で優勝するのは、あたしです。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃん以外のアイドルに、何度も\n負けるわけにはいきませんから！"
+    },
+    {
+      "index": 25,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "星南お姉さま！\nわたくし勝ちましたわ〜〜〜♪"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "おめでとう、千奈。……成長したわね。\n私も鼻が高いわ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えへへ……\nきっと、強化合宿の成果ですわ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いままでで一番の\nライブができましたもの。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、見事だった。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "弱点だった基礎能力の低さを克服\nしつつある、いまのあなたは……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "佑芽やことねに引けを取らない、\n優勝候補のひとりよ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えぇぇ……っ！\nそんな！　褒めすぎですわ〜！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ふふふ……だってテレビタレント\n『千奈ちゃん』の知名度は、"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もはや、私以上だもの。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "観客票が審査に影響する『N.I.A』では、\n最強の武器を持っているようなものよ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "………星南お姉さまのせいですわぁ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "なんのレッスンも受けていない\nプロデュース初日から……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "最初のお仕事が\nテレビ出演だなんて……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "思い返してみれば、\n少々性急なプランだったわね。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ちっとも少々じゃありませんわーっ！？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "バラエティ豊かなお仕事をするうちに、"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし時折、自分がアイドルだと\n忘れてしまいそうになりますもの。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "この大会で優勝して、ファンの皆様に\n思い出していただかなくては！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "倉本千奈が、立派なアイドルだとッ！"
+    },
+    {
+      "index": 46,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――と、いうことがあったのよ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "P科の人間なら、もっと堅実なプランを\n採用していたでしょうね。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さんの必死の頑張りで、\n彼女の知名度は大きく上がりましたが。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そのせいで、レッスンが\n遅れてしまったのは確かよ。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "基礎能力の低さは、\n合宿で大きく改善したけれど……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それでも他の優勝候補たちと比べると、\n見劣りしてしまう。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたの方針なら、千奈が\n第一の優勝候補だったかしら？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それはわかりません。\nあまり意見は合いませんが――"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "星南さんのプロデュース手腕は、\n見事なものですから。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そ、そう？　……具体的には？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "スカウト以外のプロデュース業務を\n高品質で行える実力がありますし。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王の名のもとに、P科の学生よりも、\nスポンサーに強く出られます。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "倉本会長のことなら、これでも\nすごく大変だったと言っておくわ……！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お察しします。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こればかりは手助けできません……\n巻き込まれたくないので。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……あらそう。先輩のクレバーな判断、\nとっても参考になるわ。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "で……あなたは誰が優勝すると思う？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "知名度ナンバーワンの倉本千奈？\n極月学園のエース、白草四音？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "アイドルとして、\n最高の数値を誇る花海佑芽？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それとも――……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あいにく、いま考えているのは、\nあなたのことだけです。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺の担当アイドルは、\n十王星南ですから。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "…………そ、そう。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "コホン……なら、改めて始めましょう。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "{『一番星』|トップアイドル}十王星南の\nミーティングをね！"
+    },
+    {
+      "index": 72,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

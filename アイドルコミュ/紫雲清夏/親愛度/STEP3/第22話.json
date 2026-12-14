@@ -1,0 +1,459 @@
+{
+  "session": "bsauto_sumika_22",
+  "share_id": "sumika_22",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:03.055671+00:00",
+  "line_count": 75,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "はぁ……ダル〜〜〜い。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まったくやる気がなさそうですね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だって、面白くないんだもん。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ちょっと前から、ずっとじみ〜な\n筋トレばっかりじゃん！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっちはあたしをムキムキに\nするつもり？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "理由は説明したでしょう？\nやる気を出してください。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "やだ〜！\nダンスレッスンしたいよ〜！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やってもいいですが……\n筋トレのメニューは減りませんよ？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うへぇ……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "決めたのは清夏さんですよ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "分かってはいるんだけどさ〜。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "理屈でやる気が出たら、\n苦労はしまセーん。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……仕方ありませんね。\nでは、やる気剤を使いましょう。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "や、やる気剤？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それって……咲季っちのSSDとか\nじゃないよね？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうやったらあんなものが作れるのか\n分かりません。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もっと即効性があり、何の危険性もない\n清夏さんにとって最高のお薬です。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "むしろ怖くなってきたんだけど！？"
+    },
+    {
+      "index": 19,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――というわけで、持ってきました。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "え、えっと……清夏ちゃん？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤ！？\nちょ、どういうこと！？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "見ての通り、やる気剤です。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "見ての通りじゃな〜〜〜い！！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日からしばらく、葛城さんと一緒に\nレッスンをしてもらいます。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "人の話を聞けぇ〜〜〜！！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やれやれ、仕方ありませんね。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしが悪いの！？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ふふっ、仲良さそうだね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なんか、Pっちとの会話をリーリヤに\n聞かれるの、ハズいんだけど……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "てか、リーリヤはそれでいいの？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……うん。わたしは、清夏ちゃんと\n一緒にレッスンしたいな。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そ、そぉ？\nなら、いいケド……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんに、やる気のない姿なんて\n見せられませんよね？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ぐぬぬ……Pっちめぇ〜。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "もう、分かったよ！\n真面目にやればいいんでしょ？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありがとうございます、葛城さん。\n問題が解決しました。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "よ、よく分かんないですけど……\nわたしも、レッスン頑張りますね……！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……Pっちの思い通りなのは癪だけど、\nレッスンの続きやるかぁ〜！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "え〜と、残りのメニューは、\nレッグエクステンションと……"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ところで……どうして、\nトレーニングルームなんですか？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "筋トレをしているからです。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……き、筋トレ？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そだよ〜。\n最近はず〜〜〜っと、筋トレばっかり。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "辛いし苦しいし、何より面白くないし、\nめっちゃしんどいよ〜？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしも、やりたい！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なんで！？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんには葛城さんに適した\nレッスンメニューを用意しました。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "おお〜、流石Pっち。デキるね〜！"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんのレッスンに付き合ってもらう\n対価のようなものです。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ありがとうございます。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……なんでリーリヤは悔しそうなの？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "辛くて苦しいレッスンの方が、\n成長できるような気がするから……"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんなことはありませんよ。\n楽しく努力できるならそれが一番です。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしは筋トレばっかなのに、\nリーリヤのメニューは楽しそうだな〜。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ただし、辛く苦しい努力が必要な\n状況も、時には存在します。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "はぁ〜〜〜い。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん。清夏さんがサボらないように\n見張りをお願いしますね。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ふふっ……分かりました。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "でも、大丈夫だと思いますよ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんは、人に文句を言ってる時は\nちゃんとやりますから。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ほう……流石、親友ですね。\n清夏さんのことがよく分かっている。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんのことなら、負けません！"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……なんで張り合ってんの？"
+    },
+    {
+      "index": 65,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そっか。清夏ちゃんが、夏の『H.I.F』に\n出場しなかったのは……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "すぐに効果が出るレッスンじゃない\nから、夏は見送ったんだ。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "冬までにダンスを磨いて、結果を出す。\nふたりで、そう決めたの！"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……すごい覚悟だね。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、流石にきついよ〜。\n地味だし、つまんないし、しんどい〜。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……本当に大変そうだね。\nでも、清夏ちゃんはまだ頑張れるよね？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤはあたしに厳しいなぁ……"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしも隣で頑張るから、\n一緒にレッスン、頑張ろうね……！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――うん。"
+    },
+    {
+      "index": 75,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

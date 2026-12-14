@@ -1,0 +1,544 @@
+{
+  "session": "bsauto_saki_29",
+  "share_id": "saki_29",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:46.309262+00:00",
+  "line_count": 89,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふうっ！\nどうかしら、プロデューサー。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "素晴らしい完成度。\nさすが咲季さん……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{作曲家|コンポーザー}とのミーティングを経て、\nさらにブラッシュアップされた\n『Wildest Flower』を……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "見事習得しましたね。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ありがとう。だけど、\nこれで完成したとは思っていないわ。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "当然です。アイドルが歌う楽曲に、\n真の完成などありません。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたがアイドルである限り……\nあるいは、我々の夢が終わった後も。\nあなたの歌は生き続けるでしょう。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたって、いつも褒めながら\nハードルを上げてくれるわよね。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "後世まで歌い継がれるような名曲にしろ\nって意味でしょう、それ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "面白いじゃない。やる気が出てきたわ。\nさあ、プロデューサー。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "育ち盛りのこの子に、\nわたしはなにをしてあげればいい？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "緊張感漂う実戦で、\n思いっきり歌ってあげてください。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "まあ、それが一番よね。となると……\n3回あるっていう{『選抜試験』|セレクション}かしら。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうなりますね。しかし漫然と試験を\n突破していくだけでは、\n我々の目指す星には届かない。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "えへへ〜♡　しってる〜♡"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ぐぬぬ〜……どうすればいいの……！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（喜びながら悔しがっている……\n器用なひとだな）"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さん、続きをすればいいんですよ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "続きって、なんの？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロジェクト{『星屑』|スターダスト}です。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "でも、あれって……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "合宿が終わり、\n咲季さんが『VisuaL master』を\n勝ち抜き、"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南がトップアイドルになって――"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――プロジェクトが終わったと、\n誰か言いましたか？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――言ってないわね。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "くだんのプロジェクトはようするに、\n切羽詰まった実力者を集め、"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一時的な同盟を組み、\n共に自身の目標達成を\n目指そうというものでした。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ほんとに身も蓋もない要約をしたわね。\nう〜ん……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "トップアイドルになったばかりの星南。\n『SyngUp!』の解散ライブのために\n動いている燐羽。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふたりは試験期間中の同盟者としては、\n適していないんじゃない？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、新たな適格者を加えればいい。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "新たな適格者……\n誰のことを言っているの？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "当ててみてください。\n我々の同盟者に相応しい相手は、\nそういないはずですよ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "組んでお互いに益のある相手って\nことよね。それでいて……"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしとあなた。駆け出し同士の\nペアからの提案を検討せざるを得ない\nほど、切羽詰まっている実力者。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "星南いわく、砕けた星――……\nわたしたち{『星屑』|スターダスト}の追加メンバー。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "必要ないと思いますが、\nヒントを出しましょう。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんが、\n心から尊敬している先輩です。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――――――もう。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "答えじゃない、そんなの。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わかったわ、誰なのか。\nあのひとなら大賛成。ただ――……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "説得が……大変そうね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうでもありませんよ、咲季さん。\n我々が『同盟者に望むもの』を\n考えてみてください。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……あぁ、そっか……そうよね。\nうん……納得した。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（察しが良すぎる……\nあれだけでわかるのか……）"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ところでプロデューサー。\nさっきから思ってたんだけど……"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ヒントを出しすぎよ。もうすこし、\nあなたと{会話|クイズ}を楽しみたいわ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……勉強しておきます。"
+    },
+    {
+      "index": 49,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――断る。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そういうと思いました。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "修行仲間のよしみで話を聞いて\nやったが。他を当たってくれ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南が花海に負けたことで、私は\n『学園No.2』ですらなくなった。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "その時、気づいたのだ。\n己の弱さから目を逸らしていたことに。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "もう逃げるわけにはいかない。\n鈍った牙を研ぎ直す必要がある。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私には時間がない。貴様の頼れる先輩を\nやっている余裕がないんだ。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "楽しそうですね。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "この顔が、笑顔に見えるのか？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "はい。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "普段は、こんなこと、\n軽々しく言いませんが。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたの気持ちを、初星学園で一番深く\n理解しているのは、きっとわたしです。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……ふっ。では言ってみろ。\nいま、私がなにを考えているのか。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "『貴様から得られるものなどない』。\n『消え失せろ』です。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "…………そんなにキツくは言わん。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "言葉は選んでくださるでしょう。\n優しい方ですから。でも、\n似たようなことを考えているはずです。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フン……答えてもらおうか。\n同盟の提案に乗ったとして、\n私になんの得がある？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "先日、うちと初星学園の提携が\n正式に決まりました。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "な、なに？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "うちで使っているものと同じ機材が、\n近々搬入されてきます。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わざわざ愛知まで遠征せずとも、\n来年度から初星学園の生徒は、"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "十王星南が受けたものと同じ特訓が\n行えるようになるでしょう。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "来年では間に合わん。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "先行体験してくれるアイドルを\n募集中です。一緒にやりましょう。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしは雨夜先輩から学ぶものが\n多くありますし、先輩にとっても、\n悪い話ではないはずです。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……思いのほか、\n合理的な提案がきたな。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ただ――申し訳ありません。\nここまでわたしと組むメリットに\nついて話しましたが。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "本当は、ぜんぶおまけなんです、\nこんなの。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "今回、わたしが同盟者に望むものは、\n一緒にレッスンをして高め合うとか、\nそういうことじゃないんです。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フン……では、なんだというんだ？\n貴様は、私に、なにを求める？"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしが欲しいのは、\n本戦前に思う存分、実力を試せる相手。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "仮想{『一番星』|プリマステラ}、仮想トップアイドルに\nなり得る強大な敵です。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――――――――――ほう。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "他人とは思えん言い草だ。本当に……\n私の気持ちを理解しているようだな。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "十王星南に勝つために。\n花海佑芽に勝つために。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "欲しくはありませんか？\n都合のいい強敵が。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "生意気な後輩め！\n――いや、咲季！！"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様の挑戦、しかと受け取った！！！"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私にとって人生最後の『{選抜試験|セレクション}』！！\n雨夜燕が相手になってやる！"
+    },
+    {
+      "index": 89,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

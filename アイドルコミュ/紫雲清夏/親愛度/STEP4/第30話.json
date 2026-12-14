@@ -1,0 +1,612 @@
+{
+  "session": "bsauto_sumika_30",
+  "share_id": "sumika_30",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:05.268728+00:00",
+  "line_count": 101,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ユニットとしてのデビューライブを\n開催しましょう。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "つ、ついに……！\n日程はいつでしょうか……？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "まさかとは思うケド……\n明日とか言わないよね？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "1週間後です。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "意外と遠い！？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "なに言ってるの、清夏ちゃん！\n1週間後も急すぎるよ！？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "いや、それはそうなんだけど！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "こういうときのPっちは、\nだいたい明日って言い出すから！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "明日の方がよかったですか？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そーゆーことじゃなくて！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんに悪いかと思って……"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしはそういうの慣れてるから\n気にしなくていいって思ってる！？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "冗談です。\n{『選抜試験』|セレクション}もありますからね。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あまり無茶なスケジュールを\n組むことはできません。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ユニット活動と『{選抜試験|セレクション}』の両立って\n大変じゃない？　今更だけどさ〜。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ユニット活動への取り組みが、\n『H.I.F』で必ず効果を発揮します。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そうなの？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "『H.I.F』は競技性が高いから、\n知名度は影響しないって聞いたけど……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ルール上はそうなっていますが、\n審査するのはあくまで人間ですからね。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルのパフォーマンスの背景にある\n文脈を、無視できるはずがない。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……なるほど？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こちらのライブ構成案を見てください。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "はいは〜い。\nええと……まず『初』から入って……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……やけに休憩時間が長いけど、\nこの時間でなにかするの？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんと葛城さんの\nプロフィールムービーを流します。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "プロフィールムービーって……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……結婚式とかで流れるやつ？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "えっ、あたしたち結婚するの！？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "結婚式のプロフィールムービーと、\n構成は同じです。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんと葛城さんの生い立ちを\n写真付きで紹介します。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも……小さい頃の写真なんて、\nあんまり持ってないよ？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すでにおふたりのご両親に連絡して、\n写真をいただいています。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "仕事早すぎでしょ……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん作成した映像は、\nおふたりにも確認してもらいます。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それはいいんだけど……\nなんでプロフィールムービーを作るの？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このライブの目的は、ファンの方々に\nおふたりの関係性を教えることです。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そっか。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "頑張る理由を知らないまま、\n応援するのは難しいもんね。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そういうことです。\nそれは審査員も例外ではない。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっちの『H.I.F』対策の意味が、\nちょっとずつ分かってきたよ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "よーするに、思い出アタックで\nエモくなっちゃえってことでしょ？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……たぶんそんな感じです。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このユニット活動は、思い出アタックを\n行うための下準備というわけですね。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なるほどね〜。\nいろいろ考えてくれて、ありがと。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これらの施策が効果を持つかどうかは、\nおふたりのパフォーマンス次第です。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これまでのレッスンの成果を、\n存分に発揮してください。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "おっけ〜♪"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "う〜ん……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どしたの、リーリヤ？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "なんか……思い出アタックよりも、\nカッコいい名前がありそうだなって……"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "え〜、可愛くない？"
+    },
+    {
+      "index": 55,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "text": "1週間後。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ニュース",
+      "text": "アイドルユニット『REVERSI』\n結成理由は、約束を叶えるため。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "ニュース",
+      "text": "幼馴染ふたりの運命的な過去に、\n感動するファンが続出！"
+    },
+    {
+      "index": 59,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "昨日のわたしたちのライブが……"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ネットニュースになってる！？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "宣伝目的のライブなので無料配信を\n実施しましたが、功を奏しました。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ニュースのおかげで、ライブ配信も\nバズってるじゃん！？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ほ、ほんとだ……！\nたくさんコメント来てるね。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "これってつまり、みんながあたしたちの\nことを認めてくれたってことだよね？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "昨日のおふたりのパフォーマンスが、\nファンに認めさせたんですよ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えへへ……嬉しいです。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……みんな、あたしたちが頑張る理由を\n知って、応援してくれてるね。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これが思い出アタックの強さです。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うん。やってみたら、実感したよ。\nあたしも、さ――"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "小さい頃は毎日バレエのレッスンで、\nもちろん好きでやってたんだけど……"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "きついレッスンもあるし、\n辛いな〜って思うこともあった。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そんな時に、昔からなんとなく\n可愛いな〜って思ってたアイドルが、"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "普段どんなレッスンをしてるのか、\n裏側を公開する番組があって、"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あのきらきらしたパフォーマンスの\n背景には、こんなに厳しいレッスンが\nあるんだなって、びっくりした。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、その努力を知った上で観る\nパフォーマンスは、応援したくなるし、"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしも頑張ろうって、そう思える。\n――だから、アイドルを好きになった。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "膝の怪我でバレエができなくなって、\n塞ぎ込んでた時も、"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしを勇気づけてくれたのは、\nあの時の番組で観たアイドルだった。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あの人のことを何も知らなかったら、\nきっとファンにはなれなかったと思う。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……その経験と、同じなんだなって。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。\n大切なのは、心に届けること。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それさえできれば、『H.I.F』も\nきっと優勝できます。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……心に届けるかぁ。\n今のあたしたち、できてるのかな？"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろんおふたりのパフォーマンスは、\n素晴らしいものになっていますが、"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "心に届けるためには、\nまだ必要なピースが欠けています。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それって……何なの？"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さん。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "以前、どんなアイドルになりたいのか、\nお聞きしましたね。"
+    },
+    {
+      "index": 90,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしは……"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "昔のあたしみたいな子を、\n勇気づけられるような……"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そんなアイドルに、なりたい。"
+    },
+    {
+      "index": 94,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも、そのアイドル像は輪郭が曖昧で、\nまだ形がぼやけている。"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……Pっちはなんでも分かるんだね。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だから、探してみましょうか。"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたがなりたい自分になること。\n――それが最後のピースです。"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん、分かった！"
+    },
+    {
+      "index": 101,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

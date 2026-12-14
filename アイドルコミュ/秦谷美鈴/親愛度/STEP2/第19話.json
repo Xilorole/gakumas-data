@@ -1,0 +1,350 @@
+{
+  "session": "bsauto_misuzu_19",
+  "share_id": "misuzu_19",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:24.839737+00:00",
+  "line_count": 55,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れさまでした、秦谷さん。\n……激戦でしたね。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "…………はい。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "精も根も尽き果てる……とは、\nこのことですね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "たった一度のオーディションで……\nはじめての……感覚です。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "中等部ナンバーワンになった\nあの日ですら……ここまででは。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まずは水分と栄養の補給を。\nこちらをどうぞ。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ、いただきます。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その後はライブの準備……の、前に。\n休憩が必要ですね。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "優勝ライブまでに、すこしでも\n心身を回復させなければ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "お任せください。\n……休憩は得意なんです。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よくしっています。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "休憩のプロの秦谷さん、\nなにか要望はありますか？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ぎりぎりまで仮眠を取りますので……\nしっかり起こしてください。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "疲れ果てて……\n目覚められる気がしないんです。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……難題ですね。\nですが、《《あらゆる手》》を尽くしますよ。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ……こんなに安心できる言葉は、\n他にありません。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "では……お任せしま……す……ね。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "すぅ…………"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "………………………………………………",
+      "in_flashback": true
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "やさしい声",
+      "text": "そろそろ………………さい。",
+      "in_flashback": true
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ん……ん……",
+      "in_flashback": true
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "やさしい声",
+      "text": "……おき……さい。",
+      "in_flashback": true
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "やさしい声",
+      "text": "――――起きなさい、美鈴。",
+      "in_flashback": true
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いたっ……",
+      "in_flashback": true
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "もう、リーダー……その起こし方は……",
+      "in_flashback": true
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "おはよう。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……まりちゃん。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あの……いま……リーダーの声が……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ふっ……あいつがこんなところに\nいるわけないでしょ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そう、なんです、けど……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "なんだか……身体がすごく……\n……軽いんです。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "さっきまで……\nあんなに疲れていたのに。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そっか。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "不思議だね。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……………………ふふっ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そう、ですね……\nとても……不思議です。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "（それでよし……と、\nしておきましょうか）",
+      "inner_voice": true
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "（《《どちら》》でも……嬉しいですから）",
+      "inner_voice": true
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃん……覚えていますか？\nわたしたちが『SyngUp!』だった頃。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ライブの前にはいつも……\nリーダーが優しく声をかけてくれて。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "一晩ゆっくり眠ったみたいに、\nリラックスできたっけ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ぐれてからは照れ隠しみたいな暴言が、\nオマケで付いてくるんだけど。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたは、\nそれが好きだったんでしょう？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……さあね。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "言うの遅れたけど――\n優勝おめでとう、美鈴。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ありがとうございます。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "これでわたしが、\n『SyngUp!』ナンバーワンですね。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……今回は、潔く負けを認める。\nまあすぐリベンジするけど。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "その台詞は、あんまり潔くないですよ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "うるさいな。……美鈴。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい……なんですか、まりちゃん。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "優勝ライブ、とちったら殺すから。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "目が覚めました。満点の激励です。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "他の子には、言っちゃだめですからね。"
+    },
+    {
+      "index": 57,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

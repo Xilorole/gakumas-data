@@ -3,8 +3,8 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:09.736850+00:00",
-  "line_count": 83,
+  "exported_at": "2026-12-14T05:54:03.240188+00:00",
+  "line_count": 81,
   "needs_review": 0,
   "lines": [
     {
@@ -169,22 +169,10 @@
       "text": "秦谷さん"
     },
     {
-      "index": 28,
-      "type": "dialogue",
-      "speaker": "手毬",
-      "text": "……………………！"
-    },
-    {
       "index": 29,
       "type": "dialogue",
       "speaker": "美鈴",
       "text": "まあ、嬉しい。"
-    },
-    {
-      "index": 30,
-      "type": "dialogue",
-      "speaker": "手毬",
-      "text": "は？"
     },
     {
       "index": 31,

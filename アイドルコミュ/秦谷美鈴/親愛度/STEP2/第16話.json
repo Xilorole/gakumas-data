@@ -1,0 +1,497 @@
+{
+  "session": "bsauto_misuzu_16",
+  "share_id": "misuzu_16",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:24.092164+00:00",
+  "line_count": 81,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……燐羽。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしの勝ちです。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ええ、負けちゃったわ。\nすこしは溜飲が下がった？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まさか。余計に怒りが募るばかりです。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "この期に及んで……\n本気を出さないなんて。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたし、甘く見られて\nいるのでしょうか？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "本気を出さないんじゃなくて、\n出せないの。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "私、とっくにアイドルやめてるもの。\n『SyngUp!』が解散したあのときにね。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "もう、本物のアイドルには敵わない。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "まだやり残したことがあるから、\nステージに立っているだけ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "美鈴。私に勝ったんだから、"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "そっちに行ったファンの面倒は\nちゃんと見てよね。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……先日の約束を覚えていますか？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "私が移籍した事情を教える、だっけ？\nはいはい、話せばいいんでしょう――"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたし《《は》》聞きたくありません。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃんに直接伝えてください。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "次のオーディションで、\n会うんでしょう？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あの子を負かしたあとで長々と\n話せって？　気が重いんだけど。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "すぐ怒るし、泣くし、\nわめくし、うるさいのよ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ……まりちゃんの泣き顔は、\n賀陽燐羽の大弱点でしたね。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "はぁ？　くだらないこと言わないで。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "泣いてお願いされたら、なんでも\n言うことを聞いてしまうくせに。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "勝手に言ってれば。\n……ばかじゃないの？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "その似合わないキャラ作りも、\nいい加減にしたらどうですか。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃんの教育に悪いです。\nあの子、あなたのやることはなんでも、"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "かっこいいと思って、\n真似するんですから。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "元からああでしょ、あいつ。\nあなたの育て方が悪かったんじゃない。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "言動が悪化したのは\nあなたのせいです。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "元々素直じゃない子だったのに、\n中途半端にあなたを真似て、"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "シニカルな言い回しをするものだから、\n余計に誤解をされてしまうように……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "燐羽、ちゃんと聞いていますか？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ハァ……あなたって、\nそんなに口うるさかったっけ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "最近、思うところがあったんです。\nわたしがもっと……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "積極的に動いていたら……なにかが\n違ったんじゃないか、って。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "二度と同じ後悔はしたくないんです。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "だから……今日は、\nちゃんと喧嘩をしましょう。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃんとも、です。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "手毬とも？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あの子だって……いつまでも、\nわたしたちの可愛いまりちゃん……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "では、ないんですよ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いまのあの子は、本物のアイドルです。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたにだって……きっと勝ちます。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "{『SyngUp!』|わたしたち}が憧れた……\nあの人にだって、負けません。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "美鈴が……そこまで言うんだ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あの手毬がね……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "じゃあ、しばらくぶりに……\nイジめてやろうかな。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "こうしてあなたと話していると、\n懐かしい気持ちになります。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "楽しかったですね……ユニット活動。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……最初の一年だけね。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしは、最後まで……\n楽しかったですよ。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "トラブル続きで\n慌ただしいのは面倒でしたが……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "3人で過ごす日々は……\n賑やかで……新鮮で、きらびやかで。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "だから……あなたの悩みに、\n気づいていたのに踏み込まなかった。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "自分に責任があるみたいなこと\n言わないでくれる？　あれは私の問題。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "他人にどうにかできるようなこと\nじゃなかったでしょ。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしもずっと、長い間……\nそう思っていたんです。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "だけど、そうじゃなかった。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "夢を《《叶えてしまった》》あなたに、\n憧れを終わらせてしまったあなたに、"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ひとりで泣いていたあなたに、\nこう言ってあげればよかった――"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしに憧れてもいいよ、って。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "な……なに……それ……"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "どんなに素敵なアイドルも、もう、\nあなたの夢にはなれなかった。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いつか絶対に追い越してしまうから。\n憧れが、幻滅に変わってしまうから。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そんな自分が大嫌いで、許せなくて。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あんなに大好きだったレッスンも、\n怖くて怖くて二度と熱中できない。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "――なんて傲慢な悩み。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "もう悩まなくていいんですよ。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしの方が、あなたより……\n実力も、才能も、ありますから。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "――――は？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "今日は『SyngUp!』の格付けをする日\nでしたね。……はっきりしました。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしが上で、あなたが下です。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "！？　なっ……な……"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたし、がんばってレッスンに\n取り組んでいますから。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "サボってばかりのりんちゃんに、\n負けるわけないじゃないですか。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "それ、あなたにだけは\n言われたくないんだけど！"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……負け犬の遠吠えが\nうるさいですね。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "燐羽。わたしがずっと、あなたの\n憧れのアイドルでいてあげます。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "どんなに大きな悩みだろうと……\nぜんぶ塗りつぶしてあげますよ。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ハ……好きにしたら。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "傲慢なのは……どっちなんだか。"
+    },
+    {
+      "index": 81,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T18:06:57.104988+00:00",
+  "exported_at": "2026-12-14T05:54:07.921566+00:00",
   "line_count": 68,
-  "needs_review": 1,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -310,8 +310,7 @@
       "index": 51,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "……うん。",
-      "needs_review": true
+      "text": "……うん。"
     },
     {
       "index": 52,

@@ -1,0 +1,413 @@
+{
+  "session": "bsauto_mao_9",
+  "share_id": "mao_9",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:22.120167+00:00",
+  "line_count": 67,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "明日はライブ、か。\nステージの衣装は決まったけど……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……〜っ、ね、眠れない……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "こんな時間だけど……\n……うん。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さん、どうしました？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、プ、プロデューサー……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ごめんなさい。こんな時間に。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "明日のライブのことを考えてたら、\nちょっと、眠れなくて……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……あの、少しだけ、いいですか？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい、もちろんです。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミと出会う前のボクは、ボクのことが\n好きじゃありませんでした。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "王子様になれないボクも、\n無理に王子様を演じようとするボクも、"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "好きになれなくて、ずっと苦しくて、\n海の底でもがいていました。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "でも、キミが気づかせてくれた。\nボクらしくあること――"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "今のありのままのボクを受け入れて、\nでも、憧れの姿は忘れない。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "明日のステージで、お客さんたちに、\nそんなボクを見せたいと思っています。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "うまくできるかどうか、\nわからないけれど、自分なりに。"
+    },
+    {
+      "index": 17,
+      "type": "choice",
+      "text": "大丈夫です。しっかり見ています"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……プロデューサー。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたをスカウトしたのは、\n歌やダンスの才能ではなく、"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "カッコイイあなたの姿を見て、\n魅力を感じたから――"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの本当の魅力、その気高い心を、\nプロデュースしたいと思ったからです。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――信じてください。\nあなたのかっこよさは、きっと伝わる。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ありがとう、ございます。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "明日は、しっかり、\n本当のボクを見せたいと思います。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "期待しています。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はいっ！\nおやすみなさい。"
+    },
+    {
+      "index": 28,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "text": "ライブ当日――"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……緊張、しますね。初めて、\nステージに立った時みたいです。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自信を持ってください。あなたは、\n可愛い、そしてカッコイイ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……〜っ、か、可愛いって……\n……こほん。いえ、そうですね。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――ボクは、可愛い。\nキミが、教えてくれました。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ど、どうですか？\nステージ衣装、似合ってますか？"
+    },
+    {
+      "index": 35,
+      "type": "choice",
+      "text": "麻央さんらしい\n衣装です"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、ありがとうございます……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミの見つけてくれた、\nありのままのボクと――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクの中にずっとある、\n憧れの王子様のイメージを重ねた、"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "これが今のボクの答えです。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さん――\nお客さんに見せてあげましょう、"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最高に可愛くて、カッコイイ、\n無敵のアイドルのデビューを。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はいっ！\n見ていてください、プロデューサー。"
+    },
+    {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "観客A",
+      "text": "……あんな可愛い子いたっけ？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "観客B",
+      "text": "見た目はゆるふわ系なのに、\n歌声は滅茶苦茶カッコイイぞ…！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（――フローライト。蛍石。\nその意味は、ラテン語で――）",
+      "inner_voice": true
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（流れる、変化すること――）",
+      "inner_voice": true
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（変わっていく自分のことが、\nずっと嫌いだった、怖かった――）",
+      "inner_voice": true
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（だから、変わらないように、\n理想の姿で、自分を抑えつけていた）",
+      "inner_voice": true
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（でも――）",
+      "inner_voice": true
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（プロデューサー、キミのおかげで、\nボクは変われました――）",
+      "inner_voice": true
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（ボクらしいボクのことが、\n好きになれました――）",
+      "inner_voice": true
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れさまでした、麻央さん。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "素晴らしいステージでした。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとうございます、\nプロデューサー。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "たくさんのお客さんの前で、\nボクらしく歌うことが出来て――"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……なんていうか、すごく……うん、\nすごく、楽しかったです！"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のステージで、多くのファンが、\nあなたの魅力に気づいてしまいました。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "可愛くてカッコイイ、無敵のアイドル。\n有村麻央の第一歩です。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これから、忙しくなりますよ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふっ、大丈夫です。\nどこまでも、ついていきますから。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "これからも、よろしくお願いします。\nプロデューサー！"
+    },
+    {
+      "index": 69,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "レポートをまとめなおそう。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんらしい、素敵なアイドルに\nなれた。この調子で、進んでいこう！"
+    },
+    {
+      "index": 72,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

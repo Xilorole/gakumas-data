@@ -1,0 +1,379 @@
+{
+  "session": "bsauto_sumika_29",
+  "share_id": "sumika_29",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:04.780953+00:00",
+  "line_count": 62,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ワン、ツー、スリー、フォー！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ファイブ、シックス、セブン、エイト！"
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はぁ、はぁ……\nまた、わたしがミスしちゃったね。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だいじょーぶだいじょーぶ♪\nまだまだ時間はあるから！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "1個ずつ直していこうよ。\nリーリヤなら、絶対できるから！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……うん！\nどうすればいいのか、教えてくれる？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "今のところはね、もっと膝を曲げて、\n一気に体を開くような感じで――"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（技術の言語化が上手くなっている）"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（葛城さんも、清夏さんがコーチに\nなってから、明らかに伸びている）"
+    },
+    {
+      "index": 11,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "で、できた……！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "おめでとう、リーリヤ！\nめっちゃ上手くなったじゃん！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えへへ……清夏ちゃんのおかげだよ！\n分かりやすかったから。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "じゃあ、今日はこのへんにしとこっか。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "え、でも……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "オーバーワークは駄目、ぜったい。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……うう、分かりました。"
+    },
+    {
+      "index": 19,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どしたの？　Pっち。\nあたしだけ呼び出すなんて。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "少し清夏さんに相談がありまして。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なにかあったの？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先日、『REVERSI』結成の発表を\nSNS等で実施しましたが……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんは反応を確認しましたか？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "…………あ〜、うん。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……リーリヤに対するネガティブな\n反応が目についた、かな。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤは何も言ってないけど、\n内心では気にしてると思う。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんは清夏さんのコーチングで\n明確に成長していますが――"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "現状のファン数には\n圧倒的な差があります。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "『N.I.A』優勝で、あたしのファン\nめっちゃ増えたからね〜。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、リーリヤと組むことに反対される\nのは、ちょっと悲しいなぁ……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんのファンは、\nただ知りたいだけですよ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……何を？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんが、清夏さんの隣に相応しい\nアイドルなのかどうかを。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そっか。\nじゃあ、教えてあげればいいんだね！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ファンのみんなに、リーリヤの魅力を！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "半分正解です。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "えっ！？\n……じゃあ、もう半分は？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんと葛城さんの関係性を、\nファンの方々に教えます。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしたちの……関係性？\n親友で幼馴染で〜、みたいな話？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "正確に言えば、おふたりがユニットを\n組むに至るまでの経緯です。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それを知ったら、応援したいと思う人は\nぜったいに増えると思います。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……へへっ♪\nそうだったら、いいな。"
+    },
+    {
+      "index": 44,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ねえ、清夏ちゃん。\nわたし、気にしてないからね？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "えっ？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あ〜、もしかして、リーリヤに\n気を遣ってたのがバレてる？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ふふっ……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんのファンがああいう反応を\nするのは、最初から分かってたよ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だって、わたしは清夏ちゃんの\nいちばんのファンだから。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……リーリヤ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "みんな、不安なんだよ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんと一緒にステージに立つ人を\n好きになれるかなぁって。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……でも、決めたんだ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしのこと、\n好きにさせてみせるって。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんが一緒にステージに\n立ちたいって、そう言ってくれたから。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "実力は足りないかもしれないけど……\n言い訳はしない。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "いつかじゃなくて、今。\n絶対にあの日の約束を叶える。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんが導いてくれるなら\nわたしは走り続けるよ。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん！　あたしに任せて！\nみんなに教えてあげるから！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "葛城リーリヤがとびっきり可愛い、\nさいっこうのアイドルだってことを！"
+    },
+    {
+      "index": 62,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

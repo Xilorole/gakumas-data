@@ -1,0 +1,544 @@
+{
+  "session": "bsauto_mao_18",
+  "share_id": "mao_18",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:15.485009+00:00",
+  "line_count": 89,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "素晴らしいライブでした。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次の『FINALE』に向けて、\n気を引き締めていきましょう。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はい。決勝戦のステージが、\n今から楽しみで――"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……四音？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……――"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクのライブを、\n聴きに来てくれたのかい？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……認めない。認めません。\nこの私が、お前なんかに……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――そう。だったら、\nまたステージで勝負しようよ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "何度だって相手になってやる。\nそれで、キミの気が済むならね。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……っ！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "無様だな、四音。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "実力勝負で完敗した上、\n敗北を受け入れる器量もない。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……月花……姉様……？\nな、なぜここに！？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……月花？　まさか――！？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プロデューサー……？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "知ってるんですか？\nあの人のこと。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――白草月花。\n白草四音の姉にして、"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "極月学園に君臨し続けた、\nトップアイドルです。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "え……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今はニューヨークを拠点にしていた\nはずですが、帰国していたとは……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "『N.I.A』の開催中と聞き及び、\n戯れに足を向けてみたが、"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "なかなか面白そうな雛鳥がいる。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……っ！？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "な、なにをしに来たのです……\n月花姉様っ！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "黙れ、愚妹。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……っ！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "お前のステージは、\n見るに堪えなかった。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "審査員の評価のみを気にかけ、\n挙げ句、アイドルにとって最も大切な、"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "会場のファンを楽しませることを、\n完全に忘れていた。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "アイドル失格だ。\n今すぐ消えろ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "月花……姉様……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "だが、お前には、\n少し興味があるぞ、雛鳥。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "許す。名を名乗れ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……初星学園、3年。有村麻央。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ふっ、いい目をしている。\n愚妹などより、よほど上等だ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――感心しないね。\n妹に対して、そんな言い方。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ほう？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それに、彼女は正々堂々、\nステージで競い合った相手だ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "愚弄されるのは、気分が悪いな。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……――"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ふっ、この私を前にして、\nたいした胆力だ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "くっくっく……いいぞ、面白い。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "帰国直後のウォーミングアップには、\nちょうどいい獲物だな。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……なんのこと？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "次の『FINALE』でお前と戦うのは、\nこの白草月花だ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "白草月花さん。\nあなたの名前は――"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今回の『N.I.A』には\n登録されていないようですが。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "その必要はない。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "『FINALE』に出場するはずの連中は、\n片っ端から潰してきた。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……な！？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "その枠に私が入るだけだ、\nなにか問題があるか？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "問題しかない。無茶苦茶だ。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "主催の961プロは認めているぞ。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ステージを観ていた\n観客たちもな。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "まあ、逃げるのであれば、\nそれはそれでかまわん。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "『QUARTET』の合格者というだけで、\nそれなりの評価は得られるだろうし、"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "この私から逃げたことを、\n恥とそしる者もいないだろう。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ただ――有村麻央。その名が、\n私の記憶から消えるだけだ。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……麻央さん。\n受けるメリットはありません。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こんなイレギュラー、『N.I.A』の\n主催に異議申し立てを――"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……すみません、プロデューサー。\nわがまま、なんですけど……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボク、この人と戦ってみたいです。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さん……？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "トップレベルのアイドルと、\n同じステージに立ってみたい。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それに、ここで逃げるのは――\n《《カッコよくないじゃないですか》》。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さん……"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……わかりました。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プロデューサー……"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本来であれば、止めるべき\nなのかもしれませんが――"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "見たくなってしまいました。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんが――\nあの白草月花を超える姿を。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ほう？"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プロデューサー、どうしたんですか！？\nなんで急に服を……って、"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクのファンTシャツ！？"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクのカラーのペンライトまで！？"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さん。このステージに限って、\n俺はプロデューサーではありません。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "有村麻央のファンのひとりとして、\nあなたを精一杯応援します。"
+    },
+    {
+      "index": 83,
+      "type": "choice",
+      "text": "がんばれ、麻央さん！！！！"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとうございます！"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミの勝負、受けて立つよ。\n――白草月花。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "……く、くくく……いいぞ、\n昂ぶってきた、アイドルの血が！"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――さぁ。はじめようか。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "真の『FINALE』を。"
+    },
+    {
+      "index": 89,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

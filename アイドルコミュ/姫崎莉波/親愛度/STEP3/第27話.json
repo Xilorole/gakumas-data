@@ -1,0 +1,749 @@
+{
+  "session": "bsauto_rinami_27",
+  "share_id": "rinami_27",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:36.461354+00:00",
+  "line_count": 116,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "父",
+      "text": "――娘はやらん。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "父",
+      "text": "……冗談だ。\n一度、言ってみたかった。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですか。では、改めて――"
+    },
+    {
+      "index": 5,
+      "type": "choice",
+      "text": "娘さんをください"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "父",
+      "text": "なっ！？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺の人生をかけて、姫崎さんを、\nトップアイドルにします。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くんの\n夢ノート……\n……すごい。びっしり書いてある。",
+      "in_flashback": true
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（少しだけなら、見てもいい……かな）",
+      "in_flashback": true,
+      "inner_voice": true
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "姫崎さんにスカウトを受けてもらえた。",
+      "in_flashback": true
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（……これ、\n{producer}くんが、\n私をスカウトした日……？）",
+      "in_flashback": true,
+      "inner_voice": true
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ただ、プロデュース方針には、\n少し戸惑っていたようだ……",
+      "in_flashback": true
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "姫崎さんの魅力を引き出すために、\n弟としてふるまう。",
+      "in_flashback": true
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……俺にできるだろうか？\n難しいが、頑張ってみよう。",
+      "in_flashback": true
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ヒーローショーの司会の仕事、\nきっといい経験になるはずだ。",
+      "in_flashback": true
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "今日のライブはとてもよかった。\nファンも順調に増えてきたようだ。",
+      "in_flashback": true
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "体調を崩して姫崎さんに\n迷惑をかけてしまった……失態だ。",
+      "in_flashback": true
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――講堂での初ライブ。最高だった。",
+      "in_flashback": true
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "この日付……『初』のライブかぁ。\nふふ、懐かしいなあ……",
+      "in_flashback": true
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "『N.I.A』に挑むと決意してくれた。\n――絶対に優勝するぞ。",
+      "in_flashback": true
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "レッスン中、少し足が痛そうだった。\n明日のメニューは変更しよう。",
+      "in_flashback": true
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――明日は『H.I.F』の本戦。\n姫崎さんを信じて応援するだけだ。",
+      "in_flashback": true
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……あ。",
+      "in_flashback": true
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……大丈夫。まだ間に合う。\n冬の『H.I.F』に焦点を絞って――",
+      "in_flashback": true
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "姫崎さんのメンタルが心配だ。\nなにもできないことがもどかしい。",
+      "in_flashback": true
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "プロデューサーは魔法使いであれ？\nくそったれ。魔法なんてない。",
+      "in_flashback": true
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ただ、考えて。考えて考えて、\n――考え抜くんだ。",
+      "in_flashback": true
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "約束したんだ。姫崎さんを\n{一番星|いちばんぼし}の見える場所に連れて行くと。",
+      "in_flashback": true
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}……くん……",
+      "in_flashback": true
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "全然、平気じゃなかったんだ……",
+      "in_flashback": true
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私のこと、こんなに一生懸命、\n考えてくれて――",
+      "in_flashback": true
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "なのに、学園に戻りましょうなんて、\n一言も言わなかった。",
+      "in_flashback": true
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "待ってくれてたんだ。\n私が立ち上がるのを……",
+      "in_flashback": true
+    },
+    {
+      "index": 35,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――ねえ、{producer}くん。\nもし、だよ……？",
+      "in_flashback": true
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "もし、私が初星学園を辞めて――",
+      "in_flashback": true
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ここで一緒に暮らそうか。\nなんて言ったら……どうする？",
+      "in_flashback": true
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――",
+      "in_flashback": true
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それも悪くない、ですね。",
+      "in_flashback": true
+    },
+    {
+      "index": 41,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}くん。\nきみは、どんな気持ちで……",
+      "in_flashback": true
+    },
+    {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんは、なによりも、\n《《アイドルが好きだから》》。",
+      "in_flashback": true
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……っ！",
+      "in_flashback": true
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "……お、お姉ちゃん！？\nどこ行くのー！？",
+      "in_flashback": true
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "はあっ、はあっ、はぁっ――"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（……どうして走ってるんだろう）",
+      "inner_voice": true
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（――わからない。でも、\n私の体が……走りたがってる！）"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "はぁっ、はぁっ、はぁっ――"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（……体力、落ちてる……\n2日レッスンを休んだだけなのに……）",
+      "inner_voice": true
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うあああああああああああっ！"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（私の心が、体が――\n悔しいって……叫んでる！）",
+      "inner_voice": true
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（――優勝したかった！！\n{『一番星』|プリマステラ}になりたかった！！）",
+      "inner_voice": true
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私はっ、きみと一緒に――\nトップアイドルになりたいんだっ！！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "はぁっ、はぁっ……ふ、ふふ……\nあ、あはははははは……！"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "はぁ……よかった。\n{producer}くん。\n私、ちゃんと胸を張って言える――"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "《《アイドルになりたいよ》》。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……姫崎さん！？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……っ、{producer}くん？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なにをしているんですか、\n風邪をひきますよ。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}くん。\nごめんね。待たせちゃって。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……不安だったんだ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私のアイドルになりたい気持ち、\nちゃんと本物なのかなって。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でも、思い出した。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あの日、私の歌で――"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "泣いていたきみが、\n笑顔になってくれて――"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "《《私も笑顔になれたこと》》。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ファンのみんなを笑顔にして、\n私が一番の笑顔になりたいんだ。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私、アイドルが大好きだから。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "知ってますよ。"
+    },
+    {
+      "index": 75,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "父",
+      "text": "……トップアイドルになって、\n莉波は幸せになれるのか？"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "決して楽な道ではないと思います。\nこれまでも、これからも。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "苦しい思いも、辛い思いも、\nたくさんすると思います。ただ――"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夢見た道を走った先でしか、\n見られない景色があると、思います。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "父",
+      "text": "ずっと親に遠慮していた莉波が、\n初めてわがままを口にしたんだ。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "父",
+      "text": "親父としては、その夢を、\nなんとか叶えてやりたい。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "父",
+      "text": "――{producer}君。\n娘を、幸せにしてくれ。"
+    },
+    {
+      "index": 83,
+      "type": "choice",
+      "text": "必ず"
+    },
+    {
+      "index": 84,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ものすごく崖っぷちだけど――\n間に合うかな、冬の『H.I.F』。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "たしかに崖っぷちです。\nでも、間に合わせますよ。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのためのプロデューサーです。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くん……"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "結果を変えることはできませんが、\n結末を変えることはできます。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "初星学園のような充実した\nトレーニングは望めませんが、\nここでもできることはあります。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お父様が退院されるまで、\nできる限りのことをしましょう。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うんっ！"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ボーカルレッスンはカラオケで、\nダンスレッスンは庭で。\nビジュアルレッスンは通信で。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ここにいる間は、\n俺がトレーナーの代わりになります。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ええっ、{producer}くんが？"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロのトレーナーさんには\nもちろん及びませんが。"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサー科で、\nひと通りの基礎は学んでいますので。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くん……\nやっぱり魔法使いだよ。"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うんっ、がんばろう！"
+    },
+    {
+      "index": 100,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "text": "1週間後――"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ただいま戻りました、星南会長。",
+      "in_flashback": true
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "おかえりなさい。待っていたわ。",
+      "in_flashback": true
+    },
+    {
+      "index": 106,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "本当に、ご迷惑をおかけしました。",
+      "in_flashback": true
+    },
+    {
+      "index": 107,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "莉波、少し雰囲気が変わったかしら？",
+      "in_flashback": true
+    },
+    {
+      "index": 108,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……いえ、アイドルパワーには、\nそれほど変化はない。だけど――",
+      "in_flashback": true
+    },
+    {
+      "index": 109,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ、私の眼では測れない、\n成長をしてきたようね。",
+      "in_flashback": true
+    },
+    {
+      "index": 110,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……星南会長。冬の『H.I.F』で、\nもう一度、あなたに挑みます。",
+      "in_flashback": true
+    },
+    {
+      "index": 111,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そして、次は――\n私が{『一番星』|プリマステラ}になります！",
+      "in_flashback": true
+    },
+    {
+      "index": 112,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……莉波、あなたが、\nそう言ってくれるのを待ってた。",
+      "in_flashback": true
+    },
+    {
+      "index": 113,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "冬の『H.I.F』、楽しみにしているわ。",
+      "in_flashback": true
+    },
+    {
+      "index": 115,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さん、嬉しそうですね。"
+    },
+    {
+      "index": 116,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うんっ。星南会長に、\n{『一番星』|いちばんぼし}宣言、してきちゃった。"
+    },
+    {
+      "index": 117,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですか。では、なんとしても、\n勝たなくてはなりませんね。"
+    },
+    {
+      "index": 118,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "冬の『H.I.F』を勝ち抜くための\nプランは現在調整中です。"
+    },
+    {
+      "index": 119,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "かなり厳しいレッスン内容に\nなると思いますが――"
+    },
+    {
+      "index": 120,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "大丈夫だよ。きみと一緒だから。"
+    },
+    {
+      "index": 121,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "トップアイドルに、なるんだ。"
+    },
+    {
+      "index": 122,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

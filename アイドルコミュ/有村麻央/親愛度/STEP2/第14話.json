@@ -1,0 +1,531 @@
+{
+  "session": "bsauto_mao_14",
+  "share_id": "mao_14",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:14.500781+00:00",
+  "line_count": 87,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次はいよいよ『QUARTET』。強豪校の\nトップと競り合うことになります。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "対戦相手は、このあと行われる、\n別グループの結果しだいですが。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……莉波の参加するグループ。\nあの白草四音がいるんですよね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プロデューサー……\n莉波は、勝てると思いますか？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですね。現時点で、\n姫崎さんと白草四音の実力差は大きい。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "様々な要素が絡むので、決して\n勝機がないわけではありませんが。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……厳しいってことですね。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "でも、ボクは――\n莉波の勝利を信じますよ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その、白草四音のことですが――"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ここ数日で、ひと通りの\n情報を調べ上げました。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ええっ、探偵なの！？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサーとして、ライバルの\n情報収集をするのは当然です。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん、手段は合法的なものです。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そ、そう……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そういえば、\nボクをスカウトしたときも、"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "手に入らない子役時代の映像まで、\n全部見てくれていましたね。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "これまで、ボクをプロデュース\nしようとした人の中に、"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そんな人、ひとりもいませんでしたよ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それで、白草四音のこと、\nなにかわかったんですか？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。アイドルとしての白草四音は、\n隙の無いオールラウンダーです。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "歌唱力もダンスパフォーマンスも、\n同年代ではトップクラス。強敵ですね。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "彼女のライブ映像は、\nボクも見ましたよ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ま、まあ、実力があるのは、\n間違いないと思いますけど……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミが、ほかのアイドルを褒めてるの\nなんか……いえ、いいです。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……もう1つ。彼女も子供の頃、\n劇団に所属していたようで――"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんの子役時代の活躍を\nよく知っているようですね。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……やっぱり、そうですか。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "有村あきら。ボクの子役時代の\n芸名も知っていたし……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "でも、ボクのほうには、\n全然覚えがないんですけど。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "同じ劇団ではないですし、一方的に\n認識していたのではないかと。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "まあ、あの頃のボクは、地元では\nそれなりに有名でしたからね。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "カステラのCMとか、\nけっこう流れてましたし。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんに執着しているのは、\nそのあたりなのかもしれませんね。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "彼女は、アイドルに縋り続けるボクが、\n見苦しいと言ってました。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクが役者の道を諦めて、\nアイドルに転向したことに……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "なにか思うところが、あるのかな……"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そろそろ、姫崎さんのグループの\nオーディションが始まります。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……結果が出たようですね。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "莉波は――"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "残念ですが……\n合格者は、白草四音でした。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そう……ですか……\n莉波……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "フフフ、やはり来ていましたね、\n――有村麻央さん。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……白草四音。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "フフ、初星学園のお友達、\n負けてしまいましたねえ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あの方も、3年生なんでしょう？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "もう後のないアイドルの希望を\n踏みにじるのは、"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "たまらなく愉快でしたよ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "才能もないくせに、3年間も\nみっともなくしがみついて――"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……四音。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さん、見え透いた挑発です。\n気持ちはわかりますが――"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……わかってます。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "オーディションは、実力勝負だから、\n負けたことは仕方ない。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "だけど――"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "莉波の夢を、3年間の努力を、\n愚弄するのは……許さない。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたも同じですよ、有村麻央さん。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたが子役として脚光を\n浴びていたのは、とっくの昔――"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "それなのに、今もアイドルの夢に\n無様にしがみついている。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……苛つくんですよねぇ、\nそんな見苦しい生き方が。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……そう。キミには、\nそう見えるんだね。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……――"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "たしかに、ボクは歌劇のスター\nになる道を諦めて――"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "アイドルの道に進んだよ。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "でも、それは――\n夢を捨てたわけじゃない。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "カタチは変わっても、\nボクの目指す憧れは変わらない。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクは王子様になりたい。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "眩いスポットライトと、\n大勢のお客さんの喝采を浴びて、"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ステージの真ん中で、一番輝きたい。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクは、トップアイドルになって、\nその夢を叶えるよ。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "フ、フフフ……\n《《トップアイドル》》ですか。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ああ……本当に。本当に、\n人を苛つかせるのが上手ですねぇ。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "いいでしょう。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたがしがみついている\nそのくだらない夢とやら――"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "この私が、完膚なきまでに\n粉砕して差し上げますよ。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……麻央さん。"
+    },
+    {
+      "index": 81,
+      "type": "choice",
+      "text": "かっこよかったですよ"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……プロデューサー。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボク、絶対負けませんよ。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勝ちましょう。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの夢が、いまここに\nあることを証明するために。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――はい。"
+    },
+    {
+      "index": 87,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

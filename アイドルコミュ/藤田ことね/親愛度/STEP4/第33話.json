@@ -1,0 +1,649 @@
+{
+  "session": "bsauto_kotone_33",
+  "share_id": "kotone_33",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:00.913883+00:00",
+  "line_count": 107,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "text": "藤田ことね、\n六大オーディション『{二冠|にかん}』達成――"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "text": "そのニュースは、\nアイドル業界に激震をもたらした。"
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南せんぱぁ〜〜〜〜〜〜〜〜い♡"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことね〜〜〜〜〜〜〜〜〜〜〜〜〜〜♡"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うひゃあああああああああああ〜〜！？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "どうして逃げるの！？　自分から\n駆け寄ってきてくれていたのに！？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "や……近づいたら思ったより星南先輩の\nテンションが高かったんで。\n正気に戻っちゃったっていうか……"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私のテンションが高いですって……？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "高いに決まっているでしょう！！！！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたっ……ことね！！！！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "やってくれたわね！！！！！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "初星学園の現役生徒が\n六大オーディションを\n《《5つ》》も制するなんて……！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "学園史上二度目の快挙……！\nなんて素晴らしいの！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "はぁ……もう泣きそうよ……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "最初から泣いてるじゃないですか。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたこそ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "へへ……涙ぐんでるだけですって。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "《《ここ》》で泣くわけには……\nいかないんです。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あらそう……妬けてしまうわね。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "どんどん妬いてください♪"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "気が大きくなってるから\n言っちゃいますケド。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……あたしと星南先輩で4つ。\n咲季が『歌道場』を獲ってひとつ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……惜しかったですネ♪\nあとちょっとで全制覇だったのに。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そうね……フフフ……ここまでくると\n心残りね。じゃあ、ことね。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたが成し遂げてくれるでしょう？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……イヤ、あの、来年からは星南先輩が\n初星学園の邪魔ものになるんじゃ……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そういえばそうだったわ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "だけどあなたは、もはや……《《それ》》を\n求められる立場になった。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なぜなら――――"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南先輩。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『その言葉』は言わないでください。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしは、あなたに憧れて\nアイドルになったんです。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサーと……約束したんです。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星をつかんで、夢を叶えるって！！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――――そう。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なら、違う言い方をさせてもらう。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私の宿命のライバル、藤田ことねさん。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "初星学園最大のお祭りを、\nともに盛り上げましょう！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "望むところです！　あたしの\n宿命のライバル、十王星南さん。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしたちで笑顔にしちゃいましょう♪\n世界中のアイドルファンを！！！"
+    },
+    {
+      "index": 42,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――おめでとう、ことね。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "すごかったよ、ことねちゃん。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央先輩！　莉波先輩！\nあたしだけの力じゃありません！\n皆さんの応援と――"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おふたりのお力添えがあってこそです。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "合同レッスンの件も……\n応援団の件も……なにからなにまで、\n本当にありがとうございました。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふっ、どういたしまして。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お礼を言うのは私たちの方だよ。\nこんなに素敵なお仕事をくださって……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あらためてお礼をいたしますって、\nプロデューサーさんにお伝えしてね。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！　必ず！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……実は、ずっと気になっていたの。\n麻央、莉波。あなたたちが\n取り組んでいた『仕事』について。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そろそろ種明かしを\nしてくれてもいいでしょう？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "いいとも。ふふっ……\n嫉妬のまなざしが心地いいね。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――麻央。ええと……\nほとんど御存知の通りだと\n思いますけど。私たちは……"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ことねちゃんのプロデューサーさん\nから『応援団』のお仕事を\nいただいたんです。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ことねの楽曲は、コール＆レスポンスが\n重要なものばかりだからね。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ファンが参考にできるよう、\nお手本動画を配信させてもらったり、\nときには現地で応援したり、"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "六大オーディション攻略のために、\n色々手伝わせてもらったんだ。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクたち自身の知名度も上がり、\nステップアップの契機となる、\nWin-Winの仕事だった。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "切れ者だね、\nことねのプロデューサーは。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でしょ？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "なんで莉波が自慢げなのさ……"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ふーん……それはそれは、お疲れ様。\n藤田ことね教の枢機卿として……\n一応、お礼を言っておくわ。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "す、枢機卿……？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……深く考えない方がいい。\nこほん――"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "黄金世代筆頭との合同レッスンは、\nボクたちにとっても、\nいい刺激になった。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私たちが本戦まで進めたのは、\nことねちゃんとプロデューサーさん\nのおかげ。そう思ってるよ。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "とんでもないです！　あたしっ……\n教えていただくことばかりで……\n光栄な日々でした。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そう言ってくれるのは嬉しいけど、\n謙遜しすぎじゃないかな。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "たったいま、\n偉業を成し遂げただろ。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんなのカンケーないです！"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央先輩も、莉波先輩も、\n超すごいアイドルで！\n大好きな先輩で！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なにがどうなろうと、\n変わるわけないですよ……！"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――ごめんよ。\nキミはそういう子だったね。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "だから……応援したくなるんだ。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央せんぱぁ〜〜〜〜〜〜い♡"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "おやおや。甘えん坊だね、ことね。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "へえ……ずいぶん……仲良く……\n……なったのね……"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "元から仲良しさ。だろ？"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ハイッ♪"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ぐぬぬぬぬ……"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふっ……ここは、\n『ことねが一番大好きな先輩』\nであるボクに任せておきたまえ。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "莉波！　麻央がひどいの！\nなんとか言ってやって頂戴！"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "だめだよ麻央。それに……"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "『ことねちゃんが一番大好きな先輩』は\n私だと思うな。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "莉波ぃ〜〜〜〜〜〜〜〜〜〜〜〜〜！？"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あはっ……あは……あははっ……"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南先輩ってぇ、友達と一緒のときは\nこんな感じなんですネ♪"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そうよ。悪かったわね……\n威厳がなくて。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央先輩と莉波先輩が、\nうらやましいです。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "えっ？"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしも……星南先輩と\n同じ学年だったらよかったのに。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "やめておいた方がいい。\nいいところばかりじゃないよ。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "しってます。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことね！？"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いいんですよ。\nいいところばかりじゃなくて。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしだって、\nひとのこと言えないです。\n悪いところばっかりです。"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしたち……\nちゃんと話すようになってから、\n一年も経ってません。"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "これからたくさん……\n知り合っていきたいです。"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "気安く喧嘩ができるくらい、\n仲良くなりたいです。"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "一番大好きな先輩なんて、\n決められるわけないですけど……\nあたしは……"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南先輩と、友達《《にも》》なりたい。"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――なりましょう。"
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "学園一のアイドルを決める、授賞式で。"
+    },
+    {
+      "index": 106,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "きっとですよ。"
+    },
+    {
+      "index": 107,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

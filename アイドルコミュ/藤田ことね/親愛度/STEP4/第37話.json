@@ -1,0 +1,614 @@
+{
+  "session": "bsauto_kotone_37",
+  "share_id": "kotone_37",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:01.897867+00:00",
+  "line_count": 102,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ぷろでゅーさぁ〜〜〜〜〜〜〜〜♪"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "藤田ことね！　ただいま戻りましたぁ！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おかえりなさい、藤田さん。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よく、頑張りましたね。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はい！　憧れのひとと、\n憧れの舞台に立って……\n夢見た光景の中で……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なりました！　{『一番星』|プリマステラ}に！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ふたりの夢っ……叶いましたよ！！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ハハ……"
+    },
+    {
+      "index": 9,
+      "type": "choice",
+      "text": "感無量です"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最高の結果を出して帰ってきた\nアイドルに対して、\n本当に申し訳ないのですが……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "気の利いた言葉が出てきません。\nもう、ほんのすこしだけ、\n待っていただけますか。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……伝わってきてますよ、\nプロデューサーの気持ち。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "顔にぜーんぶ出てますもん。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "実は……あたしからも、\n大事なお話があるんです。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いま、ここで、どうしても……\nお伝えしたいんです。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そのために……\n人払いをしていただきました。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "聞きましょう。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサー。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あなたが好きです。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おカネよりも、ずっとずっと好きです。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "藤田ことねは、\nあなたに恋しています。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さん――"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "でですね！　ここで重大発表！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "藤田ことねは！！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "アイドルを引退するまで！！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "この恋を封印することを誓います！！！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あの日、星南先輩に憧れて……\nアイドルを夢見ました。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "夢の中で見ていた光景は、\n今日、本当になって。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "藤田ことねは、\nトップアイドルになったんです。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南先輩から受け取ったのは、\n{『一番星』|プリマステラ}の称号だけじゃない。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "その誇りも、責務も、ここにあります。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あのひとが護ってきたものを、\n今度はあたしが護りたい。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あのひとがしてくれたことを、\n今度はあたしが、\n後輩たちにしてやりたい。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "創ってやりますよ！\n初星学園の黄金時代ってやつを！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "その果てで、なってやりますよ！\n誰もが羨み目がくらむ、\n億万長者のトップアイドルに！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そのためなら――"
+    },
+    {
+      "index": 37,
+      "type": "choice",
+      "text": "恋を捨てる？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はぁ〜〜？　そ〜んな\nもったいないことはしませぇ〜ん。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "この恋は、あたしの武器なんです。\n成就させられなくたって……\nずぅっと胸の奥で燃やしておきます。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "《《あの約束》》、覚えていますか？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろんです。"
+    },
+    {
+      "index": 42,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしがアイドル引退するまで、\n絶対恋人作らないでください！！！"
+    },
+    {
+      "index": 44,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あれも、やっぱなしでいーですよ。\nどーぞご自由に、\n恋愛なさってください。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――できるものなら♡"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "…………だんだんと……\n意図が読めてきましたよ……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "え〜？\nなんのことだかわかりまセーン。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "未来の恋人候補さんへの、\n宣戦布告にでも聞こえたんですか〜？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ま〜ったくそんなつもりないのにぃ〜♡"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "丁寧な解説をありがとうございます。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "くふっ――しってますよネ？\nあたしって、欲張りなんです。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "歌もダンスもファンも夢も名誉も、\nおカネも、愛も、恋も――"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あなたも！"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "最後はぜぇ〜〜んぶあたしんだ！！！\n誰にもやらねぇっ！！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "文句あります？"
+    },
+    {
+      "index": 57,
+      "type": "choice",
+      "text": "ありません"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一方的に自分の気持ちをぶつける\nだけでは相手の納得は得られませんよ。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ぐぬっ……"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "悪かったですね！　しょーがねーだろ\n恋愛弱者なんだからさぁ！！\n慣れてないの！　こういうのぉ！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それに……"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "言葉でお返事をいただくわけには\nいかないんです。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もしも……恋が成就しちゃったら、\n普通の女の子に戻っちゃうんで。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "これは……藤田ことねが、\nトップアイドルとして\nスタートするための儀式。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だ・か・ら。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "最後に一度だけ、あなただけに、\n超すごいファンサをしてあげますネ♡"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いきますよぉ〜〜〜♪"
+    },
+    {
+      "index": 68,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――どうです？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "恋するトップアイドルの、\nファンサですよ♡"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "―――――――――"
+    },
+    {
+      "index": 72,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "《《その顔》》、もっと見せてください……"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "このときめきを、\nずっとずっと忘れないように。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……藤田さん。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――もう、また、泣いてるし……"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "やめてくださいよ……いま、人生最高に\n嬉しい瞬間なんですから……"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はじめてプロデューサーと\n出逢ったとき、あたしはバイト漬けで、\n自滅しかけてて……お先真っ暗でした。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "スカウトされたのだって、\n最初はあんまり信じてなくて。\nだけど選択の余地がなくて……"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "半信半疑で契約したんです。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "計算通りでした。簡単に口説き落とせる\nトップアイドルの原石を見つけたぞ、\nと。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そーゆーのいちいち明かさなくて\nいいんですよぉ！"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたのプロデューサーの目は、\n確かだったでしょう？"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はい……！"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あなたはあたしの恩人です！\nあたし、恩返し、できましたか……？"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お釣りが必要なほど十分に。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夢を叶えていただきました。\n新しい夢をいただきました。\nそしていま……"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドルのプロデューサーに\nしていただきました。"
+    },
+    {
+      "index": 89,
+      "type": "choice",
+      "text": "ありがとう、ことねさん"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "言っておきますけどっ……"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "億万長者になるまで\n引退しませんからね！\nずっとずっと、《《先》》ですからね！"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっと、あっという間ですよ。\nここまでと同じように。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "我々には、やりたいことも、\nやるべきことも、\n山のようにあるのですから。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あは……トップアイドルと……\nそのプロデューサーですもんネ♪"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あらためて誓います。"
+    },
+    {
+      "index": 96,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし……あなたを幸せにします。\n一生おカネには苦労させません。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ファンを幸せにします。\n最後の最後まで、あたしを好きに\nなったコト、後悔させない。"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あなたが隣にいてくれるなら、\nあたしはずっと笑顔でいられます。"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサー…………\nどうか……これからも……"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしを支えてくださいねッ♡"
+    },
+    {
+      "index": 102,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

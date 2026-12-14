@@ -1,0 +1,410 @@
+{
+  "session": "bsauto_china_23",
+  "share_id": "china_23",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:48.813427+00:00",
+  "line_count": 67,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生！　生徒会選挙の\n説明会に行ってまいりましたわ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、立候補演説で話す内容を\n考えなければいけませんね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "実は……もう話す内容、\n決まっておりますの。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "早いですね。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふっふっふ……あらゆる課題を\nぎりぎりで終わらせるわたくしですが。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "今回ばかりは、\n早々に準備を終えましたわ。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "良いことです。なにか理由が\nあったのでしょうか？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　初星学園の皆さんにとって、\n生徒会長を選ぶこの選挙は……"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "とても大切なものですわ。\nわたくしたちが、日々……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "楽しく学生生活を送ることが\nできているのは、当代の生徒会長が、"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "学園の代表として、立派に務めを\n果たしているからこそですもの。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "しっかりと皆さまの前で挨拶をして、\nわたくしを知ってもらって、"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "納得した上で\n選んでいただかなくては！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "ご立派です、お嬢様。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、さっそく演説の練習を\nしましょう。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えっ？　いまから、ここで……\nでしょうか。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん。お願いします、倉本さん。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そっ……それは……それは……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "かしこまりましたわっ！\n先生、香名江……聞いてくださいませ！"
+    },
+    {
+      "index": 20,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――いい演説でした。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "素晴らしかったです、お嬢様。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えへへ……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『準備を終えた』と言っていましたが、\n本当でしたね。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまの演説、\nすべて内容を暗記したのですか？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いいえっ、わたくしにそんな記憶力など\nございませんわ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "学園の皆さまへの気持ちを、\nわたくしが伝えたい想いを……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ただ、ただ……\nそのまま口にしただけですわ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "ご覧ください、プロデューサー。\nこれが倉本千奈お嬢様です。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すでに十分思い知っていますよ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さすがはトーク番組の天使と\n呼ばれるアイドルです。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ちょっぴり恥ずかしい呼び名ですわ……\nこほん。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生、立候補演説までの方針ですが。\nわたくしに考えがありますの。"
+    },
+    {
+      "index": 34,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "倉本。貴様は、どんなにがんばっても、"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "『十王星南のような生徒会長』には\nなれんだろう。なる必要もない。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "『倉本千奈らしい生徒会長』に\nなればいい。それを忘れるな。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしらしい……生徒会長。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "厳しいことを言うが、\n貴様自身が見つけなければならん。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ヒントを出すならば、そうだな。\n項羽と劉邦の逸話をしっているか。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "武勇に優れた覇王項羽と、人柄に優れ\n最高の仲間を得た高祖劉邦。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ふたりの王のエピソードだ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "燕ちゃんが考えた答え……\nほとんど言っちゃってない？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "燕、今日のあなた……なにひとつ\n厳しくないわ。ず〜っと甘々よ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ヒントはここまでだ！　倉本！\nこの厳しい先輩を恨むがいい！"
+    },
+    {
+      "index": 46,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――倉本さん。聞かせてください、\nあなたが考えた方針を。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　先生！\nわたくしはこれから――"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "生徒会選挙を共に戦う、\n心強い仲間を集めますわ！"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいですね。最高の方針です。\n倉本さんに合っている。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えへへ……実は、雨夜先輩から\nヒントをいただきましたの。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "世界には、かつて色んなタイプの王様が\nいたのだと。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしは、星南お姉さまのように、"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "アイドルとしての圧倒的な実力で、\n初星学園に君臨する……"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そんなことはできませんわ。\nこの先、生徒会長になったとして、"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "自分の力量のみで生徒会を差配する\nなんて、できませんわ。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "仲間に助けていただかないと、\nわたくし、なんにもできませんわ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですから、先生……\nそして、香名江。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしの、\n最初の仲間になってくださいませ。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしを今後も、\n助け、支えてくださいませ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "香名江",
+      "text": "香名江はいつだって、\nお嬢様と共にあります。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまさらなにを……と、\n言いたいところですが。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "我々は……選挙を共に戦う\n『仲間』なのですね。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はい……先生は、先生で、\nプロデューサーで……\n今回は、仲間ですわ。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしのワガママ……\n聞いてくださいますか？　先生。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――喜んで。"
+    },
+    {
+      "index": 67,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

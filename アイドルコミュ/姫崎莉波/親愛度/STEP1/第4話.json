@@ -1,0 +1,543 @@
+{
+  "session": "bsauto_rinami_4",
+  "share_id": "rinami_4",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:39.413557+00:00",
+  "line_count": 89,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんにレッスンのスケジュールを\n渡し忘れてたな――"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まだ教室にいるはず……\n……ん？"
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん、それでね、\n今朝は寝坊しちゃって……"
+    },
+    {
+      "index": 5,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふうん、しっかりもののキミにしては、\n珍しい失敗だね。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（あれは、たしか同級生の……）"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央のほうがよっぽど\nしっかりものだと思うけどなぁ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央って、寮の後輩の頼みごと、\nぜんぶ引き受けてるでしょ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクは莉波みたいに、\n生徒会に入ってるわけじゃないからね。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私はただの書記だから。そんなに\n忙しいわけじゃないんだよ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "十分忙しいと思うけど。\nところで、莉波――"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "最近、少し印象が変わったよね。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……え？\nそ、そう、かなぁ……？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "なんだか、大人びた感じがするよ。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "え？\nそ、そう、ほんとに！？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ま、なんとなく、だけど。\n雰囲気がちょっと、ね……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そうなんだ……\nふふっ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そういえば、例のプロデューサーとは\nどうなんだい？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "けほけほっ……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "莉波？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ど、どど、どうって！？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……？　ええっと……\nうまくやってるのかなって。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "え？　あ、ああ……！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "もしいい加減な\nプロデューサーだったら――"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクが許さないから。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "まあ、莉波のことを\n見つけ出してくれたんだし、"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "少なくとも、素質を見抜く目はある、\nプロデューサーなんだろうけど。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……あ、ありがとう。\nえへへ……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それで、どうなのかな？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。私にはもったいないくらいの、\n素敵なプロデューサーさん、だよ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "へえ……\nどんなレッスンをしているんだい？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "えーっとね……\n私がお姉さんになるの。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "えええっ！？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "莉波が……お、お姉さん？\nど、どういうこと……？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うーん。私も、じつはまだあんまり、\nよくわかってないんだけど……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私がお姉さんになって――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "プロデューサーのことを、\n弟みたいに扱って欲しいって。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ま、まってまって、莉波。\nちょっと理解が追いつかないよ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それは、アイドルになるための\nレッスンなの……？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん、たぶん……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "素の私を引き出すために、\n必要なレッスンなんだって。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そ、そう……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そういえば、莉波、前のユニットでは\n妹ポジションだったよね？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。あのときは――"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "無理に妹っぽい感じを演じてたから、\nあんまりうまくいかなかったんだ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "まあ、たしかに――\n莉波はお姉さんタイプだよね。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そうなのかなぁ……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "お姉さんになるレッスンって、\nどんなことをするの？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うう、ん……なんだろうね。\nそんなに特別なことじゃないんだけど。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "プロデューサーが頑張ってたら、\nよしよしって褒めてあげたりとか、"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "忙しそうなときは、ご飯を作って\n持って行ってあげたり、"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……！？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "朝は電話で起こしてあげたり、\nネクタイをなおしてあげたり……えへへ"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……麻央、どうしたの？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ちょっと、キミのプロデューサーと\n話をつけてくるよ……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ま、まってまって、違うの！\n私が勝手にしてることだから！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "プロデューサーのこと、本当の弟くん\nみたいに思って接することで、"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "無意識のうちに、私の素のところが\n出てるんだと思うよ。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ふうん。\nそれなら、まあ、いいけど……"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "莉波が選んだんだから、\nきっと、信頼できる人なんだろうね。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うんっ！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "まあ、なにかあったら相談してよ。\nボクが守ってあげるから。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふふ、ありがとう。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "おっと、そろそろ行かないと。後輩に\nダンスパートナーを頼まれていてね。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "失礼するよ。プロデューサーの話は、\nまた今度ゆっくりと――"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……っ！？"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、すみません！"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……あれ？\n{producer}くん、\nなにしてるの？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "え、ええと、姫崎さんのレッスンの\nスケジュールを渡し忘れたので。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あ、そっか！\nわざわざありがとう。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ん、どうしたの、\n{producer}くん？"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、その、すみません……\n盗み聞くつもりはなかったのですが。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "出て行きそびれてしまって……\nおふたりの話を聞いてしまいました。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……！？"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ええっと、最初のほうから……？"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……はい。けっこう最初のほうから。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……〜っ！？"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（……はあああ、\n{producer}くんに、\n恥ずかしい会話、聞かれちゃったよぉ）"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その、こんなことを言うのは、\n少し気恥ずかしいんですが――"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（気恥ずかしいのはこっちだよぉ！）",
+      "inner_voice": true
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサーとして信頼してくれて、\nありがとうございます。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの信頼に応えられるよう、\n全力を尽くします。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}くん。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん、ありがとう。\nよろしくお願いします。"
+    },
+    {
+      "index": 86,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんは、いい友人がいるようだ。"
+    },
+    {
+      "index": 89,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

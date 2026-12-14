@@ -3,8 +3,8 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:12.185210+00:00",
-  "line_count": 72,
+  "exported_at": "2026-12-14T05:54:08.669896+00:00",
+  "line_count": 71,
   "needs_review": 0,
   "lines": [
     {
@@ -329,12 +329,6 @@
       "index": 54,
       "type": "choice",
       "text": "ここにいます"
-    },
-    {
-      "index": 55,
-      "type": "dialogue",
-      "speaker": "手毬",
-      "text": "だからこの学園で、\n私を信頼するやつなんかいない。"
     },
     {
       "index": 56,

@@ -1,0 +1,166 @@
+{
+  "session": "bsauto_lilja_18",
+  "share_id": "lilja_18",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:06.113507+00:00",
+  "line_count": 26,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん。我々が参加する\nオーディションは――――"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『FINALE』です。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あの人――白草さんも、\n出場するんですよね？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのようです。\n今回の本命と噂されていますね。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……実は、白草さんのライブの動画を、\n見てみたんです。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "上手でした。歌も、ダンスも。\nわたしなんかより、はるかに……。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……わたし、あの人が嫌いです。\nでも、その技術は尊敬します。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしが勝てる可能性は、\nかなり低いんだと思います。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "でも、それは――"
+    },
+    {
+      "index": 10,
+      "type": "choice",
+      "text": "――諦める理由には、なりませんよね"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい……！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん。\nやることは、いつも通りです。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……いつも通りで、勝てるでしょうか？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "確かに、白草さんは強敵です。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでも、葛城さんが\n勝っている部分もあります。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ほ、本当ですか……？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんは弱さを知っている。\n自分が劣っていることを知っている。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だから誰よりも努力する。\n時に、やりすぎてしまうほどに。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それが、わたしがあの人に\n勝っている点、ですか……？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんのいつも通りは、決して\n普通のことではないってことですよ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今回改めて確信しました。\nあなたは弱い。だから、《《誰よりも強い》》。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ありがとうございます。\n少しだけ、自信が湧いてきました。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "精一杯、頑張ります……！"
+    },
+    {
+      "index": 26,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

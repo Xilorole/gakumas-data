@@ -1,0 +1,576 @@
+{
+  "session": "bsauto_china_32",
+  "share_id": "china_32",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:51.284595+00:00",
+  "line_count": 95,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "最後の{選抜試験|セレクション}、お疲れ様、千奈。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ありがとうございます、月村さん。\nいかがでしたか、"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あなたが教えてくださった……\nわたくしの歌は。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "合格。あなたも、広も……こんなに\n上達するとは思ってなかった。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "もう、誰にもヘタクソなんて\n言わせない。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ファンの心をあたためる、魔法の歌は。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私よりも、上手いんじゃない？\n……負けないけどね。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……ずるいですわ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いつも厳しくて、歌に嘘をつけない\nあなたが……こんな……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "大げさだな。特別コーチとして、ファン\nとして、本当のことを言っただけ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もう……重いファンですわね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ふっ……けどね、これでもまだ――\n{『一番星』|プリマステラ}には届かない。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はい！　わたくしの憧れですもの！\nいまやトップアイドルですもの！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "まぐれ勝ちを狙うにしたって、\nもう一押し欲しいよね。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どうするつもり？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "《《あと一押しあれば》》、まぐれ勝ちの\n可能性が出てくるのでしょう？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それなら、必ず――\n先生がなんとかしてくださいますわ！"
+    },
+    {
+      "index": 18,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こちらが今回の報告書と、\nドキュメンタリー番組の動画です。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "うむ……特訓で歌唱力を集中強化し、\n{『一番星』|プリマステラ}に辛うじて\n対抗できるだけの実力を得る。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "特訓の様子はドキュメンタリーとして\n全国放送し、学内外での好感度を上げ、\n応援の声を増やし、"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "新たなる優勝候補を創り出す。\n『H.I.F』の格を上げる……か。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "この番組をご覧になっている皆さま！\nご期待くださいませ♪"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしたちが！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "トップアイドルに挑む、よ……！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "星南との共同作戦、\n上手くいってるようじゃな。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "番組に倉本さんがいると、出演者全員の\n人気がグングン上がっていくんです。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本人は、いままで助けてくださった\n共演者の真似をしているだけだ、と。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "倉本グループ会長の孫娘と共演できる\nトップタレントの真似なんじゃよなぁ。\n……いよいよ貫禄が出てきおった。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "いまや倉本千奈君は、《《芸能人》》としてなら\n星南の上をゆくであろう。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "それはそれとして……\nひとつ聞いても良いかの？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "最近おぬし、倉本爺に余計なことを\n吹き込んどらん？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まったく心当たりがありません。\nなにかあったのですか？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "あのクソジジイめ\n『H.I.F』の審査員にしろと\n学園に乗り込んできてな――"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "説得して諦めさせるの\n無茶苦茶大変だったんじゃ！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "残念です。そのワガママが通れば、\n倉本さんにとって有利になったのに。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "おぬしの入れ知恵？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "めっそうもございません。\n学園長にも、無茶ぶりされる側の\n気持ちを思い知っていただこうなどと。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんなよこしまな考えは、決して。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "ほーん。アイドルのためにできることは\nすべてやれ。確かにそう教えたがのう。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "――で、星南には勝てそうか？\nあと一押し、どうするつもりじゃ？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。デビューしたアイドルにとって、\n『本来の実力』とは――"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "己を支えるすべての力を含むもの。\n我が校では、そう教えておる。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とりわけ『H.I.F』では、\n彼女のために作られた楽曲が\n武器になるでしょう。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "青天井の予算で創られた、倉本グループ\nの総力が注ぎ込まれた楽曲たち。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "確かに――『H.I.F』に持ち込める、\n倉本千奈の武器じゃろう。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "それをもって星南との実力差を\n埋めようと。相変わらず堅実じゃのう。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "堅実なプロデュースだけでは、\n奇跡を起こすには足りませんが。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "信じているんです。必ず、最後は\n倉本さんがなんとかしてくれると。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "プロデュースの奥義があるとするなら、\nまさしくそれよ！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "わしはな、プロデューサー。\n『Hatsuboshi IDOL FESTIVAL』に、"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "まぐれも奇跡もありはせんと\n思うておるよ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "ふっふっふっ……信頼で結ばれた\nおぬしらの健闘に、期待しておるぞ！"
+    },
+    {
+      "index": 54,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "text": "『H.I.F{選抜試験|セレクション}』全日程が\n終了した。そして――――"
+    },
+    {
+      "index": 56,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "篠澤さん……花海さん。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "千奈ちゃん、広ちゃん。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈、佑芽。我ら元補習組……\n厳しい特訓の日々を超え……ついに。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "『H.I.F』出場決定ですわ〜〜〜〜！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "やったぁ〜〜〜〜〜〜〜〜〜〜〜〜！！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ……喜ぶのはまだ早い、よ。\nわたしたちの目標は{『一番星』|プリマステラ}。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "本戦が始まったら、敵同士だね。\n――負けないよ。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしは……《《トップアイドルになって》》、\n《《夢を叶える》》んだから！"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしたちも、同じ気持ちですわ。\nね、篠澤さん。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "うん……負けない。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしだって……\nあなたたちの、ライバルだから。"
+    },
+    {
+      "index": 68,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……千奈。\n大切な話がある。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "篠澤さん？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "あの、ね。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "『H.I.F』の前に、\nわたしのライブがある。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "絶対、観に来てほしい。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もちろんそのつもりですわ。\nどうしましたの？　あらたまって……"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ライブの最後に、新曲を歌う。\nその曲を『H.I.F』でも歌う。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まぁっ！　例の曲が……！\nついに完成しましたのね……！"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "うん……千奈と一緒に、考えた曲。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "楽しかったですわね……アイデアを\n出し合って、発注書を作って。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしのための、最高の歌。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈が凝った仕掛けばかり思いつくから\n……星南が頭を抱えてた、ね。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うふふ……未熟なわたくしたちが、\n頂点に挑もうというのですもの。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "倉本の力の、使い時ですわ。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ、ほんとによかったの？\nこれでわたしに負けたら、悔しい、よ？"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "対等な条件で、篠澤さんに勝ったら、\nと〜っても嬉しいですわ。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈にとって、アイドルは夢。\nなのに、わたしを強くして……\nほんとにいいの？"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あなたにとって、アイドルは趣味。\nだからこそ、篠澤広は素敵なのです。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "人生の大一番で、憧れのアイドルの\n真似をするのは……\nずるいことでしょうか？"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……そういうこというんだ。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ……ふふふ……っ。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……遠慮はしない。\n最初から、するつもり、ない。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈。わたしの気持ち、\nあなたに伝えたい。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "だから、見ていて。聴いていて。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "教えてあげる。\nこれが、いまのわたし。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "大好きなあなたの、一番のライバル。"
+    },
+    {
+      "index": 95,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

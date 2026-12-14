@@ -1,0 +1,528 @@
+{
+  "session": "bsauto_saki_24",
+  "share_id": "saki_24",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:45.080897+00:00",
+  "line_count": 87,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふたりで育てていきましょう、\n新しい花海咲季を。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "楽しくなってきましたね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ええ！　さっそくミーティングよ！"
+    },
+    {
+      "index": 4,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "こうしていると……\nなんだか懐かしい気分。"
+    },
+    {
+      "index": 6,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしたちふたりの\n『アイドル事務所』ってわけね。"
+    },
+    {
+      "index": 8,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの日……長い自慢話の末に、あなたの\n弱点を教えてもらいましたね。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そんなこともあったわね……ふふっ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "うずうずしてもう我慢できないから\n話し始めるけど。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "今日の勝負に勝っても負けても、\n《《やろう》》と思っていたことがあるの。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "冬の『H.I.F』に向けて、\nベストを尽くすためのプランよ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でしょうね。咲季さんなら、\n必ず用意していると思っていました。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（激しく輝き、燃え尽きるための……\nベストプランを）"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサーだって、最高のプランを\n用意してくれているんでしょう？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さっき、\nほとんど破棄してしまいましたが……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "残っていますよ、\nとびっきりの作戦が。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ほら、やっぱり。――お先にどうぞ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とあるアイドルと、\n合同で特訓を行います。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "場所は、あなたの実家である\n花海トレーニングセンターです。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "…………………………ふふっ♪"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふふ……ふふふ……っ♪"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうしました？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "長く一緒にいると、\n考え方まで似てくるのかしら。"
+    },
+    {
+      "index": 26,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしのプランも同じよ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしの実家で、\nとあるアイドルと一緒に特訓をする――"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "誰だと思う？　実はね……\nもう事務所に呼んであるの。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こちらも同じです。到着しましたし……\n答え合わせをしましょうか。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ええ、いいわよ。――せーのっ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "はぁ〜い、お姉ちゃん♡"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "遅いわよ、プロデューサー。\n待ちくたびれてしまったわ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "惜しかったわね。あともうちょっと\n来るのが遅かったら――"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "情けな〜い先輩の泣き顔が\n見られたのに。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "な、泣くわけないわ。\n不名誉な話を広めないで頂戴。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "不名誉なのは、先輩のライブでしょう。\nなぁに？　あのザマは。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "佑芽のステージを観て、\n戦意を喪失しちゃったわけ？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "{『一番星』|プリマステラ}の英名も地に堕ちたものね。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ちょっと燐羽――"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――咲季。\nいいの。止める必要はないわ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――もっと言ってやりなさい！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "えぇ！？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしも負けたから！\nひとのことは言えないから……っ！\nあなたが……代わりに……っ！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……言うまでもないでしょ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ……伝わったわ。痛いほど。\nそうね……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今日の私は、アイドルじゃなかった。\nはじまる前から、心折れていた。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あの子を育てるプロデューサーとしての\n日々が、あまりにも楽しかったから。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "底知れない{数値|ステータス}が、\nあまりにもまぶしかったから。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "《《『N.I.A』で担当アイドルが死闘の末》》、\n《《限界を超えた咲季に負けて》》……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "悔しかったから。\nつい、のめりこんでしまった。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私の夢も、役割も、楽曲も、\n最後には称号まで。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なにもかもを継承して……\nまるで抜け殻。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "負けて当然ね。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "負けた理由なんて聞いてない。\nそれで？　続きがあるんでしょう？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロジェクト{『超新星』|スーパーノヴァ}を完遂し、\n私の手で、十王星南を超える\n{『一番星』|プリマステラ}が生まれた……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサーとしての私は、\n今日の結果に満足しているの。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "けれどっ！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "誇りも矜持も投げうって、\n無様に抗えと叫んでいるわ！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ファンと歩んできた十余年の日々が！\nアイドル・十王星南の残り火が！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "だからあなたの誘いに乗ったのよ――\nプロデューサー！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……見ての通りです、咲季さん。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "手負いの王者こそが、\n我々の同盟者に相応しい。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……そのようね。なんだか不思議……\n他人の気がしないわ。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私もよ。佑芽のプロデュース、\n今後も全力で取り組むけれど。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "アイドルとしての十王星南は、\nしばし……あなたと共に在る。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いいわ……手を組みましょう――"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "――勝つために！"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あぁ、暑苦しい。\n苦手なのよね、こういうの。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "賀陽さん……いいえ、燐羽。あなたも\n付き合ってくれるのでしょう？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "妹なら、お姉ちゃんの言うことは\n聞くものよ？"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "――ほんっと、苦手♡"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "最初からそのつもりできたんだけど？"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "一緒に佑芽を、泣かせちゃいましょう。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ありがとう……\nよろしく、燐羽、星南会長。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "星南でいいわ。燐羽もよ。\n私たち、対等な同盟者でしょう？"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "そ。なら、\nそう呼ばせてもらうわ――星南。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサーも、構わないわね？"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "かしこまりました、\n《《星南》》さん、《《燐羽》》さん。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さて……具体的な話をする前に、\nどなたか同盟結成の音頭を\nとっていただけますか。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "星南、お願いしてもいいかしら？"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ。フフ……砕けた星が集まって、\n悪だくみだなんて……奇妙な状況。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "これより――\nプロジェクト{『星屑』|スターダスト}を発動するわ！"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "我々の目的は、個々のさらなる成長！\n見失った輝きの奪還！！　そして――"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――打倒{『一番星』|プリマステラ}！！！！！！"
+    },
+    {
+      "index": 87,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

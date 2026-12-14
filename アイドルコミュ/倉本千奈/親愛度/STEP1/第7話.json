@@ -1,0 +1,521 @@
+{
+  "session": "bsauto_china_7",
+  "share_id": "china_7",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:53.487488+00:00",
+  "line_count": 85,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "千奈ちゃ〜ん！　雑誌見たよ！\n初星学園の特集記事！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "花海さん。わたくしたちの記事を\n読んでくださいましたのねっ！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うんっ、お姉ちゃんの写真が\n載ってるみたいだから、それで……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "期待の新入生を写真付きで\n紹介するという企画でしたのよ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（お爺様が喜んでくださったのは\nよかったのですが……）",
+      "inner_voice": true
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "他の優秀な方々と比べ、わたくし\nだけ浮いていて恥ずかしいですわ……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そんなことないよ。\n千奈ちゃんの表紙、すっごく可愛い！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ええええぇっ？？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "なななな、なんでわたくしが\n表紙になっていますの！？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "特集されている生徒の中で、\n一番の雑魚アイドルですのにっ！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "これでは本当に……\n期待の新アイドルみたいですわ！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたのプロデューサーが\n持ち込んだ企画だからでしょ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あ、あなたは……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "倉本家の力を使って、\n上手くやったみたいだけどさ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "実力が伴ってないのに評価されて、\n恥ずかしくないの？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……うぐぅっ！？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（篠澤さぁん！？　この方、\n本当に親切なんですの！？）",
+      "inner_voice": true
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（この方……この方……っ）"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（ものすっご〜くイジワルですわぁ！）",
+      "inner_voice": true
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "手毬ちゃん、クラスが違うのに\nなんでいつも絡んでくるの？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "千奈ちゃんのこと好きなの？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "は？　落ちこぼれが目障りだから、\n嫌味を言いにきただけ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "確かに……深いわけが\nあったとはいえ……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "他の皆様を差し置いて、わたくしが、\nさも実力者であるかのように目立つのは、"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "よくないことだと思いますわ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "同じ記事に掲載されたあなたが\nお怒りになるのは、当然のことですわ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――――良い表紙だね、これ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "へっ？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私よりも良い仕事をしたアイドルに、\n『私よりも目立つな』って――"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そんな恥ずかしいこと、\n言うわけない。バカにしないで。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……手毬ちゃん。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "アイドルって、目立った分だけ\n悪意を向けられるものだよ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "特に、誰かさんみたいに\n弱点だらけのアイドルは。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ほ、褒めたり貶したり……\n結局なにが言いたいんですのっ？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "早く実力付けろ。\nできないならやめろ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "嫌でしょ？　ずっと周りに\n迷惑を掛け続けるの。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "………そんなの、わかってますわ。"
+    },
+    {
+      "index": 38,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生、大事なお話がありますわ！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしを、{選抜試験|セレクション}に\n参加させてくださいませ！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "理由はなんでしょうか？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "H.I.Fに参加し、先生の解雇を防ぐ\n最後のチャンスだからですわ！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "無謀な挑戦を\n許可することはできません。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さんがステージに立つのは、\nまだ早い。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うぅっ……！？\nわ、わかってはいるのです……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしの成長が、他の皆様\nよりもずっと……遅れていると。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "着実に成長していますよ。\n焦る必要はありません。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "焦りますわ……だって、\nこのままでは先生が……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大丈夫。H.I.Fに参加せずとも、\nなんとかしてみせますよ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "お爺様を納得させるのは……\nきっと、とても難しいですわ。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それに……今回の特集記事で、\nわたくしが大きく目立ったことで……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "批判が出ていますわ。実力のない者を\n過剰に優遇していると。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それはおかしいですね。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうならないよう、\nプロデュースしたはずですが。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしを責めてくださったのは、\n親切なおひとりだけでしたわ。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "学内外で批判を受けているのは、\nわたくしではなく………………"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……先生なのです。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは仕方がありません。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "批判の矢面に立つのも、\nプロデューサーの職務です。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "仕方なくありませんわ！！！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ぐすっ……わたくしのせいで、\n先生が悪く言われるなんて……っ。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "悔しいですわ……！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、一刻も早く\n実力を付けて……"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生を悪く言う人たちを\n見返したいのです。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "どうかご指導くださいませっ！"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それなら、なおさら\n焦ってはいけませんよ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "無理せず、怪我無く、着実に。\nマイペースで進みましょう。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もお〜〜っ、先生はいつも悠長ですわ。\nわたくしが早く成長しなければ、"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生はクビになってしまいますのよ？\n危機感を持って欲しいですわ。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ご安心を。繰り返しますが……"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたを立派なアイドルに育てるまで、\nクビになるつもりはありません。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そこまでおっしゃるなら……\n……信じますわ、先生。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よろしい。では……倉本さんの\n心配を払拭するためにも、"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "リクエストの期限に合わせて、\n行動を起こしましょう。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そ、それはいったい、\nどんなものですの！？"
+    },
+    {
+      "index": 76,
+      "type": "choice",
+      "text": "倉本さんのファーストライブです"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふぁぁぁ……わたくしの！\nファーストライブ！！！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ついにですのねっ！！"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まだだいぶ先の話ですが……\nそれまでに仕上げましょう。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本千奈を、立派なアイドルに！"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！\nお任せくださいませ、先生！！"
+    },
+    {
+      "index": 82,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次の目標はライブ……\nもっともっと一緒に頑張ろう。"
+    },
+    {
+      "index": 85,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

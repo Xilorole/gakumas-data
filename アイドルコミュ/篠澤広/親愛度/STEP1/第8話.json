@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T17:36:31.120317+00:00",
+  "exported_at": "2026-12-14T05:53:49.766603+00:00",
   "line_count": 82,
-  "needs_review": 4,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -28,15 +28,13 @@
       "index": 4,
       "type": "dialogue",
       "speaker": "広",
-      "text": "生のライブ、はじめて観た。",
-      "needs_review": true
+      "text": "生のライブ、はじめて観た。"
     },
     {
       "index": 5,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "……アイドルの卵として、\nあるまじき台詞ですね。",
-      "needs_review": true
+      "text": "……アイドルの卵として、\nあるまじき台詞ですね。"
     },
     {
       "index": 6,
@@ -60,8 +58,7 @@
       "index": 9,
       "type": "dialogue",
       "speaker": "広",
-      "text": "そう。だから、やっと、観られた。\nすぐ、間近で……ふふ。",
-      "needs_review": true
+      "text": "そう。だから、やっと、観られた。\nすぐ、間近で……ふふ。"
     },
     {
       "index": 10,
@@ -73,8 +70,7 @@
       "index": 11,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "今日は、レッスンの一環として、\n花海さんのライブを観たわけですが。",
-      "needs_review": true
+      "text": "今日は、レッスンの一環として、\n花海さんのライブを観たわけですが。"
     },
     {
       "index": 12,

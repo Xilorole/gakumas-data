@@ -1,0 +1,465 @@
+{
+  "session": "bsauto_misuzu_28",
+  "share_id": "misuzu_28",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:27.306913+00:00",
+  "line_count": 76,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ごきげんよう、プロデューサー。\nいいお昼寝日和ですね。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ごきげんよう、秦谷さん。\nもうすこしだけ起きていてください。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『H.I.F』に向けたミーティングを\nしましょう。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……心躍る提案。\nさっそくお茶をいれますね。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃんの大好きな\nおまんじゅうもありますよ。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いらない。いま大事な時期だし。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……月村さん。ミーティングの前に、\n大切な話があります。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "なに？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたをプロデュースするのは、\nあくまで一時的なもの。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺の担当アイドルは、\n秦谷美鈴ただひとりです。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ひどいこと言うね。\nアイドルに対して。\n『あなたはついでだ』なんて。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ひどくて結構。俺は、秦谷さんを\nトップアイドルにすることしか\n考えていない。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの面倒を見ているのは、\n万全の月村手毬が秦谷美鈴に\n必要だからです。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……まあ、困ったひと。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "聞きましたか……まりちゃん。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサーは、わたしのことが……\nこんなに……大好きなんです。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "はいはい。耳にタコができるって。\nふたりして重いな。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いいよ、それで。私も自分のために、\nあなたを利用させてもらうから。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "お互い様だね。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、あらためてミーティングを。\n夏の『H.I.F』は、\n十王星南さんが3連覇。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまやトップアイドルと呼ばれている\n彼女を超えなければ……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "{『一番星』|プリマステラ}にはなれません。\nふふ、お邪魔な先輩ですね。\nさあ、どうしてあげましょうか。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "勝てばいいだけでしょ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私たちは、地獄の特訓を乗り越えて、\n大きく成長したんだ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "負けるつもりはないよ。\nたとえトップアイドルが相手でも。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "同じ気持ちです。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー、さっそくミーティング\nが終わってしまいそうですよ？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "お昼寝タイムにしましょうか。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あとすこしだけ待ってください。\n今後の方針についてお伝えします。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そうはいっても……{『選抜試験』|セレクション}で\n勝ち、本戦で勝つ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "他になにかありますか？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あったとして、果たしてわたしが\nやりたがるでしょうか……？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さんと話していると、\n強く実感しますよ……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まがりなりにも、このひとを\nプロデュースできている俺は、\nすごいやつだと。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "たくさん褒めてあげますね。\nえらい、えらい。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ありがとうございます。\n話を戻しますが、"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『H.I.F』本戦まで時間があります。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ええ、二兎を追うには足りず……\n漫然と過ごすには長い。絶妙な期間。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "で？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夏の『H.I.F』で敗退した秦谷美鈴と\n月村手毬は、十王星南に及ばない――"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "世間にそう思われているのが、\n我慢ならないんです。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いますぐにでも下馬評をひっくり返して\nやりたいと思いませんか？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ…………"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "美鈴みたいなこと言ってる……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ふん……つまり、今後の方針って。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "一言でいうと、こういうことですか？\n十王星南に――"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "――――『早く復讐しましょう』。"
+    },
+    {
+      "index": 48,
+      "type": "choice",
+      "text": "その通りです"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうやら我々の心は、\n通じ合っているようですね。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "では、復讐はするとして。\n具体的にどうしましょうか。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "トップアイドルになった十王会長と、\n直接対決する機会があるかな？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あったとして。\n『H.I.F』という大舞台で、\n全校生徒の前で打ち負かす以上に、"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "スッキリする復讐には\nならないと思います。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "復讐を二段構えにしましょう。\n第2弾を『H.I.F』での勝利とします。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "第1弾は？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南がトップアイドルと\n呼ばれるようになったきっかけを、\n思い出してください。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "星南会長は、伝説のアイドルたちとの\n共演で実力を世界に示し、トップ\nアイドルと呼ばれるようになりました。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "同じことをします。"
+    },
+    {
+      "index": 59,
+      "type": "choice",
+      "text": "トップアイドルになってください"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南と肩書きで並ぶ。それをもって\n復讐の第1弾とする。いかがですか？"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "素敵な方針ですね――……"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "お断りします。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "え……？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしはあなたに誓ったんです。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いまやトップアイドルの称号となった\n{『一番星』|プリマステラ}を捧げると。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "秦谷美鈴をトップアイドルにする\nという、あなたの夢を叶えると。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それなら……『H.I.F』の大舞台で、\n一度に叶えなければ。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そのほうが……ロマンチックです。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "…………………………秦谷さん。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それに……そのやり方では、きっと……"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "トップアイドルにはなれません。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "よく言ったね、美鈴。\n私もそう思う。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そういうわけだから、プロデューサー。\nプランの練り直しをよろしく。\n――美鈴のために。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……………………かしこまりました！\n一度持ち帰らせていただきます！"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしのために……\nたくさん悩んでくださいね。"
+    },
+    {
+      "index": 76,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

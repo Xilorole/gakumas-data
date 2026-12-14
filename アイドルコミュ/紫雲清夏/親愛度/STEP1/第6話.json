@@ -1,0 +1,528 @@
+{
+  "session": "bsauto_sumika_6",
+  "share_id": "sumika_6",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:07.738857+00:00",
+  "line_count": 87,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さて、今日から本格的に\n個人レッスンを開始するつもりです。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "はいはーい！\nよろしくね、Pっち。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……でも、今日は何する予定なの？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ダンス以外のレッスンは\nきっちりこなしていると思うので、"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やはりダンスのトラウマ克服に\n挑戦してみようかな、と。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "や、やっぱりそうなるよね……\nちょっと気が重いな〜。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも頑張る！\nPっちが一緒なら、大丈夫かも。"
+    },
+    {
+      "index": 8,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うっ……！？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さん！？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ひっ……！？\nはぁ、はぁ、はぁっ……！？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大丈夫ですか？\nゆっくりと、呼吸を落ち着けて。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "はぁ、はぁ……\nゴ、ゴメン、ちょっと気分が……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一度休憩しましょう。\n水を持ってきます。"
+    },
+    {
+      "index": 15,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ありがと、Pっち。\nでも大丈夫。もう落ち着いたから。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やはり、全力で跳んだり、\n膝を使うことがトリガーですかね。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん。踏ん張ったりする時も、\nぞわっとする感じがある。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "何度かそういう感覚があると、\nだんだん気持ち悪くなっちゃうんだ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なるほど。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、もう大丈夫。\nさっ、練習再開しよ、Pっち！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本当に大丈夫ですか？\n無理はしない方がいいと思います。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "こうなることは分かってたからさ。\nそれでも、頑張らないと駄目じゃん？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "闇雲にレッスンするよりは、\n対策を考えながら慎重にやりましょう。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "気分や体調が悪くなったら、\nすぐに言ってください。\n清夏さんの心と体が最優先ですから。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そだね。\n分かった。Pっちの言う通りにする。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それではレッスン再開しましょう。\n先ほどの曲を、頭から――"
+    },
+    {
+      "index": 28,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うわ、もう窓の外まっくら。\nだいぶ遅くなっちゃったねー。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですね。\n流石に、熱中しすぎましたか。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしが何度も、もうちょっとって\n言ったからだ！　ゴメンゴメン。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やる気があるのは良いことですよ。\n決して、楽しいレッスンではないのに。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そりゃ辛いけどさ〜、\nやっぱ向き合わないと、解決しないし。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、結局なーんも成果なかったね。\nそう簡単にはいかないな〜。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんがずっと悩んできたことを、\n一日で解決できるとは思ってません。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "メンタルトレーナーにも相談します。\nじっくり取り組んでいきましょう。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あんまり気は進まないけど、\nなんでもやってみるしかないよね〜。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……てか、あれ？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あそこのレッスン室の灯り、\nまだついてるね？　消し忘れ？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……いえ、まだ人がいるようです。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ウッソ、こんな時間に？\n……ってあたしが言うのもなんだけど。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ちょっと確認してみましょうか。"
+    },
+    {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あれは……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤ、こんな時間まで……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もし毎日この時間までやっているなら、\n流石にオーバーワークです。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "流石に、止めた方がいいかな？\nだいぶ疲れてるみたいだし……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はぁ、はぁ……は……。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤ！？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……あれ、清夏ちゃん？\nどうして、こんな時間まで……。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それはあたしの台詞だよ！\n大丈夫！？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ちょっと休めば、平気だよ。\n心配してくれて、ありがとう。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "休めばって……まだ練習するの？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――アイドルになるんだ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "…………っ！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしには才能がないから、\nみんなの倍、3倍、練習しないと、\n追い付けないんだ。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どうして、そこまで頑張れるの？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "アイドルになりたいから。\nなるって、自分でそう決めたから……。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それに、清夏ちゃんと約束したから。\n一緒にステージに立つって。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤ……\nちゃんと覚えててくれたんだ？"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "忘れるわけないよ。\n清夏ちゃんとの大切な約束だもん。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……よかった。\n清夏ちゃんも決めたんだね。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "アイドル、諦めないって。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "な、なんでわかったの？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "前までと、雰囲気が違うから。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "優しそうな人だね。\n清夏ちゃんが心を許したのも分かるな。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "別に、心は許してないってば！\nちょっと手伝ってもらってるだけ！"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{producer}と申します。\n清夏さんのプロデューサーです。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ、葛城リーリヤです……。\n清夏ちゃんを、よろしくお願いします。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ちょっとリーリヤ、あたしの保護者\nみたいな挨拶しないでよ〜。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ふふ、心配してたから。\nよかったなって、思ったんだ。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夜も遅いし、そろそろ帰りましょう。\n練習はここまで、です。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ……分かり、ました。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "体を休めるのも大切だもんね。\n一緒に帰ろ？　リーリヤ。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺は戸締りをしていきますから。\n先に帰っていいですよ。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "やった♪\nさっすがPっち、気が利く！"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ、ありがとうございます。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "じゃあPっち、また明日ね！"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ、また明日。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……てか、心配してたの？"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "当たり前だよ。\n急に諦めるなんて、おかしいもん。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ゴ、ゴメン……\nでも、リーリヤは無理しすぎだって――"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……もう大丈夫そうですね）"
+    },
+    {
+      "index": 84,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "少しずつ、清夏さんの憂いはなくなって\nいるはず……注意しつつ見守ろう。"
+    },
+    {
+      "index": 87,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

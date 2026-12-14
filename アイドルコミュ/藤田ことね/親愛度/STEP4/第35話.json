@@ -1,0 +1,502 @@
+{
+  "session": "bsauto_kotone_35",
+  "share_id": "kotone_35",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:01.409855+00:00",
+  "line_count": 82,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お待たせしました、プロデューサー！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "藤田ことね、準備完了ですッ♪"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "待ちわびました。\n今日も宇宙一可愛いですね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ありがとうございま〜すッ♡"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "さあ、出番までパワーを\nさらにチャージしていきますよ〜〜〜。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうぞ。準備中、\n預かっていたスマートフォンです。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "やたっ、よーしエゴサエゴサ……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ハハ……人生の大一番が\n迫っているのに、直前の行動が《《それ》》で、\n本当にいいんですか？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もっちろん♪\nコレがいーんですよぉ〜。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あぁ〜ファンの投稿が、あたしの\n自尊心をくすぐってくれるぅ〜♪"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ファンクラブのひとたち\n極秘応援プロジェクトって、\nなにしてくれるつもりなの〜？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おっ、こちらは『舞道場』からファンに\nなってくれたひとなんですネ。\nこれから末永くよろしくっ！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "マジっ、配信で応援してくれるんすか。\nめっちゃガンバるよぉ〜〜♡\n期待してて〜〜♡"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おっと〜、このアカウントは、\nはじめて見るなぁ〜。ふむふむ……\nうおっ、会場に来てくれてるんだ！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "十王星南の4連覇に超期待かぁ〜、\nん〜〜、気持ちわかるぅ〜〜〜〜！\n見たいよねぇ〜〜〜〜〜！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "こっちは咲季のファン！\nうひゃ〜お言葉つえ〜〜〜！　しかも\nアイコンが『SyngUp!』ぅ〜〜！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "見るべきではない投稿を\n見ていませんか？\n本当に大丈夫ですか？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "心配しすぎですってぇ〜。そりゃまぁ、\nあたしにとって都合のいい\n内容ばっかじゃないですけど。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いまこのタイミングで、\nあたしのエゴサにひっかかるのって。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "みんな『H.I.F』を、\n待ってたひとたちですから。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ステージへの期待と、大好きな\nアイドルへの想いが伝わってきて……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "熱、もらえるんです。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……もちろん、藤田ことねファンの\nお言葉が一番嬉しいですケド。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "誰のファンでもいいんです。\n会場まで足を運んで、\n耳を傾けてくれるなら。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "モニターの向こう側で、\n観ていてくれるなら。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのパフォーマンスで、\nみんなの心を沸かせてみせます。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "今日が終わったとき、最高の一日\nだったって笑えるように。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "…………では。\nエゴサをしながらで構いません。\n聞いてください。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これから歌う自由曲についてです。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "藤田ことねを億万長者にするための曲、\nですよねっ＄"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの楽曲は、藤田ことねの『エゴ』と\n『好き』が詰まった歌。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "人から好かれるほどに魅力を増す\nアイドルが、ストレートに好意を伝え、"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ライブの真っ最中に、\n全観客から好意を徴収しようという、"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田ことねらしい、\n可愛くて、あざとくて、\nちょっぴりあさましい楽曲です。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あさましくて結構！\nなんたって欲深い\nあたしの曲なんですから！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なりふり構わず愛をチャージして、\n皆さんに倍返ししてぇ〜〜〜〜〜！！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もっともっとも〜っとあたしを\n好きになってもらうんです！\nイベントそのものを盛り上げるんです！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "会場全員！　配信含めた全世界！\n家族も友達もライバルもファンも\nアンチもエラい審査員の方々だってぇ！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "しゅきしゅきコールさせてやります！！"
+    },
+    {
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことねの脳内イメージ",
+      "text": "自己肯定感爆上げちゅ〜↑↑\nお願いっ！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ファンたち",
+      "text": "しゅきっしゅきっ　しゅきしゅきっ♡"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことねの脳内イメージ",
+      "text": "ちょうだい♪"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ライバルたち",
+      "text": "しゅきっしゅきっ　しゅきしゅきっ♡"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことねの脳内イメージ",
+      "text": "もっと〜♪"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "アンチ？の方々",
+      "text": "しゅきっしゅきっ\nしゅきしゅきっ！！！！！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことねの脳内イメージ",
+      "text": "足りな〜い！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "偉いひとたち",
+      "text": "しゅきしゅきだいしゅき〜っ！！！！！"
+    },
+    {
+      "index": 49,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ッア〜〜〜〜想像するだけで\nたかまっていくぅ〜〜〜♡"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あっはっはっは……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "な、なんですか〜、急に笑ってぇ〜。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（笑わずにはいられない……\nあの日、夢見たアイドルが\n目の前にいるのだから）"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その光景を実現させるために……\n最後の仕上げをしましょうか。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えっ？　あっ――――"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央先輩！　莉波先輩！　それにっ……\nリーリヤちゃん……清夏……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクたちだけじゃないよ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "藤田ことね応援団！　《《全員》》からの\nメッセージを伝えるね……！"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "せーのっ！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "応援団",
+      "text": "ことねちゃん！　だ〜い好きっ♡"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "………………あはっ♪"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もしかして……全員って……\nファンクラブの会員全員？　ほんとに？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ほんとにほんと。\nたったいま録音してきたやつ。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南先輩の声も入ってなかった？\n敵なんですケド？？？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ハハハ……さっそくばれてる……"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ってか、なんかスゴいひとたちの声\n混ざってなかった！？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "どうしても一緒にやりたいって\nおっしゃって……"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――みんなの気持ち、伝わった？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……はい。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――コンディションは万全かい？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "これ以上なんて……あり得ないです。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "なら、私たちの仕事はこれでおしまい。\nここからは、ライバル同士だよ。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央先輩！　莉波先輩！\nあらためて……\nありがとうございました！！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "どういたしまして。\nその笑顔が、なによりの報酬さ。\nお互い全力を尽くそう。",
+      "in_flashback": true
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいッ！"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサー！"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしを送り出す、ダメ押しの一言！\nお願いします！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さん――"
+    },
+    {
+      "index": 79,
+      "type": "choice",
+      "text": "大好き！"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うぉぉ〜〜〜〜しっ！"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしたちの宝物、とってきますネ♡",
+      "inner_voice": true
+    },
+    {
+      "index": 82,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

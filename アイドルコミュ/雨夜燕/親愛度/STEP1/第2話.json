@@ -1,0 +1,488 @@
+{
+  "session": "bsauto_tsubame_2",
+  "share_id": "tsubame_2",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:11.445550+00:00",
+  "line_count": 80,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――秦谷、無断欠席はやめろ。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふあぁ……はい。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あくびをするな！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "今日の提出物なら、佑芽さんに\n預けておいたはずですが……？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そういう問題ではない！\n生徒会は、常に模範となれる行動を――"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――む、貴様か。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "少し待っていろ。\n生徒会の仕事が残っている。"
+    },
+    {
+      "index": 9,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ふぅ……少し休憩を入れるか。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れ様です、雨夜さん。\nさっそくですが、質問です。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんのレッスンメニュー、\n十王さんと同じですよね？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ほう、よく分かったな。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも、量は十王さんよりも多い。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "その通りだ。\n練習量で負けるわけにはいかん。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "何か意見があるのか？\n一応はプロデューサーだ、聞いてやる。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、レッスンメニューを\n変えましょうか。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……ほう、なぜだ？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "効率が悪いからです。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "これは、あの十王星南がやっている\nレッスンメニューだぞ！？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王さんのレッスンが雨夜さんにも\n最適とは限らないでしょう。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だが、成長は感じている！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "意味がないとは言ってませんよ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも今は、雨夜さんの短所を潰し、\n長所を伸ばすレッスンが必要です。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……当然、用意しているんだろうな？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。\nトレーナー陣に協力してもらいました。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フン……とりあえず、見せてみろ。"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れ様です、雨夜さん。\n新メニューはどうですか？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "率直に言って、期待外れだ。\nこんなレッスンでは成長できん！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "明日は元のレッスンに戻すぞ。\n貴様の意見を受け付ける気はない。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "負ける言い訳を作りたいだけなら、\nそれでも構いませんが。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "言い訳……だと！？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『私は十王星南よりも頑張っている』\n『それで負けるなら、仕方ない』"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "失礼ながら、あのレッスンメニューは\nそう言っているように見えてしまう。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ふ、ふざけるなァ！\nそんな意図はないッ！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私は……星南を超えるために\nレッスンをしている！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だったら、元のメニューに\nこだわる理由はないでしょう？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんが懸念しているのは\n各レッスンの量だと思いますが、"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あえて減らしました。\n漫然とこなすだけでは効果が薄いので。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "き、貴様……この私に対して、\nレッスンの質が低いと言いたいのか？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "端的に言えば。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そうか。\n歯を食いしばれ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その握り拳をしまってください。\n事件になってしまいます。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ならば、納得のいく説明をしろ！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私のプライドを傷つけた以上、\n相応の覚悟を持って話せ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、まずお聞きしますが、\n雨夜さんの目標はなんですか？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "十王星南に勝つことだ。\n今更答えるまでもない。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それなら『十王星南を超える自分』を\nちゃんとイメージできていますよね？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "せ、星南を超える自分……？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのイメージがなければ、強化すべき\n部分も分からないと思いますよ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そんなもの、\n簡単に分かれば苦労はせん！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そもそも雨夜さんは、どういう\nアイドルを目指しているんですか？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "む…………"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すぐに出てこないということは、\n模索しているんですか？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そ、そうだ！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんは3年生ですよ。\nのんびりしている時間はありません。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自分の目的地が分かってないから、\n漫然としたレッスンだと言ったんです。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ぐぬぬぬぬぅ〜〜〜！！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（少し言い過ぎたか……？）"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "…………貴様の言う通りだ。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "自分に腹が立つ！\nなんという怠慢だ、雨夜燕！"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様もそう思うだろう！？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ええと、はい？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様に言われたくはない！"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私はずっと『学園No.2』だ。\nそれ相応の実力を自負している。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……………………"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南以外のアイドルに負ける気はせん。\n……だが、星南に勝ったことはない。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（きっと……雨夜さんにとって、\n十王さんの背中は遠すぎるのだろう）"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……貴様にはイメージできるんだな？"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あの十王星南を、超えるアイドルを。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "《《だから》》、あなたに声をかけました。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……フン。\n貴様の意見など、参考にならん。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だがまあ……少しだけなら、\n聞いてやらんでもない。"
+    },
+    {
+      "index": 77,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "実力は流石の一言だが……\nこれは、相当根深い問題だな。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんのプライドと、\nどう向き合うべきか。"
+    },
+    {
+      "index": 81,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

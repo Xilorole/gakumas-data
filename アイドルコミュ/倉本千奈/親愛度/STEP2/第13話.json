@@ -1,0 +1,351 @@
+{
+  "session": "bsauto_china_13",
+  "share_id": "china_13",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:46.104663+00:00",
+  "line_count": 57,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生！　先生っ！\n聞いてくださいませ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、篠澤さんと\nライバル同士になったのです！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは……花海咲季さんと、\n花海佑芽さんの姉妹のような？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　『N.I.A』ランキングを\n見せあいっこしているのですが――"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、いまもちょっぴり\n負けていますわ！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ランキングを競うのは、\nあくまで前哨戦ですよ。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本番は『N.I.A』最終日を飾る\n公開オーディション――"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "『FINALE』ですわね！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生！　わたくし、\nなんとしても出場したいですわ！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はっ！　せ、先生？\n……どうして涙ぐんでいますの？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "改めて……倉本さんの成長を\n実感していました。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "大げさですわ……わたくし、\n自分を卑下するのはやめたのです。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "応援してくださるファンの皆さまや、\n先生に、失礼ですもの。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "胸を張って『FINALE』での\n優勝ライブを目指しますわ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですから……教えてくださいませ。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしのライバルとなりうる\nアイドルたちのことを。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "現時点で参加表明をしているアイドルの\n中で、倉本さんが気にするべきは……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まずは……人気急上昇中の\nダークホース、篠澤広さん。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしのライバルですわっ！\nわたくしと同等の実力者なのです！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "篠澤さんについては、我々で\n育ててしまったような部分もあり……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "内心複雑です。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしも最近……\n複雑な気持ちですの。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おや、お互いに良い影響を与え合う\n関係を喜んでいたのでは？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "心から喜んでおりますわ。\nですけれど……先日……"
+    },
+    {
+      "index": 25,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈のプロデューサー……いいね。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うふふ……そうでしょう？\n自慢の先生ですわ！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "いい目をしている……好き、かも。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えぇえぇ！？　なっ、なっ、なっ……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしもプロデュースして欲しい。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "だっ、だめですわ！\nたとえ篠澤さんの頼みでもっ！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "いまの状況、ほとんどプロデュースして\nもらってるようなもの。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そっ、それはそうかもしれません\nけれど……せっ……せっ……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生は誰にもあげませんわ〜〜〜〜〜！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……千奈がこんなにむきに\nなってるの、はじめてみた。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ……ごめん、ね。"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先日？　篠澤さんと、\nなにかあったんですか？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ひ、秘密ですわ！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "どうか！　お気になさらず！\nお話の続きを！　先生！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では……今大会のダークホース、\n篠澤広さんですが。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女の神々しいライブは、観る者を\n熱烈な信奉者へと変えてしまいます。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わかりますわぁ……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "歌っているときの篠澤さんは……\n女神様みたいに綺麗ですもの。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うふふっ――強敵！　ですわね！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生、他にはどんな方が\nいらっしゃるのでしょう？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "他の学園のアイドルについても、\n教えていただきたいですわ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これを。他校の調査レポートです。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ぶ、分厚いですわぁ……わたくし、\nこういったものは読むのが苦手で……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、口頭で軽く説明しましょう。\nそうですね……直近で注意すべきは……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "比較的倉本さんと実力が近い……\n極月学園の藍井撫子さん。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "名家の令嬢でありながら\nアイドル活動をしているそうです。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まぁっ、わたくしとよく似た経歴。\n藍井さん……はて……？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "聞き覚えがあるような、\nないような……？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "『N.I.A』に挑む日々の中で、\nお会いすることがあったなら……"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ぜひ、お友達になりたいですわ！"
+    },
+    {
+      "index": 57,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

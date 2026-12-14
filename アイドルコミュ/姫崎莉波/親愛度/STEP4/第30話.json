@@ -1,0 +1,542 @@
+{
+  "session": "bsauto_rinami_30",
+  "share_id": "rinami_30",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:37.446311+00:00",
+  "line_count": 89,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "莉波、『{選抜試験|セレクション}』お疲れ様。\n素敵なステージだったよ。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがとう。麻央の応援の声、\nちゃんと届いてたよ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私も、麻央の応援に行くときは、\nファンTシャツ着ていくね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "次はボクと同じグループで、\n当たるかもしれないね。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あ、そっか……\nその可能性もあるんだよね……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そのときは、真っ向勝負だよ、莉波。"
+    },
+    {
+      "index": 7,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……はぁ、はぁ……どうかな？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "うん、いいね。\n表現力がすごく増してる。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ほんと？　えへへ……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "細かいとこだけど、指先はもっと、\n大胆に動かしてもいいと思う。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。指先は大胆に……\nほかには？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あとは、うーん。そうだな……\nギャップを意識してみるのはどう？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "例えば、ボクがステージで、\n急にキュートなファンサをしたら、"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ちょっと、ドキッとするだろ？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん、する！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キャラメルに塩、コーヒーにお砂糖。\nそんな意外性を出してみたら、"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ステージを観ている人に、\n強い印象を残せるんじゃないかな。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "たとえば、お姉さんの中に、\n妹っぽい振り付けを入れてみる……？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "『お兄ちゃん大好き音頭』の\n振り付けを参考にするとか……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ええっと……\nひとまず、休憩しようか。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "レッスンのしすぎは、\n怪我のもとだからね。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……麻央？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "んー……ひんやりして気持ちいい。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふふ、麻央、アザラシみたい。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "水族館のアザッシー先輩だよ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……結構、久しぶりだよね。\n麻央と一緒にレッスンするの。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ん、そうだね。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……キミのプロデューサーに、\nとられてしまったからね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ご、ごめんね〜……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、冗談だよ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ま、なんにせよ、プロデューサーと\n上手くいってるようでよかったよ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "最初は、莉波の弟になろうとする、\n変な人だと思ったし、"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "『お姉さん力強化週間』には、\n本気で戸惑ったけどさ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あはは……あのときは、\n麻央も付き合わせちゃってごめんね。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "いいよ。ボクも莉波の弟になるの、\n結構楽しかったし。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……莉波、変わったよね。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "え？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "前よりもずっと、\n楽しそうにアイドルしてるよ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……2年生の時はね、\n正直、アイドル辞めちゃおうって、\n思ったときもあったよ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "なにをしても、上手くいかなくて。\n全部空回りしちゃってて――"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "レッスンが辛くて。\nみんなの背中を\n追いかけるのが苦しくて。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "なんのために……って、\n思ったこともあった。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でもね――"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "アイドルを辞めなかったのは、\n麻央が隣にいてくれたからだよ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "莉波……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あっという間だったなぁ、\n初星の3年間。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "うん。本当に。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "覚えてる？　入学して、\n初めてのアイドルの授業。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ああ。同級生のはずの星南に、\n圧倒されて。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "いつか、あの背中に追いつこうって、\nふたりで約束したよね。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ああ。"
+    },
+    {
+      "index": 55,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――ここからだよ。\nあの桜が、また花開く頃には、"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクたちも、お互いに\n花を咲かせていようじゃないか。"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あれから、桜はもう、\n二度も咲いちゃったけど。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "やっと、星南会長と同じ場所に立てる。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央、ありがとう。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――こちらこそ。"
+    },
+    {
+      "index": 63,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（うーん。意外性、かぁ……）",
+      "inner_voice": true
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（私と正反対のアイドルの子に\n教えてもらうのがいいかなぁ……）"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（燕ちゃん、とか……？）",
+      "inner_voice": true
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……あ。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（《《あの人》》なら……！）",
+      "inner_voice": true
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（連絡先交換してくれたし、\nもしかしたら――）",
+      "inner_voice": true
+    },
+    {
+      "index": 70,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "――なるほど。その企画に、\n100プロの協力を得たい、と。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。ぜひ、\nお力をお借りできればと――"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "たしかに、企画が成功すれば、\n多少のメリットはあるか。しかし――"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "学生主催の企画に協力するのは、\nいささか不安だな。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "企画のバリューを上げるため、\n初星以外の学校にも、\n参加していただきます。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "また、SNSでの拡散も――"
+    },
+    {
+      "index": 77,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "……――"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "君の熱意は伝わったよ。\n社内で検討させてもらおう。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありがとうございます。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "100プロのメリットとしては、\nそこまでのものではないが。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "もし将来のトップアイドルを\n発掘できれば、安い投資だ。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "あるいは――\n優秀なプロデューサーに、\n貸しを作っておくのも悪くない、か。"
+    },
+    {
+      "index": 84,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……十王社長。\n噂通り、手強い人だった）"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（――俺は魔法使いじゃない）"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（だけど――）"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（姫崎さんのプロデューサーとして、\nできる限りのことをするだけだ）"
+    },
+    {
+      "index": 89,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T18:06:58.811148+00:00",
+  "exported_at": "2026-12-14T05:54:11.619758+00:00",
   "line_count": 68,
-  "needs_review": 2,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -114,8 +114,7 @@
       "index": 18,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "………………",
-      "needs_review": true
+      "text": "………………"
     },
     {
       "index": 19,
@@ -197,8 +196,7 @@
     {
       "index": 32,
       "type": "dialogue",
-      "text": "（……ベンチで少し休もう）",
-      "needs_review": true
+      "text": "（……ベンチで少し休もう）"
     },
     {
       "index": 33,

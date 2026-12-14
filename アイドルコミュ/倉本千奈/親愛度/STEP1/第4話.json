@@ -1,0 +1,500 @@
+{
+  "session": "bsauto_china_4",
+  "share_id": "china_4",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:52.758021+00:00",
+  "line_count": 81,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（今日一日……\nレッスンを普通にこなすだけ………）"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（それが課題って、\nどういうことなのでしょう……？）"
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（そんなふうに思って\nおりましたが……）",
+      "inner_voice": true
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はぁっ……はぁっ……はぁっ……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "遅れているぞ、倉本！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "は、はいぃぃ〜〜〜〜！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（アイドルのレッスン、\nきつすぎますわぁ〜〜〜〜〜〜！）",
+      "inner_voice": true
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ぜぇ……ぜぇ……ぜぇ……！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（み、皆さん……わたくしを置いて……\nどんどん先に……）",
+      "inner_voice": true
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ひぃ……！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（も、もうダメですわ……\nしんどいですわ……辛いですわぁ……）",
+      "inner_voice": true
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "倉本！　歩くな！　走れ！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はぃぃ〜〜〜〜〜〜！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（アイドルって、アイドルって……）"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（歌って踊る煌びやかなお仕事\nじゃなかったんですのぉ！）",
+      "inner_voice": true
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（今日のレッスン、ず〜〜〜〜っと\n走ってばかりですわぁ！！）",
+      "inner_voice": true
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……だ、だまされた気分ですわ。\nいったい誰ですの……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "軽い気持ちで『アイドルになりたい』\nだなんて言い出したおばかさんは……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしですわぁ〜〜〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "叫ぶ体力があるなら速度を上げろ！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ひぃぃ〜〜〜〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 23,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はぁ……はぁ……はぁ……\nぜーっ、ぜーっ、ぜーっ……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "や、やっとゴールしましたわ……\nさすがは初星学園のレッスン……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そ、想像以上の\nハードトレーニングでしたわ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですがっ！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生〜〜っ！　わたくし、\nなんとかやりとげましたわ！！！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "よし、ウォーミングアップが終わった\nものから、次のレッスンへと進め！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "…………………………えっ？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "どうした倉本。ぼうっとするな。\nレッスンはこれからが本番だぞ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ええぇ……っ？\nそ、そんな……そんな……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "こんなの聞いて\nおりませんわぁ〜〜〜〜〜！？"
+    },
+    {
+      "index": 34,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……………………………………"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うぅ……わたくし……いったい……\nここは……？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "保健室だよ。あなた、倒れたの。\nレッスン中に。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "どなた……ですの？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "教える必要ある？\nどうせすぐやめるやつに。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "なっ……！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "初星学園の新入生は、2種類いる。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "1つは、学園の中等部から\n進学してくる生徒。つまり……"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "3年前から、アイドルとして\nレッスンを受けてきた私たちのこと。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "もう1つは、あなたみたいな\n未経験の素人。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "こ、高等部から入学した生徒はっ！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "アイドルになれないと\nおっしゃいますの？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そこまでは言ってない。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ただ、不利だよね。\n内部進学組よりもずっと……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "たくさんの生徒がやめていく。\nレッスンに付いていけなくて……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私が憧れたアイドル生活は、\nこんなはずじゃなかった、って。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたも、\n同じように思ったんじゃない？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それは…………"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "今日のレッスン。\n最初だから、軽めだったんだ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "最後までこなせなかったのは、\nふたりだけ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "言ってる意味わかる？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ただでさえ大きな差があるのに、\nまともにレッスンもこなせない。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "才能ないってことだよ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ついて来られないなら、\n1秒でも早くやめて。迷惑だから。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あ、あ、あ……"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あんなにひどいことを言われたの、\n生まれて初めてですわ……！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（……でも）",
+      "inner_voice": true
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（なにも……言い返せませんでしたわ）"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "――親切な人だったね。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うひゃあ！？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "し、篠澤さん……？\nいつの間に……？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "さっきから、隣のベッドにいたよ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "篠澤さんも……レッスン中に倒れて？"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "うん。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "あんなに走ったの、\n生まれて初めてだったから。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わかりますわ……心から……\nわかりますわぁ……"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……でも、わかりませんわ。\n……『親切な人だった』とは？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、言葉だけで\n泣かされそうになりましたのよ！？"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "あなたが目を覚ますまで、\nずっと付き添ってくれてた。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしたちのために、\nたくさんヒントをくれた。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……親切。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "………………ふふ。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "本当ですわ。\nとても――親切な方でしたわね。"
+    },
+    {
+      "index": 78,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデュース状況をメモしておこう。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "少しずつだが、\n実力はついてきているようだ。"
+    },
+    {
+      "index": 81,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

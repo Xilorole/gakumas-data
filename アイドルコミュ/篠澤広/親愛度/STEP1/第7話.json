@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T17:37:07.668841+00:00",
+  "exported_at": "2026-12-14T05:53:49.513804+00:00",
   "line_count": 68,
-  "needs_review": 4,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -53,8 +53,7 @@
       "index": 8,
       "type": "dialogue",
       "speaker": "広",
-      "text": "うん、これで5月の{月課|まんすりーみっしょん}を達成。\n……ふう。",
-      "needs_review": true
+      "text": "うん、これで5月の{月課|まんすりーみっしょん}を達成。\n……ふう。"
     },
     {
       "index": 9,
@@ -216,8 +215,7 @@
       "index": 35,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "ままならない状況であがくこと、\n《《そのもの》》が夢だったのだ、と。",
-      "needs_review": true
+      "text": "ままならない状況であがくこと、\n《《そのもの》》が夢だったのだ、と。"
     },
     {
       "index": 36,
@@ -283,8 +281,7 @@
       "index": 46,
       "type": "dialogue",
       "speaker": "広",
-      "text": "{producer}さん。\n怖がる必要はありませんよ。",
-      "needs_review": true
+      "text": "{producer}さん。\n怖がる必要はありませんよ。"
     },
     {
       "index": 47,
@@ -326,8 +323,7 @@
       "index": 53,
       "type": "dialogue",
       "speaker": "広",
-      "text": "だからこそ、わたしは\nアイドルを選んだから。",
-      "needs_review": true
+      "text": "だからこそ、わたしは\nアイドルを選んだのだから。"
     },
     {
       "index": 54,

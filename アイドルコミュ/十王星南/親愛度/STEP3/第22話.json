@@ -1,0 +1,540 @@
+{
+  "session": "bsauto_sena_22",
+  "share_id": "sena_22",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:53.708400+00:00",
+  "line_count": 88,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（さぁ！　担当アイドルの様子を\n視に行きましょう！）",
+      "inner_voice": true
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（フフ……あの子たち、\nしっかりやっているかしら）",
+      "inner_voice": true
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あっ、プロデューサーちゃんだ♪"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "星南お姉さま〜〜♡"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "こら、レッスンに集中なさい。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えへへ、ごめんなさい。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "申し訳ございませぇん。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "まったく……あら、美鈴は？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そこでお昼寝中でっす！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "秦谷さん……『N.I.A』の頃から、\nずーっとお忙しそうでしたので……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "強く起こしにくいんですよ〜。\n……起こすと怒るし。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "美鈴！　起きなさい！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふぁ……まあ、\n疲れているわたしを起こすなんて。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "星南プロデューサーでも……\n許しませんよ？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "休むならベッドできちんと休みなさい。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……いいんですか？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "事情はわかっているわ。美鈴、最近、\nがんばっていたものね。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "おかげさまで……元ユニットメンバー\nたちと、仲直りすることができました。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、夏冬の『H.I.F』を辞退する\n件も、手続きを進めておいたわ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ありがとうございます。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ええぇ〜っ！？　美鈴ちゃん、\n『H.I.F』に参加しないの！？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それは――……"
+    },
+    {
+      "index": 24,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "text": "千奈と佑芽に事情を説明した。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まあ……『SyngUp!』の解散ライブに\n専念を……"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そういうことならしょうがない。\n美鈴ちゃんたちのライブ、\n楽しみにしてるね！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい……ご期待ください。でも、\nそれはこちらの台詞でもありますよ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "おふたりとも……夏の『H.I.F』に、\n出るのでしょう？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うんっ！　{選抜試験|セレクション}に合格できたから。\n千奈ちゃんは？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "{選抜試験|セレクション}……受けておりませんわ！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あっ……き、きっとプロデューサー\nちゃんがなんとかしてくれてますよね！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……千奈、その件だけれど。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたも出られるわ、\n夏の『H.I.F』に。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "本当ですのっ！？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、あなたの人気と実績を考えれば\n妥当な結果よ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "『N.I.A』で大活躍したもんね！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "テレビタレントとしては、もう星南\nプロデューサー以上の知名度ですしね。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "大会を盛り上げたいのなら、学園側が\n倉本千奈を選抜しない理由なんて、\nありません。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そういうわけだから、ふたりとも、\n気を引き締め直しなさい。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "はいッ！！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "千奈と佑芽は、\n夏の『H.I.F』に向けた最終調整。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "美鈴は『SyngUp!』の解散ライブに\n向けてプロデュースを進めていくわ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "では……次のミーティングに仲間たちを\n連れてきますね。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "うっ…………そう、なる、のよね。\nまさか私が……『SyngUp!』を……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "一時的にとはいえ……\n担当することになるなんて。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "信じています。\n必ずやり遂げてくださると。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……がんばるわ！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ふー……賀陽さんについては、\n十王社長とも話をしないといけない……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（――『SyngUp!』の諸々は、\nあとで先輩と一緒に悩むとして）"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "千奈、『H.I.F』の結果がどうあれ。\nあなたには――"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "次期生徒会長を目指してもらうわ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　お任せくださ――ええぇ！？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "詳細は個人ミーティングで伝えるから。\nそれまでに覚悟を決めておいて頂戴。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ほああああ……\nかっ……かしこまりましたぁ！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "佑芽、あなたは『N.I.A』で……\n花海咲季と勝負した。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はい……！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（あれは、花海佑芽の物語……\nここで多くを語るべきじゃない）",
+      "inner_voice": true
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（だけど……どうしても、\nこれだけは言っておきたいの）",
+      "inner_voice": true
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いい勝負だったわ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "トップアイドル同士のエキシビジョン\nマッチにだって、負けてなかった。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしも！　そう！　思います！！！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あの日のあたしは、アイドルになって\nから一番の……いいえ。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "いままでの人生で！\nナンバーワンの花海佑芽でした！"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……ええ、そうね。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……惜しむらくは、あのとんでもない\n絶好調を、大会の最後まで\n維持できなかったこと。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うぐっ……"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『あの日の佑芽』を、いつでも出せる\nようにならないとね――……さて。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "《《もう一度》》聞きましょう。\nいまの目標は？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしがお姉ちゃんの目標になります。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ちゃんとアイドルになって……\nトップアイドルを、目指します！！"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いい気迫よ。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたの新しい夢……"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "十王星南を倒せば、\n即！　叶っちゃいますね！"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……なんてアイドルへの\nリスペクトがない子。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そう思っていたけれど……\nいまは、もう、そうじゃない。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "すべてわかっていて、わきまえていて。\nそれでもなお大言壮語をするのなら。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私はこう受け取るわ。\n覚悟あっての挑戦だと。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたし、言いましたよ。\nぜんぶ星南先輩にぶつけます！　って。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "みんなだって、きっと同じ気持ちです。\nですから……"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "{『一番星』|プリマステラ}！\n覚悟を決めるのは、そちらですよ！"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ああ……本当に、心強い後輩たち。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "何度だって、\n同じ言葉を繰り返しましょう。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私はあなたたちを、\n全身全霊をもってプロデュースする。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "その上で迎え撃つわ。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "かかっていらっしゃい。\n私の可愛いアイドルたち。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私に勝てば、トップアイドルよ！"
+    },
+    {
+      "index": 88,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}
