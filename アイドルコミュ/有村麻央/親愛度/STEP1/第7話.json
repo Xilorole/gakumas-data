@@ -4,8 +4,8 @@
   "title": null,
   "idol": "mao",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:56:21.629904+00:00",
-  "line_count": 79,
+  "exported_at": "2026-12-14T06:15:03.673072+00:00",
+  "line_count": 81,
   "needs_review": 0,
   "lines": [
     {
@@ -468,18 +468,26 @@
       "text": "……は、はい！"
     },
     {
+      "index": 78,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 79,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "今日のプロデュース状況を\nメモしておこう。",
-      "in_flashback": true
+      "text": "今日のプロデュース状況を\nメモしておこう。"
     },
     {
       "index": 80,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "今の麻央さんなら、きっと\n自分らしさを見つけられるはずだ。",
-      "in_flashback": true
+      "text": "今の麻央さんなら、きっと\n自分らしさを見つけられるはずだ。"
+    },
+    {
+      "index": 81,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

@@ -4,8 +4,8 @@
   "title": null,
   "idol": "kotone",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:56:01.169250+00:00",
-  "line_count": 65,
+  "exported_at": "2026-12-14T06:15:04.176822+00:00",
+  "line_count": 67,
   "needs_review": 0,
   "lines": [
     {
@@ -251,88 +251,81 @@
       "text": "{『一番星』|プリマステラ}になってやるからよぉ！！"
     },
     {
+      "index": 42,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 44,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "ことね。",
-      "in_flashback": true
+      "text": "ことね。"
     },
     {
       "index": 45,
       "type": "dialogue",
       "speaker": "咲季",
-      "text": "おはよう。",
-      "in_flashback": true
+      "text": "おはよう。"
     },
     {
       "index": 46,
       "type": "dialogue",
       "speaker": "ことね",
-      "text": "おう。おはよ、ふたりとも。",
-      "in_flashback": true
+      "text": "おう。おはよ、ふたりとも。"
     },
     {
       "index": 47,
       "type": "dialogue",
       "speaker": "咲季",
-      "text": "――いい顔しているじゃない。\nなにかあった？",
-      "in_flashback": true
+      "text": "――いい顔しているじゃない。\nなにかあった？"
     },
     {
       "index": 48,
       "type": "dialogue",
       "speaker": "ことね",
-      "text": "妹と約束した。\n{『一番星』|プリマステラ}になるとこ見せるって。",
-      "in_flashback": true
+      "text": "妹と約束した。\n{『一番星』|プリマステラ}になるとこ見せるって。"
     },
     {
       "index": 49,
       "type": "dialogue",
       "speaker": "咲季",
-      "text": "そう。じゃあ……いつも以上に……\n素敵なライブが期待できそうね！",
-      "in_flashback": true
+      "text": "そう。じゃあ……いつも以上に……\n素敵なライブが期待できそうね！"
     },
     {
       "index": 50,
       "type": "dialogue",
       "speaker": "ことね",
-      "text": "任せとけって。\nそういう咲季は、どうしたの？",
-      "in_flashback": true
+      "text": "任せとけって。\nそういう咲季は、どうしたの？"
     },
     {
       "index": 51,
       "type": "dialogue",
       "speaker": "ことね",
-      "text": "運命の決戦当日だってのに、\nぐいぐい勝負を挑んでこねーじゃん。",
-      "in_flashback": true
+      "text": "運命の決戦当日だってのに、\nぐいぐい勝負を挑んでこねーじゃん。"
     },
     {
       "index": 52,
       "type": "dialogue",
       "speaker": "咲季",
-      "text": "ふふっ……あなたとの付き合いも\n長くなってきたもの。",
-      "in_flashback": true
+      "text": "ふふっ……あなたとの付き合いも\n長くなってきたもの。"
     },
     {
       "index": 53,
       "type": "dialogue",
       "speaker": "咲季",
-      "text": "ことねには、こう言った方がいい。",
-      "in_flashback": true
+      "text": "ことねには、こう言った方がいい。"
     },
     {
       "index": 54,
       "type": "dialogue",
       "speaker": "咲季",
-      "text": "いい仕事をしましょう！　お互いに！！",
-      "in_flashback": true
+      "text": "いい仕事をしましょう！　お互いに！！"
     },
     {
       "index": 55,
       "type": "dialogue",
       "speaker": "ことね",
-      "text": "おうっ！！！",
-      "in_flashback": true
+      "text": "おうっ！！！"
     },
     {
       "index": 56,
@@ -343,78 +336,72 @@
       "index": 57,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "――羨ましいな。私が参加して\nいないのが悔しくなってきた。",
-      "in_flashback": true
+      "text": "――羨ましいな。私が参加して\nいないのが悔しくなってきた。"
     },
     {
       "index": 58,
       "type": "dialogue",
       "speaker": "咲季",
-      "text": "なに言っているのよ。自分だって、\nやるべきことをやっているくせに。",
-      "in_flashback": true
+      "text": "なに言っているのよ。自分だって、\nやるべきことをやっているくせに。"
     },
     {
       "index": 59,
       "type": "dialogue",
       "speaker": "ことね",
-      "text": "噂になってんぞ。\nすげーライブを企画してるって。",
-      "in_flashback": true
+      "text": "噂になってんぞ。\nすげーライブを企画してるって。"
     },
     {
       "index": 60,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "ふっ……まぁ、ね。",
-      "in_flashback": true
+      "text": "ふっ……まぁ、ね。"
     },
     {
       "index": 61,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "――あなたたちと、同級生でよかった。\n同じクラスで、よかった。",
-      "in_flashback": true
+      "text": "――あなたたちと、同級生でよかった。\n同じクラスで、よかった。"
     },
     {
       "index": 62,
       "type": "dialogue",
       "speaker": "ことね",
-      "text": "なに突然。照れるんだけど。",
-      "in_flashback": true
+      "text": "なに突然。照れるんだけど。"
     },
     {
       "index": 63,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "自分よりがんばってるやつがいると、\n歯ごたえがあるってこと。",
-      "in_flashback": true
+      "text": "自分よりがんばってるやつがいると、\n歯ごたえがあるってこと。"
     },
     {
       "index": 64,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "咲季、ことね。\nあなたたちが1年1組の代表だ。",
-      "in_flashback": true
+      "text": "咲季、ことね。\nあなたたちが1年1組の代表だ。"
     },
     {
       "index": 65,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "しっかりやりなよ。見ててあげるから。",
-      "in_flashback": true
+      "text": "しっかりやりなよ。見ててあげるから。"
     },
     {
       "index": 66,
       "type": "dialogue",
       "speaker": "咲季",
-      "text": "ええ！！",
-      "in_flashback": true
+      "text": "ええ！！"
     },
     {
       "index": 67,
       "type": "dialogue",
       "speaker": "ことね",
-      "text": "行ってくる。\nコール頼むぜ、手毬。",
-      "in_flashback": true
+      "text": "行ってくる。\nコール頼むぜ、手毬。"
+    },
+    {
+      "index": 68,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

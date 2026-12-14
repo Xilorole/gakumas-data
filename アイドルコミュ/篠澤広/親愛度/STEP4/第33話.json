@@ -3,8 +3,8 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-14T05:53:56.148206+00:00",
-  "line_count": 53,
+  "exported_at": "2026-12-14T06:15:05.910779+00:00",
+  "line_count": 55,
   "needs_review": 0,
   "lines": [
     {
@@ -193,32 +193,33 @@
       "text": "燃えておりますわ〜〜〜〜〜〜〜〜〜♪"
     },
     {
+      "index": 34,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 35,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……千奈はずるい。はんそく。",
-      "in_flashback": true
+      "text": "……千奈はずるい。はんそく。"
     },
     {
       "index": 36,
       "type": "dialogue",
       "speaker": "広",
-      "text": "みんなの前で……あんなこと。",
-      "in_flashback": true
+      "text": "みんなの前で……あんなこと。"
     },
     {
       "index": 37,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "いいんですか？\n最後まで見届けなくて。",
-      "in_flashback": true
+      "text": "いいんですか？\n最後まで見届けなくて。"
     },
     {
       "index": 38,
       "type": "dialogue",
       "speaker": "広",
-      "text": "こんな顔じゃ、出ていけない。",
-      "in_flashback": true
+      "text": "こんな顔じゃ、出ていけない。"
     },
     {
       "index": 40,
@@ -229,36 +230,31 @@
       "index": 41,
       "type": "dialogue",
       "speaker": "広",
-      "text": "プロデューサー……メイクなおして。",
-      "in_flashback": true
+      "text": "プロデューサー……メイクなおして。"
     },
     {
       "index": 42,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "もちろん。早くしないと、\n皆さんが待ちくたびれてしまう。",
-      "in_flashback": true
+      "text": "もちろん。早くしないと、\n皆さんが待ちくたびれてしまう。"
     },
     {
       "index": 43,
       "type": "dialogue",
       "speaker": "広",
-      "text": "なんのこと？",
-      "in_flashback": true
+      "text": "なんのこと？"
     },
     {
       "index": 44,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "聴こえませんか？\n地響きのような歓声が。",
-      "in_flashback": true
+      "text": "聴こえませんか？\n地響きのような歓声が。"
     },
     {
       "index": 45,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "倉本千奈のライバル・篠澤広の歌を\n待つ、アイドルファンの願いが。",
-      "in_flashback": true
+      "text": "倉本千奈のライバル・篠澤広の歌を\n待つ、アイドルファンの願いが。"
     },
     {
       "index": 47,
@@ -269,15 +265,13 @@
       "index": 48,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ふっ……ふふ……ふふふ……っ。",
-      "in_flashback": true
+      "text": "ふっ……ふふ……ふふふ……っ。"
     },
     {
       "index": 49,
       "type": "dialogue",
       "speaker": "広",
-      "text": "最近、わたし、\n急なライブばっかりだね。",
-      "in_flashback": true
+      "text": "最近、わたし、\n急なライブばっかりだね。"
     },
     {
       "index": 51,
@@ -288,43 +282,37 @@
       "index": 52,
       "type": "dialogue",
       "speaker": "広",
-      "text": "大ぴんち。",
-      "in_flashback": true
+      "text": "大ぴんち。"
     },
     {
       "index": 53,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "さすが倉本さんです。\n親友の趣味を、よく理解している。",
-      "in_flashback": true
+      "text": "さすが倉本さんです。\n親友の趣味を、よく理解している。"
     },
     {
       "index": 54,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "いわばこれは前哨戦。\n『H.I.F』を前にして――",
-      "in_flashback": true
+      "text": "いわばこれは前哨戦。\n『H.I.F』を前にして――"
     },
     {
       "index": 55,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "全国のアイドルファンに、\n篠澤広を見せつけてやりましょう。",
-      "in_flashback": true
+      "text": "全国のアイドルファンに、\n篠澤広を見せつけてやりましょう。"
     },
     {
       "index": 56,
       "type": "dialogue",
       "speaker": "広",
-      "text": "千奈……わたしだって、燃えてる、よ。",
-      "in_flashback": true
+      "text": "千奈……わたしだって、燃えてる、よ。"
     },
     {
       "index": 57,
       "type": "dialogue",
       "speaker": "広",
-      "text": "聴いて。",
-      "in_flashback": true
+      "text": "聴いて。"
     },
     {
       "index": 58,
@@ -335,8 +323,12 @@
       "index": 59,
       "type": "dialogue",
       "speaker": "広",
-      "text": "火の中で、歌う。",
-      "in_flashback": true
+      "text": "火の中で、歌う。"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

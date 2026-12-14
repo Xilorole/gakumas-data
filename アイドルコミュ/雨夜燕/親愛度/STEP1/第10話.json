@@ -4,8 +4,8 @@
   "title": null,
   "idol": "tsubame",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:57:08.984830+00:00",
-  "line_count": 81,
+  "exported_at": "2026-12-14T06:15:05.413601+00:00",
+  "line_count": 83,
   "needs_review": 0,
   "lines": [
     {
@@ -480,18 +480,26 @@
       "text": "あなたをトップアイドルにします。\nついてきてくれますか？"
     },
     {
+      "index": 80,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 81,
       "type": "dialogue",
       "speaker": "燕",
-      "text": "……フン、当然だ。\n貴様はその働きで、価値を証明した。",
-      "in_flashback": true
+      "text": "……フン、当然だ。\n貴様はその働きで、価値を証明した。"
     },
     {
       "index": 82,
       "type": "dialogue",
       "speaker": "燕",
-      "text": "これからもよろしく頼むぞ、\nプロデューサー。",
-      "in_flashback": true
+      "text": "これからもよろしく頼むぞ、\nプロデューサー。"
+    },
+    {
+      "index": 83,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

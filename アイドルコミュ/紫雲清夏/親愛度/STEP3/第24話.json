@@ -4,8 +4,8 @@
   "title": null,
   "idol": "sumika",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:57:03.547009+00:00",
-  "line_count": 49,
+  "exported_at": "2026-12-14T06:15:02.942685+00:00",
+  "line_count": 51,
   "needs_review": 0,
   "lines": [
     {
@@ -219,17 +219,20 @@
       "text": "久しぶりのライブ、頑張るよ！"
     },
     {
+      "index": 36,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 37,
       "type": "dialogue",
-      "text": "ライブ当日。",
-      "in_flashback": true
+      "text": "ライブ当日。"
     },
     {
       "index": 38,
       "type": "dialogue",
       "speaker": "清夏",
-      "text": "みんな、久しぶり！\n今日は盛り上がっていこうね〜！",
-      "in_flashback": true
+      "text": "みんな、久しぶり！\n今日は盛り上がっていこうね〜！"
     },
     {
       "index": 39,
@@ -240,78 +243,72 @@
       "index": 40,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "（……ダンスの質は、明らかに\n向上している。しかし――）",
-      "in_flashback": true
+      "text": "（……ダンスの質は、明らかに\n向上している。しかし――）"
     },
     {
       "index": 41,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "（清夏さんの雰囲気が……硬い）",
-      "in_flashback": true
+      "text": "（清夏さんの雰囲気が……硬い）"
     },
     {
       "index": 42,
       "type": "dialogue",
       "speaker": "リーリヤ",
-      "text": "なんだか……昔の清夏ちゃんに、\n戻ったみたい。",
-      "in_flashback": true
+      "text": "なんだか……昔の清夏ちゃんに、\n戻ったみたい。"
     },
     {
       "index": 43,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "葛城さん？",
-      "in_flashback": true
+      "text": "葛城さん？"
     },
     {
       "index": 44,
       "type": "dialogue",
       "speaker": "リーリヤ",
-      "text": "バレエ中の清夏ちゃんは、真面目で、\nとっても集中してて……",
-      "in_flashback": true
+      "text": "バレエ中の清夏ちゃんは、真面目で、\nとっても集中してて……"
     },
     {
       "index": 45,
       "type": "dialogue",
       "speaker": "リーリヤ",
-      "text": "誰も、周りに寄せ付けないような……\n張り詰めた空気を纏ってました。",
-      "in_flashback": true
+      "text": "誰も、周りに寄せ付けないような……\n張り詰めた空気を纏ってました。"
     },
     {
       "index": 46,
       "type": "dialogue",
       "speaker": "リーリヤ",
-      "text": "なんだか、このライブの清夏ちゃんは、\nその時に戻ったみたい。",
-      "in_flashback": true
+      "text": "なんだか、このライブの清夏ちゃんは、\nその時に戻ったみたい。"
     },
     {
       "index": 47,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "……なるほど。",
-      "in_flashback": true
+      "text": "……なるほど。"
     },
     {
       "index": 48,
       "type": "dialogue",
       "speaker": "リーリヤ",
-      "text": "でも……すごい、清夏ちゃん。",
-      "in_flashback": true
+      "text": "でも……すごい、清夏ちゃん。"
     },
     {
       "index": 49,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "……ええ。\n圧倒的なダンスパフォーマンスです。",
-      "in_flashback": true
+      "text": "……ええ。\n圧倒的なダンスパフォーマンスです。"
     },
     {
       "index": 50,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "言葉など、出てこないぐらいに。",
-      "in_flashback": true
+      "text": "言葉など、出てこないぐらいに。"
+    },
+    {
+      "index": 51,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

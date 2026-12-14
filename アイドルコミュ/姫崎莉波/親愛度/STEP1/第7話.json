@@ -4,8 +4,8 @@
   "title": null,
   "idol": "rinami",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:56:40.141822+00:00",
-  "line_count": 81,
+  "exported_at": "2026-12-14T06:15:01.705875+00:00",
+  "line_count": 83,
   "needs_review": 0,
   "lines": [
     {
@@ -487,18 +487,26 @@
       "text": "あなたの本当の力を――\nきっと、引き出してみせますから。"
     },
     {
+      "index": 82,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 83,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "今日のプロデュース状況を\nメモしておこう。",
-      "in_flashback": true
+      "text": "今日のプロデュース状況を\nメモしておこう。"
     },
     {
       "index": 84,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "いい経験になったみたいだ。\n頭を撫でる……少し考えてみるか。",
-      "in_flashback": true
+      "text": "いい経験になったみたいだ。\n頭を撫でる……少し考えてみるか。"
+    },
+    {
+      "index": 85,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

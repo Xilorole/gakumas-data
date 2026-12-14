@@ -4,8 +4,8 @@
   "title": null,
   "idol": "saki",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:56:40.887553+00:00",
-  "line_count": 68,
+  "exported_at": "2026-12-14T06:15:05.165411+00:00",
+  "line_count": 70,
   "needs_review": 0,
   "lines": [
     {
@@ -406,11 +406,20 @@
       "text": "わたしはあの子の、\nお姉ちゃんなんだから！"
     },
     {
+      "index": 68,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 69,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "熱い想いに負けないよう\n全力でサポートしよう！",
-      "in_flashback": true
+      "text": "熱い想いに負けないよう\n全力でサポートしよう！"
+    },
+    {
+      "index": 70,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

@@ -4,8 +4,8 @@
   "title": null,
   "idol": "mao",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:56:21.876019+00:00",
-  "line_count": 90,
+  "exported_at": "2026-12-14T06:15:03.923102+00:00",
+  "line_count": 92,
   "needs_review": 0,
   "lines": [
     {
@@ -541,18 +541,26 @@
       "text": "ステージ衣装のイメージ、なんとなく、\n掴めた気がします！"
     },
     {
+      "index": 91,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 92,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "今日のプロデュース状況を\nメモしておこう。",
-      "in_flashback": true
+      "text": "今日のプロデュース状況を\nメモしておこう。"
     },
     {
       "index": 93,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "メイドカフェに行って、いい影響を\n受けられたらしい。ライブが楽しみだ。",
-      "in_flashback": true
+      "text": "メイドカフェに行って、いい影響を\n受けられたらしい。ライブが楽しみだ。"
+    },
+    {
+      "index": 94,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

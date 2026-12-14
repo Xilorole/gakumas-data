@@ -4,8 +4,8 @@
   "title": null,
   "idol": "rinami",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:56:39.168085+00:00",
-  "line_count": 83,
+  "exported_at": "2026-12-14T06:15:00.709813+00:00",
+  "line_count": 85,
   "needs_review": 0,
   "lines": [
     {
@@ -504,52 +504,55 @@
       "text": "――――――――――"
     },
     {
+      "index": 78,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 79,
       "type": "dialogue",
       "speaker": "莉波",
-      "text": "――好きだよ、\n{producer}くん。",
-      "in_flashback": true
+      "text": "――好きだよ、\n{producer}くん。"
     },
     {
       "index": 80,
       "type": "dialogue",
       "speaker": "莉波",
-      "text": "これまでも、これからも――",
-      "in_flashback": true
+      "text": "これまでも、これからも――"
     },
     {
       "index": 81,
       "type": "dialogue",
       "speaker": "莉波",
-      "text": "病めるときも、健やかなるときも、",
-      "in_flashback": true
+      "text": "病めるときも、健やかなるときも、"
     },
     {
       "index": 82,
       "type": "dialogue",
       "speaker": "莉波",
-      "text": "喜びのときも悲しみのときも、",
-      "in_flashback": true
+      "text": "喜びのときも悲しみのときも、"
     },
     {
       "index": 83,
       "type": "dialogue",
       "speaker": "莉波",
-      "text": "共に助け合い、命ある限り、\nずっと――",
-      "in_flashback": true
+      "text": "共に助け合い、命ある限り、\nずっと――"
     },
     {
       "index": 84,
       "type": "dialogue",
       "speaker": "莉波",
-      "text": "私をプロデュースしてください。",
-      "in_flashback": true
+      "text": "私をプロデュースしてください。"
     },
     {
       "index": 85,
       "type": "choice",
-      "text": "――はい",
-      "in_flashback": true
+      "text": "――はい"
+    },
+    {
+      "index": 86,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

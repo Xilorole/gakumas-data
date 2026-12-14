@@ -3,8 +3,8 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-14T05:54:10.632838+00:00",
-  "line_count": 85,
+  "exported_at": "2026-12-14T06:15:05.665161+00:00",
+  "line_count": 87,
   "needs_review": 0,
   "lines": [
     {
@@ -487,32 +487,38 @@
       "text": "それなら、きっと同じ気持ちだと思う。"
     },
     {
+      "index": 82,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 83,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "私は、今日の私が一番好き！\nいまのあなたが一番好き！",
-      "in_flashback": true
+      "text": "私は、今日の私が一番好き！\nいまのあなたが一番好き！"
     },
     {
       "index": 84,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "あなたにも、私にも。もっともっと\n私を好きになってもらいたい。",
-      "in_flashback": true
+      "text": "あなたにも、私にも。もっともっと\n私を好きになってもらいたい。"
     },
     {
       "index": 85,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "だから――……",
-      "in_flashback": true
+      "text": "だから――……"
     },
     {
       "index": 86,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "トップアイドル・月村手毬を\n今後ともよろしくお願いします！",
-      "in_flashback": true
+      "text": "トップアイドル・月村手毬を\n今後ともよろしくお願いします！"
+    },
+    {
+      "index": 87,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }
