@@ -1,0 +1,433 @@
+{
+  "session": "bsauto_lilja_37",
+  "share_id": "lilja_37",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:11.294047+00:00",
+  "line_count": 70,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……終わったね。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……うん。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "夢みたいなステージだった。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "優勝ライブが始まった時から、\nぜんぜん現実感がなくて……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "とっても楽しいのに、\nなんだか涙が出そうになって……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……そっか。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……わたし、寂しいんだ。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "夢が終わっちゃったから。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤは、次の夢を見るんでしょ？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……うん。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしも同じだよ。\n新しく夢ができたんだ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "これからは、それぞれの夢に向かって、\n頑張っていこーよ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……もう同じ夢は見れなくても、\n助け合うことはできるでしょ？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……清夏ちゃん。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんと一緒に頑張ったこの半年、\nわたし……ずっと……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………幸せだったよ！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あたしも、"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "この奇跡みたいな日々のことは、\n……ずっと忘れないから。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ほら、リーリヤ。\n伝えたい人がいるんでしょ？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしは、しばらく後で合流する。\n……ふたりきりにしてあげるね。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ありがとう。\nじゃあ、行ってくるね！"
+    },
+    {
+      "index": 22,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイ！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おかえりなさい、葛城さん。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おや、紫雲さんはどうしたんですか？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんは、その……"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ふたりきりにしてあげるねって、\nさっき……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですか。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あの……\nわたし、{『一番星』|プリマステラ}になりました！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本当に、おめでとうございます。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……センパイのおかげです。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイが、わたしをこんなところまで\n連れてきてくれたんです。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だから……わたしのセンパイは、\nすごいプロデューサーなんです。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイは、トップアイドルに相応しい\n最高のプロデューサーなんです！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、葛城さんの努力の成果ですよ\n――と言いたいところですが、"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ありがとうございます。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――ふふふっ。\nなんで、泣いてるんですか？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんたちの優勝ライブを\n観ていたら、涙が勝手に……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……最後に笑えばいいって、\nセンパイが言ったんですよ？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……泣いたら、\n台無しになっちゃいます。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……もう、センパイのせいで、\nつられちゃいました。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "起こしましたね、奇跡を。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……はい。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしが{『一番星』|プリマステラ}なんて……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "1年前のわたしが聞いたら、\nびっくりして倒れちゃいますね。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんが進み続けてきた結果ですよ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんと優勝して、\n{『一番星』|プリマステラ}になったけど……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "一瞬だけ、トップアイドルになれた\nかもしれないけど……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "きっと明日のわたしは、\n普通のアイドルに戻っちゃいます。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だから、ここが終わりじゃないです。\nこれからも旅は続きます。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……それはよかった。\n葛城さんとの旅路は、楽しいですから。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ここで終わるわけ、ありません。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……わたしの夢はアイドルになること、\nそれだけだったのに……"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイがわたしを{唆|そそのか}したせいで、\n夢がトップアイドルになりました。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺のせいなんですか？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい……センパイのせいです。\nだから、責任を取ってください。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "言われなくても、\n最後まで付き合いますよ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ずっと一緒にいてくれますか？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろんです。"
+    },
+    {
+      "index": 60,
+      "type": "choice",
+      "text": "あなたの夢が\n終わるまで"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………ふぇっ！？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "セ、センパイ！　どういう意味なのか、\n分かってるんですか……！？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "また次の夢が見つかりますよ。\nそういう意味です。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………………なんか違います！！"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……センパイ。\n分かってて誤魔化してますよね？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いつか、あなたがアイドルでは\nなくなったら……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今度は俺があなたに伝えます。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……分かりました。",
+      "in_flashback": true
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "いつか来るその日まで、\nこれから先も、ずっとずっと――",
+      "in_flashback": true
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしのプロデュース、\nよろしくお願いします、センパイ！",
+      "in_flashback": true
+    }
+  ]
+}

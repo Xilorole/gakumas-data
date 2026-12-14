@@ -1,0 +1,363 @@
+{
+  "session": "bsauto_lilja_13",
+  "share_id": "lilja_13",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:04.873974+00:00",
+  "line_count": 59,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はぁ……はぁ……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "違う……違う違う違う。\nもっと鋭く、もっとスムーズに……。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……葛城さん。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……は、はい？\nなんでしょうか？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……何か、ありましたか？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……い、いえ？\n特に何も、ないですけど……。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そう、ですか。\nそれならいいのですが……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……えっと、レッスン、続けますね。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "息も上がっているようですし、\n少し休憩しましょうか。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "いえ……大丈夫です……！\nまだ、やれます！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "無理はしないでくださいね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "もう少しで、何か……何か、\n掴めそうなんです……！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（この違和感は何だ……？\n　ただやる気があるのとは違う……）"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（何というか、鬼気迫るような……）"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……センパイ。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたし……勘違い、していたんです。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勘違い……？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "今まで……他のアイドルに負けても、\n心のどこかで、こう思っていました。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "仕方ない……って。\nみんな、わたしよりすごい人だから。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "…………"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "でも、それじゃいけないんです。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そんな心持ちで……\n『N.I.A』に勝てるわけがない。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……確かに、その通りですが。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……センパイ。\nわたしは、勝ちます。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "次のオーディションも、\n絶対に合格します。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ええ、その意気です。\n応援しています。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（何かがあったのは間違いない）"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……うん、こんな感じ。\n大きなミスは、なかった……。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……よし。\n振付確認して、もう1回……！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――そこまでです、葛城さん。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっ、センパイ……！？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ど、どうして、ここに……？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それはこちらの台詞です。\n今日はもう終わりと言ったでしょう？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "で、でも……もう少しだけ……！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん。前にも言ったはずです。\nオーバーワークはよくないと。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "何があったんですか？\n今の葛城さんは、何かに焦っている。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それは…………"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……言いたく、ないです。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……葛城さん。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ごめんなさい……失礼します。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（あの様子だと、見ていないところで\n　レッスンを続けそうだな）"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（何があったにせよ、\n　今の彼女は――《《危うい》》）"
+    },
+    {
+      "index": 45,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ふうん。\nあたしに話を聞きに来たの？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。紫雲さんなら、\n何か知っているかもと思いまして。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ご期待に添えなくて悪いけど、\nあたしにも分かんないよ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "最近のリーリヤの様子が変なのは、\nもちろん分かってるけど……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日は休むように言いましたが、\n葛城さんの行方を知っていますか？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "多分、どっかで練習してるんだろーね。\n隠してるつもりだろうけど。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……リーリヤの好きなアニメの映画が、\n昨日ちょうど公開されたんだ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "誘ったんだけど……断られちゃった。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……プロデューサーにも、あたしにも、\nなんにも話してくれないんだね。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "紫雲さん……"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしには、止められなかった。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……お願い、プロデューサー。\nリーリヤを止めて。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "今のあの子は……見ていて怖いよ。\n怪我をする前のあたしに、よく似てる。"
+    },
+    {
+      "index": 59,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

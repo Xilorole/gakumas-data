@@ -1,0 +1,379 @@
+{
+  "session": "bsauto_mao_5",
+  "share_id": "mao_5",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:21.140103+00:00",
+  "line_count": 62,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "お、お待たせしました、\nプロデューサー！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "すみません、後輩の子の、\n機材運びを手伝っていて……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "頼りにされているんですね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふっ、それじゃあ行きましょうか、\nプロデューサー？"
+    },
+    {
+      "index": 5,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "休日にすみません。\n付き合わせてしまって――"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、どんどん頼ってください。\nそのためのプロデューサーです。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "新しい宣材写真用の衣装、\nたしかに、難しいですね。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はい。私服もステージ衣装も、\n男性ものしか着ないから、"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ファッションのこととか、\nぜんぜんわからなくて――"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "事務所に言われて、しかたなく\nスカートを穿いたこともあったけど、"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "女の子になっていく自分のことが、\n嫌いだったから――"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あの頃は、窮屈なものにしか、\n感じられなかったんですけど、"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "でも、今は新しい気持ちで、\nいろんな衣装も試してみようかなって。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "王子様を演じていない、\n素の自分を好きになれるかもって。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "いっぱい、\nチャレンジしてみたいんです。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。一緒に探していきましょう。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ファッションに詳しいわけでは\nないのですが、"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ステージ衣装のことでしたら、\nアドバイスできると思います。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサー科でアイドル衣装論を\n履修していますので。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふっ、それは頼もしいですね。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "最初は、後輩にアドバイスして\n貰おうとも思ったんですけど、"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "彼女たちの前では、ずっとカッコイイ\n王子様を演じてきたので――"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "こういうボクを見せるのは、\nまだ、気恥ずかしくて……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ゆっくりでいいと思います。\nカッコイイ王子様のあなたも、"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本当のあなたであることに、\n変わりはありませんから。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はい、ありがとうございます、\nプロデューサー！"
+    },
+    {
+      "index": 28,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……わ、あ……！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ひょっとして、緊張していますか？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "し、してませんよ、ただ、\n普段はこういうお店、来ないから……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……すみません。本当はしてます。\nジャングルに迷い込んだみたいです。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "女性店員",
+      "text": "お客様、なにかお探しですか？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふああっ！？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……すみません。\n彼女に似合うものを――"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "女性店員",
+      "text": "かしこまりました。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうかしましたか？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "この格好をしていても、やっぱり、\n女の子に見られるんですね。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ちょっと前までは、\n男の子と見間違えられてたんですけど、"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あっ、残念とかじゃなくて……\nそうなんだなあって……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "女性店員",
+      "text": "お客様、この服はいかがでしょう？\nあちらでご試着もできますが。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ス、スカート。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとうございます。それじゃあ、\nちょっと着てみますね。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ええっと、このホックが、\nこうなって、っと……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大丈夫ですか？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "う、ん……やっぱり、スカートは\n変な感じがしますね……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……って、プロデューサー、\nあっちに行っててくださいっ。"
+    },
+    {
+      "index": 49,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "すみません……！\nお待たせしました、プロデューサー。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大丈夫でしたか？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はい、店員さんにいろいろ\nお勧めされてしまって……"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "でも、スカートとか、これまで\nボクが着てこなかったような服、"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "いろいろ試着してみて、\nけっこう楽しかったです。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それはよかった。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あの、プロデューサー……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ステージ衣装に合う、ブーツとか、\nアクセサリーとかも……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "一緒に見てくれますか？"
+    },
+    {
+      "index": 59,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一度、レポートをまとめなおそう。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "少しずつでも、「可愛い」に\n興味を持ってくれているみたいだな。"
+    },
+    {
+      "index": 62,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

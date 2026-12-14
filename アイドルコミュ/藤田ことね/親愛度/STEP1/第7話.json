@@ -1,0 +1,461 @@
+{
+  "session": "bsauto_kotone_7",
+  "share_id": "kotone_7",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:02.885212+00:00",
+  "line_count": 76,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "というわけで、\nライブの仕事が決まりました……が。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "が？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このままでは藤田さんの初ライブは、\n失敗します。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いきなり不吉なコト\n言わないでくださいよ！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "事実です。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……ちなみに、どーしてですか？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "歌が下手だから。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "直球！？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの歌は、\nアイドルとしての基準に達していない。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ふぐぅ〜ッ！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そ、そそそ、そんなコトゆーなら！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なんでライブのお仕事\n取ってきたんですかぁ！？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "上達すればいい。ライブ当日までに。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それができるなら、\nとっくにやってるんだよぉ〜！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしが何年間、歌が下手だぁ〜って\n叱られ続けてきたと思ってんの！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その『原因』は、\nすでに1つ取り除きました。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "確かに前と比べて、体調がすっごく\n良くて、カラダ軽いですけども。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さんの上達を妨げている\n『原因』は、あと1つ残っています。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……それは？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『自信』です。あなたには、\n自分を信じる気持ちが足りない。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自分の歌を、賞賛に値しない、\n駄目なものだと思っている。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……だって、実際そーですしぃ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自分自身が卑下するような歌では、\n誰も喜ばせることはできません。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そりゃそーかもですけどぉ！\nじゃあどーすりゃいーんですかぁ！？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしが！　今！　歌が下手くそなのは\nわかってます！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "《《だから》》自信がないんです！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いまさら急に技術が上がるワケないし、\nライブまでに解決する方法なんて――"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さん。ライブを『歌を聴かせる場』\nだと思っているのですか？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "へっ？　そりゃ……\nそーじゃないんですか？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "違います。ライブとは、\nあなたの魅力を観客に伝える場。"
+    },
+    {
+      "index": 31,
+      "type": "choice",
+      "text": "藤田ことねというアイドルの\n素晴らしさを、思い知らせる場です"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしの魅力を……思い知らせる？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それを、\n歌だけで成す必要はありません。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自信を持って、歌い、踊り、\n笑いかけ、手を振って――"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "己のすべてで、\n人々を魅了してください。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしの、すべてで……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたには、\nすでにそれだけの力がある――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ま、また……そーやって、おだててぇ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――歌は下手ですが。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサーって、\nいっつも上げてから落としますよね！？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もぉぉ〜〜わッかりましたぁ〜〜〜〜！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "よーするに、下手くそなりに堂々と\n開き直って歌え――ってコトでしょ！？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ビクビク歌ってたら、\nよけー下手くそに聞こえるから！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "観客はあなたの姿を見、所作を見、\n表情を見、歌を聴きます。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ゆえにアイドルは――\nステージで怯んではならない。決して。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしの気持ちが、伝わるから。\nわかってはいるんです。……だけど。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "むずかしーです。\nあたし、ずーっと劣等生だったんでぇ。"
+    },
+    {
+      "index": 48,
+      "type": "choice",
+      "text": "ダンスには自信があるのでしょう。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……それは、まぁ……そですね。\n好きですしぃ、得意かなぁって。"
+    },
+    {
+      "index": 50,
+      "type": "choice",
+      "text": "容姿にも自信がある。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！　我ながら、学園では\n一番可愛いんじゃないかな〜って！"
+    },
+    {
+      "index": 52,
+      "type": "choice",
+      "text": "同意します。あなたは可愛い。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "エヘヘ〜♪\nそれほどでもありますけどぉ〜♡"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（藤田さんは、アイドルとして\n褒められ慣れていない。それなら……）"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（毎日、本心から、たくさん褒めよう。\n少しでも、自信に繋がるように）"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もっと褒めても\nいーですよぉ？（チラッ）"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの可憐な外見は、トップアイドル\nと比べても、抜きん出ています。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えへへへぇ、プロデューサぁ〜〜〜〜♡\nもっと言ってくださぁ〜〜〜〜〜い♡"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その美貌と、ハイレベルなダンスは、\n人類すべてを魅了するでしょう。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "や〜嬉しぃ〜〜〜〜〜〜♡\nぷろでゅーさーしゅきぃ〜〜〜♡"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "よぉ〜〜〜〜っし、\nやる気MA〜〜〜X！！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサー！　あたし、\nライブまで毎日歌の特訓します！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だから、お願いです。ずっと――\nすぐそばで見ていてください！"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いまみたいに、褒めてくださいっ！\nそしたら……"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "堂々と、歌えると思うんです。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし……\nあたしのことは信じられないけど……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしを助けてくれたプロデューサー\nのことは、信じてますから。"
+    },
+    {
+      "index": 68,
+      "type": "choice",
+      "text": "ずっと見ています"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ありがとうございますっ！"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "初ライブ、きっと成功させてみせます。\nだってあたしは、"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "トップアイドルに成り上がって、\n大金持ちになるんですから！"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "こぉんなトコロでつまずいてなんて、\nいられませんよネッ♪"
+    },
+    {
+      "index": 73,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "心からの褒め言葉を、\nたくさん考えよう。"
+    },
+    {
+      "index": 76,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

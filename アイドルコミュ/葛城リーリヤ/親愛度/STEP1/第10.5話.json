@@ -1,0 +1,212 @@
+{
+  "session": "bsauto_lilja_10.5",
+  "share_id": "lilja_10.5",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:04.140403+00:00",
+  "line_count": 34,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ワン、ツー、スリー、フォー、\nワン、ツー、スリー、フォー！"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そろそろ休憩にしましょう、葛城さん。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ、はい……！\n分かりました！"
+    },
+    {
+      "index": 6,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最近の葛城さんは言うことを\n聞いてくれるので、助かります。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そ、そんな……まるで、わたしが、\nわがまま娘みたいな……"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やれと言われないとやらない人は\nよくいますが――"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "休めと言われないと休まない人は、\n初めて見ました。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "う、うう……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それどころか、休めと言ってるのに、\n休まないこともあります。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あはははは……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "笑って誤魔化そうとしないでください。\nまったく……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そ、それより、センパイ！\n次の目標って、なんでしょうか！？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですね。次の目標を立てるなら、\n『H.I.F』になるでしょうが――"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おそらく現状では、\n出場資格は得られないでしょう。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そ、そうですよね……。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが、葛城さんが飛躍するための\n足場はちゃんとあります。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ、足場……？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次世代を担うアイドルのための\nイベント……葛城さんにぴったりです。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "な、なんだか、すごそう……！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ぜひ、参加したいです、センパイ！\nわたし、そこで羽ばたきますから！"
+    },
+    {
+      "index": 24,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "クックック……。\nハーッハハ！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "ついに来たのだ。我が極月学園が\n初星学園を蹂躙するときが！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "四音、ここに呼ばれた意味はわかるな？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ええ、私が初星学園の生徒を\n血祭りにあげればいいのでしょう？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……月花姉様には声を？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "いいや、{一番星|プリマステラ}が出てこない以上、\n月花を呼び戻すまでもない。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "それに……やつらを潰すための策は、\nすでに打ってある。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "四音。極月学園の力を、あの無能どもに\n思い知らせてやるのだ。いいな？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "承知しました、理事長。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "愚かな初星の連中は、この白草四音が\n始末してみせましょう。"
+    },
+    {
+      "index": 35,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

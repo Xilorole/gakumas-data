@@ -1,0 +1,298 @@
+{
+  "session": "bsauto_china_35",
+  "share_id": "china_35",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:52.012030+00:00",
+  "line_count": 48,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――千奈。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "星南お姉さま。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "楽しそうでしたわね。どんなお話を？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "お互いに、敵情視察をしていただけよ。\nたいした話はしていないわ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ほんとうに……\nフフ、ありふれた話しか。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……千奈。私はね。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今年の1年生こそが、初星学園の\n黄金世代になると予想していたの。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私が去った後、私の意志を継いで、"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "初星学園をさらなる高みへ\n導いてくれると。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なのに、あなたたちときたら、\nどいつもこいつも――"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私を、今日、ここで、ぶちのめすこと\nしか考えていないんだから。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――あなたもそうなのかしら？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　もちろんですわ！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あなたは、わたくしがアイドルになった\nきっかけ。憧れの{『一番星』|プリマステラ}。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "倉本千奈の『はじまりのアイドル』\nにして……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いまやトップアイドルと\n呼ばれる御方。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですけれど……今日この日だけは。\nいまこの時だけは……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ひとりのライバルにすぎませんもの。\n臆している場合ではございませんもの。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "お覚悟なさいませ、お姉さま♪"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "初星学園次期生徒会長、倉本千奈が！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "十王星南を、\nぶちのめして差し上げますわっ！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ……かかっていらっしゃい、千奈。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "初星学園現生徒会長、\n十王星南が迎え撃つわ！"
+    },
+    {
+      "index": 24,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わ……千奈が……自分でどんどん\nハードルを上げてる。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "千奈ちゃんかっこいい〜〜〜〜〜！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まぁ、篠澤さん、花海さん……\n見ていましたの？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "うん……ばっちり。\nトップアイドルに挑むところ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "さすがはあたしたちの次期生徒会長！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "出てるよ！　王の貫禄！　出てるよ！\nぐわわーってオーラが！！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "負けないけどねっ！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うふふ……次期生徒会長ですもの。\n風格がなければ務まりませんわ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ……我ら……最底辺の補習組。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "這い上がってきたね、ここまで。\n学園の、一番上まで！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "いけるところまで、いこう。\nどんどん強気で、無謀な挑戦、しよう。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まぁ……なんて楽しそう。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですけれど……申し訳ございません。\nわたくし、誓いましたの。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "実力で勝つと。勝つべくして勝つと。\n今日だけは、弱い言葉を使わないと。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "わぁ……♡"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……今日の千奈は、\nほんとに……かっこいいね。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "なら、わたしは……わたしらしく。\nあなたに挑む。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "奇跡を起こして、千奈に勝つ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "いざ勝負！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ、望むところですわ！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "すぅ……はぁ……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "《《広》》さん！　《《佑芽》》さん！\nこれから戦うアイドルの皆さま！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしに、\nかかっていらっしゃいませ〜っ♪"
+    },
+    {
+      "index": 48,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

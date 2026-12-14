@@ -1,0 +1,465 @@
+{
+  "session": "bsauto_china_25",
+  "share_id": "china_25",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:49.305375+00:00",
+  "line_count": 76,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "初星学園に通う、すべての皆さま！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "このたび生徒会長に立候補しました、\n倉本千奈と申します。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしは、入学以来、生徒会の一員\nとしてその活動に参加し、"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先輩方が、学園のために、どのような\n想いで、なにを成してきたのか。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ともに働きながら、ずっとそばで見せて\nいただきました。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "現・十王星南会長は、学園生徒として、\n初星学園のアイドルとして、"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしたちの模範となってご活躍し、"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "今夏――\nみたび{『一番星』|プリマステラ}に輝かれました。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしは思うのです。\n初星学園にとって……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "これこそが理想の生徒会長であると。\nわたくしには、到底、真似できないと！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "どうしようもありませんわ――\nわたくしは十王星南ではなく。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "倉本千奈なのですから。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですから……\nわたくしが生徒会長になりましたら、"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしなりの全力をもって、\n学園に貢献してまいります。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それでは、わたくし、倉本千奈に……\nいったいなにができるのでしょう。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "自身のアイドル活動を通じ、初星学園の\n知名度を上げることができますわ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "初星学園の理念や、アイドル科の生徒\nとしての辛く楽しい体験談を、"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "入学試験最下位の視点から、\n面白おかしく……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "多くの皆さまに\nしっていただくことができますわ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "現会長の剛腕によって成されてきた、\n革新的な施策の数々を――"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "《《あらゆる手段》》を用いて、来年度以降も\n継続させることをお約束しますわ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "さて、ここまでお話ししたことが……\n倉本千奈の公約。必ず果たしますわ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……そして最後に。もうひとつだけ、\nここで宣言したいことがございます。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしは……\nこの選挙の結果がどうなろうとも……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "学園と、皆さまのために\n尽力いたします。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "どなたが生徒会長になろうとも、\n喜んで協力いたしますわ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "――以上となります。\nご清聴ありがとうございました。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "倉本千奈に、どうか清き一票を\nお願いいたします。"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いい演説でしたよ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えへへ……\nありがとうございます、先生。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ところで……\n先日の演説と内容が違いましたね。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　わたくし、またしても台詞を\n忘れてしまいまして……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "今回も皆様に伝えたい想いを……\nそのまま口にいたしました。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "他の立候補者に……\nだいぶ有利な内容でしたが……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うっ……申し訳ございませぇん……\n公約についてお話ししているうちに……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あら、このお約束、生徒会長にならなく\nともできますわね……って、つい……"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ハハ……なんとも倉本さんらしい。\n最高の立候補演説でした。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おっと、こうしている場合では\nありませんね。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王会長から呼び出しを\n受けているのでしょう？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "きっと激励のお言葉をいただけるに\n違いありませんわ〜♪"
+    },
+    {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "よく来たわね、千奈。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "素敵な演説だったよ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "まあ、ひとまずよくやったと言って\nおこう。で、呼び出した理由なんだが。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "千奈は、このあとどんな選挙活動を\nするつもりかしら？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いま、花海さんが学園の掲示板に\nポスターを貼ってくれていますわ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それと、秦谷さんが校内演説の予約を。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "安心したぞ、\n基本は押さえているようだな。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "初星学園の生徒会選挙は、\n近年、イベント化が進んでいて……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "というか、主に私が進めたのだけど。\n選挙活動の一環として――"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "立候補者本人や支援者が、\nライブをして盛り上げるのよ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "千奈ちゃんのところは、どうするの？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もちろんライブを行いますわ。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "我が千奈帝国には、花海さんと\n秦谷さんと篠澤さんとわたくし！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "4名ものアイドルが\n在籍しておりますもの。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "莉波お姉さま、わたくしね。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "最近学びましたの。\n謙遜はときに失礼になってしまうと。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですから、\nあえてこう申し上げましょう――"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふっふっふっふ…………"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もはや！　わたくしたちの勝利は\n決定的ですわ〜〜〜〜〜♪"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ごめんね、千奈ちゃん。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "すまんな、倉本。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "悪いわね、千奈。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えっ？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私たち生徒会の3年生は、\n他の立候補者を支援することにしたわ。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "エッ？　エッ？　ふぇえっ！？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "やむをえん。普通科の立候補者は、\n特に不利になってしまうからな――"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "我々が支援する生徒たちは、\n倉本千奈の対立候補として、\n申し分ない相手になるだろう。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "千奈ちゃんのことは応援してるけど、\n手加減はしてあげられないよ。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あー……つまり……こういうことだ。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "生徒会選挙では、私たちが、\n千奈ちゃんたちの敵になる。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "生徒会長になりたければ、私たちに\n勝ってその座をつかみ取りなさい――"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "期待しているわ、千奈！"
+    },
+    {
+      "index": 76,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

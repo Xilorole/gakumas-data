@@ -1,0 +1,426 @@
+{
+  "session": "bsauto_lilja_33",
+  "share_id": "lilja_33",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:10.307133+00:00",
+  "line_count": 68,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃん、まだ起きてる？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん、どうかした？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あはは、ついにだもんね〜。\n『H.I.F』本戦。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしたちの……約束を叶える日。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……緊張するね。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そうなんだ？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤは、強くなったよね。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから……もう、緊張なんてしないの\nかなって思ってた。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……そんなわけないよ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしだって、怖い。\n失敗したらどうしようって考える。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だけど、わたしが不安そうにしてたら、\n清夏ちゃんも不安でしょ？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あたしのために？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイに言われたんだ。\n清夏ちゃんを引っ張ってほしいって。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたし、今まで清夏ちゃんに引っ張って\nもらうことばかりだったから……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "どうすればいいんだろうって、\nちょっと考えたの。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "でも、わたしにできるのは勇気をあげる\nことだけかなって思ったから……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "とにかく、胸を張って歌ってるんだ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そう、だったんだ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ありがと、リーリヤ。\nほんとに心強いと思ってるよ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤが隣にいてくれると、\n……なんだか安心する。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あのね、あたし、"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ずっと、リーリヤに憧れてるんだ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんが……？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしは、弱いから。\nいつも逃げ出しそうになるから。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤみたいに強い心が欲しい。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そう簡単には手に入らないけど……\nリーリヤが勇気をくれたから、"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしは今も頑張れるんだ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……わたしも同じだよ、清夏ちゃん。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……リーリヤは、どうだった？\nアイドルになりたいって、思わない？",
+      "in_flashback": true
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "え……？\nそれは、その……",
+      "in_flashback": true
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……なりたいって、思う。\nでも、わたしなんかじゃ……",
+      "in_flashback": true
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――なれるよ！　リーリヤなら！\nぜったい、すごいアイドルになれる！",
+      "in_flashback": true
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、ふたりで初星学園に入って、\nいつか、あのステージに立とうよ！",
+      "in_flashback": true
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "臆病なわたしの手を引いてくれる\n清夏ちゃんに……憧れてる。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ふたりで一緒にアイドルになろうって\n言ってくれたこと、嬉しかった。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "入学当初は、不安だった。\nわたしなんかに……できるかなって。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "でも、今のわたしなら……\n清夏ちゃんの隣に並びたてる。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんが手を引いてくれて、\nセンパイが背中を押してくれたから、"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――わたしは今ここにいる。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんの隣に立って、\n約束のステージへと走っていける。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あの日交わした約束を、叶えられる！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしに勇気をくれたのは、\n清夏ちゃんなんだよ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……じゃあ、リーリヤにあげた勇気を、\nあたしがまたもらったってこと？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そういうことになるね。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どーりで、体に馴染むと思った。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……次のライブで、その勇気を\nみんなにも分けてあげるんだ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あたしも、協力するよ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしも、昔のあたしみたいな子に、\n勇気をあげられるような……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そんなアイドルに、なりたいから。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんが協力してくれたら、\nきっと効果は100倍になるよ……！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "叶えようね、約束。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うん……キセキ、起こそうね。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ねえ、リーリヤは、\nどうして{『一番星』|プリマステラ}になりたいの？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……………………。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "優勝して、約束を叶えて……\nセンパイのところに帰る時、"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "{『一番星』|プリマステラ}になりましたって、\n伝えたいんだ。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だって、今の{『一番星』|プリマステラ}の称号は、\nトップアイドルを意味するから。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ぜひ。そして、憧れよりもさらに上。\nトップアイドルを目指しましょう。",
+      "in_flashback": true
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……それはセンパイと一緒に目指してる\nわたしの夢だから。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイがプロデュースしたわたしは、\nトップアイドルになったよって……"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしをトップアイドルにしたあなたは\nすごいプロデューサーなんだよって、"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺も、トップアイドルに相応しい\nプロデューサーになってみせます。",
+      "in_flashback": true
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……そう、教えてあげたいんだ。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤらしいなぁ……"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイ、どんな顔するかな？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ボロボロ泣いてるんじゃない？"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……そうかも。ふふふっ。"
+    },
+    {
+      "index": 74,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

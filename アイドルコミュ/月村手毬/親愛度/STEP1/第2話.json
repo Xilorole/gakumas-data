@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:32:44.680804+00:00",
-  "line_count": 62,
-  "needs_review": 2,
+  "exported_at": "2026-12-14T05:54:05.947259+00:00",
+  "line_count": 61,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -113,8 +113,7 @@
       "index": 19,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "つ……！？",
-      "needs_review": true
+      "text": "っ……！？"
     },
     {
       "index": 20,
@@ -178,12 +177,6 @@
       "text": "私の不調の原因ってなんなんですか！？"
     },
     {
-      "index": 30,
-      "type": "dialogue",
-      "speaker": "手毬",
-      "text": "私の不調の原因ってなんなんですか！？"
-    },
-    {
       "index": 31,
       "type": "choice",
       "text": "――体重が増えたことです。"
@@ -192,8 +185,7 @@
       "index": 32,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "…",
-      "needs_review": true
+      "text": "――――――――――――――――――"
     },
     {
       "index": 33,

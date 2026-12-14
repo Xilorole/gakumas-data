@@ -1,0 +1,500 @@
+{
+  "session": "bsauto_ume_4",
+  "share_id": "ume_4",
+  "title": null,
+  "idol": "ume",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:23.775158+00:00",
+  "line_count": 82,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "さぁっ、プロデューサーさん！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "さあさあさあさあッ――！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたし、なにをすればいいですか！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃんに勝てるようになるなら、\nなんだってしちゃいますよ！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "近い近い近い近い……\n落ち着いてください。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まずは現状整理をしましょう。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はいっ、全力で聞きますッ！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よろしい。ではおさらいです。\n佑芽さんの夢――目標は？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃんに勝って、\n学園一のアイドルになることです！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "前半分と後ろ半分、より重要なのは？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃんに勝つことです！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "素直な回答をありがとうございます。\n確信が持てました。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もう少し聞きましょう。\n佑芽さんがアイドルを目指した理由は？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃんがアイドルを\n目指し始めたからです。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もしも咲季さんがアイドルではなく、\n別の競技を始めていたら？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "もちろんそれを追いかけていました。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……佑芽さんには、\n誰にも負けない情熱があります。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はい！　あります！\nいまもめらめら燃えてます！！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "しかしそれは、あくまで\n咲季さんに向けられている。"
+    },
+    {
+      "index": 20,
+      "type": "choice",
+      "text": "アイドルへの情熱ではない"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……えっ？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "違いますか？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ちょ、ちょっと待ってくださいね……\nん〜……むむむ……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あの、プロデューサーさん。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "わかんないです！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "内容とは裏腹に、\n気持ちのいい返事ですね。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ごめんなさい！\nだけど、そうとしか言えなくて！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "とにかくあたし……\nお姉ちゃんに勝ちたくて。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "心の中はそればかりで……\n覗き込もうとしても見えなくて。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "アイドルの仕事が素敵だなって……\nその気持ちは嘘じゃないはずで。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "一番を目指したいって気持ちも、\nちゃんとあって。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "だけど、わからないんです！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "このアイドルという『競技』で、\nもしもお姉ちゃんに勝てたとき。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしが、どうなっちゃうのか。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "いま、この胸で燃えている熱いものが、\nどうなっちゃうのか。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "だから…………"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさん！　あたし、\nこんなんじゃダメでしょうか！？"
+    },
+    {
+      "index": 38,
+      "type": "choice",
+      "text": "ダメです"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うぐぐ……\n容赦なく全否定しましたね！？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "他に言いようがありませんから。\n《《それ》》は佑芽さんにとって、"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "強力な武器でもありますが、同時に\n成長を制限する枷でもある。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ど、どうすればいいんですか？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さっさと外しましょう、\n咲季さんに勝って。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "それができたら\n苦労しないんですよ〜〜〜〜〜ッ！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "生まれてからず〜〜〜っと\n色々色々挑戦し続けてきて！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "いまだに！　一度も！\n勝ててないんですから！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうらしいですね。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "知ってるくせに言わせないでください！\n悔しすぎて泣きますよ！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "たとえば……じゃんけんや\n腕相撲で勝負するのはどうですか？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "じゃんけんでも腕相撲でも\n他のどんな遊びでも！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃんに\n勝てたことないんですぅぅぅ！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そ、そうなのですね。\nいったいどういうことだ……？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "どういうこともなにも、\nお姉ちゃんが凄いだけです！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんの入学試験の結果は、\n学年1位でしたが……"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "体力テストに限れば、\n佑芽さんの方が上でした。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えええええっ！？\nそうなんですか！？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そこまで驚くとは……\nこれは、勝ったことにはなりませんか？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ん〜、すっごく嬉しいですけど、\n勝ったことにはなりませんね！"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "勝負って、お互いが\n納得しないとダメだと思うんです。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうすれば『咲季さんに勝った』と\n納得できますか？"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "それはもちろん！　アイドルとして、\nステージの上で勝負して――"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃんに『負けた』って\n言わせたら、あたしの勝ちです！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それが佑芽さんの勝利条件なんですね。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はいっ！"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それを踏まえて……いいですか？\n佑芽さんが咲季さんに勝つには、"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大きなブレイクスルーが必要です。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ぶれいくするー……ですか？"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "「壁」を突破し爆発的な成長を遂げる、\nという意味です。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さんには、それができる。\n何を賭けてもいい。必ずできます。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "おおおおおっ！\nあたしにそんな力が……！？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "それ、どうしたらできるんですか、\nプロデューサーさん！？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんに勝てばいい。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "なるほど！　お姉ちゃんに勝つためには\nあたしの爆発的な成長が必要で！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そのためには、お姉ちゃんに\n勝つ必要があるんですね！"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その通り。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "だめじゃないですかぁ〜〜〜〜〜〜！"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "笑ってる場合じゃないですよ、\nプロデューサーさん！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ちゃんと作戦考えてくださぁ〜〜い！"
+    },
+    {
+      "index": 79,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……大きく成長するための一歩、\nさぁ、どうするべきか。"
+    },
+    {
+      "index": 82,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

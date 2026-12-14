@@ -1,0 +1,558 @@
+{
+  "session": "bsauto_mao_8",
+  "share_id": "mao_8",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:21.876019+00:00",
+  "line_count": 90,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――そんなわけで、\nライブの仕事が決まりました。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ほ、本当に！？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "宣材写真を変えたのと、先方に渡した、\n歌の音源が決め手だったようですね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おめでとうございます。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとうございます。\nプロデューサーのおかげです。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あとはステージの上で、\nあなたらしさを表現できれば――"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップスターへの道も、\nきっと開けます。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……はいっ、がんばります。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そういえば、ステージ衣装ですが、\nイメージは浮かびましたか？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ええっと、それが……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクらしさってなんだろうって、\n考えはじめたら、堂々巡りで……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "これまでは、王子様に\nなることしか考えてなかったから、"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "こういうふうに、自分自身のこと、\n見つめてこなかったなって……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなた自身が見つけるものなので、\n答えを導くことはできませんが、"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "できる限り、お手伝いしますので。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、あの、それじゃあ……\n力を貸して欲しいことがあるんです。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん、\nあなたのプロデューサーですから。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとうございます。じつは、\n一緒に来て欲しいところがあって……"
+    },
+    {
+      "index": 19,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "カフェ店員",
+      "text": "お帰りなさいませ、\nご主人様、お嬢様♪"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……あの、1つ伺っても？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はい。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ここは……\nメイドカフェ、ですよね？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はい。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なぜ？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それは……これまでのボクと、\n正反対の世界だからです。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "正反対の世界……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ここは、全力で『可愛い』を演じて、\nお客さんを楽しませる場所ですよね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "これまでのボクは、\n変わっていく自分が嫌いで――"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "カワイイものから、\nずっと目を逸らし続けてきました。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "でも、キミにスカウトされて、\n自分を変えてみようって――"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "可愛い服を着てみたり、\n髪型を変えてみたりして――"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そうしたら、だんだん、\nそういうボクのことも――"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "好きになれてきたんです。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "だから、ボクと正反対の、\nカワイイの詰まったこの場所で、"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "なにか、ボクらしさのヒントが\n掴めるかなって、思って――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ただ、ひとりで来るのは、\nちょっと勇気がなくて……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なるほど。\nよくわかりました。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プロデューサーは、\n来たことって、ありますか？"
+    },
+    {
+      "index": 41,
+      "type": "choice",
+      "text": "初めてです"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふっ、そうなんだ。\nじゃあ、ボクと同じですね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "カフェ店員",
+      "text": "ご主人様、お嬢様♪\nご注文は、いかがなさいますか？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、紅茶とシフォンケーキを。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクは……ええっと、せっかくだし、\n桃のパフェを頼もうかな。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "カフェ店員",
+      "text": "かしこまりましたっ♪"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "たしか、プロフィールには、\n甘い物は食べない、と――"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "パフェは、ボクの中で王子様の\nイメージではなかったので。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふっ、本当は甘いもの、\n大好きなんですよ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "メイドさん、みんな可愛いですね。\nお店の中にカワイイが溢れてます。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "服が可愛いだけじゃなくて、\n声も、しぐさも、全身全霊で――"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "可愛いことにプライドを持って、\nお客さんを楽しませてるんだなって。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですね。形は違いますが、\nファンを全力で楽しませる、"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そこはアイドルと同じかと。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……うん。以前のボクは、\n自分の憧れを見せることに必死で、"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "目の前のお客さんを楽しませることが、\nできていなかったなって――"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "カフェ店員",
+      "text": "や、やめてください……！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……？"
+    },
+    {
+      "index": 59,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "客",
+      "text": "なんだよぉ、お姉さん\n俺たちと遊んでくれよぉ！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "カフェ店員",
+      "text": "あの、困ります！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……酔っているようですね。\nまだ日も明るいうちに。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "注意してきます。\n……って、麻央さん！？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "迷惑な客",
+      "text": "なんだよぉ〜\n俺たちは客だぞ？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "やめたまえ。メイドさんが\n困っているだろう。"
+    },
+    {
+      "index": 66,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "迷惑な客",
+      "text": "う、ぐ！？\n……いててててて！"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクも手荒なまねはしたくない。\n今すぐ出て行きたまえ。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "迷惑な客",
+      "text": "あぁ！？\nなんだ、このガ……あ、ぐ……！",
+      "in_flashback": true
+    },
+    {
+      "index": 71,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "少しばかり、\n格闘技を嗜んでいてね。",
+      "in_flashback": true
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "迷惑な客",
+      "text": "わ、わかった……！\nわかりましたぁ！",
+      "in_flashback": true
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……やれやれ、はた迷惑な。",
+      "in_flashback": true
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "カフェ店員",
+      "text": "あ、ありがとうございます！\n助かりました！",
+      "in_flashback": true
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "客A",
+      "text": "あの子、すごい……\nあんなに小さくて可憐なのに――",
+      "in_flashback": true
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "客B",
+      "text": "すごく、かっこよかった……！",
+      "in_flashback": true
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "客C",
+      "text": "なあ、あの子、もしかして、\n初星学園の学生じゃないか？",
+      "in_flashback": true
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "客A",
+      "text": "そういえば、\nライブで観たことあるかも……",
+      "in_flashback": true
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "危険な行動は、\n今後は控えてください。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……す、すみません。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが――"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先ほどの行動は、とても、\nあなたらしいと思いました。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの行動は、演技では\nありませんでしたね。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……うん、彼女を助けないとって\n思ったら、自然に体が動いて――"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ああ、そうか。\nボクは――"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あの、少し、わかった気がします。\n……ボクらしくあること。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ステージ衣装のイメージ、なんとなく、\n掴めた気がします！"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。",
+      "in_flashback": true
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "メイドカフェに行って、いい影響を\n受けられたらしい。ライブが楽しみだ。",
+      "in_flashback": true
+    }
+  ]
+}

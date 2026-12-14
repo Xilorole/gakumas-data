@@ -1,0 +1,203 @@
+{
+  "session": "bsauto_kotone_10.5",
+  "share_id": "kotone_10.5",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:54.743691+00:00",
+  "line_count": 32,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お疲れ様です、プロデューサー。\n遊園地デート、楽しかったですネッ♪"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "リフレッシュできましたか？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ、ばっちりです！\n身も心も絶好調！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "藤田ことね、\nベストコンディションでぇ〜〜っす♪"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よろしい。それなら、そろそろ……\n次のプランを実行に移すときですね。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "当面の大目標は夏の『H.I.F』ですが、\n開催までにはまだ余裕があります。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あれ……そーでしたっけ。\nなんだかあたし……プロデューサーと。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もう何ヶ月も一緒に過ごしてきたような\n気がしてました。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "奇遇ですね。同じ気持ちです。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えへへ……あたしたちって、\nもー熟年カップルみたいなものなんで。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なんとなーく予想が付きます。\nずばりプロデューサー！",
+      "inner_voice": true
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なんかおっきめのオーディションを\n狙ってますね？　『H.I.F』の前に。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田ことねに相応しい目標を\n用意するつもりですよ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "う〜わやっぱり！　ぜぇ〜ったい、\n無茶振りしよーとしてるでしょ〜。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "やりますけどネ。どんな難題だって。\nプロデューサーがくれるものなら。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "夏の『H.I.F』に向けて、\nどんどん成長していきましょ〜！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さん。次回のプランですが……\n成長とかしなくていいです。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はえぇっ！？\nまーたわけわかんないコトいう〜！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "代わりに見せてください。あなたの中で\n眠っていた比類なきアイドルの才能を。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田ことねの……\n真のベストコンディションを！"
+    },
+    {
+      "index": 21,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "クックック……。\nハーッハハ！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "ついに来たのだ。我が極月学園が\n初星学園を蹂躙するときが！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "四音、ここに呼ばれた意味はわかるな？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ええ、私が初星学園の生徒を\n血祭りにあげればいいのでしょう？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……月花姉様には声を？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "いいや、{一番星|プリマステラ}が出てこない以上、\n月花を呼び戻すまでもない。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "それに……やつらを潰すための策は、\nすでに打ってある。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "四音。極月学園の力を、あの無能どもに\n思い知らせてやるのだ。いいな？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "承知しました、理事長。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "愚かな初星の連中は、この白草四音が\n始末してみせましょう。"
+    },
+    {
+      "index": 32,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

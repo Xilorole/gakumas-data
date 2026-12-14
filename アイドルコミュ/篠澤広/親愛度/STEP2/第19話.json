@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T18:06:52.014058+00:00",
+  "exported_at": "2026-12-14T05:53:52.711512+00:00",
   "line_count": 43,
-  "needs_review": 4,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -46,8 +46,7 @@
     {
       "index": 7,
       "type": "choice",
-      "text": "可愛いアイドルに\n……なりましたね",
-      "needs_review": true
+      "text": "可愛いアイドルに\n……なりましたね"
     },
     {
       "index": 9,
@@ -190,8 +189,7 @@
       "index": 32,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "ああぁ〜〜〜〜！\n聞いてたとおりの目になった〜〜〜！",
-      "needs_review": true
+      "text": "ああぁ〜〜〜〜！\n聞いてたとおりの目になった〜〜〜！"
     },
     {
       "index": 33,
@@ -215,8 +213,7 @@
       "index": 36,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "次こそは、負けませんわ！　――と。",
-      "needs_review": true
+      "text": "次こそは、負けませんわ！　――と。"
     },
     {
       "index": 37,
@@ -227,8 +224,7 @@
       "index": 38,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ん……",
-      "needs_review": true
+      "text": "ん……"
     },
     {
       "index": 39,

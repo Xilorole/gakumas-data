@@ -1,0 +1,573 @@
+{
+  "session": "bsauto_misuzu_29",
+  "share_id": "misuzu_29",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:27.564551+00:00",
+  "line_count": 95,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（後輩たちの様子を見に行きましょう）"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（フフ、美鈴……どうしているかしら）"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "聞き覚えのある声",
+      "text": "十王星南に――"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "聞き覚えのある声",
+      "text": "――――『早く復讐しましょう』。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "えぇ！？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いっ……いま……聞き間違い？？？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "聞き覚えのある声",
+      "text": "では、復讐はするとして。\n具体的にどうしましょうか。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "コレ聞き間違いじゃないわ！？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（い、いったいなんの話を\nしているの……？）",
+      "inner_voice": true
+    },
+    {
+      "index": 11,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……どうぞ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――失礼するわ。プロデューサー！\nわ、わわわ、私に復讐するって、\nいったいどういうことなのかしらっ？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その件ですか。実は……"
+    },
+    {
+      "index": 15,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……というわけで。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おふたりが納得するプランを\n提案できませんでした。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よかったら、相談に乗って\nいただけませんか？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "一瞬、美鈴と会話しているのかと\n錯覚したわ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それ……復讐すると誓った敵に\n聞くことかしら？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷美鈴のプロデュースに必要なら。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……勉強になる答えね。でも……\n相談なんてするまでもなく。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたはもう、答えを出しているように\n見えるのだけど。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女たちが帰ってから、\nずっと反省していましたから。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルの前で『トップアイドル』\nという言葉を軽く扱ってしまった。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あのふたりなら、十王星南が通った道を\nトレースできると信じていたからこそ\nでしょう。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『H.I.F』を前にして、世間から\nトップアイドルと呼ばれるようになる。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "秦谷美鈴と月村手毬なら、\n十分に達成可能な目標よ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "周囲からトップアイドルだと認められる\nことと、自分自身をトップアイドルだと\n認めることはイコールではない。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おふたりにとって{『一番星』|プリマステラ}は、\n特別な称号。それを……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたから奪い獲る。\nその行程こそが、重要だった。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "トップアイドル誕生の儀式。\n私にとっては、\nあの日のライブがそうだった。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『トップアイドル』の意味は……\nひとりひとり、違うものね。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南は、自他ともに認める\n真のトップアイドルです。\nそれを否定したように聞こえたのなら。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ああ……誤解しないで頂戴。\nそうではないの。考えていただけ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私があなただったなら、あの子たちに\nどんなプロデュースをするだろうって。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "教えてくれるかしら、あなたの答えを。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "決まっています。\n真っ先にやるべきことは――"
+    },
+    {
+      "index": 39,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さん、月村さん。\n『トップアイドル』、\nその定義がわかりますか？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どうしたんですか、急に？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ミーティングの続きをするのでは？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのための確認です。ぜひ、\nおふたりの考えを聞かせてください。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ひとにぎりの頂点――\nアイドルの中のアイドル。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "遥かな空で輝く太陽。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "それがトップアイドルです。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "多くの人々に、そう呼ばれている、\nひとにぎりの方々。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしたちがのんびりと歩いていく、\n{宙|そら}へと架かる虹の階段。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それがトップアイドルです。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありがとうございます。\nおふたりの考えはよくわかりました。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もうひとつ質問を。世間一般でいう\n『トップアイドル』とは\nなんでしょうか？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "『特に優れたひとにぎりのアイドル』\nのこと、じゃないですか？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "大きな功績を成し、多くの人々に\n『トップアイドル』だと認められている\nひとのこと、でしょうか。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大きな功績とは、たとえば？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "トップアイドルに勝つ、とか。\nすごいタイトルを獲る、とか。\nたくさんのファンがいる、とか。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "模範的な回答ですね。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "各アイドル固有のトップアイドル像。\nそして、\n大多数が考えるトップアイドル像。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このふたつを共に満たした者を、\n『トップアイドル』と呼ぶそうです。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "理屈っぽいな……P科の授業で\nやるんですか、そういうの？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ……この話をしてくださった\n特別講師は、さらにこう続けました。"
+    },
+    {
+      "index": 61,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "特別講師",
+      "text": "私自身の考えは違う。\n《《ひとにぎり》》もいらない。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "特別講師",
+      "text": "トップアイドルは、ひとりでいい。"
+    },
+    {
+      "index": 64,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "一理あります。頂点であるはずの\nトップアイドルが群雄割拠している\nなんて、おかしいですから。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしひとりで十分ですよね。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ハイハイ……で、結局この話、\nなんだったんですか？\nなにかの前振り？"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "考えを改めました。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷美鈴がトップアイドルになるのは、\n{『一番星』|プリマステラ}になった、\nその瞬間でなければならない！"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ありがとうございます……\nわたしのわがままを聞いてくださって。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それはそれとして……\n星南会長に早く復讐したいです。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――だってさ。プロデューサー……\n美鈴のために、ちゃんとアイデアを\n考えてきてくれたんだよね？"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ、もちろん。そこで……"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドルになることなく、\n下馬評を覆しましょう。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "具体的には？"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いま『トップアイドルの定義』に\nついて、色々とお話ししましたが。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それらをしっかりと満たした、\n100プロの\n『トップアイドル』に挑みます。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "！？"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それをもって『H.I.F』に向けた、\nプロデュースプランとしましょう。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "100プロの……トップアイドル。\n何人か思い浮かびますけど……"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『世界一のアイドル』。\n万人からそう認められている\nアイドルは、この時代に存在しない。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "しかし、《《近い》》方々ならいます。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "100プロに所属する、\n先輩方の中にもです。"
+    },
+    {
+      "index": 84,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "こちらにも益のある申し出だ。\n非公式で競い合う場を用意しよう。"
+    },
+    {
+      "index": 86,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すでに話はついています。さっそく\n100プロへ殴り込みにいきましょう。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "もう、いつもながら……\nせっかちな方ですね。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたし、まだ、挑むお相手の名前も\n聞いていません。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おふたりもよく知っている方ですよ。"
+    },
+    {
+      "index": 91,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "国内アーティストの格付け指標、\n『Signal Artists Chart』で、\n最優秀新人賞を獲得したアイドル。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "こう言った方がわかりやすいな。\n君たちが挑むのは……"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "先代の{『一番星』|プリマステラ}だ。"
+    },
+    {
+      "index": 95,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

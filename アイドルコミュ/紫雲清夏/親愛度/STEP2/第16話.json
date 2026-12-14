@@ -1,0 +1,284 @@
+{
+  "session": "bsauto_sumika_16",
+  "share_id": "sumika_16",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:01.332866+00:00",
+  "line_count": 45,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "合格おめでとうございます、清夏さん。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へへっ♪\nサンキュー！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ま、トーゼンだけどね！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "こ、こんなはずでは……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "残念だったねー♪"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "な、何かの間違いですわ！\nあたくしが、こんなところで――"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "単純に実力差でしたね。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "ぐぬぬぬぬぅ〜！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――四音ちゃんに伝えといてくれる？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "……何を言うおつもりですの？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "『FINALE』で待ってるよって！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "……ふん、分かりましたわ。\nですが、後悔することになりますわよ！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "お姉さまの実力は、あたくしとは\n比べ物になりませんもの！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "良い啖呵でしたね。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "い、言っちゃったぁ〜。\nどうしようPっち！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "これで『FINALE』行けなかったら、\n超ハズいよ！？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、頑張るしかありませんね。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そ、そうだよね〜！\nよしっ、覚悟決まったっ！"
+    },
+    {
+      "index": 19,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ねえ、Pっち。\nあたしってそんなに分かりやすいかな？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "何かありましたか？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "や、オーディション合格を報告したら、\nファンのみんなが……"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ファンA",
+      "text": "たのしみ！\nなんか復活したっぽい？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ファンB",
+      "text": "最近元気なさそうだったから、\n心配してたんだ〜！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ファンC",
+      "text": "何があったか分かんないけど、\n頑張って！　応援してる！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……こんな風に言ってくれたんだ。\nあたし、SNSじゃ何も言ってないのに。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんのファンですからね。\n様子がおかしいことには気づきますよ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うわ、恥ずかし……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "恥ずかしがっていないで、\n元気な姿を見せてあげてください。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日はこれからライブなんですから。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "わ、分かってるってば！"
+    },
+    {
+      "index": 32,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "（お客さん、たくさん入ってる……）",
+      "inner_voice": true
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……みんな〜！\n盛り上がってる〜！？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしは、けっこー緊張してるかも。\nたはは……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃん、頑張れーっ！！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "（……リーリヤ）",
+      "inner_voice": true
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "友達A",
+      "text": "清夏、応援してるよ〜！！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "（それに、みんなもいる）",
+      "inner_voice": true
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "（……そっか）",
+      "inner_voice": true
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "（あたしは、“ここ”にいていいんだ）",
+      "inner_voice": true
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……緊張はしてるけど、\nでも、それ以上に、楽しみ！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "みんなも同じだよね！？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "よぉ〜しっ！\nじゃあ1曲目、行くよっ！"
+    },
+    {
+      "index": 45,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

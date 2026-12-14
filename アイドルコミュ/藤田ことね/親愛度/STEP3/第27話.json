@@ -1,0 +1,502 @@
+{
+  "session": "bsauto_kotone_27",
+  "share_id": "kotone_27",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:59.189017+00:00",
+  "line_count": 82,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "こんにちはっ、\n星南せんぱぁ〜〜〜〜〜〜〜い♪"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ごきげんよう、ことね。\n会えて嬉しいわ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "本当に……ようやく、\n落ち着いて話ができるわね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南先輩、ずーっと……\nちょー忙しそうでしたもんね。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ……トップアイドルとしての土台を\n固めなくてはいけなかったし……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "担当アイドルたちが\n活躍してくれているおかげで、"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサーとしての仕事も大増量。\n嬉しい悲鳴……どころか断末魔よ。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あー……ハハ、お疲れサマで〜す。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたこそ、トップアイドル顔負けの\nハードワークをこなしていたようね。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もちろんすべて観たけれど……\nどれも素敵なライブだったし。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――見違えたわ。\n一段と素敵になったわね、ことね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いやぁ〜〜〜えへへへへ……♪\nあたしも！　そう！　思います！！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――そう、《《それ》》よ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いまの藤田ことねには、溢れるほどの\n自信がほとばしっている。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『H.I.F』の敗北を経て、なお……\n輝きがさらに増している。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あのひとの手腕かしら。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はい！\n今回のプロデュース方針はですねぇ――"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし自身の力で100万円を稼ぐこと！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "見事！　達成しましたっ！\n藤田家の借金、全額完済っ！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "自分で言うのもナンですけど、あたし。\n超すごいアイドルですよ！！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ふふっ……フフフフ……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……本当、勉強になる。\n嫉妬する気にもならないくらい。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いいわね……いまのあなた、\n視れば視るほど圧倒的。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "後顧の憂いなく、伸び伸びと、\n{潜在能力|ポテンシャル}を開花させている――"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それでこそ、私のスター。\n私のライバルよ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんなこと言ってぇ――そっちこそ、\n自信満々って感じじゃないですか。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もちろんよ。だって……私は。\nあなたのスターなんでしょう？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なら、相応しい私でいないと。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "相応しい私に《《ならないと》》。"
+    },
+    {
+      "index": 30,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『H.I.F』で、\nあなたを待ち受けるのは――"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "{『一番星』|トップアイドル}十王星南よ！！"
+    },
+    {
+      "index": 33,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あの日の約束、守れてよかった。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ねえ、ことね。\nどうかしら、いまの私は。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なれたかしら――\nあなたに相応しいアイドルに。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "んもぉ〜、\nイヤミでしょそれぇ〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "この前、ぼっこぼこに\nしてくれたくせに〜！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "有言実行！　即！　トップアイドルに\nなってみせたくせにぃ〜！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それでこそあたしのライバルですッ！！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（それでこそ……あたしが憧れた\n星南ちゃんですッ！！）",
+      "inner_voice": true
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "カクゴしといてくださいよ〜。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "勝ち逃げして卒業なんて、\nゼーッタイさせませんからね！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "初星学園での3年間……その最後に。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたと競い合えて幸せよ、ことね。\nかかっていらっしゃい。"
+    },
+    {
+      "index": 46,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――宣戦布告は済みましたか。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ、ばっちりです！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうでしたか、我々の標的は。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "さらに貫禄出てきましたね――\nここだけの話ですけど……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ファンとしては、間近でお話しできて、\n泣いちゃいそうでした。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "伝説のアイドルたちへの勝利宣言。\n一時は何様だって荒れてましたけど。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もう、誰も文句なんて言えませんよ。\n全員、実力で黙らせましたから。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんなすごいアイドルが……\nあたしを見てくれてるんです。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はぁ……"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "アイドル活動するのに、\nなんの心配もなくて。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "普通にレッスンして、\n普通にオーディション受けて。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "普通にライブをして、\n普通にステップアップして。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ほんっと……夢みたいです。\nあたし……幸せなアイドルです。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "たまにね……思うんです。\nぜんぶ夢なんじゃないかって。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "寝て起きたら……\nぜんぶなかったことになって。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "落ちこぼれの劣等生だったあたしに\n戻っちゃうんじゃないかって。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だって、あたしに都合よすぎだもん。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサーと出逢ってから、\nなにもかも、うまくいきすぎですって。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたというひとは……\n悩み事を潰しても潰しても、"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すぐにそうやって不安がる。\n困りますよ、そんなことでは。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だってぇ……プロデューサーから、\n一方的にもらいすぎなんですもん。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そこまで言うなら、\n思い出してもらいましょうか。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "我々の関係は、一方にとって\n都合の良いものなどではないと。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えっ……？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまこそプロデュースの対価を払って\nもらいたい、という話です。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もちろん――あたしにできることなら、\nなんだってします、けど。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "対価って……？"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……《《ことね》》。"
+    },
+    {
+      "index": 75,
+      "type": "choice",
+      "text": "俺の夢を叶えてください"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――――――――――――――――――"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はい。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドルになってください。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！！　あたしのアイドル人生、\n喜んでお支払いします！！"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（呼び捨ての破壊力すごいぃ……♡\n――あたしのバカッ！！）",
+      "inner_voice": true
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（『一度だけでいい』なんて\n言わなきゃよかったぁ〜〜〜〜！！）",
+      "inner_voice": true
+    },
+    {
+      "index": 82,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

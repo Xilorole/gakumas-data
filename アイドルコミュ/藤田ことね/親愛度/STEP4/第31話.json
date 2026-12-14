@@ -1,0 +1,489 @@
+{
+  "session": "bsauto_kotone_31",
+  "share_id": "kotone_31",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:00.420892+00:00",
+  "line_count": 80,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサ〜〜〜〜！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『舞道場』！　獲ってきましたぁ！！！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "テンション上がってるうちは\n涙を我慢できるので！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いまのうちに\n褒めてくぅださぁ〜〜〜〜いっ♪"
+    },
+    {
+      "index": 5,
+      "type": "choice",
+      "text": "素晴らしい\nライブでした"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はぁっ…………"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "獲っちゃいましたよ……タイトル……\nぜんっぜん……実感わかねー……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "良い仕事をした実感は？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ばっちりあります！　皆さんと一緒に\n思いっきり楽しんで、\n会場をわかせてきました！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "つかんだようですね――……\nアイドル・藤田ことねにとっての……\n『大切なもの』を。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ん〜、どーなんでしょう。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしなりに、こういうこと\nなんじゃないかな〜ってのは……\nあるんですけど。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "言葉にしたとたん、正解から遠ざかって\nいくような気がするんです。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ステージの上に立っているときは、\nちゃんとわかっているのに。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "下りた瞬間、なんとなくしか……\nわからなくなっちゃう。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "こんなあたしじゃ……ダメですかぁ？"
+    },
+    {
+      "index": 17,
+      "type": "choice",
+      "text": "ダメです"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "やっぱごまかせないかぁ〜〜！？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサーの出した課題を、\n可愛さで押し切ろうとするのは\nやめてください。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "感覚で理解するのと同じくらい、\n『言語化できること』は大事ですよ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うぐぐ……\n再チャレンジしてみますぅ……\nえぇ〜〜〜っとぉ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサーのいう『アイドルとして\n大切なもの』ってゆ〜のはぁ……"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "自分自身の……スタンスを確立する？\nとか？　そーゆー……（ちらっ）"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサーの顔をうかがいながら\n回答するのは禁止です。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "き、気のせいですってぇ……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では続きをどうぞ。間違っていても\n怒ったりしませんから。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！　じゃあ、えっとっ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしにとっての……\n『アイドルとして大切なもの』！\nそれは――――"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "藤田！！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "雨夜先輩！\n観に来てくださったんですね！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "アリーナで観ていたとも。\n星南と一緒にな。\n気付いていただろう？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！　星南先輩は……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "泣いてしまった。会いには来られん。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あはは……"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……そっか。……嬉しい……\nあたしも……泣きそうです。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私が去るまで我慢しろ。\n……今日のライブを観て、\nよくわかった。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "前言を撤回する。\n貴様には闘争心など不要らしい。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "藤田ことねというアイドルは……\n《《そういうの》》ではない。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そう思います。決闘直前なのに、\nホント申し訳ないんですけど……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "やっぱあたし、アイドル同士の\n勝負とか、あんまり興味ないです！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だろうな。今日の貴様は……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "モチベーションは高く、\n闘争心はなく、気負いもなく、\n唯々……楽しそうだった。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "観ていると、明るい気持ちになれる。\n笑顔にならずにはいられない。\n……そんなライブだった。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "問おう。\n貴様にとってアイドルとはなんだ？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『仕事』です！\n藤田ことねの『天職』です！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしがアイドルをしているのは、\nおカネとファンと賞賛のためッ！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "オーディションで競うのも、\n対バンに挑むのも、あくまで手段ッ！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "誰かと競い合って\n優劣つけるためじゃなくて。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ことねちゃんカワイイ〜♪　大好きっ♡\nって、世界中のみんなに\n褒めたたえてもらうためのものッ！"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "アイドル活動でばんばんおカネを\n稼いでぇ〜♪　トップアイドルに\n成り上がってぇ〜♪"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "望むすべてを手に入れたい！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それがあたしの夢！\nアイドル・藤田ことねの\nスタンスなんです！！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "尊敬する先輩にだって、\n文句なんか言わせません！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "文句などあるものか。\nだが、これだけは聞かせろ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "アイドル同士の勝負に\n興味はないと言ったな。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "相手が十王星南でもか？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし、星南先輩に憧れて\nアイドルになったんです。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いつかあの人のライバルになるぞって、\n身の程知らずなこと考えてた。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "つい最近……あの人にライバルだって\n認められて……"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "人生で一番かもってくらい……\n嬉しかった。胸が熱くなってた。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "藤田ことねは、十王星南に認められた\n宿命のライバルです。\nこの座は誰にも渡したくない。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だけど……やっぱり、あたしたちは\n花海姉妹みたいな関係とは違うんです。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "どんなに相手を意識していても、\n執着していても……"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ステージに上がったら、全部忘れて、\nファンの顔しか見えなくなる。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ライブを観ている人たち全員に\n楽しんでもらうのが、\nあたしの仕事だから！"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "みんなみんな！　ライバルだって、\nあたしのファンになっちゃえばいいっ！\nことねちゃんに夢中になればいい！"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "きっちり《《仕事》》を果たせたなら――"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしの勝ちッ♡"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それが、藤田ことねにとっての勝負か。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――――納得した。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あるじゃないか、貴様なりの闘争心が。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "コレ、闘争心って言っていいのか、\nわかんないですけどね。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "がめつい欲望と言うべきかもな――\nいずれにせよ。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ステージの上で、藤田ことねは\nすべての感情を観客に向けている。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "宿命のライバルに対するものと\n同じだけの熱量をファンに注いでいる。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そんなアイドルとの勝負が、\n燃えないわけがない。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南の気持ちがよくわかった。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――相手にとって不足なし。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "此度の決闘……\n挑戦者として臨もう。"
+    },
+    {
+      "index": 80,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

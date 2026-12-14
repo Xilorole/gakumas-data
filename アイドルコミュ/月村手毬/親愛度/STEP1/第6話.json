@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:26:56.464486+00:00",
+  "exported_at": "2026-12-14T05:54:11.373706+00:00",
   "line_count": 83,
-  "needs_review": 1,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -278,8 +278,7 @@
       "index": 47,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "（彼女の信頼を得たはずなのに、　余計に\n言うことを聞いてくれなくなったぞ？）",
-      "needs_review": true
+      "text": "（彼女の信頼を得たはずなのに、余計に\n言うことを聞いてくれなくなったぞ？）"
     },
     {
       "index": 48,

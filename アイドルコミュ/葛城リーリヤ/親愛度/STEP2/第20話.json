@@ -1,0 +1,185 @@
+{
+  "session": "bsauto_lilja_20",
+  "share_id": "lilja_20",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:06.859652+00:00",
+  "line_count": 29,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……センパイ。\nその、見ていてくれましたか？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん見てましたよ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたし、ちゃんとできていましたか？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。\n素晴らしいパフォーマンスでした。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "実は、その……必死で、\nライブ中のこと、よく覚えてなくて。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……気づいたら、ここにいました。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一生懸命でしたね。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……はい。\n頑張ったんだと、思います。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "覚えてるのは……楽しいって気持ちと\n……もう1つ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……会場に来てくれた人の表情です。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "始まる前、緊張して、不安で……\nお腹が痛かったんですけど……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ステージに立って、みんなの顔を見たら\n少しだけ落ち着いたんです。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……どうして？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "気づいたんです。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ここにいる人たちは、わたしを\n応援してくれているんだ……って。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "その期待に応えられないのなら、\nあの日憧れたアイドルには、なれない。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そう思って……それからは、\nとにかく必死でした。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ステージ上の葛城さんは、\nもう立派なアイドルでしたよ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ、ありがとうございます……。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイ、わたし……\nトップアイドルになります！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "これからも、頑張ります！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その意気です。\nライブのビデオ、確認しますか？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっ……！？\nみ、見たいです……！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "一緒に反省会、してくれますか？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん、付き合いますよ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えへへ……ありがとうございます。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "これから先も、ずっとずっと……\n最後に笑う、その日まで。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "よろしくお願いします――センパイ！"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "session": "bsauto_mao_27",
+  "share_id": "mao_27",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:17.951707+00:00",
+  "line_count": 114,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "――優勝は、十王星南！"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "負けたあああああああああっ！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やはり、圧巻でしたね。\n{『一番星』|プリマステラ}は――"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――はい。燕も莉波も、\nすごいパフォーマンスだったけど。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "今回の星南は、ちょっと、\n次元が違ったな……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "これが{『一番星』|プリマステラ}――\n正真正銘の、トップアイドル……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……悔しい、ですね。すごく……\nだけど、このステージは――"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクたちが《《最後に勝つための》》、\n大切なステップだから。"
+    },
+    {
+      "index": 10,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "君達がどこまでやれるのか、\n夏の『H.I.F』を楽しみにしている。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夏の『H.I.F』？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "……ん？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "御言葉ですが、十王社長。ボクたち、\n《《夏の》》、とは一言も言ってませんよ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクたちが優勝するのは、\n冬の『H.I.F』です。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "……――"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "正直に申し上げて――\n夏の『H.I.F』で、"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドルとして覚醒した、\n今の十王星南に\n勝てる見込みはありません。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "……本当に正直だな。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "実力に見合わぬ大言壮語は、\n好きではないと仰ったので。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勝算なしで勝負に出るのは、\n勇気ではなく、ただの無謀です。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんの人生のかかった勝負で、\nそんなことはしません。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "プロデューサーは、\n夢を見せるリアリストであれ、か。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "アイドルと共に夢を追いながら、\n同時に現実的な手段を模索する。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "またひとつ、君の評価が上がったよ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "しかし、冬の『H.I.F』ならば、\n星南に勝てるとでも？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――無論です。"
+    },
+    {
+      "index": 28,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、麻央さん。また後で。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日はゆっくり身体を休めてください。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はい……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――麻央。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……あ、星南……\n優勝、おめでとう。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "今日のキミのパフォーマンス、\n本当に……すごかった。\n圧倒されたよ……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……彼に聞いたわ。\n冬の『H.I.F』で、私を倒すそうね。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ああ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私が優勝すれば、あなたの\nプロデューサーは解任される。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……本当にいいの？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今なら、まだ取りなすことはできるわ。\n……あまり、気は進まないけど。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "気遣いは無用だよ。\n次は――ボクが勝つ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……そう。なら、容赦はしない。\n私の全身全霊を以て、そして――"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "{『一番星』|プリマステラ}に期待をかけてくれる、\nみんなの想いを背負って――"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――有村麻央。\nあなたを、迎え討つわ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……星南。\nやっと、ボクをみてくれたね。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――ごめん。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……何を謝っているの？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミを本気にさせる、\nライバルになれなかったこと。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "約束するよ、お姫様。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクが、キミを塔の上から、\n連れ出してあげる。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ、心を焦がして待っているわ。\n――王子様。"
+    },
+    {
+      "index": 52,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央先輩、お疲れ様でしたぁ！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "お疲れ様でした、まおっち先輩。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "優勝は星南会長でしたけど、\n麻央先輩のパフォーマンスも、\nめっちゃ、よかったです！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ありがとう。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "移籍が延期になったのに、\nこんなパーティーまでしてくれて。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "まー、まおっち先輩とりなみん先輩の\n『H.I.F』お疲れ様でした\nパーティーも兼ねてってことでぇ、"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "今日はめいっぱい、\n楽しんじゃいましょう！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ああ。そうさせてもらうよ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "みんな。パーティーだからって、\nハメを外しすぎないように。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はーい♪　っしゃー、食べるぞー。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "強いんですね……\n有む……ま、麻央ちゃん先輩。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "手毬……"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……私だったら、絶対、笑顔なんて、\nみせられない……と、思うから……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとう、手毬。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "大丈夫だよ。今回の負けは、\n次に勝つための布石だから。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "次は勝つよ、絶対に。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……――"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、ドリンクを持ってこようか。\n手毬は何がいい？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私も手伝います。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……手毬。"
+    },
+    {
+      "index": 74,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（……悔しいよ。悔しい……\nほんとは……優勝して――）",
+      "inner_voice": true
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（今すぐキミとプロになれるって、\n言いたかったんだ……）",
+      "inner_voice": true
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――麻央。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……莉波？"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "よく頑張ったね。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央のステージ、\n本当に素敵だったよ。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……莉波……う、うぅ……"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "う、うわあああああああああああっ！"
+    },
+    {
+      "index": 84,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おはようございます。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "おはようございます、\nプロデューサー。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "昨晩は、ちゃんと眠れましたか？"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ご心配なく。キミが長電話に\n付き合ってくれましたからね。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "昨日は特別です。夜更かしは\nアイドルの天敵と心得てください。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、そうですね。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こほん。では早速、\n本題に入りましょう。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "冬の『H.I.F』で優勝するための\nプランを立ててきました。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "厳しいレッスンになると思いますが、\n覚悟はいいですね？"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――はい。もちろんです。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんと十王星南は――\n『H.I.F』の嵐の中心になる。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "後年、今年度の『H.I.F』は、\n『H.I.F』ではなく――"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『P.M.R』と――\n呼ばれることになるでしょう。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……『P.M.R』？"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "可愛くてカッコイイ、\n無敵のアイドルが初星を席巻する――"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プリンス麻央{革命|レヴォリューション}です。"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プリンス麻央レヴォリューション！？"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "カ、カッコ悪い……！"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……え！？"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、でも……革命か。"
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ネーミングはともかく、\n悪くないですね。"
+    },
+    {
+      "index": 106,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "人は誰も、配られたカードで\n戦うしかないんだ。"
+    },
+    {
+      "index": 107,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "逆転勝ちを狙うには、\n革命を仕掛けるしかない。"
+    },
+    {
+      "index": 108,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "勝ちましょう、プロデューサー。\nキミとボクにしかできないやり方で。"
+    },
+    {
+      "index": 109,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さん。俺の夢を――\n今ここであらためて宣言します。"
+    },
+    {
+      "index": 110,
+      "type": "choice",
+      "text": "あなたを必ずトップアイドルにする"
+    },
+    {
+      "index": 111,
+      "type": "choice",
+      "text": "あなたと一緒に必ず\nトッププロデューサーになる"
+    },
+    {
+      "index": 112,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――約束ですよ。"
+    },
+    {
+      "index": 113,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――約束です。"
+    },
+    {
+      "index": 114,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

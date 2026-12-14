@@ -1,0 +1,464 @@
+{
+  "session": "bsauto_kotone_8",
+  "share_id": "kotone_8",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:03.143703+00:00",
+  "line_count": 76,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "text": "ファーストライブ当日。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いよいよですね、藤田さん。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！学園生活4年目にして、\nよぉ〜やくですよぉ！うっれし〜♪"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "初めてのライブだというのに、\n落ち着いていますね。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いや〜、実はついさっきまで、緊張で\nがちがちだったんですよねぇ〜。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "3年ぶんのいろーんな想いが、頭の中で\nぐるぐるして、心臓がギュってなって。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "出番が近づいてきたら、収まりました。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "消えたんじゃなくて、\n収まりました……ここに。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですか。……藤田さん。"
+    },
+    {
+      "index": 11,
+      "type": "choice",
+      "text": "思い知らせて\nやりましょう"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いってきます！　プロデューサー！"
+    },
+    {
+      "index": 14,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あっ、プロデューサー！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れ様でした、藤田さん。"
+    },
+    {
+      "index": 23,
+      "type": "choice",
+      "text": "素晴らしい\nステージでした"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "にひー、そっれはもう！\nたっくさん練習しましたからねぇ〜♪"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "誰かさんが『下手』だぁ〜、って。\n何度も何度も言うからぁ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "失礼しました。それにしても……"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "精神面だけでなく、技術の向上が\n目覚ましい。なにか特別なことを？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "寮の先輩方にコツを教わったんです。\nそれがあたしに合ってたみたいで。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "う〜ん、仲良くなって大正解でした\nねぇ〜。後でお礼しなくっちゃ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それにしてもっ！　超ビックリです！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "まさか、あたしの初ライブの席が、\nぜんぶ埋まっちゃうなんて！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし、\n自分で言うのもなんですケド……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "実績なんてちっともない、\n底辺アイドルなんですよ？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサー、\nいったいどんな魔法を使ったんです！？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "魔法というほどのものではありません。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『藤田ことね』のわかりやすい魅力は、\n可愛らしい容姿とダンスです。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ふぇ！？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この2つを強く前に押し出したPVを、\nインターネットで公開したんです。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "まさか、それが……？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大きな話題になりました。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "生徒会長が、SNSで紹介してくだ\nさったのがきっかけになったようです。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なんで会長、あたしのPVなんか\nチェックしてんの……？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "う〜わァ〜ホントだ！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのライブ、SNSで\nめちゃくちゃ話題になってる！？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "世界が『藤田ことね』に\n気付いた瞬間、ですね。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "大げさすぎですよぉ！　こんなのっ、\n一時的に話題になっただけでっ！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（でも嬉しィ〜〜〜〜！）",
+      "inner_voice": true
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（あたしが！　アイドルとして！\nこーんなに目立ってるなんて！）",
+      "inner_voice": true
+    },
+    {
+      "index": 49,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……夢みたいです。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これで次からは、もっと良い条件の\n仕事を取ってくることができますよ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……ギャラもアップ？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん、大幅に。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うぇ〜〜〜い♪　プロデューサー\nしゅきぃ〜♡　ゆ〜のぉ〜♡"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいえ、とても有能とは……"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "んっ？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のライブが、これほどまでに\n《《跳ねる》》と予想できていたなら……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さんのファンを大きく増やす\n施策が打てていたはずです。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あれあれぇ、プロデューサぁ〜？\n珍し〜く落ち込んでるんですかぁ？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（ガチへこみじゃん……\nライブは成功したのに……）",
+      "inner_voice": true
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（ったく〜、どんだけ\n担当アイドル好きなんだっての）",
+      "inner_voice": true
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『藤田ことね』の初ライブが\n満席になる――なぁんて。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "予想できるわけないですよねぇ。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そーんなことで反省したりー、\n落ち込んだりー、"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんなの\n精一杯ガンバった自分自身に失礼です。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのためにガンバってくれた、\nあたしのプロデューサーに、失礼です。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そう、かもしれませんね。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "元気出ました？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とても。ありがとう、藤田さん。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なら、よかったです♪"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――そだ、ガンバってくれた\nプロデューサーにぃ〜。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしから、ご褒美をあげますねっ♪"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ご褒美、ですか？"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はい！　きっと喜んでくれると\n思うんでぇ……"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（やば、ちょ〜照れる……\nん、んん〜〜〜っ！）",
+      "inner_voice": true
+    },
+    {
+      "index": 76,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "こほん！　と、とゆーわけでっ！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "デートしましょう！　プロデューサー！"
+    },
+    {
+      "index": 79,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサーの予想を超える\n素晴らしいライブだった！"
+    },
+    {
+      "index": 82,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

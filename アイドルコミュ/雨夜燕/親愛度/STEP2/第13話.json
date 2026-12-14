@@ -1,0 +1,630 @@
+{
+  "session": "bsauto_tsubame_13",
+  "share_id": "tsubame_13",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:09.716701+00:00",
+  "line_count": 104,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "秦谷はどこに行った！？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日は暖かいので、お昼寝だそうです。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それを知っているなら、\nなぜ止めん！？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さんのプロデューサーでは\nありませんからね。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "融通の利かないやつめ！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……しかし、困ったな。\n指導をすると言ったはいいものの……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "今のところ、逃げられてばかりだ。\nレッスンを受ける気があるとは思えん。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "しかも、秦谷とは例の約束があるから、\n怒るに怒れん……！！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一度、レッスンの前に\nお話を聞いてみてはいかがでしょう？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さんは、賀陽燐羽さんの移籍を\nとても気にかけているようです。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そうなのか？\nまあ、元ユニットメンバーだからな。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "相手の考えを知ることも\n大切ですよ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そこから学べることも多いはずです。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……なるほど、貴様の言う通りだな。"
+    },
+    {
+      "index": 15,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ、見つかっちゃいましたか。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "秦谷。お前が私から逃げているのは、\n単にサボりたいからではなく、"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "移籍した賀陽のことが\n気になっているから……そうだな？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……はい。\nでも、連絡が取れなくて……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "賀陽は『N.I.A』に出場するようだ。\nだから、お前も出場しろ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そうですか……『N.I.A』に……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "分かりました。\nわたしも『N.I.A』に出場します。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "随分と素直だな。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "確かに、オーディションなら、\n必ずりんちゃん本人が来ますから。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ちゃんと話し合って……\n仲直り、したいんです。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だが、まともな話し合いが成立するとは\n限らん。――そこで、だ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私と戦った時のように、条件付きの\n勝負をふっかけるのはどうだ？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……なるほど。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしが勝ったら本音を話して、と\n約束させればいいんですね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そのためには、まだ実力が足らん。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……副会長にも勝ったのに？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "賀陽は厄介だぞ。\n油断している私よりも、はるかにな。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "お前が一番それを知っているだろう？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……………………はい。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "我々も初星の生徒会の義務として――"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "初星学園がアイドル校の頂点だと、\n証明しなければならん。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "つまり、私はお前を優勝させたいのだ。\nお互いの利害は一致している。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "秦谷、私のレッスンを受けろ。\n必ず、お前を今よりも成長させてやる。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……分かりました。\nご指導、よろしくお願いします。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "（普段とは違って素直だな。\nそれだけ賀陽の件が大事ということか）",
+      "inner_voice": true
+    },
+    {
+      "index": 41,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さんの育成と並行して、\n雨夜さんのプロデュースも進めます。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どういう戦略を取る気だ？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "SNSを使ったプロモーション施策は、\nすでに進めていますが、"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今のところ、ファン投票の順位は\n伸び続けています。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "奇抜なことをする必要は\nないということか。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。実力で圧倒できるので、\nとにかくライブをこなしましょう。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんの武器は、\nライブの盛り上がりにありますから。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "承知した。\n任せておけ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ただ、その前に……\n敵情視察をしておきたい。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは良い考えですね。\nですが、なぜ急に？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "相手の考えを知ることも\n大切だと言ったのは貴様だろう？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それに……月花の強さは知っている。\n油断や慢心で負けるのは懲り懲りだ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あの頃から、どれほど成長しているのか\nこの目で確かめておきたい。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "承知しました。\nすぐに手配しましょう。"
+    },
+    {
+      "index": 56,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "text": "『N.I.A』オーディション\n結果発表。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "text": "1位、白草月花。"
+    },
+    {
+      "index": 59,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――ありがとう。\n君たちの応援のおかげだ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "観客",
+      "text": "キャーーーーーーー！！\n月花様〜〜〜！！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ううむ……"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "圧倒的ですね。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "これが、トップアイドルの実力か。\n悔しいが、今の私よりも格上だ。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様が外に目を向けようと言っていた\n理由を、ようやく理解した。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんはこれから、彼女に\n勝たなければいけません。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "しかもアイドルとしての方向性は、\nかなり被っています。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ、分かっている。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "『カッコいい』ファンサの\n参考にしたこともあるからな。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんが行く道の先駆者です。\nだからこそ、挑む価値があります。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "純粋な実力勝負になるというわけだ。\nそれは……難題だな。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんは十王さんに勝ってから、\n急速に成長している。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この成長速度を維持できれば、\n勝ちの目は十分にあります。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――面白そうな話をしているな、燕。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……久しぶりだな、月花。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "あの果たし状はお前が書いたのか？"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いや、そこの馬鹿が暴走しただけだ。\n迷惑をかけてすまない。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ふっ、そういうことか。\n道理で、お前らしくない筆跡だった。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "だが、撤回するつもりはないのだろう？"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "当然だ。\n今更後には引けん。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "……その目、やはり変わったな。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "どうやら十王星南を超えたというのは、\n嘘ではないらしい。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どこで聞いたのか知らんが、\n一度勝ったというだけの話だ。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "私は、アイドルの潜在的な才能を\n見抜く力があってな――"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "（星南と同じようなことを……）"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "燕、お前は実に良い。\n鷹になれる才覚を持っている。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "だがお前の目には十王星南しか\n映っていない。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "それがお前を縛り付ける枷だった。\nその枷が外れる日を、待っていた。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――そこの飼い主がお前を変えたのか。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんは、十王さんのライバルです。\nそこを変えたつもりはありませんよ。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "その通りだ。\n月花、貴様はただの踏み台に過ぎん。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "くくっ、面白いことを言う。\nだが、今のままでは私に届かんぞ？"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "すぐに追いつく。いつまでその余裕を\n保っていられるか、見ものだな。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "それでこそ、お前の成長の場として\n『N.I.A』を舞台にした甲斐がある。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……やはり、そういうことか）"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "面白そうな雛鳥がいないか\n探しに来た、という理由もあるがな。"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フン……その大層なお膳立てが、\n貴様の命取りになるぞ。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "鷹になってみせろ、燕。\nそれができないのならば――自ら死ね。"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "安心しろ。\n望み通り、貴様を殺してやる。"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "くくっ……"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "クックック……"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "ハーッハッハッハ！！"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（アイドルの会話か？　これが……）"
+    },
+    {
+      "index": 104,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

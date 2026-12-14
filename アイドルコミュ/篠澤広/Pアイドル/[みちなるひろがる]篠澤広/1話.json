@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:08.427361+00:00",
+  "exported_at": "2026-12-14T05:54:00.301044+00:00",
   "line_count": 43,
-  "needs_review": 1,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -167,8 +167,7 @@
       "index": 27,
       "type": "dialogue",
       "speaker": "広",
-      "text": "《《大規模で派手派手なオーディションに》》\n《《なりそう。》》",
-      "needs_review": true
+      "text": "《《大規模で派手派手なオーディションに》》\n《《なりそう。》》"
     },
     {
       "index": 28,

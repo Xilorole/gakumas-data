@@ -1,0 +1,393 @@
+{
+  "session": "bsauto_sumika_27",
+  "share_id": "sumika_27",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:04.286112+00:00",
+  "line_count": 64,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――葛城さんとユニットを組んで、\n冬の『H.I.F』に出場します。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その方針で、問題ないですね？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "う、うん……\nそれは、そうなんだけど……！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "話が早すぎて困惑してるっていうか、\nリーリヤの意見を聞いてないよ！？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "いいよ。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "軽っ！？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "実は、葛城さんには最初から\n話を通してあります。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっちは、あたしがそう言い出すって、\n予想してたってこと？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですね。\nだからレッスンに呼びました。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "な、なんか、Pっちの思い通りって\nカンジで、ムカつく〜！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "てか、いつもあたしだけ\n何も聞かされてないんだけど！？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "サプライズです。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "驚かせればいいってもんじゃないよ！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だって、『H.I.F』優勝で約束を\n果たす。その方が熱いじゃないですか。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "いや、そんな漫画みたいな〜……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "燃える展開です……！！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だよね〜。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最初は断られましたが、\n粘り強く説得しました。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……え？　リーリヤはあたしと、\nユニット組みたくなかったってこと？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ち、違うよ！　清夏ちゃん！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしは……ただ、足を引っ張ること\nだけは、したくないなって……"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だから、まずは清夏さんと一緒に\nレッスンをするように勧めました。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんを頼ってみたら\nどうですか、と。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そう、だったんだ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ふ〜〜〜ん…………"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "何ですか？　その顔は。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なんか、Pっちがリーリヤと\n仲良くなってる……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……もしかして、嫉妬してる？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だって、あなたを幸せにするって……\nプロポーズしてきたくせに！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いや、あの、そういう意味では……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どうせ、そんなことだろうと\n思ってたけどね！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……すみません。\n俺はただ、プロデューサーとして――"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ふふふっ……"
+    },
+    {
+      "index": 36,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "話を戻しますが……\nユニット曲はすでに準備中です。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "もう驚かないからね？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんには清夏さんの、葛城さんには\n葛城さんの良いところがあります。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それらを最大限に活かせる楽曲や\n演出、構成――腕が鳴ります。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "じゃあ、準備はバッチリなんだね。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "後は――"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしたちが――"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "最強のユニットになるだけ、だね！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……うん！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、冬の『H.I.F』ユニット部門の\n出場登録をしておきます。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ありゃ、流石にそれはまだなんだ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんの同意なしに\n物事を進めるわけないでしょう。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どの口が！？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ユニットとしての実績はないので、\n{選抜試験|セレクション}からになりますね。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ま、そうなるよね〜。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "道のりは険しいですが――"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このふたりなら、負けない。\nそう信じています。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "3人、でしょ？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……そうですよ。\nプロデューサーさんの、おかげなので。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ぜったい、『H.I.F』優勝しよう！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、プロデューサー。\nあたしたちを、導いてくれる？"
+    },
+    {
+      "index": 58,
+      "type": "choice",
+      "text": "約束します"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へへっ♪\n頼りになるじゃん！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ありがとうございます……！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっちも、リーリヤもいて……\nなんだか、今なら何だってできそう！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "優勝ライブのステージで、\nあたしたちの約束を叶えるんだ！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――もう、何も怖くないよ。"
+    },
+    {
+      "index": 64,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

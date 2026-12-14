@@ -1,0 +1,595 @@
+{
+  "session": "bsauto_sena_31",
+  "share_id": "sena_31",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:56.167694+00:00",
+  "line_count": 99,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "燕――観ていてくれたのね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ、見事だ。\n『VocaL master』制覇……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "もはや貴様の実力を疑う者は\nどこにもいまい。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "よかったな。{『一番星』|プリマステラ}を失冠したら\n{『二冠』|ダブルクラウン}十王星南と呼んでやろう。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "咲季みたいなこと言うわねあなた。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フッ、それよりも……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "有村と姫崎のことだ。貴様もライブに\n招待されているだろう？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、寮の子たちと一緒に\n観に来てほしいって。\nあらたまってどうしたのかしら。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……………………さぁな。知った仲だ。\nライブを観れば、伝わってくるものも\nあるだろう。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "違いないわね。招待された私たちは、\nただ、ライブを楽しみましょう。"
+    },
+    {
+      "index": 12,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "みんな！　ボクたちのステージに\n来てくれてありがとう！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "《《これからも》》……！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "アイドル・姫崎莉波を\nよろしくお願いします！"
+    },
+    {
+      "index": 16,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "麻央！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "姫崎！！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……苦しいよ、星南。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "まさか、あなたたちのライブに\n泣かされるなんてね……\n……責任を取って胸を貸しなさい。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "燕ちゃん。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……私は泣いていないぞ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "本当に？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……ファンの涙に、感じ入っただけだ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "これで……皆に、決意を伝えられたな。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふたりにも、だよ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "どうしても、あらためて……\n伝えたかったんだ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "《《私たちもいるよ》》、って。\n本戦進出、諦めてないよ、って。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "さあ、ボクたちを\n思い出してもらおうか――"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "人生最後の『H.I.F』。\nキミたちの{強敵|ライバル}は、\nここにもいるのだからね！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "――――――――――――――――――"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "覚えているかい。\nボクたちは、同じ場所からはじまった。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "入学式のあの日。\n輝く星に向かって、一斉に飛び立った。\nあれから長い時間が経って……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……足踏みしているボクを、\n一度だって哀れまなかったね。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "振り返らずに翔び続けてくれたね。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "見てくれた？　いまの私を。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "聴いてくれたかい？　ボクの歌を。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……振り返る必要なんて、\nないじゃない。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "これまでも……これからも……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "目の前に、いるのだから。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――おい。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どうしてくれる！？\n私をこれほど燃えさせて……！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いまの私は、\n偉大な先輩方すら凌駕するぞ！！！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あら怖い。私も条件は同じ\nだということを忘れないで頂戴。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "麻央と莉波さえも吸収したいまの私は、\nまさしく天下無双のアイドルよ！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "人生最後の{『選抜試験』|セレクション}。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私と当たったのは\n不運だったわね――燕！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "言っていろ。すぐにそのふざけた口を\nふさいでやる……！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "いや……\n勝手に吸収しないでくれたまえ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ぷっ……ふふ……ふふふ……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "懐かしい雰囲気だ。\n1年生の頃に戻ったみたい。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フン、色々あったが……\n人間、中身なぞそう変わらん。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "見ろ、このバカを。きっとこの先、\n何年経とうが馬鹿者のままだ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "お互い様よ、と、\n言いたいところだけれど……"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "しわくちゃのお婆ちゃんになっても、\n燕に叱られていそうな気がするわ。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "勘弁してくれ……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あっははは……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "芸能の道で、縁が続くのは稀だ。\n無理に繋ぎ続けるものでもない。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それでも……"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "まだまだ騒がしい日々が続きそうだね。"
+    },
+    {
+      "index": 61,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おかえりなさい、星南さん。\n同期のライバルたちと\n話が弾んでいたようですね。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、そうなの！"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あらためて実感したわ――\n私の光は、学園中にあるのだと。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "すべてを束ねて燕を撃つわ。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "格上の相手だもの。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あるいは……ここまで競い合ってきた\n歴戦のプロアイドルたちよりも、ね。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでいい。\n最後の『{選抜試験|セレクション}』が終われば、\n『DANCE MASTER』が待っています。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "極限の綱渡りを楽しみましょう。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もうひとつ、大事なオーディションを\n忘れているわよ、プロデューサー。"
+    },
+    {
+      "index": 71,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田ことねさん、倉本千奈さん、\n花海佑芽さんが挑戦する\n六大オーディション――"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『舞道場』ですね。"
+    },
+    {
+      "index": 74,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ……あの子たちは、皆、\n重点的にダンスを伸ばしてきた。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "勝算はゼロじゃないわ。私と同じくね。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こう言うのもなんですが、彼女たちは\n……三者三様に化物です。\nこれ以上育てば食われかねませんよ。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……食われ《《かねない》》？\nおかしな表現ね。"
+    },
+    {
+      "index": 79,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしこそがライバルに……\nなりたかった……！"
+    },
+    {
+      "index": 81,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "追いつきます！　トップアイドルに！"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "今度こそなります！\nあなたの一番のアイドルに！"
+    },
+    {
+      "index": 84,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もう……とっくに……"
+    },
+    {
+      "index": 86,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もう一度……見ててください、\nあたしのスター！！"
+    },
+    {
+      "index": 88,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "すごいわね、この状況。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私、格上のアイドルに……\n憧れられているわ……"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "嬉しくて、誇らしくて、怖い……！"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "慰めて頂戴ことね……！\nことねが怖いの……！"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "錯乱しないでください。\n恐ろしいのはこちらです。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いたって正気よ！　あなたがことねに\n視えていたわけではなくて、\n心のことねに助けを求めていただけ。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そういうときは……プロデューサーに\n助けを求めるものです。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……そう？　なら、お願いするわ。"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "さあ、プロデューサー。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "最後の『{選抜試験|セレクション}』がはじまるまでに、\n私のメンタルを立て直して頂戴！"
+    },
+    {
+      "index": 99,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

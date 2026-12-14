@@ -1,0 +1,326 @@
+{
+  "session": "bsauto_lilja_6",
+  "share_id": "lilja_6",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:12.029376+00:00",
+  "line_count": 53,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ、ありがとうございました……。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（少しずつ、良くはなっている\n　後は――意識の問題か）"
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "すみません……。\n今日も、上手くできなくて……。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん。\n少し、根本的な話をしましょうか。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "根本的な、話……？\nいったい何でしょうか……？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルとは、「自分」を\n見てもらう職業だと俺は考えます。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "輝く自分を見せることで、\n人を魅了する。人に夢を与える。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……そう、ですね。\n……それが、アイドル……。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも、今の葛城さんは、\n自分を見せることを怖がっている。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………はい。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは、なぜですか？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……自信がないからです。\n自分に、自分のパフォーマンスに。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……こんなわたしが、\n人の心を動かせると思えないんです。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――だから緊張で固くなって、\n自分を見ないでと縮こまってしまう。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………は、はい。"
+    },
+    {
+      "index": 17,
+      "type": "choice",
+      "text": "別に、下手でもいいんですよ"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それはまあ、上手くやれる方が\n良いに決まっていますが。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そう、ですよね……？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも、技術は本質じゃない。\n大切なのは――心です。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さっきのレッスン、\n観客のことを考えていましたか？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……さっきのわたしは、\n上手くやろうとするばかりで……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしを見てくれている人のことを、\n……見ていませんでした。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "確かに、技術は大切です。\nでも技術だけでは人の心に届かない。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大事なのは、届けようという意志。\n精一杯の自分を見せることです。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ごめんなさい、\n緊張して何もできなくて……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "一生懸命、頑張ること。それだけが、\nわたしの取り柄だったのに。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……俺は葛城さんの強い意志に、\n折れない心に、懸命なひたむきさに、\n――心を、惹かれました。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "技術が未熟だとしても、\n葛城さんのパフォーマンスは、\nきっと人の心を動かせる。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイ……。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ありがとうございます。\n目が覚めたような気がします。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "今のわたしを、今のわたしの全力を、\n観客に見てもらいます。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "精一杯の「わたし」で、\n人の心を動かしてみせます……！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その意気です。\n葛城さんなら、きっとできますよ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "引き続き、明日からも\n同じレッスンをしましょうか。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……センパイ。\n1つ、提案があります。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "何でしょう？\n葛城さんから提案とは珍しい。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "今度のレッスンに、\n友達を呼んでもいいですか？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん構いませんが、\nそれは、どうして？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……その子は、親友なんです。\nわたしにとって、唯一無二の。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……清夏ちゃんに、\n今のわたしを、見てほしい。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんの心に届かせたい。\n心から、そう思える相手なんです。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だから、まずは彼女に見せたいと、\nそういうことですか。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……はい。人前を克服する、\nきっかけになってくれるかなって。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "分かりました。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサーとしては可能な限り、\n葛城さんの意思は尊重したい。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ、ありがとうございます……！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――必ず、届けます。\n今のわたしを、清夏ちゃんの心に。"
+    },
+    {
+      "index": 50,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっと、今の葛城さんなら\n親友に思いを届けられるはずだ。"
+    },
+    {
+      "index": 53,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

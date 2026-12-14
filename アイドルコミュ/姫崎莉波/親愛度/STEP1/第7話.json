@@ -1,0 +1,504 @@
+{
+  "session": "bsauto_rinami_7",
+  "share_id": "rinami_7",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:40.141822+00:00",
+  "line_count": 81,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "みんなーーー！\n大きな声でーーーっ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "マジカル・シャイニング――\nフラーッシュ！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがとう！みんなの声が、\nちゃんと届いたよ！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れ様です。\n水分補給を。",
+      "in_flashback": true
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがとう。\nすっっっごく楽しかったよ！",
+      "in_flashback": true
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "集まってくれたお客さんも、\nとても盛り上がっていました。",
+      "in_flashback": true
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "本当……？\nよかったぁ……",
+      "in_flashback": true
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ヒーローショーの司会って聞いて、\n最初は自信なかったけど……",
+      "in_flashback": true
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ちびっ子のみんなが、\n小さい頃のきみみたいに見えてきて、",
+      "in_flashback": true
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "自然にお姉さんらしく、\n振るまえたんだと思う。",
+      "in_flashback": true
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "普通のステージとは、\nまた違うとは思いますが――",
+      "in_flashback": true
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "みんなのお姉さんになった、\nこの感覚を覚えておいてください。",
+      "in_flashback": true
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん、わかった。\nしっかり、覚えておくよ。",
+      "in_flashback": true
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "子供A",
+      "text": "あー、さっきのおねーさんだー！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "子供B",
+      "text": "あくしゅしてー！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "え、ええっと……\n順番、順番ね……！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "子供A",
+      "text": "ありがとーおねーさん！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "子供B",
+      "text": "ありがとー。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "また観にきてねー♪\nお姉さんとの約束だよ♪"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……って、あれ？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうかしましたか？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あそこにいる男の子って、\nさっき、ステージを観てくれてた……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よく覚えてますね……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "前のほうで一生懸命、\n声を出してくれてたから。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ひとりで、どうしたのかな？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ちょっと、声をかけてくるね。"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ボク、どうしたの？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "子供",
+      "text": "あ、さっきのおねえさん……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ひょっとして、迷子になっちゃった？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "子供",
+      "text": "……うん。\nお母さん、いなくなっちゃって……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……まだ、近くにいるかも。\nお姉さんが、一緒に探してあげる。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "迷子センターのほうには、\nこちらで連絡しておきます。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがとう。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "どこで迷子になったか、\nおぼえてるかな？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "子供",
+      "text": "あっちのほう……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "フードエリアね。\n行ってみましょう。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "またはぐれないように、\nお姉さんと手を繋いでね。"
+    },
+    {
+      "index": 41,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うーん。人がいっぱいだね。\nどこかなぁ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この人混みの中から探すのは、\nなかなか大変そうですね。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あ、きみ、お腹空いてない？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "子供",
+      "text": "うん……\nだいじょうぶ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そっか。\nお姉さんは、お腹すいちゃったかも。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ちょっと、買ってくるね。\n{producer}くんとここで待ってて。"
+    },
+    {
+      "index": 48,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "はい、どうぞ。\nアイスクリーム、きみのぶんも。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "子供",
+      "text": "あ、あの、おかね……\nお母さんが見つかったら……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "いいんだよ。\n私が食べたかっただけだから。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "子供",
+      "text": "ありがとう、おねえさん……"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ここには、いないみたいだね。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですね。このまま、\n迷子センターに向かいましょう。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん、そうだね。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……大丈夫。\nお母さん、きっと見つかるから。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "子供",
+      "text": "……うん。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ヒーローのお歌、一緒に歌おうか。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふんふふふーん♪\nふふふーん♪"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "子供",
+      "text": "……！\nう、うん！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "特等席ですね。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "大きくなったら、\n今度は私のステージを観に来てね。"
+    },
+    {
+      "index": 63,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "text": "迷子センター"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "子供",
+      "text": "お母さん！"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふふ、よかったぁ……！"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "子供",
+      "text": "ありがとう、おねえさん！"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "どういたしまして。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "こんどは、迷子にならないように、\nちゃんとお母さんのそばにいるんだよ。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "子供",
+      "text": "うんっ！"
+    },
+    {
+      "index": 71,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お母さん、\n見つかって、よかったね。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……姫崎さん。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……？"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの子の頭を撫でてあげたときの、\nあなたの笑顔は、"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とても自然で――\n魅力的に見えました。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そ、そう、かな？"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ。子供の頃と変わらない、\n憧れたお姉さんそのものでした。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "え、ええっと……\nなんか、照れちゃうね。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自信を持ってください。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの本当の力を――\nきっと、引き出してみせますから。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。",
+      "in_flashback": true
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いい経験になったみたいだ。\n頭を撫でる……少し考えてみるか。",
+      "in_flashback": true
+    }
+  ]
+}

@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:09.189112+00:00",
+  "exported_at": "2026-12-14T05:54:02.015857+00:00",
   "line_count": 41,
-  "needs_review": 1,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -149,8 +149,7 @@
       "index": 24,
       "type": "dialogue",
       "speaker": "広",
-      "text": "――ふっ。",
-      "needs_review": true
+      "text": "――――――――――――――ふっ。"
     },
     {
       "index": 25,

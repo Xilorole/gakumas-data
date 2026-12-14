@@ -1,0 +1,333 @@
+{
+  "session": "bsauto_mao_34",
+  "share_id": "mao_34",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:19.916678+00:00",
+  "line_count": 54,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボク、王子様になるよ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あの人みたいな、\nカッコイイ王子様に！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――",
+      "in_flashback": true
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "生徒A",
+      "text": "麻央せんぱーい！\n頑張ってくださーい！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "生徒B",
+      "text": "私たちのリトルプリンス！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "生徒C",
+      "text": "あの、この本に、\nサインしてもらえますか？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、ボクのフォトブックだ。\nふふ、ありがとう。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "生徒C",
+      "text": "応援してますっ！"
+    },
+    {
+      "index": 12,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さん、おはようございます。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "おはようございます、\nプロデューサー。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いよいよ、ですね。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――はい。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プロデューサー、\n今日のボクはどうですか？"
+    },
+    {
+      "index": 18,
+      "type": "choice",
+      "text": "カッコイイです　王子様です"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふっ、ありがとうございます。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミと一緒に作ったフォトブックも、\nお守りがわりに持ってきましたよ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクが選んだ、憧れの姿で――"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "{『一番星』|プリマステラ}になってきます。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そろそろ、時間ですね。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "行きましょう。"
+    },
+    {
+      "index": 25,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央、おはよう。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "いよいよ、本戦だね。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "うん。順番は、ボクがあとだね。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……莉波、緊張してる？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そうかも。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "手、震えてるね。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "麻央……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "じつはボクも緊張しててさ、\n握っててくれる？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……新入生のときの、\n最初のライブって、覚えてる？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ああ、よく覚えてるよ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "課題曲の『初』を、\n大教室で披露したよね。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私、みんなの前で歌うのって、\nあの時が初めてで。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "すごく、緊張してたんだ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "星南と燕が、先の順番だったしね。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そうだったね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふたりとも、\n先生が驚くほどすごい上手で、"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私は喉が引きつって、\n声が全然出なくなっちゃって。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でも、あのときも――\n麻央が、こうやって手を握ってくれて。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "最後まで歌うこと、できたんだ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……まるで、昨日のことみたい。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "うん。そうだね……\n3年間、本当にあっというまだった。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "不思議だな……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あんなに苦しくて、痛くて、\n辛かった日々が――"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "今は、輝く宝物のように思えるんだ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "震え、とまった？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それじゃ、行こうか。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "――『{一番星|いちばんぼし}』を掴みに。"
+    },
+    {
+      "index": 56,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

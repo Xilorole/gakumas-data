@@ -1,0 +1,440 @@
+{
+  "session": "bsauto_mao_1",
+  "share_id": "mao_1",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:13.019077+00:00",
+  "line_count": 71,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "事前情報はこんなところか……\nよし、スカウトに行こう。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すみません……\nちょっと、よろしいでしょうか。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "……はい？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この寮にいる{有村麻央|ありむらまお}さんは、\nいまどちらにいらっしゃいますか？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "麻央先輩？　ええと……\nたしかダンスレッスンに――って、"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "あなた、一体誰ですか？\nなんだか怪しいんですけど……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……！？　失礼しました。\n俺はプロデューサー科1年の――"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "ここでなにをしているんです？"
+    },
+    {
+      "index": 10,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……っ、ぐ……あぁっ！？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……う、腕をひねられてる！？）"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "抵抗は無駄ですよ。\n格闘技を嗜んでいるので。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "……麻央先輩！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "大丈夫ですか。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "一般生徒",
+      "text": "は、はい、助かりました……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "女子寮の敷地に不審者が出たって、\n後輩の子が教えてくれたんです。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "観念してください。\nとりあえず、警備に通報を――"
+    },
+    {
+      "index": 19,
+      "type": "choice",
+      "text": "不審者じゃない！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "不審者はみんなそう言うんです。\nおとなしく――"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたを――探していたんです。\n有村麻央、さん。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……？　ボクを？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。\nあなたをスカウトしに来ました。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 25,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……すみませんでした。\n本当にプロデューサーだったんですね。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "誤解が解けたようでよかったです。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それで――\nボクをスカウトしたいっていうのは……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたをプロデュースさせてください。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "お断りします。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "と、とりあえず、話だけでも――"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "いいえ、結構です。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……だって、どうせあなたも、\nみんなと同じことを言うんでしょう？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミは小柄で可憐な外見なんだから、\nそんな少年みたいな格好はやめて、"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "可愛いアイドルになりなさいって。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクは可愛いアイドルになんて、\nなりたくない。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "子供の頃から憧れてきたのは、\n歌劇団のスターみたいな、"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "カッコいいアイドルなんです。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――はい。存じています。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……存じて？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんのこれまでの活動は、\nすべてチェックさせて頂きましたので。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ぜ、全部？\n子役時代の仕事もですか？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい、アイドルとしての活動も、\n子役時代のお仕事も、拝見しました。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの目指したいアイドルの姿も、\n把握しているつもりです。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その上で、有村麻央さん――"
+    },
+    {
+      "index": 48,
+      "type": "choice",
+      "text": "あなたをプロデュースさせてください"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ふぅ、ん。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（なんだか、この人は、\nちょっと、違う感じがする……）",
+      "inner_voice": true
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（これまでの人たちは、ボクのこと、\nぜんぜん知ろうともしないで）"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（ただ可愛いアイドルとして、\nボクを扱おうとしてきた）",
+      "inner_voice": true
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（けれどこの人は、ボクのことを\n知ろうとしてくれてる……）",
+      "inner_voice": true
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（……少しは、信じてみても、\nいいのかな？）",
+      "inner_voice": true
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……わかりました。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありがとうございます！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そんなに喜ばないでください。\nいちおう、話だけは聞きますけど……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プロデュースのやりかたには、\n条件をつけさせてもらいます。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "こほん。ボクのことを調べたなら、\nわかると思いますけど、"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクは、カッコいい王子様みたいな\nアイドルになりたいんです。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "これまで、ボクに声をかけてきた\n大人のひとたちは、みんな――"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクにスカートをはかせて、\n可愛い歌を歌わせようとしました。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あなたも同じことを言うなら、\nお断りさせていただきます。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……約束します。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたが、あなたの理想の姿で\n輝けるよう、全力でお手伝いします。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（ボクの想いを認めてくれる……？\nこの人は、本当に……）",
+      "inner_voice": true
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（諦めかけていたけど、\nこのプロデューサーとなら――）",
+      "inner_voice": true
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あなたの言葉は、ほかの大人とは違う。\n――信じられる気がします。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクでよければ――"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "よろしくお願いします、\nプロデューサー。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女が、自分らしく輝けるように\nしっかりプロデュースしていこう。",
+      "in_flashback": true
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "session": "bsauto_kotone_12",
+  "share_id": "kotone_12",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:55.235518+00:00",
+  "line_count": 72,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "さあっ！　あたしのメンタルが\n完全回復しましたよ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いざサクセス！\n次はどうしますか、プロデューサー！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ある重要人物に、会っていただきます。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えっ……誰だろ……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ごきげんよう、ことね。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ウワーッ！！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "じゅ、十王会長ぉっ！？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "星南でいいわ。\n私たちお友達でしょう？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "イヤ恐れ多くて無理なんですけど！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ぷ、プロデューサー！　どどど、\nどういうコトですかこれぇ！？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田ことねのファーストライブが、\n彼女の宣伝によって話題になった件で。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたのプロデューサーが、\n私に会いに来たの。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それで……色々……話をして。\n結論を言うと、"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "この私が、あなたのプロデュースに\n協力することになったわ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ええぇぇえぇ！？　イヤっ、えぇ……？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサー……まずは、\n彼女の誤解を解いてくれないかしら。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さん。十王会長との関係について、\nあなたの認識を教えてください。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えっ……会長は……あたしを\n何度もスカウトしてくれて……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "冗談だと思って断ったら、お金とか\n渡そうとしてきて……メチャ怪しくて。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王会長……\nそんなことをしてたんですか？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "していたわ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それから……\n教室に乗り込んで来たり、"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "バイト先にまで現れたり……\nあたしを出待ちしたり……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんなことまでしていたんですか……？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "していたわ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まさか……春先に寮の付近を\n徘徊していたという不審者の正体も？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それは私じゃないわ！？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "疑わしいですね……藤田さんが\n疑うのも無理はない……しかし。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "しかし？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "実のところ、十王会長の藤田さんへの\nスカウトは冗談ではなかったそうです。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えっ？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本気で藤田ことねの才能を見い出し、\n育てようとしていたそうです。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――――俺と同じように。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そっ…………"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そう、なんですか？\nえ？　まじで言ってます？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、そうよ、ことね……\nようやく自覚したわ――"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私、スカウト下手だったのね。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "めちゃめちゃ下手でしたよ！！！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "誰が付いていくんですか！　あんなの！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……佑芽と美鈴と千奈。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あいつらと一緒に\nしないでくださ〜い〜！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "じゃあ、もしかして、\nあたしが会長の誘いに乗ってたら……"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたのために、私にできることなら、\nなんだってしていたわ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……本当に……今更だけれど。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "自力であなたの事情を\n知ったときには、もう……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサーが、\nあなたを救っていた。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私にできたのは、\nちょっとした宣伝くらい。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……会長。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ごめんなさい。あなたが大変なときに\n……気付いてあげられなくて。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "イエっ、そんな……\nあたしの方こそ、すみませんでした。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "変な勘違いしちゃってたっていうか……\n会長のこと、すごく誤解してました。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あらためて――\nよろしくお願いします！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "こちらこそ。よろしく、ことね。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ありがとうプロデューサー。\nおかげで大きな誤解が解けたわ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どういたしまして。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これでまたひとつ……\n藤田さんの心労の原因が減りましたね。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいッ！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "し、心労の……原因……\nごほん！　は、話を戻すけれど！"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私と生徒会が、ことねのプロデュースに\n協力することになったの。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "アッハイ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "生徒会メンバーとの合同プロモーション\n企画がメインだけれど。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことね。あなたには……しばらく\n私と一緒に行動してもらうわ。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "え！？　なんでですか！？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "近々、出張に行ってきます。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その間、彼女に\n藤田さんのことを託しました。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えぇ……出張って……\nプロデューサーが、ですか？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "詳しくは話せませんが……\nどうしても必要なんです。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なら、聞きません、けど。\n……すぐ帰ってきますよね？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "数日では帰れないと思います……が。\n用が済み次第、飛んで帰ってきますよ。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――――わかりました。\nあのっ……あたし……待ってますから！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なるべく早く帰ってきてくださいね、\nプロデューサー！"
+    },
+    {
+      "index": 72,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

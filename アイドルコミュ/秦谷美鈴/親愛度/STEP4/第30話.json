@@ -1,0 +1,448 @@
+{
+  "session": "bsauto_misuzu_30",
+  "share_id": "misuzu_30",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:28.058058+00:00",
+  "line_count": 73,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、秦谷さん、月村さん。\n俺は十王社長と話があるので……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本当は顔合わせに\n同席したかったのですが……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしたちだけで大丈夫です。\nご安心ください。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ちょっと挨拶するだけでしょ。\n問題ないよ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "くれぐれも穏便に……頼みましたよ。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサーのあの顔。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "真っ青でしたね。\nかわいそうになるくらい。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしたち、プロデューサーに\n信用されていないのでしょうか……？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "思い知らせてやりたいよね。\nほ〜ら、心配いらなかったでしょって。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ま、こういうときに頼りになる\nリーダーがいないのは不安だけど……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしがいますよ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ふっ……そうだったね。\n昔に戻っただけか。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "100プロの先輩",
+      "text": "あら……秦谷さん、月村さん。\n奇遇ですね。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "御無沙汰しております、owl先輩。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "こちらこそ。今日はどうしたのですか？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "愁佳先輩に会いに来ました。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "……ああ。そういうことでしたか。\nこちらです。案内しましょう。"
+    },
+    {
+      "index": 18,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "――愁佳。初星学園から\nお客様がいらっしゃいましたよ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "マジ！？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "うひょー待ってたよっ！！！\n星ぇ〜〜南ぁ〜〜〜〜〜〜〜〜！！！！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ひゃあ！？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "龍正から聞いたんだケドあたしの胸を借\nりたいんだっていくらでも貸したげるよ\n後輩のためならさぁ〜卒業以来ちっとも"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "会う機会がなくてもしかして忘れられて\nるのカモっていらない心配しちゃったじ\nゃんも〜先輩を泣かすとか生意気だぞ〜"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "うりうりうりうりうりうりうりうりうり\n再会のスキンシップを喰らえ〜〜〜〜い\nうりうりうりうりうりうりうりうりうり"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "星南じゃないじゃん！！　誰！！！"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたが誰ですか！！！！！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "えーッ！　しらないのォ！？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "しりませんっ！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "離れてくださいっ！　破廉恥ですっ！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "あっゴメン……しらん子に全力で\nスキンシップしちった……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "んんっんっんっ……んでは、\nはじめまして見知らぬ子！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "いま世界でもっともノリにノッてる\nトレンドのド真ん中！！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "100プロ期待のスーパーホープにして\n国内最優秀新人賞を獲った\nト〜ップアイドル！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "村雨愁佳ちゃんをヨロシクぅ♡\n二度と忘れんなよ！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ねぇ美鈴……先代{『一番星』|プリマステラ}って、\nこんなひとだったっけ？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "…………星南。次は、あなたの番だね。",
+      "in_flashback": true
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "もっと……\n大人っぽい方だったような。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "owl",
+      "text": "あのときは……星南に負けて落ち込んで\nいたのです。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "はいそこー。余計なコト言わなーい。\nで、キミたちは？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はじめまして、先輩。\n秦谷美鈴と申します。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "月村手毬です。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "『SyngUp!』だ！　しってる！\nそーいえば今年入学だったねぇ〜。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "あッ、あたしの胸を借りたいって、\n星南じゃなくてキミたちのこと？\nお手本を見せてあげればいいカンジ？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "ヨッシャ、さっきのお詫びに、\n愁佳先輩がサービスしちゃうゾ〜。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いいえ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "観客を入れた\n対バン形式でお願いします。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "愁佳",
+      "text": "――ふはっ♪　なっまいき〜。"
+    },
+    {
+      "index": 51,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー、ご指示通り、\n喧嘩を売ってきましたよ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんな指示はしていません。\n……詳細を聞くのが怖いですね。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうでした？\n100プロのトップアイドルは？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "すこし話しただけですから、なんとも。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "今年は真面目にアイドル活動に\nいそしんでいたので、\nよくしらないのですが。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そんなにすごい方なんですか？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ……私の心を折ったひとだもの。\n素晴らしいトップアイドルよ。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "星南会長。いらっしゃったんですか？\nわたしたちを観に？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もちろん。こんなに興味深い一戦は、\n他にないわ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あの、心を折ったって……？\n去年の『H.I.F』では十王会長が……"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ。私が勝って、あのひとから\n{『一番星』|プリマステラ}を継承した。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "冬に再戦するものとばかり思っていた\nのだけど……"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "その後、彼女は、『H.I.F』に\n参加することはなかった。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――次に会ったとき。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "彼女は100プロからメジャーデビュー\nした新人アイドルで。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "遥か高みで、\nまばゆい巨星になっていた。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "一曲、観ただけで悟ったわ。この先、\nどんなに努力しても届くわけがない。\nこれがトップアイドルなんだって。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ、あまり弱気なことを\n口になさらないでください。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ、ごめんなさい。もう大丈夫……\nもう二度と、弱音は吐かない。\n誰にだろうと負けはしないわ。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いまの私は、\nあなたたちの{『一番星』|プリマステラ}だもの。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それでこそ、わたしたちの標です。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "さ、一緒に観ましょう。はじまるわ……\nかつて私をへし折った。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "トップアイドルのステージが。"
+    },
+    {
+      "index": 75,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

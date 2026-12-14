@@ -1,0 +1,335 @@
+{
+  "session": "bsauto_china_17",
+  "share_id": "china_17",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:47.096484+00:00",
+  "line_count": 54,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈、遊びにきた、よ。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ようこそ、篠澤さん！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "あ、絵、描いてたんだ。\n邪魔しちゃった？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いいえ！　いいえ！\nちっともそんなことはありませんわ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それより見てくださいませ！\nわたくしが趣味で描いている絵を――"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "いいね、エイリアンかな？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わんちゃんですわ！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈には……\n世界が……こう見えている？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "絵がへたっぴなだけですわ〜〜〜っ！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ふふ……楽しそうな、絵。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うふふ、そうでしょう？\n楽しく、一生懸命、描きましたもの。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "さあ、この一筆で……完成ですわ！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ぱちぱちぱち……ブルドッグ、完成。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "チワワですわっ！　もう……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "実はこの絵……\nずっと描きかけだったものなのです。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "こうして完成させられたのは、\n篠澤さんのおかげですわ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "？　わたし、いまきたばかりで。\nなんにもしてない、よ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いいえ、日々……お手本を\n示してくださいました。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "趣味とは、こうやって楽しむもの\nなのだ、と。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "たとえ苦手でも、自分に向いて\nいなくとも、挑戦していいのだ、と。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "……思いがけない感謝をされて\n困惑してる。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしね……なにをするにも、\n最後までやり切れないのです。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "好きではじめたはずなのに……\nなかなかうまくいかなくて、"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "こんなにへたなら、恥ずかしいし、\n完成させなくてもいいかな、って。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "描くのをやめるその瞬間も……\n楽しい気持ちが残っていますのにね。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "もったいない。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ええ、もったいないことを\nしていましたわ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "篠澤さんと出会ってからのわたくしは、\n堂々と言えますの。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "お絵かきが趣味ですわ！　って。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "アイドルは、好き？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はい！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "アイドルは、趣味？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いいえ！　夢ですわ！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "そうなんだ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしにとって、アイドルは趣味。\nどう思う？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "素敵なご趣味ですわね！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈はいつも、そう言ってくれる。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "優しくて、可愛くて、素敵な友達。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "大好き。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わ、わたくしも、篠澤さんのことが\n大好きですわ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "うん。あの、ね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "千奈のライブ、観た、よ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "次は、わたしと勝負しよう。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "生まれてはじめてですわ。\n大好きなお友達で、対等なライバルで。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そんな大切な方と――大きな舞台で\n対決する、なんて。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしが勝ったら、\nわたしの絵を描いてくれる？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "では……わたくしが勝ったら、\n絵のモデルになってくださいますか？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "やっぱり、ふたりの絵がいいかも。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まあっ、\nなら立派な額縁を用意しますわ！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "楽しみ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　では――"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "『FINALE』で！"
+    },
+    {
+      "index": 54,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

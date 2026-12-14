@@ -1,0 +1,298 @@
+{
+  "session": "bsauto_mao_11",
+  "share_id": "mao_11",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:13.770055+00:00",
+  "line_count": 48,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "『NEXT IDOL AUDITION』……ですか。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "3年生の麻央さんは、\nよくご存じですね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……はい。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "去年、出場しましたけど、\n結果は全然……でした。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、今年は\n出場の意思はありますか？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "もちろんです。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "3年生のボクにとっては、実力を\nアピールできる数少ないチャンス。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "絶対、ものにしてみせますよ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その返事が聞けてよかった。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたのカッコよさを表現できる\nようになった、今の麻央さんなら、"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっと優勝できると信じています。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はい、がんばります。\nプロデューサー。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミと一緒に、『FINALE』まで\n駆け上がってみせますよ！"
+    },
+    {
+      "index": 14,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さて、『N.I.A』を勝ち抜くには、\nまずファンを増やす必要があります。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ファンに投票してもらわないと、\nオーディションに進めないんですよね。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがたいことに、ボクのファンは\n増えてきてくれていますけど、"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "もともとファンの多いアイドルに\n比べると、不利なスタートですね。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。なので、新たなファンを\n獲得するために――"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんの魅力を、\nもっと伝える必要があります。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふ、キミのことだから、\n何か作戦があるんですね？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』の開催中、\n各所でミニライブを開催して、"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "口コミによるファンの獲得を\n狙っていこうと考えています。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ふむ。ミニライブ、か。\n悪くはないと思いますけど……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "口コミをあてにするのは、\n少し悠長じゃないですか？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん、SNSや動画配信なども、\n積極的に使っていきます。その上で、"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "カッコいいを押し出した麻央さんと、\n可愛いを押し出した麻央さんを、"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ライブごとに交互に披露する。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "なるほど。それ、面白いですね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "まるでふたりのボクが、いろんな場所で\nライブしてる感じになるんだ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その通りです。ミニライブは\nわりと融通が利くので――"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ガーリーな衣装でカッコイイ系の\n曲を披露したり――"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "逆にバッチバチにカッコよくキメて、\nキュートな歌を歌ったり――"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふっ、自由自在ってことですね。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。イメージの異なる麻央さんが、\n神出鬼没に現れるこの作戦を、"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『プリンス麻央イリュージョン』\n――と名付けました。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プリンス麻央イリュージョン！？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "か……カッコ悪い！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……え！？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "え？　あ……そ、そんなに\n落ち込まないでください。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……落ち込んではいません。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ええっと、ネーミングはともかく、\nいい作戦だと思います。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミを信じて、やってみますよ。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』には、初星学園だけでなく、\n他校のアイドルも出場します。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ライバルに教わることも、\nたくさんあるでしょう。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "切磋琢磨して、この大会を\n更なる成長の糧としてください。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はい、プロデューサー。"
+    },
+    {
+      "index": 48,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

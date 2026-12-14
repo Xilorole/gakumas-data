@@ -1,0 +1,612 @@
+{
+  "session": "bsauto_mao_21",
+  "share_id": "mao_21",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:16.480193+00:00",
+  "line_count": 100,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ワン、ツー、スリー、フォー！\nワン、ツー、スリー、フォー！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "いいぞ、有村。\n動きに自信が溢れている。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "『N.I.A』での優勝が、\nいい経験になったようだな。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はい。今のボク、絶好調です！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "夏の『H.I.F』でも、\nきっと、優勝してみせますよ！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "（……有村。1年生の頃から、\nおまえの努力をずっと見てきた）",
+      "inner_voice": true
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ダンストレーナー",
+      "text": "（3年間のたゆまぬ努力が、\nようやく花開こうとしているんだな）",
+      "inner_voice": true
+    },
+    {
+      "index": 8,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（あんなに苦しかったレッスンが、\n今は本当に楽しい）",
+      "inner_voice": true
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（自分がどんどん成長してるって、\n実感できるから――）",
+      "inner_voice": true
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ、麻央寮長！？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ことね、どうしたの？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "女子寮の前に不審者が出たんです！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……不審者！？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なんか、門のまわりを\nずーっと見張っててぇ……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私たちのこと、値踏みするみたいに、\nじーっと見つめてくるんです！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "絶対、変態に間違いありません！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "わかった。ここはボクに任せて、\nキミたちは学園の警備に通報を。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央先輩、気をつけてください！"
+    },
+    {
+      "index": 20,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "……――"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ここでなにをしているんです？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "君は――？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ここの寮長です。許可の無い方の\n立ち入りは禁止ですよ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "……許可か。\n生憎だが、その必要はない。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "聞く耳持たず、ですか。\n手荒なことはしたくないけど……"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "抵抗は無駄ですよ。\n格闘技を嗜んでいるので。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はあっ――！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "ふっ――"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "（……っ、躱した！？\nただの不審者じゃない……！）",
+      "inner_voice": true
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "最近のアイドルは、\n格闘技も嗜んでいるのか。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――麻央さん！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "え、プロデューサー？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さん、そ、その人は……！"
+    },
+    {
+      "index": 35,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はわわわわわわ……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "――では、あらためて。\n100プロ代表取締役、{十王龍正|じゅうおうりゅうせい}だ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はわわわわわわわわわわわ……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "こ、このたびは、\nた、たたた、大変なご無礼を……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "……――"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あの、ボ……ボク、退学でしょうか？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "退学か。確かに、その選択肢も\n視野に入れるべきか――"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……っ！？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王社長――"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんのプロデューサーは、俺です。\n退学にするなら、俺を――"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プロデューサー！？\nだ、だめです、そんなの――"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "早合点するな。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "……え？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "私がここに来たのは、\n100プロの代表として――"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "君をスカウトするためだ。\n――有村麻央くん。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ス、スカウト？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんを、100プロに？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "――そうだ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "先日の『N.I.A』の決勝、\n素晴らしいステージだった。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "あの白草月花を下すとは、\n私も予想外だったよ。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、ありがとう、ございます……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "他の事務所に奪われる前に、\nぜひ君を100プロに迎え入れたい。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "アイドルとしての才能はもちろん、\n君が元子役だったことも、\n話題性として売り出せるだろう。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……100プロダクション。\nそれって、つまり……"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "《《プロのアイドルになれる》》、\n……って、ことですか？"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "その通りだ。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "この初星学園も、プロダクション\nとしての機能を備えているが、"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "100プロに所属すれば、代理店などを\n相手に、本格的にプロとして\nアイドル活動をすることになる。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクが、プロのアイドルに……"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "待ってください、十王社長。\nさすがに話が性急かと。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "無駄話が嫌いな性分でな。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "100プロに所属するということは、\n初星学園のほうは――"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "そうだな。プロ活動に専念する以上、\n退学を考えてもいいだろう。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "え……"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "デビューを急ぐのであれば、\nそれも選択肢のひとつ、ということだ。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "あるいは『《《3組》》』に編入し、\n100プロに仮所属しつつ、\n卒業まで待ってもいい。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "プロダクションに所属すれば、\nより多様な仕事が舞い込んでくる。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "君の役者としての経験も、\n存分に活かすことができるだろう。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "お芝居、できるんですか？"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あの、ボクは――\n王子様になりたいんです。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "可愛くて、カッコイイ、\n無敵の王子様系アイドルに。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "……なるほど。\nそれが君たちのイメージ戦略か。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "希望に添えるよう、\n社内で検討してみよう。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、ありがとうございます！"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "では、有村麻央くん。\n君の意志は、問題ない、と――"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、えっと……待ってください。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "大事なことなので、\nプロデューサーと相談しないと。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "……そうか。今すぐに返事を\n貰おうとは考えていない。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "君の人生を変える大きな決定だ。\nご両親の意向もあるだろう。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……あ、そうですよね。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "今日のところは、これで失礼しよう。\n色よい返事を期待している。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 89,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "聞きましたか！？\nボク、プロのアイドルになれるって！"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "やっっったああああああっ！"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとうございます、\nプロデューサー。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミのおかげで、夢が叶いました！"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺じゃありません。これは、\n麻央さん自身の掴んだ夢だ。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "3年間、悩んで。苦しんで。\nそれでも諦めずに努力を続けてきた。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの生き方が、\n報われる日が来たんです。"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……プロデューサー。\nボク、泣きそうですよ……"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "これからも、ずっと、\nよろしくお願いしますね。"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 100,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

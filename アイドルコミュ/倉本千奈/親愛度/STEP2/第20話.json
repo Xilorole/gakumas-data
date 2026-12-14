@@ -1,10 +1,11 @@
 {
-  "session": "china_20",
-  "title": "第20話",
+  "session": "bsauto_china_20",
+  "share_id": "china_20",
+  "title": null,
   "idol": "china",
   "comm_type": "affection",
-  "exported_at": "2026-12-09T15:22:48.159812+00:00",
-  "line_count": 59,
+  "exported_at": "2026-12-14T05:55:48.080952+00:00",
+  "line_count": 60,
   "needs_review": 0,
   "lines": [
     {
@@ -191,7 +192,7 @@
       "index": 31,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "不安で心細いとき、格上のアイドルたち\nに呑まれかけていたとき。"
+      "text": "不安で心細いとき、格上のアイドルたち\nに吞まれかけていたとき。"
     },
     {
       "index": 32,
@@ -287,7 +288,7 @@
       "index": 47,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "今大会中、あなたは準『{一番星|プリマステラ}』と\n呼べるほどの活躍をしました。しかし、"
+      "text": "今大会中、あなたは準{『一番星』|プリマステラ}と\n呼べるほどの活躍をしました。しかし、"
     },
     {
       "index": 48,
@@ -360,6 +361,11 @@
       "type": "dialogue",
       "speaker": "千奈",
       "text": "一流アイドルですわっ！"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

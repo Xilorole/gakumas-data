@@ -1,0 +1,400 @@
+{
+  "session": "bsauto_sena_6",
+  "share_id": "sena_6",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:58.388595+00:00",
+  "line_count": 65,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――会長、話がある。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――燕。最初に直訴しに来るのは、\nあなただと思っていたわ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "どうぞ、聞きましょう。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様が最近始めた一連の活動……\nあれはどういうことだ？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "具体的に、どの活動のことかしら。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あの新入生とのくだらん\nお喋り配信から始まって――"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "苦手な料理に挑戦して恥をかいたり、\n対戦ゲームに挑戦して涙を見せたり、"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "果てには水着写真を雑誌に載せるだと！\nけ……っ、"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "けしから〜〜〜んっ！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "燕は、そう言うと思ったわ。\nそんなあなたに聞くけれど……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私のファンは、怒って雑誌を\n見てはくれないかしら。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いや買う。買うし、\nインタビューも熟読するがな……"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……私の大ファンが\nそう言うなら、一安心ね。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だ、誰が貴様のファンかっ！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "言ったはずだ！　私と貴様は、\n宿命のライバルなのだと！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "今年こそ必ず、\n貴様の背に追いついてみせると！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だというのに最近の貴様は……！\nいったいなにを考えている！？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もちろん、\n新しい十王星南の在り方を。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あえて苦手なものに挑戦し、\nファンに無様な姿をさらすなど……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "以前の十王星南なら\n決してしなかったはずだ！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それは……そのとおりね。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私が目指す十王星南は、全校生徒の\n模範であり、道を照らすしるべであり。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "高潔なる生徒会長にして\n完全無欠のアイドルなのだ！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "十王星南！　私を失望させるなよ！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "重いわね……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ファンの代表としての言葉であり。\n……全校生徒の代表としての言葉。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そう受け止めるわ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……ファンではないと\n言っているだろう。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "《《あなたたち》》の気持ちは、よくわかった。\nちゃんと私に伝わったわ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ふん……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "けれど、悪いわね。いまの方針を\n変えるつもりはない。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なっ、なぜだ！？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "やはり！　あのプロデューサーに\nよからぬことを吹き込まれているのか？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "よからぬことって……"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "燕、あなた、会ったことも\n話したこともないのに……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私のプロデューサーを\n嫌いすぎではないかしら？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ふん。私は認めんぞ、あのような者。\n十王星南には相応しくない。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もしかして……嫉妬してくれているの？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なっ……バカなことを！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "勘違いしないで頂戴。\n私は、私の意志で進んでいるわ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "新たな目標に向かって。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "目標だと……？　なんだ、それは。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "十王星南のファンたち……そして、\n私の背を追うすべての生徒たち。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私は、皆を導く{偶像|アイドル}として……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "彼女たちに対して、\n責任を果たさなくてはならないの。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そのためなら、\nなんだってするつもりよ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いままで築き上げてきた、\n十王星南の{偶像|イメージ}を壊すことだって。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……なにをしようというのだ？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いくらでも怒ってくれていい。\n幻滅しても、ファンをやめてもいい。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "だけど……どうか最後まで見届けて。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私が、頂点へと挑む姿を。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "はじめて……《《あなたたち》》の前で、\n言葉にして、誓う。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『トップアイドルになる』わ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私が、かつて夢見た\n理想のアイドルになってみせる。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……これで、\nもう、逃げられないわね。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "すべてが終わったら――"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私を慕うすべての{生徒|ファン}に、\n伝えたい言葉があるの。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……おい……妙なことを\n考えているんじゃあるまいな？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そんな顔をしないで。あなたが\n想像したようなことじゃないわ。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "怒りながら、幻滅しながら……\n楽しみにしていて頂戴。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "新しい十王星南の挑戦を。"
+    },
+    {
+      "index": 62,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "レポートをまとめ直そう。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "新しい十王星南を、もっと\nみんなに知ってもらおう。"
+    },
+    {
+      "index": 65,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

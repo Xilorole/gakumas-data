@@ -1,0 +1,172 @@
+{
+  "session": "bsauto_sumika_15",
+  "share_id": "sumika_15",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:01.090030+00:00",
+  "line_count": 27,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あいつら、絶対ぶっ飛ばす！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "気合十分ですね、清夏さん。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あの時は唐突すぎて動揺してたけど、\nだんだんムカついてきたの！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とはいえ、担当アイドルが\n暴力事件を起こしても困ります。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だ、だよね〜。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ここは、アイドルとしての実力で\n分からせてあげましょう。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それだ！！\n……って言っても、どうするの？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このオーディションですが、\n白草さんの仲間が参加するようです。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本人は参加しないようですが、\n前哨戦には丁度いいでしょう。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "いいねぇ、Pっち。\nテンション上がってきたぁ〜！"
+    },
+    {
+      "index": 11,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さて、もうすぐオーディションです。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うん、準備オッケー♪"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "あら、ごきげんよう。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うわ、出た。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "大人しくお姉さまの\n手駒になっていれば、\n幸せに生きられたはずですのに、"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "初星に残るつもりとお聞きしましたわ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あんたこそ、あんなやつの言いなり\nなんて、やめた方がいいよ〜？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "お姉さまには実力がありますわ！\nあなたのような紛い物とは違いますの！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "紛い物かどうか、確かめてみる？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あんたたちみたいな連中に、\nあたしは負けないから。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "お〜っほっほっほっほ！\nお姉さまが出るまでもありませんわ〜！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "やってやろう、Pっち！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "心配はいらなさそうですね。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "このオーディションに合格したら、\nみんながライブに来てくれるんだって！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、絶対に合格しないとね♪"
+    },
+    {
+      "index": 27,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

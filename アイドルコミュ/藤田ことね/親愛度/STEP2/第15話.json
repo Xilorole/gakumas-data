@@ -1,0 +1,275 @@
+{
+  "session": "bsauto_kotone_15",
+  "share_id": "kotone_15",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:55.985620+00:00",
+  "line_count": 44,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おかえりなさい！\nプロデューサぁ〜〜〜〜〜〜！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ただいま戻りました。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "遅いですよぉ〜〜〜！\n飛んで戻るって言ってたのにぃ！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "申し訳ありません。\n少し長引いてしまいました。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "成果はあったようね？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "《《………………》》\nこれを。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "睨まないで頂戴。……わかっているわ。\nあら……なにかしら、これは？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "はっ――\n藤田ことねファンクラブの会員証ッ！！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えっ、なんですかそれ！？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』制覇のために、\n公式ファンクラブを発足しました。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王会長、非公式ファンクラブへの\n告知と、彼らの誘導をお願いします。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "任せて頂戴。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "非公式ファンクラブってなんすか！？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "出張中の諸々……改めて\nありがとうございました。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "どういたしまして。私にとっても……\n大きな収穫があったから。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "報酬は……『藤田ことねファンクラブ』\n幹部の地位。忘れていないわね？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フッ、会員ナンバー2である私は、\nいわば……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "藤田ことねちゃん教の枢機卿……\nと、いったところかしら。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "会員ナンバー1、教皇です。\nよろしくお願いします。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もぉっ！　さっきからなんの話を\nしてるんですかぁ〜〜〜！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "オーディションに向けて、\nファンを増やしていこうという話です。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そう！　オーディションですよ！\nあたしが参加する『QUARTET』！！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "超アウェーだし、プロデューサーが\nなかなか帰ってこないからぁ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ついさっきまで、\nすっごく不安だったんですからね！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大丈夫、勝てますよ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ひゅ〜〜〜♪　いつもながら\n信頼のまなざしがまぶしぃ〜〜〜♡"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……もうちょい具体的に不安を\n晴らすようなコメントくださぁい。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田ことねの魅力は、メンタルの\nコンディションに大きく左右されます。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまの藤田さんは、\nベストコンディションの《《一歩手前》》……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田ことね史上、もっとも可愛い\n藤田ことねです。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "わけわかんない感じの\n褒め言葉がキクぅ〜〜♡"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "でもぉ……今回競い合うのって……\n超格上ばっかりなんですよぉ？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "物の数ではありません。\n可愛さでは藤田さんが超格上です。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "エヘヘヘ……\nなんか勝てる気がしてきましたぁ〜♡"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ〜……でもぉ……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "極月学園の精鋭が、プロモーションで\n増やしたファンと共に集結しててぇ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大チャンスですね。\n集めたばかりのファンは移ろいやすい。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』参加者中、最強の可愛さを\n誇る藤田ことねのパフォーマンスで――"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "極月学園のファンを\n根こそぎ奪い取ってやりましょう！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うひょ〜〜〜〜♡　ぷろでゅ〜しゃ〜、\nしゅきしゅきしゅき〜〜〜〜〜〜〜っ♡"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし、やってみますッ！！！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたたち……毎回こんな……\n恥ずかしい儀式をしているの？"
+    },
+    {
+      "index": 44,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

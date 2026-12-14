@@ -1,0 +1,555 @@
+{
+  "session": "bsauto_lilja_10",
+  "share_id": "lilja_10",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:03.889380+00:00",
+  "line_count": 91,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――あれ？　葛城さん。\n今日は休みにしていたはずですが。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あっ、センパイ。\nすみません、我慢できなくて……。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "昨日のライブの感覚を忘れないうちに、\nもっと練習したかったんです。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……オーバーワークは良くないって\nこの前も言いましたよね？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "え、えっと、ちょっとだけなので……。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "こ、この前みたいに無理な練習は\nしませんからっ！"
+    },
+    {
+      "index": 7,
+      "type": "choice",
+      "text": "……今日だけは\n見逃します"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイ、ありがとうございます……！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まったく……葛城さんのやる気には、\nいつも驚かされますね。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ライブが、楽しかったんです。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だから、興奮が収まらなくて。\nあのステージに、もう1回立ちたい。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "次はもっと……上手に歌いたい。\n上手に踊りたいんです。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "休んでいても頭の中はそればっかりで、\nいてもたってもいられなくなって、"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "気づいたら、練習してました。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そこまで楽しそうに練習されたら、\n止めることなんてできませんよ。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どうもー、お邪魔します。\nリーリヤいますか？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっ、清夏ちゃん！？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あっ、やっと見つけた！\n探したよ〜。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "昨日は部屋帰ったら寝ちゃってたし、\n起きたらもう出かけてるし。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ご、ごめんね。帰ったら\n気が抜けちゃって、すぐ……。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ううん――\nライブ、めっちゃ良かったよ！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ありがとう。\nステージの上から、見えてたよ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "え、マジ？　あんなにお客さんいたのに\nよくあたしのこと見つけられたね。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "探してたから。\n清夏ちゃん、いないかなって。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "え〜！　あたしのこと好きすぎじゃん！\nそんなこと言われたら照れるよ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "気のせいだったら恥ずかしいけど、\n最後の方、ちょっと泣いてなかった？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……な、泣いてないし！\n確かに、めっちゃ感動してたケド……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、泣いてましたね。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "よ、余計なこと言うなし！\nちょっと目にゴミが入っただけ！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あはは……ありがとう、清夏ちゃん。\nわたしのライブ、来てくれて。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あたしが見たかっただけ。\n感謝されるようなことじゃないよ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "てか、あたしが感謝したいな。\nあんなライブ見せられたら、さ――"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――やっぱり、諦められないよ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃん……。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……羽ばたいてるリーリヤを見て、\nあたしも、そうなりたいって思った。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしも、リーリヤの隣に立って、\nもっと高くまで飛んでいきたい。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしも……わたしも、そうだよ。\n清夏ちゃん……！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ごめんね、レッスンを見に行った時。\n約束、覚えてないふりをして。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ちゃんと、覚えてる。\n本当は、ちゃんと覚えてたんだ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、もう一度頑張る勇気がなくて、\n言えなかったんだ……"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……うん、分かってる。\n清夏ちゃんのこと、信じてたから。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしね、リーリヤの歌を聞いて、\n頑張る勇気、もらったよ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤのライブを見てるとね、\nすっごく頑張ってて、一生懸命で……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしも、もっと頑張らなきゃって、\nそんな気持ちにさせられるんだ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "きっと、見ていた人みんな、\nあたしと同じ気持ちになったと思う。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……よかった、届いてくれて。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "まだまだ、未熟だけど……\nわたしの歌は、誰かを変えられるんだ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "届けたい人の心に、届くんだ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うん。リーリヤはすごいよ。\nあたしは最初から見抜いてたけどね！"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……ありがとう、清夏ちゃん。\nわたしを、アイドルに誘ってくれて。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんがいなかったら、\nきっとわたしは、勇気を出せなかった。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんが手を引いてくれて、\nセンパイが背中を押してくれたから、"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――わたしは今ここにいる。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だから清夏ちゃんが立ち止まった時、\n今度はわたしの番だって思ったんだ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "今度はわたしが、あなたに……\n手を差し伸べるんだって。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤ……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――ねぇ、清夏ちゃん。\nふたりで一緒に、アイドルになろう？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん。絶対に、なるよ。\nすぐに、リーリヤに追い付くから。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――約束。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――うん、約束。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ごめんね、レッスンの邪魔しちゃって。\nそれだけ、伝えたかったんだ。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ううん、大丈夫。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あ、そうだ。これ、差し入れ。\n休憩中にでも食べてね。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "プロデューサーさんも、\nよかったら一緒に食べてくださいね〜！"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありがとうございます。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ありがとう、清夏ちゃん。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "いえいえ気にしないで！\n練習頑張ってね〜！"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんも、頑張ってね！"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "もちのろんだよっ！\nあたしも、今からレッスンするぜ〜！"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それじゃ、またねっ！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……良い友達を持ちましたね。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい、本当に……。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっと追い付いてきますよ。\n待っている間も、先に進みましょう。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そうですね……わたしは一歩ずつ\nコツコツと頑張ります。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでこそ、葛城さんです。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイが、こんなわたしを\n支えてくれるから前に進めるんです。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あの、ありがとうございました。\n……わたしを選んでくれて。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "どう頑張ればいいのかも分からなくて、\n暗闇の中で迷子だったわたしを――"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――センパイが、導いてくれました。\nセンパイがいる方に光が見えたんです。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……大袈裟ですよ。\n俺にとっては、葛城さんこそが光です。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺にできるのは、葛城さんを\nより輝かせる手伝いでしかありません。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……それでも、感謝してます。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "むしろ感謝してるのは俺の方です。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あんなに素晴らしいライブを\n見せてくれたんですから。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……センパイ。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ここで終わりじゃありませんよ？\n葛城さんは、まだまだこれからです。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "何しろ目標はトップアイドルですから。"
+    },
+    {
+      "index": 88,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――はいっ！\nセンパイが、支えてくれるなら――"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしは、トップアイドルになります！"
+    },
+    {
+      "index": 91,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

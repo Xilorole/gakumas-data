@@ -1,0 +1,555 @@
+{
+  "session": "bsauto_rinami_37",
+  "share_id": "rinami_37",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:39.168085+00:00",
+  "line_count": 83,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――姫崎さん。おめでとうございます。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くん……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最高のステージでした……\n本当に……よかった……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ああ……だめだ。言葉が、出ない。\nただ、あなたの歌に夢中で……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふふ、顔、涙でぐしゃぐしゃだよ。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……すみません。\nステージの途中から、ずっと……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今までのこと……\n込み上げてきて……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。見えてたよ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがとう、\n{producer}くん。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私のために、頑張ってくれて。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "頑張ったのは、姫崎さんです。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――{producer}くんもだよ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "初星での最後の1年間を、\n私と一緒に駆けてくれた。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "頑張りました。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサー科の仲間からは、\n意味不明なプロデュースだと言われ、"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先生には真面目にやれと怒られたり、\n心配されたり――"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そ、そうだったんだ……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでも、このやり方でしか――"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺は魔法使いになることが、\nできなかった。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん、わかってるよ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみがどれだけ、\n私のことを考えてくれたか、知ってる。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "無茶なプロデュースだったと思います。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もっと早く、別の形で\n出会っていれば――"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もっと上手く、プロデュース\nできていたかもしれない。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ちょっと、\n思ったことはあるよ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私が1年生の頃に、\nきみと出会えていたら、って。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でも、ね――"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "1年生の頃に出会っていたら、\nそれは今の私じゃない。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみとあんな日々を過ごすことは、\nできなかった。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "だから――"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "生まれ変わっても、\nまた同じ出会い方をしたい。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "また同じプロデュースをしてほしい。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみと駆け抜けた時間は――\nかけがえのない、青春だったよ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{一番星|いちばんぼし}の見える景色に立ったね。",
+      "in_flashback": true
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "正直、トップアイドルの実感なんて、\nまだわかないけど、",
+      "in_flashback": true
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "応援してくれるファンの人たちに、\n精一杯、光を届けたい。",
+      "in_flashback": true
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私がアイドルのステージを見て、\n憧れた光を。",
+      "in_flashback": true
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "できるかな、星南会長みたいに。",
+      "in_flashback": true
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "みんなの憧れの{『一番星』|プリマステラ}に。",
+      "in_flashback": true
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたは、あなたらしい、\n{『一番星』|プリマステラ}になってください。",
+      "in_flashback": true
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。",
+      "in_flashback": true
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドルとしての道は、\nここから始まったばかりです。",
+      "in_flashback": true
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そうだね。今日、この場所が、\n私たちのはじまりなんだ。",
+      "in_flashback": true
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これから、忙しくなりますよ。",
+      "in_flashback": true
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まずは{『一番星』|プリマステラ}のインタビュー。\n撮影の仕事に、お披露目のライブ。",
+      "in_flashback": true
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "福岡での凱旋ライブの打ち合わせも\nしなくてはなりません。",
+      "in_flashback": true
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お、大忙しだね……",
+      "in_flashback": true
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今大会は、とくにメディアの\n注目度も高かったので。",
+      "in_flashback": true
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "しっかりスケジュールを組んで、\n対応していきましょう。",
+      "in_flashback": true
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。アイドルのお仕事、\n一生懸命がんばるよ！",
+      "in_flashback": true
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "じつは100プロのほうから、\nスカウトの話も来ています。",
+      "in_flashback": true
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "えええええっ！？",
+      "in_flashback": true
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『H.I.F』に集中してほしいので、\n伏せていましたが――",
+      "in_flashback": true
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王社長は、姫崎さんが\n『N.I.A』で優勝したときから、\n目を付けていたようです。",
+      "in_flashback": true
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "プロのアイドル……\n私が……？",
+      "in_flashback": true
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。{『一番星』|プリマステラ}になったことで、\nオファーは確実でしょう。",
+      "in_flashback": true
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ありがとう、\n{producer}くん。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "諦めなくて、よかった。\n頑張ってきて、よかった。",
+      "in_flashback": true
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "夢、叶ったよ。",
+      "in_flashback": true
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まだ、これからです。",
+      "in_flashback": true
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。",
+      "in_flashback": true
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロになれば、\n学生の頃とは違う、壁や困難に、\nぶつかることもあるでしょう。",
+      "in_flashback": true
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも、あなたは、\nきっと乗り越えていける。",
+      "in_flashback": true
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "みんなを笑顔にする、\n最高のトップアイドルになれる。",
+      "in_flashback": true
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん、なるよ。",
+      "in_flashback": true
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみと一緒に。\n最高のトップアイドルに。",
+      "in_flashback": true
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――はい。",
+      "in_flashback": true
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――",
+      "in_flashback": true
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}くん。",
+      "in_flashback": true
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{『一番星』|プリマステラ}になったときの、約束。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私の本当の気持ち、聞いてほしい。",
+      "in_flashback": true
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――",
+      "in_flashback": true
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "一度だけ。",
+      "in_flashback": true
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "一度だけしか、言わないから。",
+      "in_flashback": true
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――――――――――"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――好きだよ、\n{producer}くん。",
+      "in_flashback": true
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "これまでも、これからも――",
+      "in_flashback": true
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "病めるときも、健やかなるときも、",
+      "in_flashback": true
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "喜びのときも悲しみのときも、",
+      "in_flashback": true
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "共に助け合い、命ある限り、\nずっと――",
+      "in_flashback": true
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私をプロデュースしてください。",
+      "in_flashback": true
+    },
+    {
+      "index": 85,
+      "type": "choice",
+      "text": "――はい",
+      "in_flashback": true
+    }
+  ]
+}

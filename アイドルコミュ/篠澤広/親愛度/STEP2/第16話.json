@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:22:48.809180+00:00",
+  "exported_at": "2026-12-14T05:53:51.975961+00:00",
   "line_count": 32,
-  "needs_review": 6,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -17,15 +17,13 @@
       "index": 2,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "あたしの負――――",
-      "needs_review": true
+      "text": "あたしの負――――"
     },
     {
       "index": 3,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "ええええええええーーーーツ！？",
-      "needs_review": true
+      "text": "ええぇぇえぇぇぇ〜〜〜〜ッ！？"
     },
     {
       "index": 4,
@@ -156,8 +154,7 @@
       "index": 25,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "……………………………………………",
-      "needs_review": true
+      "text": "……………………………………………"
     },
     {
       "index": 26,
@@ -181,22 +178,19 @@
       "index": 29,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "えっ？　あっ――",
-      "needs_review": true
+      "text": "えっ？　あっ――"
     },
     {
       "index": 30,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ふぅ〜〜〜〜〜〜〜〜〜〜っ。",
-      "needs_review": true
+      "text": "ふぅ〜〜〜〜〜〜〜〜〜〜〜〜〜っ。"
     },
     {
       "index": 31,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "こ、こんにゃろ〜〜〜〜〜〜〜〜〜っ！",
-      "needs_review": true
+      "text": "こ、こんにゃろ〜〜〜〜〜〜〜〜〜っ！"
     },
     {
       "index": 32,

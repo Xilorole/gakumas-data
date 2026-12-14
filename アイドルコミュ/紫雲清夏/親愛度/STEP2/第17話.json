@@ -1,0 +1,215 @@
+{
+  "session": "bsauto_sumika_17",
+  "share_id": "sumika_17",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:01.584588+00:00",
+  "line_count": 34,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おかえりなさい、清夏さん。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ただいま♪"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どーだった？　あたしのライブ！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "素晴らしいライブでした。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "サンキュ〜♪"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……けっこー緊張したんだけどね、\n前回のライブは、失敗しちゃったし。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも観客席からリーリヤの声が届いて、\n学園のみんなも、一緒だった。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それを見たら、急に肩の力が抜けて、\n自然に踊れるようになったんだ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "自分でも、良いライブだったと思う。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、勝ちに行きましょうか。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……え？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『FINALE』ですよ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "つ、ついに来たか〜！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "白草さんは強敵です。\n巷では優勝候補と騒がれています。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……え？\nあの子、そんなにすごいの？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ、実力は間違いありません。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたし、そんなすごいアイドルに\n大見得きっちゃったってこと！？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの白草さんに対して、\n『FINALE』で待ってるなんて……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "感動しましたよ。\n清夏さんしか言えないでしょう。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "マ、マジかぁ〜！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが、白草さんには弱点がある。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "弱点？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ボーカル、ダンス、ビジュアル、\n何を取っても一級品ではありますが、"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おそらく彼女は、その才能を同時には\n発揮できない。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "何かに集中したら、\n他が疎かになる……ってコト？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その可能性が高いです。\n加えて言えば、彼女には驕りがある。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんを完璧に打ち負かすために、\nダンスに力を入れているようです。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "く、詳しいね？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "相手は優勝候補ですから。\n俺もできる限りのことはしますよ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ありがと、Pっち。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、ダンスで勝負してくるなら、\nあたし、負けるつもりないよ！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その意気です。\nでは、引き続き頑張りましょう。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "おっけー！"
+    },
+    {
+      "index": 34,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

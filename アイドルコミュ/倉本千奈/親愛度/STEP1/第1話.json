@@ -1,0 +1,338 @@
+{
+  "session": "bsauto_china_1",
+  "share_id": "china_1",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:44.864571+00:00",
+  "line_count": 55,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今回は事前情報なしの\nプロデュースになるな。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "text": "――倉本邸。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（本邦有数の大財閥『倉本グループ』）"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その令嬢が……ここに……"
+    },
+    {
+      "index": 6,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "倉本家のメイド",
+      "text": "お待ちしておりました、\nプロデューサー。どうぞこちらへ。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "倉本家のメイド",
+      "text": "この部屋に、\nお嬢様がいらっしゃいます。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "倉本家のメイド",
+      "text": "くれぐれも粗相のないよう、\nお願いいたします。"
+    },
+    {
+      "index": 10,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はじめまして、プロデューサー。\nわたくしが{倉本千奈|くらもとちな}ですわ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサー科1年、\n{producer}です。倉本千奈さん――"
+    },
+    {
+      "index": 13,
+      "type": "choice",
+      "text": "あなたをプロデュースさせて\nいただきます"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふぁぁ〜〜〜〜♡"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、プロデューサーに\nスカウトされちゃいましたわ！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "んふふっ、まるで本物の\nアイドルみたい！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "プロデューサー、\nおうかがいしたいのですが――"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "どうしてわたくしを\nスカウトしてくださったのでしょう？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "聞いたことがありますわ。\nプロデューサーとは……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "才能を見い出したアイドルを\n熱烈にスカウトするものだと……！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さんをプロデュースすることに\nなった経緯ですが。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本グループのご息女が、\n初星学園に？",
+      "in_flashback": true
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "古い友人の孫娘なのだ。",
+      "in_flashback": true
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "星南に憧れ、\nアイドルを志したそうでな――",
+      "in_flashback": true
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "彼女のプロデュースを\nおぬしに任せる！",
+      "in_flashback": true
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたのお爺様から、学園長を\n通して依頼があったからです。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……へっ？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですから、申し訳ありません。\nなにぶん急な話でしたので……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さんのアイドルとしての実力は、\nまだ知らないんです。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えっ？　えっ？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "つ、つまり……わたくしを\nスカウトしてくださった理由は……"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "アイドルとしての才能を\n見い出したからではなく……？"
+    },
+    {
+      "index": 36,
+      "type": "choice",
+      "text": "あくまで依頼"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ええぇぇぇえぇぇ〜〜〜〜〜〜〜っ！？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "アイドルの卵が、プロデューサーに\n熱烈にスカウトされる……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "憧れの一幕でしたのにぃ！\nあんまりですわぁ〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うぅ……考えてみれば、\n当たり前のことでしたわ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ドラマや漫画とは、違うのですもの。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "こほん。気を取り直して、\n自己紹介の続きをいたしましょう。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "プロデューサー。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしのアイドルとしての実力を、\nまだ知らないとおっしゃいましたわね？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "なにを隠そう、わたくしの\n入学試験の成績は――"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "一番でしたわっ！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……下から数えて。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "えっ？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "つまり、わたくしの\nアイドルとしての実力は！"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "全校生徒の中で、\n最下位ということになりますわ！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "こんなわたくしですが……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "立派なアイドルになれるよう\n精一杯がんばりますので！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "よろしくお願いいたしますわねっ、\nプロデューサー！"
+    },
+    {
+      "index": 54,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本千奈さんについて\nレポートを書いておこう。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やりがいのある仕事をいただいた。\nどんなプロデュースをするべきか……"
+    },
+    {
+      "index": 57,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

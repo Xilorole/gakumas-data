@@ -1,0 +1,368 @@
+{
+  "session": "bsauto_sena_10",
+  "share_id": "sena_10",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:50.494192+00:00",
+  "line_count": 60,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……あら、プロデューサー。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ようこそ、生徒会室へ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今日は休日のはずだけど……\nなにか私に用かしら？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "星南さんが、浮かない顔を\nしているのを見かけたもので。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夢を叶えた翌日なのに、\nどうしたのかと気になりまして。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……フフ、本当に、よく見ているわね。\n気付いたのは、あなたが最初よ。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……実は、ライブの最後にした、\nあの発言……"
+    },
+    {
+      "index": 8,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "この私を――\n『一番星』を目指しなさい！！！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "アイドルの頂点は――\nあなたたちの夢は、ここにある！"
+    },
+    {
+      "index": 11,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私のファンたちが……\nとても喜んでくれているようなの。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……あれはもう、熱狂していると\n言ってもいいくらいでしょうね。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "昨日のライブには、\nあなたが心から発した言葉には、"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それだけの力があった。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ……ふふっ……嬉しいわ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ただ……羽目を外し\nすぎている人もいるようで、"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "昨日集まってくださった、伝説の\nアイドルの皆様。そのファンたちと……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ネットで大喧嘩しているのよ〜〜〜！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『どうだぁ見たか貴様らぁ！』"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『十王星南こそが真のトップアイドル\nだと思い知ったか〜！』って！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そのようですね。把握しています。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサー、私、ど、ど、\nどうしたらいいかしら……！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私の大切なファンたちが、\n目上の方々に大変な失礼を……！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このくらいなら放置しても、\n大事にはならないと思いますよ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "安心してください。大事になっても、\nそのときはなんとかしますから。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――――頼りになるわねあなた……！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私、プロデューサーになったとき、\nあなたみたいにやれる気がしないわ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサーとしては、\n先輩ですから。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まだまだ後輩には負けられません。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いつか……追いついてみせるわ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "聞くまでもないことですが、\nプロデューサーになるという目標は――"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もちろん、いまも変わらないわ。\nだいぶ……先の話にはなったけれど。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "春とは大きく状況が\n変わったと思いますが。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それでもよ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私は夢を叶えて、\nトップアイドルになった。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "アイドルが憧れるに\n相応しい{偶像|アイドル}になれたわ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "けれど……この輝きは、\nあくまでファンからもらったもの。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私の……素の{能力値|ステータス}は、依然として、"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "トップアイドルの基準を\n満たすものではないわ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なのに知名度はさらに上がって、\n有名になって、これからは――"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "最上位のアイドルたちと\n比較される日々が続く。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ファン同士の対立、アンチの増加。\n巨大な期待が圧し掛かってきて――"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "夢を叶えたというのに、私の悩みは\n減るどころか深まるばかりよ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "だからこそ、ね。こう思うの。\nこんな経験をしてきた……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "元トップアイドルの\nプロデューサーがいたら、"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたに負けないプロデューサーに\nなれるんじゃないか、って。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――――――――――――"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "珍しいわね。\nあなたが動揺するなんて。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……いまのは、どういう意味ですか？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……わかってるくせに。\n私の口から言わせたいの？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "仕方ないわね……一度だけよ？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "一番星のトップアイドル、\n十王星南を育てたあなたは――"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサーとしての……\n私の憧れで、夢で、目標なの。"
+    },
+    {
+      "index": 55,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたのそばで、\nあなたに育てられながら……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたのすべてを学んでいくわ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "だから、これからもよろしくね――"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私の、トッププロデューサーさん。"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,559 @@
+{
+  "session": "bsauto_rinami_10",
+  "share_id": "rinami_10",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:31.747629+00:00",
+  "line_count": 92,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみのこと、もう弟としては、\n見られないかも……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "え……"
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "はあああああ……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "なんであんなこと、\n言っちゃったのかなぁ、私……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……っ〜！\nもうちゃんと顔を見られないかも……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私、{producer}くんのこと……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お待たせしました。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ふわあっ！？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうかされましたか？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あ、ううん！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ごめんね。\n休日につき合わせちゃって。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ステージ衣装に似合う\nお姉さんっぽいアクセサリー、"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみの客観的な意見が聞きたくて。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "気にしないでください。\nこれもプロデューサーの仕事なので。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うう、ん……\n……仕事、かぁ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、行きましょうか。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "う、うんっ。"
+    },
+    {
+      "index": 20,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あっ、かわいい……これも……\nこれは、どうかなぁ？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ちょっと、大人な感じがするけど、\nお姉さんのイメージではないかなぁ。"
+    },
+    {
+      "index": 23,
+      "type": "choice",
+      "text": "少し大人っぽい\nですね"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ほ、ほんと？\nえへへ……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "決めた。きみの言う通り、\nこれにするよ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あ、それから、\n服も選びたいなって……"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ステージ衣装とは別に、\nイベントで着る私服も必要だから……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お供しましょう。"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "これは、似合う……かな？\nそれとも、こっち？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どちらも甲乙つけ難いですが……\nやはりステージ映えするのは――"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（これって……\n　デート……なのかなぁ）",
+      "inner_voice": true
+    },
+    {
+      "index": 34,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くん――\n今日はつきあってくれてありがとう。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、いい気晴らしになりました。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "このお店も、一度来てみたかったんだ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "スペシャルパンケーキが有名……\nなんだけど……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ご心配なく。カロリー計算は、\nこちらでしていますので。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "レッスンで消費するカロリーで、\n相殺できるはずです。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そ、そんなことまで……！？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルのコンディションの管理は、\nプロデューサーの仕事ですから。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……じゃあ、遠慮無く。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ひとりじゃちょっと多いから、\nきみも一緒に食べてね。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……わかりました。\nああ、そうだ――"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "パンケーキがくる前に、\n見せたいものがあります。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "じつは先日のステージの、\n独自アンケートを取りまして、"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "アンケート……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "少しだけ読み上げますね。\nこほん……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "「莉波お姉さんに癒されました」\n「お姉さん最高でした！」"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "「莉波お姉さんに膝枕されたい！」\n「お姉さん！　最推しです！」"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これはほんの一部ですが……\nとても、いい反響です。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……！！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "嬉しい……なぁ。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "こんなにたくさんの人が、\n応援してくれて……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみのおかげだよ、{producer}くん。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみだけが、\n私に声をかけてくれた。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "憧れたアイドルになれなくて――"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "もう、辞めちゃおうかなって、\n諦めかけていたのに……"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お客さんの心を掴んだのは、\nあなた自身の魅力です。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺はあなたの本当の魅力を\n知ってもらう、手助けをしただけです。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "子供の頃の俺に、あなたが声をかけて、\n手をとってくれたから――"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "見つけることができたんです。\n姫崎莉波という、素晴らしい才能を。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}くん。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あのね、前に言ったこと――"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみのこと、もう弟としては\n見られないって言ったのはね……"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……わかっています。あなたはもう、\nみんなのお姉さん、ですから――"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺だけを特別に、弟みたいに扱うのは、\n難しいと思います。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……それ、は……"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "けれど、姉と弟の関係は、\nまだ続けましょう。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……え？"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたには、まだまだ、\nポテンシャルがあります。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その魅力をもっと引き出して――\n夏のH.I.Fを目指しましょう。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "H.I.F……！？\nあの学園の{『一番星』|プリマステラ}を決める？"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうです。{一番星|プリマステラ}になるために、\n訓練を続けていきましょう。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……う、ん。\n訓練……ね。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん、わかった。これからも、\nきみは私の弟で――"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私はきみの、お姉ちゃん。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……はい、よろしくお願いします。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ねえ、{producer}くん。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……？"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "もし、夏のH.I.Fで――\n私が{『一番星』|プリマステラ}になったら、"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "1つだけ、\nお願いごとをしてもいいかな？"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい、なんなりと。"
+    },
+    {
+      "index": 88,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ありがとう。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "じゃあ、私が{『一番星』|プリマステラ}になった、\nそのときは――"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（私の本当の気持ち、きみに伝えるね）",
+      "inner_voice": true
+    },
+    {
+      "index": 92,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

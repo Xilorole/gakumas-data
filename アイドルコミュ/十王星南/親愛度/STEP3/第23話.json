@@ -1,0 +1,567 @@
+{
+  "session": "bsauto_sena_23",
+  "share_id": "sena_23",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:53.950795+00:00",
+  "line_count": 94,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "先輩――先輩！！　いるかしら！？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "星南さん。今日のミーティング場所は、\n生徒会室ですよ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "例の件の進捗が気になって、\n急いで来てしまったわ。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先日相談した、\n藤田さんのご家族の件ですね。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、あの子のプロデューサーとして、\n『H.I.F』の本戦が始まる前に……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ベストコンディションに\nしてあげたいの。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いいえ、違うわね。そんなの関係ない。\n本音を言うわ。私は……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "可愛い後輩の悩みを、少しでも早く\n解決してあげたい。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私を信じて、家庭の事情を打ち明けて\nくれたあの子のために。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（藤田さんの悩み…………）"
+    },
+    {
+      "index": 11,
+      "type": "choice",
+      "text": "おさらいする"
+    },
+    {
+      "index": 12,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（藤田家には借金があり、彼女の\nお父さんが失踪中というものだ）"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（藤田さんは、家計を助けるため多くの\nアルバイトをし、常に疲労していたが）"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（星南さんを含む皆の手助けで、\n環境が改善され――）"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（いまはベストコンディション\n一歩手前の状態にある）"
+    },
+    {
+      "index": 17,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では解決しましょう。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ありがとう、先輩。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さんの悩みは、もはや星南さんの\n悩みも同然。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "担当アイドルの悩みを解決するのは、\nプロデューサーの仕事です。かしら？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "わかってきましたね、後輩。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "お褒めに預かり光栄よ、\n《《プロデューサー》》。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、こちらが藤田さんの\nお父さんの所在です。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "早いわね！？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドルの\nプロデューサーとして、\n潤沢な予算をいただいていますから。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "人探し程度なら造作もありません。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "さすがね！　さっそくことねに――\n……どうして止めるのかしら？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうやって見つけたのかと\n問い詰められるからです。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "正直に答えればいいじゃない。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "金を惜しみなく使って探したと伝えるん\nですか？　《《いま》》、《《あの》》藤田さんに。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "うっ……きっと、大会が近いのに……\n負い目を感じてしまうわね。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……わかったわ。あなたと私、\nふたりの秘密にしておきましょう。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（藤田さんは聡明な人だ。\nいずれはバレるだろう……）"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（星南さん……せめて『H.I.F』が\n終わるまで、隠し通してくださいね）"
+    },
+    {
+      "index": 36,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南ぷろでゅ〜さぁ〜〜〜〜〜♡"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あら、ご機嫌ね、ことね。\nなにかあったの？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！　すっごくいいことが\nあってぇ〜〜〜〜♪"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "この前相談した、\n例の件なんですケド……"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お父さん、帰ってきました！！！！！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そう……よかったわね、本当に。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はい……色々腑に落ちないことは\nあるんですけど……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "これからきっちり問い詰めていくつもり\nではあるんですけど……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "まぁいいじゃない、細かいことは。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ぜんぜんよくないですよ……\n絶対なんか隠してるし……でも。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ひとまずは…………よかったです。\n無事で。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "………………………………………………"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "でですね！　改めて……うちで……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『N.I.A』優勝＆藤田家再会祝賀\nパーティをやることになったんです。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "来てくれますよねっ、\n星南プロデューサー♪"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、もちろんよ。"
+    },
+    {
+      "index": 53,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "text": "〜祝賀パーティが終わって〜"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ご馳走様。\nとっっ……ても、美味しかったわ。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "まさか、ことねに手料理を\nふるまってもらえる日が来るなんて……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "人生最良の一日ね。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お、おおげさですってぇ……"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いいえ、そんなことない。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことねの手料理を食べながら……\n可愛い妹たちに囲まれて。"
+    },
+    {
+      "index": 61,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことねの妹たち",
+      "text": "本物のせなちゃんだぁ〜〜〜〜〜〜♡"
+    },
+    {
+      "index": 63,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……幸せな一時だったわ。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……うちのちびども、\nあたしの影響で……"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『星南ちゃん』のコト大好きなんで。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あいつらも、嬉しかったと思います。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そ、そうなのね。あなたの影響、で……"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "………………………………………………"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ちょっ、なに急に黙っちゃってんですか\nもぉ〜！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "だって胸がいっぱいなのだもの。\n……ありがとう……ありがとう……"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "な〜んでお礼言われてるだけなのに、\nちょっときもいんだろ。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ってか、お礼するの、\nこっちの方ですからね！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "憧れのトップアイドルを家に招待\nできるとか、超光栄なんですから。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それに……星南プロデューサー。\nいえ……星南先輩。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お父さんのことですけど…………\nあなたのおかげ、なんですよね？"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "…………それは。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "正直に答えてくれないと、怒ります。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "…………そうよ。\n私のプロデューサーが、探してくれて。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "やっぱり。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "けれど、ことね。いまは忘れて頂戴。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いまこの瞬間、あなたに負い目を\n感じられるのは、とても困るの。\n勝手なことを言うようだけど。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "《《わかりました》》。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……えっ？"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "や、自分で言ったんじゃないですか。\n十王星南はあたしにとって、"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "憧れのアイドルで、尊敬する先輩で……\n信頼するプロデューサーなんです。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんな人の指示を、\n聞かないわけないです。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だけど大事な大会が……\n『H.I.F』が、終わったら、\nいいですよね？"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "保留にしてるこの気持ち、ぜんぶ\n受け止めて、くれるんですよね？"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――――ええ。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "言っておきますけど、いまのあたし――\n夢と希望で胸がいっぱいですから！"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "覚悟しといてくださいね――\nあたしのスター！"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『H.I.F』当日は、\nベストコンディションの\n藤田ことねが相手ですよ！"
+    },
+    {
+      "index": 94,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

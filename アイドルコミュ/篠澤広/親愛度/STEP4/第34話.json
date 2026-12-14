@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:06.784117+00:00",
-  "line_count": 88,
-  "needs_review": 10,
+  "exported_at": "2026-12-14T05:53:56.389881+00:00",
+  "line_count": 86,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -28,8 +28,7 @@
       "index": 16,
       "type": "dialogue",
       "speaker": "香名江",
-      "text": "――篠澤様。",
-      "needs_review": true
+      "text": "――篠澤様。"
     },
     {
       "index": 17,
@@ -73,13 +72,6 @@
       "text": "ひとりではなんにもできませんもの！"
     },
     {
-      "index": 24,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "ふふん……わ",
-      "needs_review": true
-    },
-    {
       "index": 25,
       "type": "scene_transition",
       "text": ""
@@ -94,8 +86,7 @@
       "index": 27,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "お揃いですわね♪",
-      "needs_review": true
+      "text": "お揃いですわね♪"
     },
     {
       "index": 28,
@@ -125,20 +116,12 @@
       "index": 32,
       "type": "dialogue",
       "speaker": "広",
-      "text": "千奈。――またあとで。",
-      "needs_review": true
+      "text": "千奈。――またあとで。"
     },
     {
       "index": 33,
       "type": "scene_transition",
       "text": ""
-    },
-    {
-      "index": 34,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "千奈。――またあとで。",
-      "needs_review": true
     },
     {
       "index": 35,
@@ -162,8 +145,7 @@
       "index": 38,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "――ありがとう。",
-      "needs_review": true
+      "text": "――ありがとう。"
     },
     {
       "index": 39,
@@ -205,8 +187,7 @@
       "index": 45,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "それよ。",
-      "needs_review": true
+      "text": "それよ。"
     },
     {
       "index": 46,
@@ -354,8 +335,7 @@
       "index": 70,
       "type": "dialogue",
       "speaker": "？？？",
-      "text": "そ〜れはど〜かなぁ〜〜〜〜〜？",
-      "needs_review": true
+      "text": "そ〜れはど〜かなぁ〜〜〜〜〜？"
     },
     {
       "index": 71,
@@ -367,8 +347,7 @@
       "index": 72,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わ……owl先輩。",
-      "needs_review": true
+      "text": "わ……owl先輩。"
     },
     {
       "index": 73,
@@ -392,8 +371,7 @@
       "index": 76,
       "type": "dialogue",
       "speaker": "owl",
-      "text": "お〜す。ひっさしぶり〜、星ぇ〜南。",
-      "needs_review": true
+      "text": "お〜す。ひっさしぶり〜、星ぇ〜南。"
     },
     {
       "index": 77,

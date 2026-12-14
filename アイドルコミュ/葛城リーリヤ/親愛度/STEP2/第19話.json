@@ -1,0 +1,293 @@
+{
+  "session": "bsauto_lilja_19",
+  "share_id": "lilja_19",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:06.357718+00:00",
+  "line_count": 47,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん、優勝です。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………え？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ゆ、優勝……？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。\n信じられませんか？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんは、あの白草さんにも\n勝利して、優勝したんです。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……その、えっと、もちろん\n勝つ、つもりだったんですけど……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "どうして……勝てたのでしょうか？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは――"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "――まぐれです。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……白草さん。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "いえ……まぐれですらない。\n審査員の目が節穴だっただけ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "明らかに、私の方が実力は上。\nこんな結果は、認められません……！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "声が震えていますよ、白草さん。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "な、何を……！？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……確かに、わたしはあなたよりも、\n実力は劣っていると思います。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "そ、そうでしょう？\nだったら、今からでも辞退しなさい！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "そうすれば、私に――"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――でも、勝ったのは、わたしです。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "お、おまえ……！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……だから、撤回してください。\nあの時の、センパイへの言葉を。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "なっ…………！？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……ふ、ふざけるな！\nボクは、間違ってなんかない……！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "おまえらに、才能なんてない！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……どうして、そこまで。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大丈夫ですよ、葛城さん。\n撤回してもらう必要はありません。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ここに、結果がありますから。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……おまえっ！！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "アイドルA",
+      "text": "ねえねえ、何あれ？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "アイドルB",
+      "text": "なんか、揉めてる？\n片方、合格した子だよね……？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "くっ……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……絶対に許さないぞ無能ども。\nこの屈辱は、必ず晴らす……！！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……あの子は、誰も信じていない。\nただ技術を持っているだけです。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "心を開かない者のパフォーマンスが、\n誰かの心に届くとは思えません。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……わたしのパフォーマンスは、\n心に届いた、ということでしょうか？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんは白草さんすら信じていた。\nあの子は強い、と。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だから懸命に努力をし続けた。\nいつも精一杯だった。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それは……はい。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だって――それは、前提だから。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "相手の強さを、自分の弱さを認めないと\nスタートラインにも、立てません。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それが葛城さんの魅力なんですよ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "技術はつたなくても、その姿が、\n審査員の心を動かしたのでしょうね。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………そう、ですか。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もっと喜んでもいいんですよ？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……合格したのは、わたしですけど、\n実力では負けてるのも、事実です。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……だから、次に会う時には、\n実力でも勝てるように、なります……！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……葛城さんらしいですね。"
+    },
+    {
+      "index": 47,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

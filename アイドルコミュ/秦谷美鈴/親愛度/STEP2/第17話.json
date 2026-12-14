@@ -1,0 +1,502 @@
+{
+  "session": "bsauto_misuzu_17",
+  "share_id": "misuzu_17",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:24.345714+00:00",
+  "line_count": 82,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "美鈴う〜〜〜〜〜〜〜〜〜〜♪\n私……私っ……！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "燐羽に勝ったぁ〜〜〜〜〜〜〜〜〜！！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "もちろん見届けましたよ。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……おめでとうございます、\nまりちゃん。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "よく……がんばりましたね。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "うん……！　私、がんばったよ！！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "最後まで、ベスト以上の……\n最高の私を出せた。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "こんなの……生まれてはじめてだ。\n嬉しい……！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "見ている方が辛くなるほどのレッスンを\n積み重ね、周囲をたくさん振り回して、"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたのマイペースで\n走ってきた結果です。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "1年1組の皆さんを犠牲にした\n甲斐がありましたね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ものすごいイヤミ〜〜〜〜！？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "みんなには……感謝してるから。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ひとりずつ、直接言わないと\n伝わりませんよ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……わかってる。その、まずは……\n目の前のあなたに伝えさせて。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "美鈴、ありがとう。『N.I.A』では、\n私たち……敵同士だけど……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたのおかげで、ここまで来られた。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ……どういたしまして。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサーも……\nありがとう。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "本当に……お世話になりました。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いや……いまも……\nお世話になっています、かな。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたがいなかったら、私のファン……\nここまで増えなかったと思うし。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "炎上しかけたときも助けてくれたし。\n他校とのいざこざも仲裁してくれたし。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あなたが色々してくれなかったら、\n美鈴にもっと負担をかけてたと思う。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……お礼は不要です。\n月村手毬を万全に保つことは、"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷美鈴を万全に保つために必要な\nことでした。たとえ敵であってもです。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "うん……それでも、ありがとう。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "………………どう、いたしまして。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "大丈夫？\nなんだか、疲れた顔してるけど。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もしも『SyngUp!』をふたり同時に\nプロデュースしたら……どうなるか。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "考えたことはありましたが……\nまさか、こんなにキツいとは……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあっ、まるでわたしたちが\n問題児であるかのように。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あとひとりくらい、\nがんばっていけませんか？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ユニットは絶対組みませんけど、\nソロでなら……あなたになら……"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私たち3人をプロデュースさせて\nあげてもいいよ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いや無理……限界……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "泣くことないじゃないですか！？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あらあら……だめですよ、まりちゃん。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "その人は……わたしだけの\nプロデューサーなんですから。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……ふーん、へー……そうなんだ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "な、なんですか、その言い方。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "別に。美鈴って、そーなんだぁ〜って。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "も、もう！\n怒りますよ、まりちゃん！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それにしても……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よく……プロデューサーなしで3年間、\nユニットを維持できましたね。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私もそう思う。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "素敵なリーダーが、いましたから。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……すこし休みます。\n話が終わったら、連絡をください。"
+    },
+    {
+      "index": 49,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "いっちゃった。様子、おかしかった\nみたいだけど……なにかあったのかな？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "月村手毬と賀陽燐羽の会話が\nネットに流出していて……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "なんとかするために、ついさっきまで\n奔走してくださっていたんですよ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……会話って《《いつ》》の？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "今日、まりちゃんがここにくる直前の\nものですね。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "え゛……"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どっ……どこから、どこまで。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ……本音でお話、できましたね。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あっ……あ、ああああああ……！"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "最悪！！　な、なんかすっごく！\n恥ずかしいこと言った気がする！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ひとまず……流出動画はすべて\n消せたそうです。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサーすごい！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "どうやったのか\nしらないけどありがとう！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "すでに見てしまった人の記憶は\n消せませんが。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "うううぅぅぅ………………"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "りんちゃんのファンが、\nとても感謝していましたよ。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あんなに必死に……燐羽様を引き留めて\nくれてありがとう、って。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……燐羽、アイドルやめないで……\nくれるかな。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "戻ってきて……くれるかな。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "できる限りの言葉は尽くしました。\nもう、わたしたちにできるのは……"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "歌うことだけ。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……そっか。そうだね……"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "それなら私、得意なんだ。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "しってます。\nだって、あなたは……"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしのライバルですから。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "えっ………………"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "うんっ！"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……長かった『N.I.A』も、\nそろそろ幕を引くときです。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしたちの決戦で、\n最終日を盛り上げましょう。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "《《誰も》》が憧れるような\nライブをしましょう。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "太陽さえも焦がれるような――\n最高のステージで！"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "燐羽の夢を……\n取り戻してあげましょうね。"
+    },
+    {
+      "index": 82,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

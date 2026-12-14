@@ -1,0 +1,248 @@
+{
+  "session": "bsauto_kotone_25",
+  "share_id": "kotone_25",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:58.692332+00:00",
+  "line_count": 40,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "我が校が誇る夏の{一番星|プリマステラ}、その名は――"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "十王星南！！"
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ん〜〜〜〜〜〜〜〜〜〜〜〜〜ッ！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "負け……ました……ねぇっ！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ、我々の完敗です。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "さすがは{『一番星』|プリマステラ}……\nさすがはトップアイドル……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "とーんでもない……\n圧巻のライブでしたねぇ……"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "可愛さでは、負けていませんでしたよ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……はい。\nへへ……あたしも、そー思います。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それでも……届かなかった、なぁ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし……星南ちゃんのライバルに、\nなれていたんでしょうか。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『N.I.A』の優勝者〜って、\n鳴り物入りで出場しましたけど。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "雨夜先輩とか……咲季とか……\nめちゃすごかったですし。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "2位争いすら……できていたかどうか。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さん。"
+    },
+    {
+      "index": 17,
+      "type": "choice",
+      "text": "楽しかったですか？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！　さいっこーのお祭りでした♪"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺もです。プロデューサーとして、\nはじめて参加した『H.I.F』。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……手に汗握る時間でした。\nかけがえのない……経験でした。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "憧れのアイドルと憧れの舞台で……\n初共演できました。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしなりに、\n100点のライブができて……"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "たぶん、あたしを甘く見てたやつら、\n全員黙らせてやれたと思うんですよ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "さらに名を上げられたと思うんですよ。\nもっとお金、稼げる土台ができたと……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さん。"
+    },
+    {
+      "index": 26,
+      "type": "choice",
+      "text": "悔しかったですか？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！！！！！！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "油断したら、泣きそうですぅ！！！！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "こんなんじゃ、お祝いにも行けません！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺もです。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本来なら、挨拶まわりにうかがう\n絶好の機会なのに……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このざまでは……\nベストな仕事を果たすことさえ難しい。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんな仕事とか……\nいま、どうでもいいです。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田ことねの収入に直結しかねない\n仕事ですが……"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……いーです、そんなの。\nよくないですけど、今日は……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "一緒にいてください。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "帰って、ひとりで泣くつもりでした。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今回は、一緒に泣きましょうか。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！"
+    },
+    {
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

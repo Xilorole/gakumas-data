@@ -1,0 +1,381 @@
+{
+  "session": "bsauto_china_8",
+  "share_id": "china_8",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:53.749382+00:00",
+  "line_count": 62,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さん、そろそろ時間ですよ。\n心の準備はできましたか？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふふっ……先生、わたくしを\n誰だと思っていらっしゃいますの？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "心の準備なんて、ま〜〜〜〜〜〜ったく\nできておりませんわっ！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うぅ……客席を覗き見たら、\nおなかが痛くなってきましたわぁ〜。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あの皆様はすべて……わざわざ時間を\n割いて、お金を支払って……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしを観に来て\nくださったのですわね。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "なら……おなかが痛くとも、\n自信がなかろうとも……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふがいないところを見せる\nわけにはまいりませんわ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そう思えるなら、\nプロのアイドルですよ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "怖いなら、思い返してください。\n積み重ねてきたレッスンの日々を。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ずぅ〜〜〜〜っと、\n基礎レッスンばかりでしたわね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "甘やかされて育ってきたわたくしには、\n地獄のような日々でしたわ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルとは、歌って、踊って、\n人に好かれるのが仕事です。しかし……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "歌って踊るのは、大変なんです。\n当たり前ですが。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "本当ですわね。歌って、踊る。\nたったそれだけのことが……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "できるようになるまで、半年。\nこんなに大変だなんて……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "去年のわたくしに教えたら、\nきっと泣いてしまいますわ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もっと長くかかる想定でした。\n優秀な教え子です、あなたは。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日、見せてください。\n立派なアイドルになるところを。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生……出逢ってからいままで……\nお世話になりました。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "お爺様から、半年でわたくしを\n学園一のアイドルにしろだなんて、"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "無茶なリクエストをされて。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "達成できなければ、先生はクビに\nなってしまうというのに……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "肝心のわたくしは、\n学園最下位の劣等生で。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ステージで歌うどころか、\nレッスンにさえ付いていけず。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "基礎体力作りから始める\nという有様でしたわ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "たった半年前のことなのに、\n懐かしいですね。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生は……焦るわたくしを……いつも\n優しくたしなめてくださいましたわ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "無理して急ぐ必要はないと。\n無茶なリクエストは無視しましょうと。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "学園一のアイドルではなく、\n立派なアイドルを目指せばよいと。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そして……先生の解雇を\n懸念するわたくしに、"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あなたを立派なアイドルに育てる\nまで、クビになるつもりはない。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "常々そうおっしゃって、この教え子を\n安心させてくださいました。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……………………………………"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "最初から『半年でクビになる』\nお覚悟だったのでしょう？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "半年で、わたくしを立派なアイドルに\n育て切るおつもりだったのでしょう？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "クビを覚悟で、お爺様の\nリクエストを無視し……ずっと……"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしのために堅実で穏やかな\nプロデュースを続けてくださった。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、お見通しですのよ！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "バレましたか。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "なぜ……そんなことを？　お爺様の\nお怒りに触れれば、"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生の今後にも差しさわりが\nあるかもしれませんのに。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "担当アイドルに最適な\nプロデュースをするのは――"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "『当然のことです』でしょう？\nそうおっしゃると思いましたわ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生、わたくし\nとーっても怒っておりますのよ？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "だって担当アイドルのこと、ちっとも\nわかっていらっしゃらないのですもの。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "このわたくしが！　先生なしで！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "この先、アイドル活動を\nやれるわけがありませんわ！！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……情けない台詞を\n堂々と言わないでください。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふふっ……実はわたくし、\nわがままお嬢様なんですのよ。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生がわたくしのプロデューサー\nじゃなくなるなんて、嫌ですわ！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですから――"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "このわたくしが、ぜぇ〜ったいにっ、\nクビになんてさせません！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "このライブで、\nお爺様に見せつけてやりますわ！"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生のプロデューサーとしての\n実力と成果を！"
+    },
+    {
+      "index": 56,
+      "type": "choice",
+      "text": "成長しましたね"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ええ！\n見ていてくださいませ、先生！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、\n立派なアイドルになってきますわ！"
+    },
+    {
+      "index": 59,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまはただ、倉本さんの\n初ライブを見届けよう。"
+    },
+    {
+      "index": 62,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

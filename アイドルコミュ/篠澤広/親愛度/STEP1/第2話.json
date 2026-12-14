@@ -3,8 +3,8 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T17:36:28.167383+00:00",
-  "line_count": 67,
+  "exported_at": "2026-12-14T05:53:48.281982+00:00",
+  "line_count": 66,
   "needs_review": 0,
   "lines": [
     {
@@ -221,12 +221,6 @@
       "index": 36,
       "type": "choice",
       "text": "あなたが……また倒れることです"
-    },
-    {
-      "index": 37,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "わたしに才能がなくて\nアイドルになれないこと？"
     },
     {
       "index": 38,

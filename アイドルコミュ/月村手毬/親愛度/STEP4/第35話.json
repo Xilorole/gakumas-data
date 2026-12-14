@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T18:06:57.672339+00:00",
-  "line_count": 90,
-  "needs_review": 2,
+  "exported_at": "2026-12-14T05:54:10.143853+00:00",
+  "line_count": 87,
+  "needs_review": 0,
   "lines": [
     {
       "index": 2,
@@ -118,8 +118,7 @@
       "index": 20,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "我々がいかにしてトップアイドル\n月村手毬を育て上げたか、みたいな。",
-      "needs_review": true
+      "text": "我々がいかにしてトップアイドル\n月村手毬を育て上げたか、みたいな。"
     },
     {
       "index": 21,
@@ -212,24 +211,7 @@
       "text": "やほー。"
     },
     {
-      "index": 36,
-      "type": "dialogue",
-      "speaker": "清夏",
-      "text": "やほー。"
-    },
-    {
       "index": 37,
-      "type": "dialogue",
-      "speaker": "ことね",
-      "text": "あたしたちが来てやったぞ〜〜〜♪"
-    },
-    {
-      "index": 38,
-      "type": "scene_transition",
-      "text": ""
-    },
-    {
-      "index": 39,
       "type": "dialogue",
       "speaker": "ことね",
       "text": "あたしたちが来てやったぞ〜〜〜♪"
@@ -273,8 +255,7 @@
       "index": 46,
       "type": "dialogue",
       "speaker": "四音",
-      "text": "…………",
-      "needs_review": true
+      "text": "…………"
     },
     {
       "index": 47,

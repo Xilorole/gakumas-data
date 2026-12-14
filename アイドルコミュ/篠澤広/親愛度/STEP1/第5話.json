@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T17:36:29.939738+00:00",
-  "line_count": 88,
-  "needs_review": 1,
+  "exported_at": "2026-12-14T05:53:49.015984+00:00",
+  "line_count": 87,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -53,8 +53,7 @@
       "index": 8,
       "type": "dialogue",
       "speaker": "広",
-      "text": "アイドルを《《目指すため》》に入った\nって答えたら……",
-      "needs_review": true
+      "text": "アイドルを《《目指すため》》に入った\nって答えたら……"
     },
     {
       "index": 9,
@@ -443,12 +442,6 @@
       "index": 73,
       "type": "choice",
       "text": "趣味です"
-    },
-    {
-      "index": 74,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "ようやく、適切な言葉を見つけました。"
     },
     {
       "index": 75,

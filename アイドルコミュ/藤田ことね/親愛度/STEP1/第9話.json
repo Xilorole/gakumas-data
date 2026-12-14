@@ -1,0 +1,519 @@
+{
+  "session": "bsauto_kotone_9",
+  "share_id": "kotone_9",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:03.388367+00:00",
+  "line_count": 85,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お待たせしましたぁ〜。",
+      "inner_voice": true
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こんにちは、藤田さん。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ん〜っ、絶好のデート日和ですねっ！\nさぁっ、行きましょ〜♪",
+      "inner_voice": true
+    },
+    {
+      "index": 4,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "実はあたしぃ、遊園地にくるの、\nすっごく久しぶりなんです。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "近場にあるから、友達に誘われたりは\nしてたんですけどねぇ。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……おカネ、なかったので……たはは。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "チケット、ありがとうございました。\nてか、あたしが誘ったのに……"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "たまたま無料チケットを\n持っていたので。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そーんな都合のいいこと、\nあるわけないじゃないですかぁ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "どーせあたしのために、\n用意してくれてたんですよね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "家族と一緒に、休日を過ごせば……\n良い気晴らしになるのでは、と。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "やっぱりぃ。ちびどもには悪いけど、\n今回は、ふたりで遊びますよ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "デートなんですからっ！"
+    },
+    {
+      "index": 15,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしぃ、ジェットコースターに\n乗ってみたいです！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "目指せアトラクション全制覇！\n行きましょうプロデューサー！"
+    },
+    {
+      "index": 18,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ひゃああぁぁぁああ〜〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 20,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うえぇ〜〜……\n気持ち悪いぃ〜〜〜〜〜。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしもー二度と、ジェットコースター\nなんか乗りませぇん。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "つ、次は観覧車に乗りましょう！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "少し休んでからにしましょう。\n顔色が真っ青ですよ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えぇ〜？　せっかく\n一日フリーパスなんですからぁ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ダメです。ちょうどいい時間ですし、\n昼食にしましょう。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ぶぅ〜。プロデューサーってぇ、\nほ〜んと心配性ですよねぇ。"
+    },
+    {
+      "index": 28,
+      "type": "choice",
+      "text": "当然です"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……えへへ……そっかぁ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしってぇ、愛されてますネ♪"
+    },
+    {
+      "index": 31,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "くふっ幸せ者ですね〜、\nプロデューサぁ〜♡"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "アイドルの手作り弁当を\n食べられるなんてぇ♪"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えへへ〜、特別にぃ、\nあーんしてあげましょ〜か？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さんは、料理も上手なのですね。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うち、わりと大家族なんでぇ。\n慣れてるんです。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うあ〜、太陽があったかい〜。\nこのままお昼寝したくなりますねぇ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……懐かしいなぁ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そうそう……あのときは、お母さんが\nお弁当を作ってくれたんだっけ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "以前にも、この場所に来たことが？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ずっと昔……子供の頃。\n両親に、連れてきてもらったんです。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "その頃は、あたし、まだひとりっ子で……\nもうすぐ弟か妹が生まれるんだよって。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お姉ちゃんになるんだよ、って……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "どんなお姉ちゃんになりたい？\nって……お父さんと、そんな話を……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし、なんて答えたんだっけ？\n……もう、思い出せませんけど。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "くすぐったい気持ちだったのは、\n覚えてます。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "………………………………"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あっ、ごめんなさい。\n電源切っておきますね。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "構いませんよ、出てください。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ありがとうございます。\nじゃあ……少しだけ失礼しまぁす。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――はい。なぁにぃ？\nお姉ちゃんいま忙しいんだケドぉ〜？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えぇ〜？　彼氏とデート中〜♡\nほんとだってぇ、マジマジ〜♪"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "え？　なんで知ってんの？\nへ〜、ネット舐めてたわ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ひひー、だから言ったっしょ〜。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "トップアイドルに\nなってやるから、見てろよ〜って。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はーいはいっと、んじゃね。\n他のちびどもにもよろ〜。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お待たせしましたっ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ご姉弟ですか？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "噂をすれば〜って、やつですね♪"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしが、\nネットで話題になってるの見たって。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お姉ちゃん、アイドルみたいだねって。\nもぉ〜、アイドルだってのぉ。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ど、どうしよプロデューサー。\n……すごい嬉しい。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いきなり実感湧いてきたっていうか……"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――あたし、アイドルになったんだ。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……………………\nプロデューサー失格ですね。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さんに自信を持たせる方法……\nこんなに簡単なことだったのに。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "な、なに言ってんのプロデューサー！？\n家族に褒められて自信付くとかっ！"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "恥ずいじゃん！\nそんなんじゃないですからっ！"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ〜もぉ、いまのなし！　ぜんぶなし！\n忘れて忘れて！"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ほらァ、デートの続きしますよ！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい、すべて忘れました。\n……お供します。"
+    },
+    {
+      "index": 72,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ〜〜〜、楽しかったぁ〜！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "たくさん遊びましたね。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサー、\n今日はホントにありがとうございます！"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "さいっこうの一日でした！"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それはなにより。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "まぁ、アトラクション全制覇\nできなかったのは、"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ちょ〜っとだけ心残りですケド。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もう一度くればいい。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "また連れてきてくれるんですか？"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さんが、ライブを大成功させた\n暁には、何度でも。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "やたっ、約束ですよぉ〜♡"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "レポートをまとめなおそう。",
+      "in_flashback": true
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "稼げるアイドルを目指して、\nどんどん成り上がっていこう！",
+      "in_flashback": true
+    }
+  ]
+}

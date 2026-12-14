@@ -1,0 +1,759 @@
+{
+  "session": "bsauto_sena_27",
+  "share_id": "sena_27",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:54.943005+00:00",
+  "line_count": 126,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "我が校が誇る夏の{『一番星』|プリマステラ}、\nその名は――"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "十王星南！！"
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ご来場の皆さま、並びに、\n初星学園全校生徒の皆さん。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "栄えある{『一番星』|プリマステラ}の称号を、\nいま、この身に戴きました……\n十王星南です。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "大会が始まる前、多くの皆さんは\nこう思っていたことでしょう。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "トップアイドル・十王星南が、\n順当に3連覇するだろう、と。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "しかし、つい先ほど、\n私の出番が迫ったとき――"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私の勝利を確信していた方が、\n何人いらっしゃったでしょうか？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私の目には、皆さんが……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "初星アイドルたちの輝かしい\nステージに心を奪われ、唯々……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "夢中で『H.I.F』を楽しんで\nくださっていたように見えました。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そう……十王星南は、本大会に出場した\n素晴らしいアイドルたちの中で、\n特別な者ではなくなっていた。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "一番手、藤田ことねさんのライブが、\n皆さんの度肝を抜いて……魅了して。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それからずっと……心を震わせる\nライブが、最後まで続きました。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "一アイドルファンとして、人生の\nトップテンに入るようなライブが、\n目白押しでした。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いざ自分の出番がやってきたとき――\nきっと、皆さんと同じ気持ちでした。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "誰が勝つかわからない。\n対等なライバルたちだ、と。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……もちろん、絶対に自分が\n勝つつもりでいましたが。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――名勝負だったでしょう？"
+    },
+    {
+      "index": 21,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――ありがとう。\n……皆さんに、私の野望を教えます。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "{『一番星』|プリマステラ}を、\nトップアイドルの称号にすること。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『Hatsuboshi IDOL FESTIVAL』を、\nトップアイドルを選ぶ大会にすること。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――たったいま、叶いました。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "皆さんの応援の中！\n私と、《《あなたたち》》の力によって！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ずっと叶え続けましょう――\n《《我々》》の手で！！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "アイドル科に通う、全校生徒へ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "冬の『H.I.F』で、\nもう一度競い合いましょう。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "{『一番星』|トップアイドル}の座を懸けて！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "さぁ、優勝ライブよ！\n生まれ変わった『H.I.F』を祝し……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "この歌を捧げます――『赤裸々』"
+    },
+    {
+      "index": 34,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "text": "『Hatsuboshi IDOL FESTIVAL』は――\n十王星南の3連覇をもって閉幕した。"
+    },
+    {
+      "index": 36,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――ことね！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うわっ！　星南プロデューサー……\nどしたんですか？　そんなに慌てて……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "パーティ抜け出してる場合じゃない\nですよー。今日の主役なんですから。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いいえ、\n祝福されている場合じゃないわ――"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "担当アイドルの様子が\nおかしいのだもの。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ウワー……めざといですね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ちょっと……考えごと、してたんです。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "こういうの……パーティ終わってからに\nしとけって、自分でも思うんですけど。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "どーにも、ぐるぐるしちゃって。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "よかったら話して頂戴――\nじゃあ、ないわね。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "話しなさい、ことね。\nトップアイドルの命令よ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "普通のプロデューサーって、\n絶対こういう言い方しないですよね。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私、普通のプロデューサーじゃ\nないもの。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "トップアイドル兼\nプロデューサーだもの。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "意味わかんないけど説得力ある……\nえっと、端的にゆーとですね。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……今日、悔しかったんです。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私に負けたことが？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "違います。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし、別に他のアイドルと競うの\nとか、がらじゃないですし。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ファンのひとたちが喜んでくれて、\nあたしを好きになってくれたら、\nそれでいーんです。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "良い仕事して、おカネもらえたら、\nそれでちょーハッピーなんですよ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "今日のライブは、\nあたし史上最高のライブで。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "実力以上の力を出せて……"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "我ながら超可愛いアイドルだったって、\n自画自賛できるデキでした。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そうね。素敵なライブだったわよ、\nことね。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……でも、悔しかったのよね。\n……どうして？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "…………………今日の、あたしが。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "十王星南の、一番のライバルじゃ\nなかったことです！！"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――――――――――――――――――"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南先輩がいなかったら、\nきっと雨夜先輩が{『一番星』|プリマステラ}でした。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "雨夜先輩もいなかったら、\n絶対咲季が{『一番星』|プリマステラ}でした。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしじゃなかった！！！"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "勝ち負けなんかどうでもいいのに……\nおカネとファンの心さえ集められたら、\nそれでいいはずなのに……"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なんでこんなに悔しいのか……\n自分でもよくわかんないですよ！！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしにとって十王星南は\n特別なんです！！"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "みんなが憧れてて、\nみんなが目指してて……それでもっ。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしこそがライバルに……\nなりたかった……！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……ばかね。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたが万全になったのは、\nつい最近でしょう。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ここからが本当のスタート。違う？"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "違いませんけどぉ……っ。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南先輩……卒業して……\n学園から、いなくなっちゃう。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そうね。卒業して、いなくなるわね。\n――だから。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "初星学園で、{『一番星』|プリマステラ}を懸けて、\nあなたと競い合えるのは……"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "あと、1回。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "じゃあ、やるっきゃないですね。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "今日はだめでしたけどぉ……"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ここでやらなきゃ、\n一生後悔しますもん！！"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "追いつきます！　トップアイドルに！"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "今度こそなります！\nあなたの一番のアイドルに！"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もう一度……見ててください、\nあたしのスター！！"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ……もちろんよ。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "楽しみにしているわ、私のスター！！"
+    },
+    {
+      "index": 90,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "終わりましたね。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ……終わったわね、私とあなたの\n……最初の『H.I.F』が。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "どうだった？　……今日の私は。"
+    },
+    {
+      "index": 94,
+      "type": "choice",
+      "text": "素晴らしかった"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "85点と言ったのは、間違いでした。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あら、満点とは言ってくれないのね？"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "わかりきったことを――"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "アイドルに満点なんてない、でしょう？\nフフ……"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今日の私を《《越》》えて、明日の私は\n先に進まなければならない。"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私のライバルたちは、\nきっと……いいえ、必ず。"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今日の私を、《《超》》えてくる。"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さすがはトップアイドル――"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "良いプロデューサーになりましたね。"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "当然よ、憧れのあなたを……\nずっと見てきたもの。"
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ねぇ……プロデューサー。"
+    },
+    {
+      "index": 106,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今日、またひとつ、\n私たちの夢が叶ったわ。"
+    },
+    {
+      "index": 107,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次の夢は、手強いですよ。"
+    },
+    {
+      "index": 108,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "世界一のアイドルになる――……\nほんとう、途方もない道。"
+    },
+    {
+      "index": 109,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "下準備はできています。\n我々の夢がひとつ叶い……"
+    },
+    {
+      "index": 110,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『H.I.F』は、トップアイドルを\n決める大会になったわね。"
+    },
+    {
+      "index": 111,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まだ、世界に羽ばたく必要などない。\n最高のステージはここにあります。"
+    },
+    {
+      "index": 112,
+      "type": "choice",
+      "text": "4連覇しましょう"
+    },
+    {
+      "index": 113,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それが一番の近道です。"
+    },
+    {
+      "index": 114,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "次の敵は、今日の敗北を経て……\nさらに成長した黄金世代。"
+    },
+    {
+      "index": 115,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "数値を視れば、\n遥か格上のアイドルたちね。"
+    },
+    {
+      "index": 116,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そんな彼女たちと競い合い、\n世界中のアイドルファンに、"
+    },
+    {
+      "index": 117,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今日以上のステージを見せることが\nできたなら…………"
+    },
+    {
+      "index": 118,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いずれ初星学園は、\nトップアイドルの巣窟になるでしょう。"
+    },
+    {
+      "index": 119,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もう、どうしてくれるのかしら。\nあなたのせいで――"
+    },
+    {
+      "index": 120,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "またひとつ、\n新しい夢が生まれてしまったじゃない。"
+    },
+    {
+      "index": 121,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいことではないですか。\n夢はアイドルにとってエネルギーの源。"
+    },
+    {
+      "index": 122,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すべて叶えましょう！\n片っ端から、余すことなく！"
+    },
+    {
+      "index": 123,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたって、本当に強欲。\n見習わなくっちゃ。"
+    },
+    {
+      "index": 124,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――決めたわ。"
+    },
+    {
+      "index": 125,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私は、この学園で、すべての欲望を\n叶えてから卒業すると。"
+    },
+    {
+      "index": 126,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフッ……覚悟して頂戴ね、あなた。"
+    },
+    {
+      "index": 127,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

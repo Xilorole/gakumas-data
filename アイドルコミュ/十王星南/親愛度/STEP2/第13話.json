@@ -1,0 +1,357 @@
+{
+  "session": "bsauto_sena_13",
+  "share_id": "sena_13",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:51.233186+00:00",
+  "line_count": 57,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことね……ようこそ、生徒会室へ。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……ども。エト……あたし、\nなんで呼び出されたんでしょうか……？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、それは――……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（私のスカウトの欠点は……\n性急で、抽象的で、一方的なところ）",
+      "inner_voice": true
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（……そうだったわね、先輩）",
+      "inner_voice": true
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "順番に説明していくわ。まず――\n『N.I.A』についてはしっている？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はい……トップアイドルがふたりも\n参戦することになって……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "良くも悪くも騒動に\nなってるアレですよね。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ついさっき、新ルールが発表されたわ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "トップアイドル同士の一騎打ちとは\n別に、優勝者を選出する――"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "これが詳細よ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "へえ……優勝ライブは、"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "トップアイドルの勝った方と、優勝者、\nどっちもやるんですね。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……あたしが呼ばれた理由が、\nまだ見えてこないんですけど。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私はいま、生徒会の1年生を\nプロデュースしているの。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……プロデューサーじゃないのに？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、プロデューサーじゃないのに。\nここまでの実績は、資料を見て頂戴。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えっと……花海佑芽、秦谷美鈴、\n倉本千奈……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "すごっ！？\n全員成果出してる！　1年生なのに！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "彼女たちには『N.I.A』に出て、\n優勝を狙ってもらうつもりよ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――と、ようやく本題に入れるわね。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことね、あなたにも……『N.I.A』に\n出て欲しいと思っているの。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それって……つまり。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ――"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたをプロデュースさせて頂戴。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私は正式なプロデューサーじゃない。\nいちアイドル、いち生徒に過ぎない。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "だけどね。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサー志望の\nトップアイドルよ！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "どうか私に、\nあなたのサポートをさせて。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "………………どうして。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "どうして……あたしなんですか？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "成績悪い、劣等生なのに。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "何度聞かれても、答えは同じ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたには、\n比類なきアイドルの才能がある。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いまはただ、眠っているだけ。\nいいえ……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたはすでに、\n《《自力》》で目覚めつつあるわ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "劣悪な環境に置かれてなお、"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "定期公演のオーディションを突破する\nほどの成果を出している。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "それは……\nみんなが助けてくれたからなんです。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "莉波先輩や、副会長……雨夜先輩が、\n学園の救済制度を調べてくれました。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "時間がないとき、簡単に\n食べられるものを作ってくれたり……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "疲れているあたしを、毎日マッサージ\nしてくれた友達がいます。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ひねくれたことを言いながら、優しく\n歌を教えてくれた子もいます。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "人には言い辛い相談に\n乗ってくれた先輩も……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……そう。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私にも……\nあなたの背を、押させて頂戴。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "嘘じゃ……ないん、ですよね？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "{『一番星』|プリマステラ}の名に懸けて誓うわ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "本当に、いいんですか？\nあたしで……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もちろんよ。あなたがいいの。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "…………………………………………"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ぜひ！　お願いしますッ！！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ、決まりね。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（先輩！！！　や……\nやったわ〜〜〜〜〜〜〜〜〜〜〜♡）",
+      "inner_voice": true
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "これからよろしくお願いします、会長！\nいいえ――",
+      "inner_voice": true
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "《《星南プロデューサー》》！"
+    },
+    {
+      "index": 57,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

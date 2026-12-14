@@ -1,0 +1,526 @@
+{
+  "session": "bsauto_tsubame_21",
+  "share_id": "tsubame_21",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:11.941415+00:00",
+  "line_count": 87,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "text": "〜生徒会室〜"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あ、雨夜先輩！\n書類のチェックを、お願いいたします！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ、ありがとう。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……い、いかがでしょうか？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "倉本はいつも頑張っているな。\n偉いぞ。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……ほぇ？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お、遅れてすみませ〜ん！！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "は、花海さん！\n廊下を走るのはよくありませんわ！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はっ！？\nまた怒られちゃう……！？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "はは、\n元気があって何よりじゃないか。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……へ？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ところで、秦谷はどうした？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしなら、ここにいますよ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そ、そんな堂々と！？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "少し、遅れてしまいました。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なに、気にするな。\nたったの数分だろう？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "……………………"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……妙ですね。\n耐えているようにも見えません。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "お、おかしいですわ。\nなにかが絶対、おかしいですわ〜！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "やっぱり、最近の副会長、\nちょっと気持ち悪いよね！？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……いいの？\n言われ放題だけれど。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……ん？\nどうかしたのか？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あはは……これは重症ですね。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……………………"
+    },
+    {
+      "index": 25,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "text": "1週間前。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ワン、ツー、スリー、フォー！"
+    },
+    {
+      "index": 28,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "精が出ますね、雨夜さん。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "成長している実感があるからな。\nレッスンが楽しくて仕方ない。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "月花と競い合った経験が、\n私の血肉となっているようだ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですね。\n雨夜さんの成長は著しい。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今の雨夜さんは、十王さんの{能力値|ステータス}を\n上回っていると思います。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "む……そうなのか？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今のまま『H.I.F』が始まるなら、\n俺の目が曇っていない限り――"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{『一番星』|プリマステラ}は、\n雨夜さんになるでしょう。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "たとえ実力で勝っているとしても、\n相手は星南だ。油断できん。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "良い心がけです。\n慢心せずにいきましょう。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ！"
+    },
+    {
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "燕、一緒に帰らない？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "む、星南か。\n別に構わんぞ。"
+    },
+    {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "どう？　レッスンの調子は？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "上々だ。\n貴様を倒す準備はできている。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そう、それは何よりね。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そういう貴様はどうなんだ？\n今の私と、どう戦う？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様のライバルはトップアイドルを\n倒して、さらに強くなっているぞ？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――戦うつもりはないわ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……なんだと？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "まさか、『H.I.F』を前に、\n怖気づいたなどとは言うまいな？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……残念ながら、そのまさかよ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "負けっぱなしでは終われない。\nその気持ちは、嘘じゃなかった。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "でも……私は、もう、\nあなたのライバルには相応しくないわ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なにを言っている！？\n十王星南ともあろう者が！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたの期待に沿えなくて、\n申し訳ないけれど……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "近日中にアイドルを引退して、\nプロデューサーに転身するわ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "は、話が違う！！"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "少なくとも在学中はアイドルを続ける\nという話だっただろう！？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "気が変わったのよ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私はね、自分の夢を叶えるために、\n{『一番星』|プリマステラ}で在り続けた。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "でも、今のあなたになら……\n私の夢を託せる。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "何を勝手に納得している！？\n私との戦いから逃げ出すのか！？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "これからは……あなたが、私の重荷を\n背負ってくれるんでしょう？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……どういうつもりだ？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "{『一番星』|プリマステラ}を、トップアイドルの称号に\nすることが、私の夢なの。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "でも、そのためには燕ひとりの躍進では\n足りないわ。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "この学園に通うアイドルのレベルを、\nさらに底上げしなくてはならない。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『H.I.F』を、トップアイドル級が\nぶつかり合う大会にするのよ！"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……矛盾しているな。\nそれなら、貴様も参加するべきだ。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私のアイドルとしての{能力値|ステータス}は、\nすでに上限に達している。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "実力不足で、可能性もない。\nそれなら、プロデューサーとして――"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "後輩たちを育成して、\nあなたと競い合えるアイドルにするわ！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それで、私の夢は叶うのよ！"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……ふざけるな。\nそれが本当に貴様の望みか？"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "幼い頃、トップアイドルになると、\nそう言っていたのは嘘だったのか！？"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……その役目は、私がプロデュースする\nアイドルに譲ることになるわ。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……貴様には、失望した。"
+    },
+    {
+      "index": 79,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……………………"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん、準備はいいですか？"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "え？　……ああ。\nもちろんだ、曲をかけてくれ。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（あの日からずっと、雨夜さんは\n抜け殻のようになってしまっている）"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（だから、手は打っておいた）"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（雨夜さんと《《中等部時代から関わりが》》\n《《深い》》彼女なら、ここに来るはず――）"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "見つけましたよ、副会長〜！！"
+    },
+    {
+      "index": 87,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

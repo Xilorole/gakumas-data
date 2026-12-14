@@ -1,0 +1,464 @@
+{
+  "session": "bsauto_mao_6",
+  "share_id": "mao_6",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:21.385897+00:00",
+  "line_count": 76,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふむふむ、最近流行ってるのは、\nこういう感じなんだね……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "カラフルな花をくっつけたり……\nええっ、頭に船の模型を……！？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お待たせしました、麻央さん。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、プロデューサー。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "何を見ているんですか？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ヘアスタイルの雑誌です。\n新しい髪型の参考になるかもって。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なるほど。勉強熱心ですね。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "子役をしていた頃から、\nずっとこの髪型だったので――"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "どんな髪型が似合うか、\nよくわからないんです。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "急に伸ばすわけにもいかないから、\nバリエーションも少ないですし……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "でも、最新のヘアスタイルって、\nいろいろあるんですね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "髪をソフトクリームみたいに巻いたり、\n鳥かごをのっけたり……"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……麻央さん。すみませんが、\nその雑誌を見せてもらえますか？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……？　ええ、どうぞ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『キラキラ★アゲアゲ♪\n　イケてるギャル嬢の盛り髪特集』"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……どこでこの雑誌を？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "うちの学園の図書館ですけど。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なるほど。\nこれは参考にしては駄目です。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドル向けのファッション誌\nではありませんので。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……はい。なにか変だなとは、\nちょっと思ってました。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それと、麻央さんの場合は\nファッション誌を参考にする前に、"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まずは、自分がどんな姿を\nファンに見せたいのか――"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "イメージを練ってください。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクがファンに見せたい姿……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのイメージを、ヘアメイクさんに\n伝えれば、"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんにぴったりの\n髪型を作ってくれますので。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "わかりました。これまでとは違う、\n新しいボクのイメージ、考えてみます。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "難しいとは思いますが、\n全力でサポートしますので。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "よろしくお願いします、\nプロデューサー。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あれ？　麻央先輩……\nと、プロデューサーさん？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ことね？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もしかして、\n打ち合わせですかぁ？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ああ、宣材写真の髪型のことで、\n相談に乗ってもらっていたんだ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ええっ！　麻央先輩、\n髪型変えるんですか！？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "うん、じつはこれまでと少し、\nイメージを変えてみたくてね。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央先輩がイメチェン！？\nどういう感じにするんですかぁ？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ええっと、可愛い風にも、\n挑戦してみたいかなって……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ま、麻央先輩が……可愛い風！？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……や、やっぱり、おかしいかな。\nボクが可愛いイメージなんて……"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……！？　いいえっ！\nぜんっぜん、アリのアリですよぉ！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし、ずっと思ってたんです！\n麻央先輩って、こんなに可愛いのに、"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いつも王子様みたいな変な格好してて、\nもったいないなぁって！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "へ、変な格好……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ、え、ええっと……"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "どんなヘアスタイルにするとかって、\nもう決めてるんですかぁ？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "じつは、まだ決めあぐねているんだ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "これまで、ずっと同じ髪型だったから、\nうまくイメージが掴めなくてね。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そうなんですかぁ。じゃあじゃあ、\nあたしも手伝っちゃいます！"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "麻央先輩の可愛いヘアスタイル、\nバッチリ決めちゃいましょう！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いいですよね？\n麻央先輩のプロデューサーさん。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん。同年代のアイドルの意見は、\nとても参考になりますので、ぜひ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミがそう言うなら、じゃあ、\nアドバイス、お願いしようかな。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "まっかせてください！　麻央先輩を、\n世界一可愛くしちゃいましょう！"
+    },
+    {
+      "index": 55,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "おだんご髪、いいですね！\nすっごく可愛いですよぉ！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "うーん、これはちょっと無理かな。\nもっと髪を伸ばさないと……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "じゃあ、こっちはどうです？\n怪獣のツノみたいにしてぇ……"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ことね、ひょっとして、\nボクで遊んでない……？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……ギクッ！\nそ、そんなことありませんよぉ？"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ、こんな感じはどうですか？\n前髪おろして、うん、いい感じです！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ん、そうだね……\nプロデューサーは、どう思いますか？"
+    },
+    {
+      "index": 63,
+      "type": "choice",
+      "text": "いい感じですね"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミがそう言うなら……\nうん、いいかも。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それじゃあ、この感じを基本に、\n自分なりにイメージを考えてみます。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ことね、ありがとう。\n助かったよ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いえいえー。あ、そうだ！\nその髪型で、写真撮らせてください。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……それは、かまわないけど。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "可愛い麻央先輩の写真、\n寮のみんなにも送ってあげないとっ。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……〜っ、だ、だめーーーーっ！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ええ〜、せっかく可愛いのに、\nもったいないですよぉ。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "だ、だめっ！\n絶対、だめだからーーーーっ！"
+    },
+    {
+      "index": 73,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "「可愛い」に前向きに向き合って\nくれている。いい調子だな。"
+    },
+    {
+      "index": 76,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

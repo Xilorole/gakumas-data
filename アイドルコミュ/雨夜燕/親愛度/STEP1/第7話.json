@@ -1,0 +1,455 @@
+{
+  "session": "bsauto_tsubame_7",
+  "share_id": "tsubame_7",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:15.130486+00:00",
+  "line_count": 74,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "text": "雨夜燕が秦谷美鈴に負けたことは、\n学園中の話題になっていた。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ねえねえリーリヤ、知ってる？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "2組の秦谷さんが、{選抜試験|セレクション}で\n学園No.2の副会長に勝ったんだって！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "じゃあ……学園No.2が、\n入れ替わったってこと？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしと同じ1年生なのに、\nすごいなぁ……。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしも頑張らないと……！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "美鈴なら当然でしょ。\n……私もすぐに追いつくけど。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なんか手毬っち、複雑そうな顔だね。"
+    },
+    {
+      "index": 11,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "…………………"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "…………………"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "…………………"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "…………………ふぁぁ。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（き、気まずいですわ〜〜〜！）"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……どうした？\n今日はやけに静かだな。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "思ったよりも気にしてなさそうね。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "は、はい……それどころか、\nいつもより優しいような……？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "何をコソコソと話している？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "な、なんでもないよ、燕ちゃん！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、ちょっと書類の相談を――"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "まあ、大方の予想はつくがな。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "副会長。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "え、美鈴ちゃん……！？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたし、少々サボりにいっても\nよろしいでしょうか？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "（さらっと、とんでもないことを\n言ってますわぁ〜！？）",
+      "inner_voice": true
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……あまり遅くならないようにな。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "お気遣いありがとうございます。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "へ？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "よろしければ、\n副会長も一緒にどうですか？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……そ、そうだな。\nたまには、息抜きをするべきか。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふふ、では、わたしのお気に入りの\n場所に、ご案内しますね。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "会長。すまないが、少しだけ\n休息を挟ませてくれ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "え、ええ……\n構わないけれど……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "……………………"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "な、なんか仲良くなってる――！？"
+    },
+    {
+      "index": 38,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……確かに、心を落ち着けるには、\nいい場所だ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "風が心地いいな。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……何やら、晴れ晴れとした表情を\nされていますね。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ……悔しいが、\nお前とプロデューサーのおかげだ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "どういたしまして。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "お前はすごいアイドルだよ、秦谷。\n見下して、すまなかった。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、『学園No.1』の座を\n取りに行きましょうか。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どこから出てきたァ！？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ここに来るだろうと推測したので、\n先ほどから木陰に待機していました。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "エスパーなのか貴様は！？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふふ……仲が良さそうですね。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "今のやり取りのどこでそう思った！？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "実は、雨夜さんに相談がありまして。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "待て、無視して話を進めるな！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『雨夜燕の十王星南ライバル化計画』\n略してツバイバル・プランの件ですが、"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どんな略し方をしてるんだ貴様は！？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これを実現するためには、\nまず最初に、大切な{段階|ステップ}があります。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたが一度、会長に勝つことです。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "はぁ、はぁ……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なぜ疲れているんですか？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様のせいだ！！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ご冗談を。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ええい！\nもうそれで構わん！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王さんとの対決の舞台ですが、"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王さんが出演予定になっているライブ\nのオーディションはどうでしょう。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そのオーディションのエントリーは\n予定していなかったはずだが？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あえて被せようと思っています。\n直接対決をするために。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……貴様は本当に強引だな。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "秦谷に負けた今、あえて星南に挑む。\n愚かと断ずる者は多いだろうな。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、やめますか？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フン……"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "本番は{『一番星』|プリマステラ}を懸けた『H.I.F』\nだが……前哨戦には丁度いい。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南との勝負の場を設けろ。\n勝ちに行くぞ、プロデューサー。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……ふふ。\nカッコいいですね、副会長。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。",
+      "in_flashback": true
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ツバイバル・プランは順調に進行中。\n舞台を整えるのは、俺の仕事だ。",
+      "in_flashback": true
+    }
+  ]
+}

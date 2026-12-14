@@ -1,0 +1,757 @@
+{
+  "session": "bsauto_sumika_32",
+  "share_id": "sumika_32",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:05.758255+00:00",
+  "line_count": 125,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あ、あたしたちが……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……勝った？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……馬鹿な。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "この私が、星南以外に負けるだと！？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "やった、やったね、清夏ちゃん！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うん、だって、これで……！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おめでとうございます、\n清夏さん、葛城さん。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『H.I.F』本戦出場決定です。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へへっ、嬉しいな♪\n約束のステージまで、もう少しだね！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うん……！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……………………"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……紫雲、葛城。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へっへ〜、どうですか、副会長！\nあたしたちの底力は！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……私の負けだ、紫雲。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "まさかボーカルやビジュアルではなく、\nダンスを強化してくるとはな。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたし、ダンスで人を勇気づけられる\nアイドルになりたいんです！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……見違えたな。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そして、葛城。\n私はお前を見くびっていた。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "紫雲の隣に並び立つほどの才覚はない。\n勝手にそう判断していたが……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "今日のお前は、確かに光り輝いていた。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……清夏ちゃんが導いてくれたんです。\nだから、ここまで来れました。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……フッ、認めよう。\nお前たち『REVERSI』の実力を。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "その上で、宣言する。\n『H.I.F』で優勝するのは、\nこの私だ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしたちも、負けませんからね！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "再戦を楽しみにしている。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "副会長はきっと、本戦までに\nさらなる成長を遂げるでしょう。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そして、本戦には会長――\n現{『一番星』|プリマステラ}の十王星南さんもいる。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしたちも頑張ろう！\n今ならもっと上手になれる気がするし！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "さっそくレッスンだね……！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろんレッスンも大事ですが、"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本戦に挑む前に、2ndライブを\n開催するのはどうでしょう。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ライブ！　いいね〜！\nめっちゃやりたい！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんの{秘密|トラウマ}を告白する時間を\n設けたいと思っています。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……大丈夫ですか？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ありがとう、Pっち。\nあたし……頑張るよ！"
+    },
+    {
+      "index": 38,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "text": "『REVERSI』2ndライブ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "みんな、今日はあたしたちに\n会いに来てくれてありがとう！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ライブを始める前に、あたしから\nみんなに伝えたいことがあるんだ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あんまり楽しい話じゃないと思う。\n……でも、みんなに知ってほしいんだ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……いいかな？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へへっ……ありがと、みんな！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あたしはね、幼い頃からずっと、\nバレエをやってたんだ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "自分で言うのもなんだけど、\nけっこー才能あったみたいでさ、"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしはプロのバレリーナを目指して、\nスウェーデンに留学することになった。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、スウェーデンではなかなか友達が\nできなくて……寂しかった。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤと出会ったのは、そんな時。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "普段はレッスンを頑張りながら、\n休日はリーリヤと遊ぶ日々を送って、"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ようやくスウェーデンの生活が\n楽しいなって思えるようになって……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "バレエもコツを掴んできて、\nどんどん成長してる実感があって、"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "これからだって思ってる時に、\nあたしは――転んで、右ひざを捻った。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "数年はぜったい運動できないし、\nちゃんと治るかも分からない大怪我で、"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしは日本に帰ることになった。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "生活の中心だったバレエを失って、\nリーリヤとも離れ離れになって、"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "生きる意味ってなんだろな〜、とか\n思いながら、塞ぎ込んでた時に……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "テレビで、アイドルのライブを観たの。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしはそのアイドルに、\nもう一度立ち上がる勇気をもらった。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしはいつの間にか、\nアイドルに憧れてた。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……でも、アイドルになりたいって\n親に伝えるのはなかなかハードルが\n高くてさ、怖気づいてたんだ。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そんなあたしの背中を押してくれたのは\n初星学園のライブだった。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤが日本に来てくれた時にね、\n一緒に『H.I.F』を観に来たの。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "感動した。泣いてたと思う。\nみんな可愛くて、みんな頑張ってて、\nあたしに、元気を与えてくれた。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、思ったんだ。\nこの人たちみたいになりたいって。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "隣にいたリーリヤも、きらきらした目で\nステージをずっと見つめてて、"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤも同じ気持ちなんだろうなって\n思った。だから――"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "約束したの。\nふたりで一緒に、この学園に入って――"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――いつか、ふたりで一緒に、\nあのステージの上に立とうって！"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へへっ、ありがと♪\nここまでは知ってる人も多いかな？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……でも、本題はここからなんだ。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "みんなに隠してたことがあるの。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたし、アイドルを諦めようとして、\nレッスンをサボってたんだ。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なんでっ……て、思うよね？\nリーリヤと約束したのにって。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "実は…………"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたし、は…………………"
+    },
+    {
+      "index": 77,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……清夏ちゃん？"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんがここまで来れたのは、\nあなたがいてくれたおかげです。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "え……？"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "脆さを抱える清夏さんが強くなったのは\n葛城さんとの約束を守るためだ。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……あの約束に支えられているのは、\nわたしも同じです。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だから、ここに来ました。\n清夏ちゃんの、隣に立つために。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――よろしくお願いします、葛城さん。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい！！"
+    },
+    {
+      "index": 87,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃん！"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤ……！？"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "大丈夫！\nわたしも一緒にいるから……！"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それに……ここに来てくれたみんなは、\n清夏ちゃんの味方だからね。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん。\nありがと、リーリヤ。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あのね。\n膝の怪我が、トラウマになってたの。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "走ったり、跳んだりした時、\nまたあの痛みが来るんじゃないかって。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ダンスレッスンをする度に怖くなって、\n吐き気を覚えるようになって……"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それなのに、リーリヤはずっとあたしを\n信じてくれてて……"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしはその信頼が辛くなって、\n約束なんて覚えてないふりをした。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……最低だよね、あたし。"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも……あたしはひとりじゃなかった。\n支えてくれる人がいたの。"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、もう一度頑張ろうって、\n……そう思えるようになった。"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "信頼とか期待に弱い自分から、\n目を背けるんじゃなくて……"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "弱い自分と向き合った上で、\n強くなるって決めたんだ。"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それでね、辛いレッスンだったけど……\n怪我のトラウマは克服したんだ。"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "時間はかかったけど……もう一度、\nちゃんと踊れるようになった。"
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたし、強くなったんだよ！"
+    },
+    {
+      "index": 106,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤからの信頼にも、\nみんなからの期待にも、"
+    },
+    {
+      "index": 107,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "今のあたしなら、ちゃんと応えられる。"
+    },
+    {
+      "index": 108,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……この話をした理由はね、\nみんなに伝えたいことがあるから。"
+    },
+    {
+      "index": 109,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "もし……心が折れちゃって、\n前に進むこともできなくなった時、"
+    },
+    {
+      "index": 110,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしのライブを観てほしいんだ！"
+    },
+    {
+      "index": 111,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ぜったい、あたしのダンスで、\nみんなを勇気づけてあげるから！"
+    },
+    {
+      "index": 112,
+      "type": "dialogue",
+      "speaker": "ファンA",
+      "text": "頑張れ！！"
+    },
+    {
+      "index": 113,
+      "type": "dialogue",
+      "speaker": "ファンB",
+      "text": "応援してる！！"
+    },
+    {
+      "index": 114,
+      "type": "dialogue",
+      "speaker": "ファンC",
+      "text": "踊ってくれ、清夏！！"
+    },
+    {
+      "index": 115,
+      "type": "dialogue",
+      "speaker": "ファンD",
+      "text": "私たちに、勇気をください！！"
+    },
+    {
+      "index": 116,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "みんな…………"
+    },
+    {
+      "index": 117,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ありがとう。"
+    },
+    {
+      "index": 118,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "よかったね、清夏ちゃん……\nうう……ほんとによかったぁ……"
+    },
+    {
+      "index": 119,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なんでリーリヤが泣いてるの！？"
+    },
+    {
+      "index": 120,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だって……嬉しくて……"
+    },
+    {
+      "index": 121,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "まったく、もう！\nこれじゃ……歌えないじゃん！"
+    },
+    {
+      "index": 122,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……とにかく、告白タイムおわり！\n聞いてくれてありがとね！"
+    },
+    {
+      "index": 123,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "この涙が乾いたら、\nすぐにライブ再開するから！"
+    },
+    {
+      "index": 124,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ちょっとだけ、待っててね？"
+    },
+    {
+      "index": 125,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

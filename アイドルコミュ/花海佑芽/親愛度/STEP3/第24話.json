@@ -1,0 +1,617 @@
+{
+  "session": "bsauto_ume_24",
+  "share_id": "ume_24",
+  "title": null,
+  "idol": "ume",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:20.064398+00:00",
+  "line_count": 102,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "今日の朝練終わり〜っ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "佑芽、おはよう。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あ、燐羽ちゃんだ。おはよ〜。\nどうしたの、こんなに朝早くから。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "待ち合わせよ。それと、いくつか……\nあなたに話があって。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そうなんだ。\nじゃ、ちょっと待っててね――"
+    },
+    {
+      "index": 6,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お待たせ！　あたしに話って？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "私が《《預けた》》ファンたちとは、\n上手くやれている？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うん、『H.I.F』でも、\nたくさん応援してくれたよ。\n見てたでしょ？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あの子たち、すぐさみしがるから、\n定期的にライブをしてあげて。\n新曲やグッズも間をあけずにお願い。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "サイン会とか、交流できるイベントも、\nちょくちょくやらないとダメ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "適度にののしってあげないと\n哀しい顔をするから注意して。それと、"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "要求が細かい〜……そんなに心配なら、\nアイドルに戻ればいーじゃん〜。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……《《だから》》手毬たちと\n待ち合わせをしているの。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そうなんだ！！！　いつ！？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……秘密に決まっているじゃない。\n手毬を問い詰めるのも禁止。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "へ〜っ、楽しみ〜♪"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "佑芽。ここからは真面目に\n聞いてくれる？　本題だから。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あ、うん。わかった。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "咲季お姉ちゃんのことだけど……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "スゴかったよねぇ〜〜〜〜〜〜！\n十王星南直伝の\n『ENDLESS DANCE』！！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "バチバチって激しくて、華々しくて……\n夏の花火みたいなライブだった。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしにとっては、\nお姉ちゃんこそが{『一番星』|プリマステラ}だよ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ただ……"
+    },
+    {
+      "index": 25,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フッ、これが――\nプロジェクト{『星屑』|スターダスト}の成果よ！"
+    },
+    {
+      "index": 27,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あれから何度も、星南先輩の\nえらそ〜な顔が夢に出てくるけどね！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "う〜め。咲季お姉ちゃんのことだけど。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あ、うん、ごめん。なに？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ハァ……やっぱりいいわ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "そもそも……あなたに言うべきか\nどうか……迷っていたし。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ありがとう。マヌケな顔を見ていたら、\n踏ん切りがついたわ。じゃあね。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "燐羽ちゃん。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしね、いま……星南先輩と一緒に、\nお姉ちゃんの新曲を作ってるんだ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "大好きなライバルのために、\n愛をこめて、贈り物をするんだ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "きっと喜んでくれると思う。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "きっと、あたしの代わりに、\nお姉ちゃんの力になってくれると思う。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "佑芽……あなた……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "そんな顔をしているくせに……\n……意外とおバカじゃないのね？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ひどい！？　そんな顔ってなに！？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "鏡を見なさい。そういう顔よ。\n――あ〜あ、自分で自分がわからない。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "不屈で無敵のお姉ちゃん。\n強くてカッコいい、理想のお姉ちゃん。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "やっと望んだものが見られたのに……\n私、なにが不満なのかしら？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "しらな〜い。燐羽ちゃんのことだもん。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "そ。あなたはいいの？\n《《あの》》お姉ちゃんで。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あのステージを最後まで観て……\nどう感じたの？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "キラキラ燃えて……まぶしくて……\n綺麗だったよ……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……いまにも燃え尽きて\nしまいそうだった。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "それでもいいの？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……いいよ。\nきっとあたしも、同じようにする――"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "全身全霊熱くなって、\n燃え尽きるまで歌うよ！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そうして……最後まで歌い終えたら、\n笑ってステージから降りるんだ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "万雷の拍手で見送ってもらえたなら、\nきっと後悔なんてない。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "アイドルだからねっ！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "しったふうなことを……言うじゃない。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ムカつく。\n私とあなた、ちっとも似てないわ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたりまえだよ。別人だもん。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ハ、そーね。おかげでわかった。\n私、そばで燃えられるとウザいみたい。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "アイドルに戻ったら、\n真っ先に水をぶっかけてやるから。"
+    },
+    {
+      "index": 61,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――燐羽ごめん！\n美鈴まだかかるって――ってあれ？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "――伝言。燐羽ちゃん、\nいつものお店で待ってるって。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "えぇ？　なんで？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えへへ……喧嘩したんだー。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "へー、いつの間に仲良くなったの？"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "たったいまだよ――あ、広ちゃん。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "おはー、お待たせ。\n千奈もいま着いたって。――あっ来た。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "おはようございます！\nあら、皆さんお揃いで――"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "なんのお話をして\nいらっしゃいましたの？"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしとお姉ちゃんのアイドル人生が、\n長くなりそーだなーって話。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そんな話してたっけ？　というか……\nなにこの集まり？　ぞろぞろと……"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "これから佑芽の実家に行く。\n『{選抜試験|セレクション}』に向けて、\n愛知で強化合宿。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "夏休みが終わったばかりの\nこの時期に？　よく許可が出たね？"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "佑芽のプロデューサーががんばった。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "課題がいっぱい出たぁ……"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "出発前から気が重くなることを\nおっしゃらないでくださいませぇ……"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "よーし楽しいことを話そう！\n向こうに着いたら、\nプロデューサーさんが、"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "有名なアイドルの先輩方と\n会わせてくれるって！"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まぁっ、\n一気にわくわくしてきましたわ！"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "佑芽は、『N.I.A』のときにも、\n見取り稽古でたくさん会ってたよ、ね。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あのときは〜アイドルのこと〜あんまり\nよくわかってなかったか〜ら〜。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "もったいない。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ほんとそれぇ！　くっ……でもでも、\nちゃんと経験にはなったから……！"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "トップアイドルの真似、\nすこしはできるようになったよ！"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ほんとに？　じゃあ、\nいまここでやってみてよ。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "フッ……いいだろう。\n刮目するがいい……とりもも。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "とりももってなに？"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "手毬ちゃんのこと。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "はあ！？"
+    },
+    {
+      "index": 91,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "佑芽が参考にした人物",
+      "text": "健やかに育て……雛鳥。"
+    },
+    {
+      "index": 93,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "美味しいニックネームを付けてくれる\nトップアイドルがいてね――"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "む、プロデューサーとの約束の時間か。\nこれで失礼する。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ゆくぞ……砂肝、ぽんじり。"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "わたしが砂肝？"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ぽんじり……可愛らしいお名前ですわ。\nいったいどんな……"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "おしりの肉だよ千奈ちゃん！"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふえぇぇぇ〜〜〜〜〜〜！？"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "騒々しいやつら……"
+    },
+    {
+      "index": 102,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

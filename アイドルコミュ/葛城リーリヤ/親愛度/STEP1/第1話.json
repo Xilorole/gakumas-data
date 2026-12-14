@@ -1,0 +1,433 @@
+{
+  "session": "bsauto_lilja_1",
+  "share_id": "lilja_1",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:03.638547+00:00",
+  "line_count": 71,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "気になっている子だが……\n少し、話をしに行ってみるか。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……うぅ……ど、どうしよう……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お困りですか？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっ？　あっ！\nあの……その……ええと……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "失礼しました。俺は{producer}。\nプロデューサー科の生徒です。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "か、{葛城|かつらぎ}リーリヤ、です。\n驚いてしまって……ごめんなさい。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、突然話しかけた俺が悪いんです。\nお困りの様子だったので、つい。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっと……\n礼拝室の場所が……わからなくて。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、途中まで一緒に行きませんか？\n俺もそちらに向かう予定があるので。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "え……？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっと……とても、助かります。\nお願いしても、いいですか？"
+    },
+    {
+      "index": 13,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――へえ、葛城さんは、\n日本に来たばかりなんですね。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "はい。入学に合わせて、\nこっちに渡航してきたので……。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "驚きました。\nそれにしては、日本語がとても自然だ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "父が日本人なんです。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それと日本人の友達にも、\nずっと教えてもらっているので……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "日本の学校で、ちゃんと通じるのか、\nすごく不安だったんですけど……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイにそう言っていただけて、\nちょっと安心しました。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "センパイ？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "同じ学園に通う年上の方を、\nセンパイとお呼びするんですよね？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……えっと、もしかして、\n日本語、間違ってしまいましたか？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、問題はありません。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――1つ、いいでしょうか？\n葛城さんは、どうしてこの学園に？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "友達に、誘われたんです。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ふたりで一緒に、アイドルをやろうって。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "アイドルになるために、\nアイドルの学校に通おうよ、って。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたし……自信がなくて、\n最初は断ろうと思ったんですけど……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なにか、心変わりのきっかけが？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ライブを、観たんです。\nこの学園で。友達と、一緒に。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――――素敵でした。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "すごく……本当に、すごく。\nそれで……その……えっと……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――わたしも、あんな風になりたい。\nそう、思うようになりました。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "もちろん、おこがましいことです。\nわたしは不器用だし、可愛くもない。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "――だけど、"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それでも、どうしても、"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "アイドルに、なりたいんです。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……良い目をしていますね。\nあなたなら、なれますよ、きっと。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そう、でしょうか？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん、アイドルに一番必要な才能は\nなんだと思いますか？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっ？　ええと……可愛いとか、\n歌やダンスが上手……とか、ですか？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とても大事なことですね。\nですが、一番ではありません。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "む、難しいです……。\n上手にお話ができること……とか？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それも、一番ではありません。\nアイドルに一番必要な才能は――"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――強い意志を持っていること。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勇気を持って、\n夢へと踏み出す才能です。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そんな……わ、わたし……勇気なんて。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありますよ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたは……アイドルになると決めて、\nご両親を説得した。そうですね？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "それは……はい。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうして勉強し、試験を受け、合格し、\n家族から離れ、日本に来た。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ここは異郷の地です。不安にもなる。\nきちんと言葉が通じるかも分からない。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だけど、あなたは今ここにいる。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……どうしても、なりたいんです。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あの日、憧れた……アイドルに。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "…………………………………"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一度話してみるだけのつもりでしたが、\n……気が変わりました。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……センパイ？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん。"
+    },
+    {
+      "index": 61,
+      "type": "choice",
+      "text": "あなたをプロデュースさせてください"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっ？　……えええっ！？\nわ、わたしを、ですか……！？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ぜひ。そして、憧れよりもさらに上。\nトップアイドルを目指しましょう。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "…………………………………"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "恐れ多い、です。\nけど――――"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "やります。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "やってみたい、です。\nあのっ、どうか――"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "よろしくお願いします、センパイ！"
+    },
+    {
+      "index": 69,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "思わずスカウトしてしまったが……\nきっと素敵なアイドルになる。"
+    },
+    {
+      "index": 71,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

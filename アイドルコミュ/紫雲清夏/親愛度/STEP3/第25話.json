@@ -1,0 +1,562 @@
+{
+  "session": "bsauto_sumika_25",
+  "share_id": "sumika_25",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:03.789725+00:00",
+  "line_count": 92,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "たくさん人がいるなって、思った。",
+      "inner_voice": true
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "『N.I.A』優勝ライブの時よりも、\nさらに多くの人が来ている。",
+      "inner_voice": true
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "みんながあたしを見ている。",
+      "inner_voice": true
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……大丈夫。期待に応えられるように、\nレッスンしてきたんだから。",
+      "inner_voice": true
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしは、みんなが望む通りに――"
+    },
+    {
+      "index": 6,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ど、どうだった……！？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたし、ちゃんとみんなの期待に、\n応えられたかな……？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なんか、あんまり盛り上がって\nなかった、ような……？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんのパフォーマンスに、\nみんな惹き込まれていたんですよ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ダンスもばっちりです。\n筋トレの効果が出ています。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ほ、ほんと！？\nよかったぁ……"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ですが、清夏さん。\n今日のライブは楽しかったですか？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "…………え？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "正直に答えてください。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あんまり……楽しく、なかった。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……なんでだろ？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "理由は分かっています。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんが良い子すぎるせいです。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしが……良い子すぎる！？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ギャルなのに！？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ギャルだからこそ、かもしれません。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんは、いつも他人のことを\n気にかけている。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ステージの上でも、同じように。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……そう、なのかなぁ？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（自覚がないのは、ずっと、\nそういうふうに生きてきたからだ）"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "Pっちは、あたしにどうしてほしいの？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もっと自由にやってほしいんです。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "じ、自由？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。清夏さんは今よりもっと、\nわがままになっていい。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "う〜ん、具体的には？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アドリブでギターを弾き始めるとか……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そんなことフツーしないっしょ！？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、そうですね……\n月村さんとかどうです？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "いや、何が？？？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "相談してみてください。\nきっと参考になりますよ。"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "まったくもう、Pっちは、\n好き勝手なことばっかり言って……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "……何？　急に。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あ、手毬っち。\n急にゴメンね〜！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ちょっと聞いてくれる？\nあたしのプロデューサーがさ〜。"
+    },
+    {
+      "index": 42,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ふぅん。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ね？\n言ってることめちゃくちゃでしょ？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "なんで私がいちいちそんなことを\n答えなきゃいけないわけ？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だよね〜！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "いきなりこんな相談されたって、\nフツー困るよね。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "…………そういうところでしょ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "えっ？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサーの言う通りだと思う。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "この前のライブ、見たよ。\n……そうだね。たとえるなら――"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "とんこつラーメンを頼んだのに、\nみそラーメンが出てきた感じだった。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "求めてるものじゃなかったってこと？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "まあ、ダンスだけはすごかったけど。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あたしに求められてるのって\nそれだけじゃ、ないもんね。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "アップテンポで、一緒に踊れるような\n感じの曲を増やせば、もっと……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――あなた、いったい何がしたいの？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "え……？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ファンの期待を背負うのはいいけど、\n自分を見失ってるんじゃない？"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "まずは、自分がどうしたいかでしょ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……た、確かに。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしって、もしかして……"
+    },
+    {
+      "index": 63,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "理由は分かっています。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さんが良い子すぎるせいです。"
+    },
+    {
+      "index": 66,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "めちゃくちゃ良い子だったのかな！？"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "今さら気づいたの？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "知らなかった……"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "教室にいる時だって、雰囲気を悪く\nしないように立ち回ってるし。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "多少の気遣いは誰でもするでしょ？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "私はしてないけど。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "聞く人まちがえた！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ずっと思ってたんだけど……\nたぶん清夏は、度が過ぎてる。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "だって、アイドルは自分の輝きを\nファンに魅せる仕事でしょ？"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ファンの期待に応えるのは大事。\nそれは、間違いない。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "でも自分を殺したら……輝けない。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "は、はっきり言うね〜、手毬っち。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "とんこつを頼んで、みそが出てきたら、\n確かに期待した味じゃないけど、"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "それが、チャーシュー丼つきの\nとんこつみそだったら？"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――そういうことだよ。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ごめん、ぜんぜん分かんないかも！"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ねえ、手毬っち。\nわがままになるって、どうやるの？"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "簡単でしょ。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "自分が思った通りにやればいい。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "思った、通りに……"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あ、じゃあ、あたしもずっと思ってた\nことがあるんだけど……言ってもいい？"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "勝手にすれば。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしが教室で気を遣ってるのは、\n手毬っちのせいなんだけど！"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "え、そんなことないでしょ？"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そんなことしかないわ〜〜〜！！"
+    },
+    {
+      "index": 92,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "session": "bsauto_tsubame_6",
+  "share_id": "tsubame_6",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:14.887745+00:00",
+  "line_count": 80,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ば、馬鹿な……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "この私が、星南以外に負けた……？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あ、ありえん。同じ3年生ならまだしも\n1年生に、この私が……？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……こんな結果になるなんて。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "副会長って……\nすごいアイドル、だったんですね。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "思ったより、僅差でした。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なっ……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "何を、言っている……？\n私は『学園No.2』の、\n雨夜燕だぞ……？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしは秦谷美鈴です。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "負けませんよ。誰にも。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だ、だが……お前はサボってばかりで、\nレッスンなんてしていなかったはずだ！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いいえ、していました。\nゆっくりと、わたしらしく。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だからと言って……！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん。\nそれ以上は、見苦しいですよ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "くっ……！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "では、約束は守ってくださいね？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ぬぅぅ……！\nなぜだ！？　なぜこんなことに……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "慰めの言葉などいらん！\n私は今、私が許せんのだ！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "慰めるつもりなんてありませんよ。\n何をやっているんですか？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "え……？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いくら秦谷美鈴が規格外の1年生でも、\nあなたが負けるはずないでしょう。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――ちゃんと、全力を出していれば。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……私が、油断していたと、\n言いたいのか……？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "誰もが日々成長しています。\n秦谷さんだけではなく、皆、同様に。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "他人を軽んじていると、\n足をすくわれることもあるでしょう。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様……！\n何を偉そうに講釈を垂れている！？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "担当アイドルの敗北は、\n貴様の責任でもあるだろうが！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その通りです。\n勝ってほしい気持ちもありました。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "何だ、その含みのある言い方は？\nまるで負けてほしかったかのようだな。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんに勝負を申し入れてくれと\n秦谷さんに頼んだのは、俺ですから。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "は…………？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様はバカなのか！？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "『学園No.2』の私が格下に負けたら、\n貴様の評価も落ちるだろう！？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "承知の上です。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そもそも、担当アイドルを策にはめる\nプロデューサーがいるものか！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ここにいます。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いてたまるかァ！！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "非礼を謝罪します。\nこれは、あなたの信頼を損なう行いだ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "分かっているのなら、なぜだ！？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたが持っている歪んだプライドを、\n粉々にしたかったんです。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "歪んだ、プライドだと……？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最初に言いましたよね。\nその『学園No.2』という称号は――"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{『一番星』|プリマステラ}ではないことの\n証明にしかならない、と。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そ、そんなことは分かっている！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "口ではそう言っていても、\n無意識のうちに、それを頼っている。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "違う……違う違う違う！\nそんなはずは……そんなはずはない！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、あなたは今、なぜそこまで\n動揺しているんですか？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そ、れは……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――『学園No.2』という肩書きを、\n失ったからでしょう？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "い、一度負けただけだぞ！？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一度負けたら終わりですよ。\nあなたが頼っているその肩書きは、"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "規定された{『一番星』|プリマステラ}と違って、\n吹けば飛ぶほどに脆いものですから。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……最初から、まやかしだったのか？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私は、ありもしない幻想に、\n縋りついていただけなのか？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どちらにしろ、今のあなたは、\nただの3年生です。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……そう、か。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ずっと逃げていたのか、私は。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……星南の背中を追うばかりで、\n星南にある輝きが私にないと気づいて、"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "追うふりをして、諦めていた！\n下ばかりを見て、安心していたのだ！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "己の弱さに甘えていたのだ！\nあまつさえ、その事実から目を背けた！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "何をやっているんだ、私は！？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――その怒りの炎を、\n決して絶やさないでください。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "己の弱さに対する怒りを忘れなければ、\n雨夜さんは変わっていけます。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様に対する怒りはどうすればいい？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それも薪として、火にくべてください。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたにとって重要なのは、\n今1位ではないこと、それだけです。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "都合の良いことばかり言いおって！\n貴様は世界最悪のプロデューサーだ！"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありがとうございます。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "褒めてない！！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だがまあ……貴様の言う通りだ。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "余計なものはすべて捨てて、\n1からやりなおそう、"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私は、十王星南のライバルになる！\n――今度こそ、本当の意味で。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんなら、そう言ってくれると\n信じていました。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "頂点を喰らう覚悟だけが、\nあなたを支えるプライドです。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ！"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私は、必ずあいつを超える！\nだから――貴様は、私を支えろ！"
+    },
+    {
+      "index": 78,
+      "type": "choice",
+      "text": "もちろんです"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。",
+      "in_flashback": true
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんは立ち直った。\n後はもう、進んでいくだけだ。",
+      "in_flashback": true
+    }
+  ]
+}

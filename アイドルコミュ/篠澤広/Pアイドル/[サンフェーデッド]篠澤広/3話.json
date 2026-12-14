@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:09.299116+00:00",
+  "exported_at": "2026-12-14T05:54:02.262657+00:00",
   "line_count": 48,
-  "needs_review": 1,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -215,8 +215,7 @@
       "index": 35,
       "type": "dialogue",
       "speaker": "広",
-      "text": "神々しい女神のような、触れれば\n壊れてしまいそうな停い少女が……",
-      "needs_review": true
+      "text": "神々しい女神のような、触れれば\n壊れてしまいそうな儚い少女が……"
     },
     {
       "index": 36,

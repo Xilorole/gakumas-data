@@ -1,0 +1,401 @@
+{
+  "session": "bsauto_misuzu_6",
+  "share_id": "misuzu_6",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:30.513747+00:00",
+  "line_count": 65,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ついに……この日がやってきて\nしまいました……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村さんのソロライブですね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ええ……相変わらずまりちゃんとは\nまったく話せていませんが。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "当然、観に行きます。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最前列の特等席を\n用意しておきました。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "さすがです、プロデューサー。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ああ……こんなにも\n頼りになる方だったなんて。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたを選んで、本当によかった。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そういう重い感謝の言葉は、\n後々までとっておいてください。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ……なら、いまは……\nありがとうございます、とだけ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "さあ、そろそろ出発しましょう。\n準備は万全ですか？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん。念のために、お互い\nチェックし合いましょう。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "学生証、ハンカチ、ティッシュ、\nタオル、チケットに胃薬……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "月村手毬うちわと\nオリジナルペンライトもです。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "サイン入りの法被も\n忘れず着ていきましょうね。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……フル装備ですね。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "当然の準備です。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたし、一番のファンですから。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日は、敵情視察の\nつもりだったのですが。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "敵情視察は、ファンとして\n楽しんではいけませんか？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいえ、もちろん\nそんなことはありません。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "楽しみましょう、\n我らが敵のソロライブを。"
+    },
+    {
+      "index": 24,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー。……いかがでしたか？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自分の担当アイドルじゃないのに、\n胃がねじ切れるかと思いました。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……そう、ですね……本当に……\nいつ倒れるかと……心配で。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はらはらして……わたし……\n……寿命が縮まる思いでした。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうぞ、胃薬です。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ありがとうございます。"
+    },
+    {
+      "index": 32,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はぁ……はぁ……ふぅ……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "すこし、落ち着きました。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村さんのライブは、動画でしか\n観たことがなかったのですが……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまにも千切れ落ちそうな吊り橋に、\n無策で突進するかのような……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いつもそうなんです。\n危なっかしくて、放っておけなくて。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "――だけど。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いつだって、わたしの心を震わせる。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……今日のライブも、\nほんとうに、素敵でした。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "だからこそ、止めないと。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あんな……無理をして、背伸びをして、\n破滅へと向かうような歌。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "認められません。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……そう、思っていた……はずなのに。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いいえ、いまも……\nそう思っているはずなのに。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あの子が、必死に歌う姿を\n見ていたら……"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わからなくなってきたんです。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "どうしても、思ってしまうんです。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あれが、彼女にとっての\n『マイペース』なんじゃないかって。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしがゆっくり、まどろみながら\n歩くのと同じ理由で……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あの子は、血を吐きながら\n走っているだけなんじゃないかって。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "認めたくないのに……止めたいのに……\n自滅するだけだって、思うのに。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "応援したい気持ちが\n湧き上がってくるんです。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "くるしいです、とても。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー……\nわたし、どうしたらいいですか？"
+    },
+    {
+      "index": 56,
+      "type": "choice",
+      "text": "あなたはアイドルです"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "想いはすべて、\n歌に込めてぶつけましょう。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……伝わるでしょうか？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いいえ――――…………"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "たったいま、見本を\n示してもらったばかりでしたね。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "伝えてみせます。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "彼女と同じ方法で。\n彼女以上のステージで。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "なにより……わたしらしい歌で。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "だってわたしは、アイドルですから。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。",
+      "in_flashback": true
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さんから、強い決意を感じる……",
+      "in_flashback": true
+    }
+  ]
+}

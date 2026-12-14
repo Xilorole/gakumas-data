@@ -1,0 +1,487 @@
+{
+  "session": "bsauto_sumika_36",
+  "share_id": "sumika_36",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:06.763031+00:00",
+  "line_count": 80,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "『Hatsuboshi IDOL FESTIVAL』――"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "初星学園一のアイドルを決める大祭は、\n今冬より生まれ変わった。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "アイドルの頂点{『一番星』|プリマステラ}を生み出す\n世界有数のイベントにじゃ！！！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "選び抜かれた精鋭たちよ！\n見事な激闘であった。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "そして……ご来場の方々。\n長らくお待たせした。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "これより――\n{『一番星』|プリマステラ}授与式を執り行う。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "『Hatsuboshi IDOL FESTIVAL』\n優勝者――"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "『REVERSI』！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "はい！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "紫雲清夏、葛城リーリヤともに、\n見事なパフォーマンスであった。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "しかし、{『一番星』|プリマステラ}の栄冠は、\nただひとりに贈られる！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……どっちが勝っても、"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……恨みっこなし、だね。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "我が校が誇る冬の{『一番星』|プリマステラ}、\nその名は――"
+    },
+    {
+      "index": 15,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "（お願い、神様……！）"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "紫雲清夏！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……………………あ、あたし？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……そうだよ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "{『一番星』|プリマステラ}になったのは、清夏ちゃん。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "おめでとう。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……リーリヤ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "一緒に踊ってくれて、ありがとう。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……それは、わたしの台詞だよ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃんのおかげで、\nわたしも強くなれたんだ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "『H.I.F』のステージで、清夏ちゃんや\n他のみんなと競い合えるぐらいに。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "だから、負けたのは悔しいけど……\nそれ以上に、嬉しいよ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……いってらっしゃい。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……うん。"
+    },
+    {
+      "index": 30,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "現{『一番星』|プリマステラ}――十王星南！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "はい！"
+    },
+    {
+      "index": 33,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "紫雲清夏さん。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたがトラウマと戦っていたことを、\n私はずっと知らなかった。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "知ったのは、つい最近……\nあなたがライブで告白してから。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……生徒会長として、\nアイドル科の先輩として、"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "気づけなかったことを、\n悔やんでいるわ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あたしが隠してたんです。\nだから、気にしないでください。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……それに、"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "諦めかけてたあたしの手を、\n引っ張ってくれた人がいるんです。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ひとりじゃなかったから、\nここまで来れたんです。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、初星学園に来られて、\n本当によかった。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そう……良い顔ね。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたのダンスパフォーマンスは、\n眩しいぐらいに輝いていたわ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "かくいう私も、勇気をもらえた。\n困難に立ち向かってみようと思えたわ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へへっ♪\n……だったら、嬉しいです。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "これから{『一番星』|プリマステラ}として、\n初星学園を背負う覚悟はあるかしら？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "覚悟……とか、そーゆーのは\n正直、まだできてないんですけど、"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしには、支えてくれる人がいます。\n頼りになる仲間がいます。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、あたしらしいやり方で、\n初星学園を盛り上げたいって思います！"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……そう。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたが先頭に立つ初星学園は、\nきっと楽しいものになるでしょうね。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……清夏。\nあなたにこれを託すわ。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "これで、あなたが{『一番星』|プリマステラ}よ。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ありがとうございます、会長。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "さあ、清夏。\n新たな{『一番星』|プリマステラ}。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "会場の皆さまが、\nあなたの言葉を待っているわ。"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "―――――――"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ええっと、会場のみんな、こんにちは！\n紫雲清夏で〜す！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤと一緒に優勝しました！\nそして、{『一番星』|プリマステラ}になりました！"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "1年半前、『H.I.F』を観て、\nめっちゃ感動したあたしは……"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "その勢いで、リーリヤに言いました。\n一緒にアイドルになろうって。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "冷静に考えれば、とんでもない提案\nだったんです。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だって、そもそもリーリヤは\nスウェーデンに住んでたんですから。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "でも、リーリヤは頷いてくれた。\nいろんなハードルがあるのに……"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ぜったい、アイドルになるって。\n約束してくれたんです。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そのおかげで、あたしも勇気を出せた。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "リーリヤがいなかったら、あたしも\n初星学園に行く勇気がなかった。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それから1年半が経った今、\nふたりで『H.I.F』を優勝しました。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……夢みたいだなって思います。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "この後、優勝ライブがあります。\nふたりで約束のステージに立ちます。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あの日の約束を叶えても、\nもちろんアイドルは続けるし、"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "これからは{『一番星』|プリマステラ}として、\n胸を張って踊り続けたいと思います！"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ねぇみんな！\nあたし、強くなったよ！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "みんなも……なりたい自分になって、\n幸せに生きてください！"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "もし、一歩を踏み出すための勇気が\nないんだったら――"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "キミの背中は、\nあたしが押してあげるからね！"
+    },
+    {
+      "index": 81,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

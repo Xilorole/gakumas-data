@@ -1,0 +1,426 @@
+{
+  "session": "bsauto_tsubame_25",
+  "share_id": "tsubame_25",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:12.925662+00:00",
+  "line_count": 70,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さて、いよいよ夏の『H.I.F』が\n近づいています。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん、調子はどうですか？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "万全だ。\n調整を怠る私ではない。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それで、だ。プロデューサー。\n私は残りの期間で何をすればいい？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南は藤田と共に『スター性』の\n強化に取り組んでいるらしいが……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私も、『H.I.F』で使えるような\n『スター性』を身に着けるべきか？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、雨夜さんはダンスレッスンを\n重点的に行いましょう。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ダンスの強化だと？\nそれだけでいいのか？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王さんが打ち出した方針、\n『スター性』の強化は……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王さんの希望であると同時に、\n苦肉の策でもあります。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……だろうな。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それに対して、雨夜さんの{能力値|ステータス}は、\nまだ上限には達していない。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私はまだ不完全ということか。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "良くも悪くも、ですが。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この方針は『スター性』の強化よりも、\n確実な成長が見込めます。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{能力値|ステータス}で十王さんを圧倒して、\n『H.I.F』に勝利しましょう！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "一応聞いておくが、\nダンスに絞った理由は？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんはビジュアルを鍛えて、\n『カッコいい』の道を進んでいます。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ダンスの上手さで場を魅了できれば、\n『カッコいい』を加速させる。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ダンスがビジュアルを際立たせる\n相乗効果を狙うわけだな。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "理屈は分かるが……\nボーカルでも同じではないのか？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんはスタイルが良いので、\nダンスがよく映えますからね。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "む……そうか？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そもそも、雨夜さんのボーカルは\nすでに圧倒的に上手いです。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どちらかと言えば、ダンスの強化の方が\n確実な効果を望めると判断しました。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "分かった。\n貴様の方針に従おう。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "…………"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なにか、迷っているな？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "え？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私は貴様を信じている。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だから、貴様も私を信じろ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私のダンスはまだまだ伸びる。\n私自身、そう思っている。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありがとうございます、雨夜さん。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "強化したダンスで、\n十王さんに勝ちましょう！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ！"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "text": "十王星南、アイドル復帰記念ライブ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "text": "それは格上のアイドルたちを{招聘|しょうへい}した\n異例の合同ライブとなった。"
+    },
+    {
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……このライブが終わったら、\n伝えようと決めていた言葉があるわ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "初星学園に通う……全校生徒へ。\n私の、いとしいライバルたちへ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "この私を――"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『一番星』を目指しなさい！！！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "アイドルの頂点は――"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたたちの夢は、ここにある！"
+    },
+    {
+      "index": 47,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "…………これは…………"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……予想はしていました。\nですが、まさか、これほどとは……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "…………………………"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フッフッフ……"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ハーッハッハッハ！！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "やはり来たか、十王星南！\nそうでなくては面白くない！"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様は、ついになったのだな……\nトップアイドルに！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それでこそ、私のライバルに相応しい！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "見たか、全人類！！\nこれが十王星南だ！！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "嬉しいのは分かったので、\nいったん落ち着いてください。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……う、嬉しくはない！\n面白くなったと思っているだけだ！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "正直に言えば、\n勝率が一気に下がりました。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……だろうな。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南は、格上のアイドルたちを相手に、\n見ての通り圧倒した。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "従来のガールクラッシュな路線に、\n『愛嬌』を追加している……"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それが十王さんの『スター性』を\n覚醒させた主要因と言えるでしょう。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……ああ。\nおそらく藤田から学んだのだろう。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "不覚にも、可愛いと思ってしまった。\nこの私が……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "再び、挑戦者となりましたね。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "元より、そのつもりだ。\n{『一番星』|プリマステラ}はあいつなのだから。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "さあ、星を奪いに行くぞ、\nプロデューサー！"
+    },
+    {
+      "index": 70,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

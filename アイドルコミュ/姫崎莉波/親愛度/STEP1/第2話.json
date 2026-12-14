@@ -1,0 +1,512 @@
+{
+  "session": "bsauto_rinami_2",
+  "share_id": "rinami_2",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:34.474303+00:00",
+  "line_count": 84,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでは、改めまして。\nよろしくお願いします。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "は、はい……！\nよろしくお願いします！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんなにかしこまらないでください。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "昔みたいに、\nくだけた感じでお願いします。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でも、やっぱり……\nきみは年上なんだし、"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "プロデューサーさんなんだから、\nそこはきちんとしないと。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "年上なんて気にしないでください。\nあなたは――"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今もずっと、俺のお姉さんなんです。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……莉波お姉ちゃんって、\n呼んでくれないのに？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それはまた別の問題です。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……わかった。\nじゃあ、敬語はやめるね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありがとうございます。\nでは、さっそくなのですが、"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんの現状を、\nあらためて確認しましょう。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "う、うん。\nええっと、ね……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "1年生のときに、\nデビューさせてもらったんだけど、"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私だけぜんぜん人気がでなくて、\nユニットから外されちゃったの。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "人気が出なかった理由に、\n心当たりはありますか？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "その……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私、ほかの子に比べて背も高いし、\n雰囲気も、大人っぽく見えるみたいで、"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ユニットの中でひとりだけ、\n浮いちゃってたんだと思う。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "みんなと合わせようとはしたんだけど、\nそうすればするほど、"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "なんだか、空回りしちゃって……"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "もうアイドルになるの、\n無理なのかなって、思ってたんだ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "でも、まだ諦めてない。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん、そうだね。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "まだ、諦めないよ。\n私、アイドルが好きだから。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんは――\nどうして、アイドルになろうと？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……最初は、なんとなくだったんだ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "子供の頃に観てた、\nテレビの歌のお姉さんに憧れて――"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "アイドルのこと、よくわからないまま、\nこの学園に入学しちゃったの。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは、思い切りがいいですね。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "えへへ……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……でも、ね。\nこの学園で過ごしてみて、"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "クラスの友達が、ステージの上で、\nみんなキラキラしてるのを見て、"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私も、あんな風になりたいなって、\n真剣にやってみようって思ったんだ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "最近は、ちょっと自信、\nなくしかけてたけど……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみが声をかけてくれた。\nきみと一緒なら――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私が一番好きだった、\nあの頃の自分に戻れる気がする。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……姫崎さん。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "憧れを語る今のあなたは、\nとても魅力的に見えました。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "み、魅力的……？"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "やっぱり、変わっていませんね。\nあの頃と。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "覚えていますか。\n夏休みの、あの日――"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたはひとりぼっちだった子供の俺に、\n優しく声をかけてくれました。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ひと夏の、ほんの短い時間でしたが、\nずっと一緒に遊んでくれた。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……懐かしいね。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみがバス停のそばで、\n寂しそうにしてたのを見かけて、"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "思わず、声をかけちゃったんだ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あのときは、年上だなんて、\nぜんぜん気づかなかったよ。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの頃は、まだ子供でしたし、\n背も低かったですしね。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみは弟みたいに懐いてきて、\nふたりで日が暮れるまで遊んだね。"
+    },
+    {
+      "index": 53,
+      "type": "choice",
+      "text": "森で虫取り網を\n振り回して"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そうそう！\n頭までびっしょりになってね。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "駄菓子屋さんでアイスを買って、\n半分こしたり、"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "転んで膝を擦りむいたときは、\n絆創膏を貼ってくれました。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみ、すごく動き回るから、\nもう見てるだけで心配で……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "本当に、弟みたいだったよ。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺には姉がいなかったので――\nあなたが、理想のお姉さんでした。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そうなんだ。\nなんだか、照れちゃうなぁ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎莉波さん――"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……は、はい！"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたには魅力があります。\nあなた自身を含めて――"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まだ誰も気づいていない、\nアイドルとしての魅力が。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ほ、本当に？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でも、私だけ、\nぜんぜん人気がなくて……"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは、あなたの魅力が、\nうまく伝わらなかっただけです。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの本当の魅力を引き出せば、\nトップアイドルにだってなれる。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……っ、トップアイドル？\n私が？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ええっと、私はただ、\nステージに立てれば、それでよくて、"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "トップアイドルなんて、そんな……"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデュースするからには、\n絶対にトップアイドルにしてみせます。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたを――\n最高のステージに立たせたい。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……！？"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのための秘策もあります。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……秘策？"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい、まずは――"
+    },
+    {
+      "index": 79,
+      "type": "choice",
+      "text": "俺のお姉さんになってください。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ええっ？"
+    },
+    {
+      "index": 81,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデュース状況をメモしておこう。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドルへの秘策……\nそんなに困惑することだっただろうか？"
+    },
+    {
+      "index": 84,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

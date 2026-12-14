@@ -1,0 +1,735 @@
+{
+  "session": "bsauto_rinami_25",
+  "share_id": "rinami_25",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:35.966412+00:00",
+  "line_count": 121,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "はい。お待たせ。\n姫崎家の特製うどんだよ。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くん、\n朝からなにも食べてないんでしょ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これはすみません。いただきます。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……どう、かな？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "うまいです。麺が柔らかくて、\n魚介のだしが効いている。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "よかったぁ。出汁のベースは、\nインスタントなんだけどね。\n汐莉も大好きなんだ。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "……――"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くん、\n大学のほうは大丈夫なの？\nほら、単位……とか。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "単位はどうとでもなります。\nご心配なく。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "担当アイドルのことが、\nなにより一番大切ですから。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くん……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "お姉ちゃんの……\nプロデューサーさん？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。私のプロデューサーさんで、\n弟くんだよ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "……〜っ、み……認めな〜〜〜いっ！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ええっ？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "ええっ、じゃないよ！\n弟が生えてくるなんて、聞いてない！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "だいたい、年上の弟とか、\nぜったいおかしいもんっ！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――そんなことないよ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ファンのみんなのお姉さんになるのに、\n年下も年上も関係ない……でしょ？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "ぐぬぬぬぅ〜……\nお姉ちゃんは、だまされてるっ！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "汐莉……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "お姉ちゃんは、あたしだけの\nお姉ちゃんなんだからーっ！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あっ、もう……反抗期かな？\nごめんね、{producer}くん。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんだか、妹さんに\n誤解されているようなので、"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あくまでプロデュースの一環だと、\nあらためて説明させて頂きます。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。たしかに、\n私も最初は戸惑ったからね。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……それにしても、このあたりは、\nあまり変わっていませんね。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "バス停も、森の神社も、\nあの頃のままだ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そうだねぇ。\nあ、駅前は結構変わったかなぁ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみと初めて出会ったあの公園、\n大きなショッピングモールができて、\n……もう、なくなっちゃった。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "子供たちの遊ぶ、\n広場になっていましたね。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "野外ライブの会場に、\nちょうどよさそうだと思いました。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――さて。お昼をご馳走になったので、\nせめて労働でお返ししなくては。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……え？　いいよ！\n{producer}くんに、\nそんなこと――"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "乗り物に乗りっぱなしだったので、\n少し体を動かしたいんです。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――あ、{producer}くん。"
+    },
+    {
+      "index": 38,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（庭の雑草、伸び放題になってるな。\nこれは、やりごたえありそうだ……）"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "そこ、虫いっぱいいるから、\n半袖だと刺されるよ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……汐莉さん。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "……あなたのこと、\n弟なんて……認めないから。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "誤解です。これは姫崎さんの\n魅力を引き出すプロデュースで――"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}く――"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "あなたにお姉ちゃんの\n何がわかるっていうの？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "言っておきますけど、お姉ちゃんの\nいいところはねー……"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――《《知ってます》》。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（――え！？）"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんの本当の魅力は、\n『お姉さん』の一言でくくれる\nものではない……ですよね？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "ふ、ふーん……\nわかってんじゃん。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "じゃあ、きみが教えてあげたら？\nお姉ちゃんの……魅力。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（……それ、聞きたい！）",
+      "inner_voice": true
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは……難しい。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（……ええっ？）",
+      "inner_voice": true
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルの魅力は、\n簡単に言葉にまとめられるような、\nものではありませんし――"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "言葉にして伝えれば、きっと、\n姫崎さんは《《それ》》を意識してしまう。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんには、あくまで自然体で\n魅力を発揮してほしいんです。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "……む、奧が深いんだね。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "学ぶことばかりですよ、本当に。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "……なんか、腹立つ。\n弟を名乗る変人のくせに。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（……――）"
+    },
+    {
+      "index": 62,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とりあえず、庭の手入れと、\n屋根の補修はしておきました。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くん、\nなんでもできるんだね。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "簡単に補修しただけなので、あとで\n業者さんに見てもらってください。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。ありがとう。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そうだ。{producer}くんの\n部屋だけど、\nお父さんの部屋でいいかな？"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ。駅前にビジネスホテルが\nあるので、そこに宿泊します。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ええっ？　だめだよ、\nもう遅いし、泊まっていって。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、そこまで\nお世話になるわけには――"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "弟くんをお外に放り出すなんて、\nお姉さん失格、でしょ？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "――泊まっていきなよ。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "汐莉……"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "あたしも、学校でのお姉ちゃんの話、\nもっと聞きたいし……"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "お父さんたちいないから、\n家にお姉ちゃんの信頼できる人、\nいたほうが安心できるし。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……わかりました。\nでは、ご厚意に甘えます。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "よかった。それじゃ、\n夕飯は奮発して、すき焼きにしよう。"
+    },
+    {
+      "index": 78,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "……『や』？　んー……\nや……『優しい』ところ！"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なるほど。『い』ですね。\n……『慈しみ深い』ところ。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "また『い』かー……じゃあ、\n『悪戯好きなところもある』"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ふむ、そんな一面が。『る』は……"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "すき焼きできたよー……\nふたりとも、なにしてるの？"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "んー、『お姉ちゃんしりとり』。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "なにしてるの！？"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お互いに姫崎さんの魅力を\nひとつずつ挙げていくゲームです。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "妹さんの貴重な意見は、\nプロデュースの参考になる。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "恥ずかしいからやめて〜！"
+    },
+    {
+      "index": 89,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "んー、おいしかったー。\n奮発したねぇ、お姉ちゃん。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "洗い物、手伝います。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "え？　いいよ。\nそんなに多くないし――"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お父様の怪我、ひとまずは、\n大事ないようでなによりでした。"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。1週間くらいで、\n退院できるって。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うちのお父さん、\n昔から、けっこう厳しくて――"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私に酒蔵のお仕事を\n継がせようとしてたんだけど。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でも、アイドルになりたいって、\n思いきって相談したら、"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "おまえの一番好きなことを\nやりなさいって、背中を押してくれて、\nお母さんも説得してくれたんだ。"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "トップアイドルになって、\n地元で凱旋ライブをするんだって、"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "約束、してたのに……"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}くん……\nごめん、ね……"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あんなに、頑張ってくれたのに……"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの状況で、本来の実力を発揮\nできなかったのは仕方ありません。"
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夏の『H.I.F』に向けて、\nずっと意識を張り詰めていたので、"
+    },
+    {
+      "index": 106,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "少し心身を休めるのも、\nいいと思います。"
+    },
+    {
+      "index": 107,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ここに戻って、\nずっと考えてたんだ。"
+    },
+    {
+      "index": 108,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私は、どうしてアイドルに\nなりたかったんだろう――って。"
+    },
+    {
+      "index": 109,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "みんなを笑顔にする、\n歌のお姉さんになりたくて。"
+    },
+    {
+      "index": 110,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ステージ上で輝く、\n初星の先輩たちみたいになりたくて。"
+    },
+    {
+      "index": 111,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でも、うまくいかなくて、\nアイドルの夢、諦めかけて――"
+    },
+    {
+      "index": 112,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そんなときに、きみと出会って――"
+    },
+    {
+      "index": 113,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……好き、なの。"
+    },
+    {
+      "index": 114,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "アイドルが大好き。"
+    },
+    {
+      "index": 115,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でも、この気持ちは――\n本当に、《《本物なのかなって》》。"
+    },
+    {
+      "index": 116,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ファンのみんなの期待に、\n応えられるものなのかな――って。"
+    },
+    {
+      "index": 117,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さん……"
+    },
+    {
+      "index": 118,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "こんな気持ちのままじゃ、\n笑顔でステージに上がれない。"
+    },
+    {
+      "index": 119,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ごめん。\n{producer}くん。"
+    },
+    {
+      "index": 120,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "考える時間が、欲しいんだ。"
+    },
+    {
+      "index": 121,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

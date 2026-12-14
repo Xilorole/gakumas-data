@@ -1,0 +1,274 @@
+{
+  "session": "bsauto_kotone_18",
+  "share_id": "kotone_18",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:56.718455+00:00",
+  "line_count": 44,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "初星学園の落ちこぼれ、劣等生の\n藤田ことねに負けるようなやつが……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのスターと\n同格なわけねーだろ！！"
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "と、ゆーわけでぇ！\nどーんと啖呵を切っちゃいましたぁ！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "切っちゃいましたか。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そーなんですよー、怒ってます？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "正直に言えば、藤田ことねが\n藤田ことねの魅力を引き出すためには、"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勝負事をステージに持ち込むのは、\nあまりよくありません。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ、やっぱり。自分でも\nなんとはなしにわかってて……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "アイドルなんで、ときには勝負、\nこだわらなきゃいけないんですけど。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なんてゆーか……\nあたしにとってイチバン大事なのは……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのステージで、みんなに\n楽しんでもらうことなんです！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "歌って踊るあたしを、カワイイ〜って\n褒めてもらうことなんです♡"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ばっちりイイ仕事をして、ギャラを\n振り込んでもらうことなんです♪"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なのに勝負に熱くなりすぎるのは……\n本番前に色々考え過ぎちゃうのは……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "藤田ことねのライブじゃないのかなー\nなぁんて。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "素晴らしい自己分析ですね。\nですが問題ありません。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまのあなたは、ベストコンディション\n一歩手前にまで仕上がっている。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』最後の戦いを前にして、\nなんの気負いもないでしょう？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いやいや、ちょっとはありますよー。\n実のところ自信なんかないですしぃ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "啖呵を切っておいてなんですけども。\nしょせんあたしなので。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えへへ……どーしましょーね。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さん。ステージの最前列を、\n見てください。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "え？　星南先輩でも来てるんですか？\nべつに見たくな――………………"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……………………………《《お父さん》》？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お母……さん……ちびどもまで。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……ぷろでゅ、これ……えっ？\nええぇ……どっ、どういう……？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さあ、藤田さん。\n心労の原因は、すべて潰しました。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "《《これでベストコンディションですね》》。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――――――――――――――――――"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ぷ、プロデューサー！？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "まさかこの前の出張って、これ！？\n《《これをやるために》》！？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "かつてあなたは、家族の言葉で、\nたやすく自信を取り戻した。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それを、思い出したんです。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "さ、最低ですよプロデューサー……\n本番直前に……こんなサプライズ……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "色々考えてたのが……ぜんぶ吹き飛ん\nじゃったじゃないですか……！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "う……ぅ…………まじ最悪です……\n許せないですよ……こんなの……っ。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "申し訳ありませんでした。\nどうしたら許していただけますか？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしがアイドル引退するまで、\n絶対恋人作らないでください！！！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "涼しい顔しやがって〜！　こっの……\nちょっとは赤くなるとかしろよ！！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "じゃあッ、そこで見てろぉ！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "会場の全員！\nみぃんなちょ〜楽しませて！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "最高のライブを\nプレゼントしちゃいますから〜ッ！！"
+    },
+    {
+      "index": 45,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

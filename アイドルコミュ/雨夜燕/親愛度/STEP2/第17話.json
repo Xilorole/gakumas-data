@@ -1,0 +1,335 @@
+{
+  "session": "bsauto_tsubame_17",
+  "share_id": "tsubame_17",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:10.705693+00:00",
+  "line_count": 54,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん、お疲れ様です。\n素晴らしいライブでしたね。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フッ、当然だ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それよりも、\n『N.I.A』の状況はどうなっている？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ファン投票の順位ですが、\n雨夜さんと白草月花さんを除けば――"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さん、倉本さんが\nどんどん順位を上げています。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ほう、素晴らしいな。\n花海はどうだ？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "花海さんも順位は伸ばしていますが、\n白草四音さんに負けたので……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『FINALE』出場は難しいかと。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……そうか。\nそれでも順位が伸びれば、あるいは――"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "初星の生徒会3人の優勝争いが\n実現するやも、と思ったのだがな……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "白草四音さんには、賀陽さんの\n手助けがあるようです。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんに負けて勢いが落ちたものの、\n『FINALE』出場は固い。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "つまり、『FINALE』は秦谷、倉本、\n白草四音の3人で優勝を争うのか？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺の分析では、その可能性が高いです。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その後、雨夜さんと白草月花さんの\n一騎打ちが行われます。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ふむ。私が勝つのは前提として――"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "極月との戦いという視点では、\n初星のどちらかが優勝すればいい。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "とはいえ、\n秦谷を指導してきた身としては――"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――やはり、秦谷に優勝してほしいな。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……ふふ、ありがとうございます。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "うむ。期待しているぞ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なぜ貴様がここにいる！？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんに用があるとお聞きしたので、\n楽屋に入れておきました。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "勝手に入れるなァ！！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……燕先輩。先ほどのライブ、\n感服いたしました。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ど、どうした？\n急に殊勝な態度を取りおって……"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "燕先輩のご指導のおかげで、\nりんちゃんに勝てました。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "勝って……仲直りできました。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "だから、恩返しのために、\n『N.I.A』は優勝しておきますね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それが初星の生徒会としての義務\n……そう仰っていましたから。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "その勝って当然という顔、\n……相変わらずだな。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "初星学園の実力を見せつけるついでに、\n星南が指導した倉本にも勝利してこい！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "分かりました。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……そして、燕先輩の\nプロデューサーも、"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "担当アイドルではないわたしに……\nアドバイスをしていただきました。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それも、雨夜さんのプロデュースの\n一環ですから。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "もし……あなたが、わたしのもの\nだったなら、と少し思いましたが――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――秦谷。いくらお前でも、\nそれだけは認めんぞ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "コレは、私のモノだ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふっ……そうでしょうね。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（さっきから、物扱いされている……）"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "では、燕先輩も、一騎打ち……\n頑張ってください。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フッ、任せておけ。\n私は戦いの中で成長している。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "今の私なら、勝ち目はあるはずだ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "同意見です。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "白草月花の実力は群を抜いている。\n紛れもなくトップアイドルのひとり。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それに対して、雨夜さんの実力は\nいまだトップアイドルには及ばない。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……まあ。\nでは、どうして勝ち目があると？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――相手が、格上だからです。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "クックック……\n貴様の言う通りだ、プロデューサー。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "月を砕くための牙は磨いた。\nなら、後は挑むだけだ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、白草月花を倒すための\nミーティングを始めましょうか。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ、血が滾ってきたぞ……！\nよろしく頼む！"
+    },
+    {
+      "index": 54,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

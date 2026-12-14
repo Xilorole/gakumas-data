@@ -1,0 +1,488 @@
+{
+  "session": "bsauto_mao_10",
+  "share_id": "mao_10",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:13.270478+00:00",
+  "line_count": 81,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "みんな、今日は来てくれて、\n本当にありがとう！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "もっともっと、頑張るから――\n応援よろしくお願いします！"
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れ様でした。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すみません。同じ日に2つも\nステージの仕事を入れてしまって。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "平気ですよ。これでも、\n体力には自信ありますから。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それに――\n三年間、くすぶっていたので、"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "たくさん仕事をもらえることが、\n今はとても嬉しいんです。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プロデューサーこそ、仕事のしすぎで\n倒れないでくださいね。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "肝に銘じておきます。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、そうだ。プロデューサー、\n来週はたしか、休日がありましたよね？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい、一日で申し訳ないのですが――"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ゆっくり体を休めて、\nリフレッシュしてください。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……えっと、その……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……どうしました？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "じつは、お願いしたいことがあって。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なんでしょうか？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "その、ボクと……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクと一緒に、映画を観てください！"
+    },
+    {
+      "index": 20,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "text": "1週間後――"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "お待たせしました。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……！？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "せっかくなので、ちょっとだけ、\nオシャレ、しちゃいました。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "コーディネート、ボクなりに\n考えてみたんですけど――"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……どうですか？"
+    },
+    {
+      "index": 27,
+      "type": "choice",
+      "text": "よく似合ってます"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ふふっ、よかった♪\nありがとうございます。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そ、それじゃあ、行きましょうか、\nプロデューサー。"
+    },
+    {
+      "index": 30,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "プロデューサーは、映画館とか、\nよく来るんですか？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですね。\n一流のエンタメ作品に触れることは、"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルのプロデュースにおいても、\nとても勉強になりますから。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ただ、最近はなかなか時間がとれず、\n足が遠のきがちでしたね。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あの……ホラー映画は\n大丈夫、ですよね……"
+    },
+    {
+      "index": 36,
+      "type": "choice",
+      "text": "好きです"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あ、ほんとですか！\nよかったぁ……"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それにしても、\n麻央さんがホラー好きとは意外でした。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "う、うん、まあ……\n別に好きって程じゃないですけど――"
+    },
+    {
+      "index": 40,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "はわわわわ……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ひいいっ！？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……あの、麻央さん？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ひょっとして、ホラー映画、\n苦手でしたか？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……プ、プロデューサー、あの……\nて、手をつないでもいいですかっ？"
+    },
+    {
+      "index": 47,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……意外でした。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "麻央さんが、\nこんなに怖がりだったとは……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……〜っ、ごめんなさい。本当は\nホラー映画とか、幽霊とか……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "大の苦手なんですっ！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "でも、キミがいてくれたから、\nなんとか最後まで観られました。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なぜ、苦手なホラー映画を？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それは――"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "じつは、ボクの憧れた人が、\n主演で出ていたんです。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "憧れの人……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "子供の頃に見た、歌劇のトップスター。\nボクの……王子様だった人です。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ああ、なるほど。\nあの母親役の女優さんですね。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "たしか、数年前に歌劇を引退して、\n女優に転向されたとか……"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "引退して女優になるって知ったときは、\n正直、がっかりしました。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "身勝手な話ですけど――"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ずっと、カッコイイ\n憧れの王子様でいて欲しかった。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "だから、あの人の出ている、\n映画とか、ドラマなんかは、"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "意識して、目を逸らしてきたんです。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……でも、キミに出会って、\n自分を変えてみて――"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "新しいボクを見つけた。\nだから――"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "今なら、あの人の気持ち、\nわかるような気がしたから。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……どうでしたか？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……うん。\nやっぱり、すごかったです。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……王子様じゃなくなっても、\nあの人はカッコイイままでした。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクが初めて舞台を見たときと\n同じくらい、輝いてました。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクの憧れは、ずっと、\n憧れであり続けていてくれた。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクも、あの人のように、\n輝けるでしょうか？"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――ええ、きっと。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたは、トップスターになれる\n素質を持っています。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "可愛くて、カッコイイ、\n誰にも負けないアイドルに。"
+    },
+    {
+      "index": 77,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……プロデューサー。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ありがとうございます。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "キミのおかげで、ボクは――\nボクを好きになることができました。"
+    },
+    {
+      "index": 81,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

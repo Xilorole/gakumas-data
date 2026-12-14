@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T18:06:50.178254+00:00",
+  "exported_at": "2026-12-14T05:53:48.526355+00:00",
   "line_count": 86,
-  "needs_review": 18,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -23,8 +23,7 @@
       "index": 3,
       "type": "dialogue",
       "speaker": "あさり先生",
-      "text": "担当アイドルを深く理解すること！\n基本にして、極意ですよ。",
-      "needs_review": true
+      "text": "担当アイドルを深く理解すること！\n基本にして、極意ですよ。"
     },
     {
       "index": 4,
@@ -89,8 +88,7 @@
       "index": 14,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "篠澤さんのお口からそんな甘酸っぱい\nお言葉が聞けるだなんてぇっ！",
-      "needs_review": true
+      "text": "篠澤さんのお口からそんな甘酸っぱい\nお言葉が聞けるだなんてぇっ！"
     },
     {
       "index": 15,
@@ -144,8 +142,7 @@
       "index": 23,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "ん？",
-      "needs_review": true
+      "text": "ん？"
     },
     {
       "index": 24,
@@ -205,8 +202,7 @@
       "index": 33,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "ふぇぇ……これが恋ゆえの盲目\nというやつですの……？",
-      "needs_review": true
+      "text": "ふぇぇ……これが恋ゆえの盲目\nというやつですの……？"
     },
     {
       "index": 34,
@@ -242,15 +238,13 @@
       "index": 39,
       "type": "dialogue",
       "speaker": "広",
-      "text": "プロデューサーから、今週の課題と、\n今月の課題をもらったんだ。",
-      "needs_review": true
+      "text": "プロデューサーから、今週の課題と、\n今月の課題をもらったんだ。"
     },
     {
       "index": 40,
       "type": "dialogue",
       "speaker": "広",
-      "text": "佑芽のおかげで、{週課|うぃーくりーみっしょん}は達成できた。",
-      "needs_review": true
+      "text": "佑芽のおかげで、{週課|うぃーくりーみっしょん}は達成できた。"
     },
     {
       "index": 41,
@@ -262,15 +256,13 @@
       "index": 42,
       "type": "dialogue",
       "speaker": "広",
-      "text": "今週の課題は、\n『先週よりも健康になる』こと。",
-      "needs_review": true
+      "text": "今週の課題は、\n『先週よりも健康になる』こと。"
     },
     {
       "index": 43,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしの食事は改善された。\nあなたのおかげ。",
-      "needs_review": true
+      "text": "わたしの食事は改善された。\nあなたのおかげ。"
     },
     {
       "index": 44,
@@ -324,8 +316,7 @@
       "index": 52,
       "type": "dialogue",
       "speaker": "広",
-      "text": "起立して、静止する。\nアイドルの基本ができてないって。",
-      "needs_review": true
+      "text": "起立して、静止する。\nアイドルの基本ができてないって。"
     },
     {
       "index": 53,
@@ -337,8 +328,7 @@
       "index": 54,
       "type": "dialogue",
       "speaker": "広",
-      "text": "片足立ちを10秒維持できるように\nならないといけない。",
-      "needs_review": true
+      "text": "片足立ちを10秒維持できるように\nならないといけない。"
     },
     {
       "index": 55,
@@ -386,8 +376,7 @@
       "index": 62,
       "type": "dialogue",
       "speaker": "広",
-      "text": "『腕立て伏せを10回しろ』って\n残虐な命令をしたとしても。",
-      "needs_review": true
+      "text": "『腕立て伏せを10回しろ』って\n残虐な命令をしたとしても。"
     },
     {
       "index": 63,
@@ -399,8 +388,7 @@
       "index": 64,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "……たとえが不穏かつ具体的ですわね。",
-      "needs_review": true
+      "text": "……たとえが不穏かつ具体的ですわね。"
     },
     {
       "index": 65,
@@ -442,8 +430,7 @@
       "index": 71,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "お望みなら片足立ちでも\nなんでもいたしますわっ！",
-      "needs_review": true
+      "text": "お望みなら片足立ちでも\nなんでもいたしますわっ！"
     },
     {
       "index": 72,
@@ -467,15 +454,13 @@
       "index": 75,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "えへへ……礼儀作法のお稽古を\nしていたおかげでしょうか。",
-      "needs_review": true
+      "text": "えへへ……礼儀作法のお稽古を\nしていたおかげでしょうか。"
     },
     {
       "index": 76,
       "type": "dialogue",
       "speaker": "広",
-      "text": "すごい。脚を押しても\nちっともふらふらしない。",
-      "needs_review": true
+      "text": "すごい。脚を押しても\nちっともふらふらしない。"
     },
     {
       "index": 77,
@@ -493,8 +478,7 @@
       "index": 79,
       "type": "dialogue",
       "speaker": "広",
-      "text": "あとで何度も見返すために、\n動画を撮影してもいい？",
-      "needs_review": true
+      "text": "あとで何度も見返すために、\n動画を撮影してもいい？"
     },
     {
       "index": 80,
@@ -506,15 +490,13 @@
       "index": 81,
       "type": "dialogue",
       "speaker": "広",
-      "text": "関節の動きを観察したい。\n上着とスカートを脱いで欲しい。",
-      "needs_review": true
+      "text": "関節の動きを観察したい。\n上着とスカートを脱いで欲しい。"
     },
     {
       "index": 82,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "風紀委員の皆様に\nしかられちゃいますわぁーっ！？",
-      "needs_review": true
+      "text": "風紀委員の皆様に\nしかられちゃいますわぁーっ！？"
     },
     {
       "index": 83,

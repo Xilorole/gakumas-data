@@ -1,0 +1,499 @@
+{
+  "session": "bsauto_sena_14",
+  "share_id": "sena_14",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:51.488955+00:00",
+  "line_count": 82,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "星南さん。改めて……藤田ことねさんの\nスカウト成功、おめでとうございます。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ありがとう、先輩。本当に……\nあなたを参考にしたおかげよ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どういたしまして。星南さんにとって、\n藤田さんをプロデュースすることには、"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一石二鳥、三鳥、四鳥……\nそれ以上の意味があります。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "わかる気がするわ。あの子は、\n私が持っていないものを……"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "誰よりもたくさん持っている\nアイドルだもの。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ただそばにいるだけで……\n共に過ごすだけで、得るものがある。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "数値で表せない、トップアイドルが\n例外なく備えている特別な力。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドル力、スター性、オーラ……\n呼び方は多々ありますが。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "比類なき才を持つ彼女から、\n学んでいきましょう。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ、そうするわ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……けれど、あなたの策は\nそれだけではないのでしょう？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですね。十王星南は、\nいまやトップアイドル。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "同格の相手に後れを取るとは\n思いませんが。念には念を入れて。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "どうするの？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "星南さんの言う、アイドルとしての\n{能力値|ステータス}を上げておきましょう。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……私の{能力値|ステータス}は、上限まで\n到達していて……これ以上は。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "伸びたでしょう？\nあのライブの後、ほんのすこしだけ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "限りなく伸びにくいだけで……\n能力の上限ではないのでは？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "たとえそうだったとしても……\nどうやって鍛えるというの？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私はずっと、初星学園で最高の\nレッスンを受けてきたのよ？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それはもちろん……\n『いままでとは違う方法』で、です。"
+    },
+    {
+      "index": 23,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "さあ、ことね！　このメンバーで\n強化合宿に行くわよ！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えぇぇ！？　『N.I.A』、とっくに\nはじまっちゃってるんですけど！？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それでも、このタイミングで行く\n価値があるわ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私たち全員の、能力底上げのためにね。\nもちろんオーディション前には戻る。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "マァ……星南プロデューサーが\nそういうなら……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ってアレ？　ひとり足りなくないです？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "美鈴ちゃん、いま《《それどころじゃ》》\n《《ない》》んだって。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "秦谷さんがあんなに慌てているところ、\nはじめて見ましたわ……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ふーん。で、この4人で……強化合宿？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　花海さんのご実家に、"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "アイドル専門のトレーニング施設が\nできたそうなんですの！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "初星学園にもまだない最新設備が\nあるんだって！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "アイドルに使ってもらってデータを集め\nたいから、ぜひ来てほしいんだって！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私のプロデューサーが、ね。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私の{能力値|ステータス}をさらに伸ばすために、\n試してみては、って。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あ、そうそう！　ことねちゃんには、\n花海トレーニングセンター名物、"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "疲労回復スペシャルコースを\n受けてもらいまーっす！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "へ、へぇ〜……そんなのあるんだぁ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "花海さんのご両親が現役時代に\n召し上がっていた、"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "特製のお食事が振る舞われるそう\nですわ！　楽しみですわね〜♪"
+    },
+    {
+      "index": 44,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "text": "〜強化合宿終了〜"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "とんでもない目に遭いましたわ〜〜〜\n〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "お行儀の悪いことですけども！\n言ってはならないことですけども！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしいまなら、どんなお料理でも\n美味しくいただける気がしますわ……！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "イヤ〜〜〜〜、\nじゅーぶん言葉を選んでると思うよ〜？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふふ〜、見た？　お姉ちゃんがいない\n我が家は、あんな感じ！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "二度と行かねぇ！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "佑芽、特訓の成果は？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ばっちりです！\nすっごく効果があったと思います！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "千奈。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "全身が痛すぎて……疲れすぎて……\n効果なんてわかりませんわ……"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "明日からお仕事ですのにぃ〜〜〜！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――ことね。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……すごく、体調がいいです。\n誇張抜きで、人生で一番、かも。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なら、行って良かったわね。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はいっ！　あたし……\nいまならやれそうですッ！"
+    },
+    {
+      "index": 61,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おかえりなさい、星南さん。\n強化合宿はいかがでしたか？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ただいま、プロデューサー。\n……聞いて頂戴。私の{能力値|ステータス}――"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "上がったわ。……ほんのすこしだけ。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "上がりましたか。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ……ええ！\nほんのすこしだけ……上がったのよ！"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "初星学園の外で、いままで\n試したことのないトレーニングで……"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私は、まだ、成長できた……！\nこんなに嬉しいことはないわ。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ほんのすこしの成長でも？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ほんのすこしの成長でもよ。\n0と1の差は……大きいわ、とても。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたのおかげね、プロデューサー。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "星南さんが努力したからですよ。\nそうそう、頼まれていた調査資料です。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "さすが。フフ……お礼は後で\nまとめてするわ。キリがないもの。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、今日のミーティングは\nこのあたりで切り上げましょう。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "明日は、テレビ出演の仕事が\nありますよ。早めに休んでください。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "他校のアイドルたちと共演する番組\nだったわね。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……わかった。そうする。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ねぇ、プロデューサー。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "最近、私、\n新人アイドルに戻った気分よ。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "毎朝、同じことを思うの。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "昨日までの私なんて、\n相手にならないって。"
+    },
+    {
+      "index": 82,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

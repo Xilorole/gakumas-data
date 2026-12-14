@@ -1,0 +1,277 @@
+{
+  "session": "bsauto_misuzu_1",
+  "share_id": "misuzu_1",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:22.363980+00:00",
+  "line_count": 45,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "事前情報はこんなところか……\nよし、スカウトに行こう。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（春の日差しが差し込む茶道室。\n静謐の中で目をつむる少女）"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（どこか超然とした雰囲気に、\n話しかけられぬまま、時が過ぎていく）"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（やがて――――）"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "お待たせしたみたいですね。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はじめまして、{秦谷美鈴|はたやみすず}と申します。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "なにか、御用でしょうか？"
+    },
+    {
+      "index": 9,
+      "type": "choice",
+      "text": "あなたをプロデュースさせてください"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "お誘い、ありがとうございます。\nでも――"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしでは、あなたの期待に\n応えられないと思いますよ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたのことを調べてきました。\nその上で、あなたをスカウトしたい。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……それは、ふふ。\n嬉しいような、恥ずかしいような。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ええと……では、そうですね――"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしを理解して、受け入れて\nくれる方となら、ご一緒したいです。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "だから、聞きますね。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしが、いま、ここで、\nなにをしていたのか。わかりますか？"
+    },
+    {
+      "index": 19,
+      "type": "choice",
+      "text": "昼寝"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "正解です。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "この時間、この教室には、\n誰もきませんから――"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ちょっぴり、お昼寝していたんです。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "真面目な生徒に見つかったら、\n怒られちゃいますね。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたは、叱らないんですか、\nプロデューサー？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "叱りませんよ。\n見ないふりをしておきます。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……では、共犯ですね。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "学園の生徒たちは皆、それぞれ\n高い目標に向かって努力しています。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "この、わたしも。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "だけど……背伸びをして、無理をして、\nそうしてたどりついた場所が、"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "心地のよいところだとは\n思えないんです。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あまり同意してはもらえませんが。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ほどほどがいい。そう思います。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたは、きっと……なにがあろうと\nマイペースで歩き続けて。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いつか頂点へと\nたどり着くのでしょうね。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい……そのつもりです。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうか、あなたが快適に歩く\n手伝いをさせてください。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "――ありがとうございます。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ここからはひとりで。\nそう思っていたのですが。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたとなら……\nもう一度、やり直せるかもしれません。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "このお話、謹んでお受けいたします。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "のんびり、着実に、歩いていって――"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いつか、高いところで\nあくびをしましょう。"
+    },
+    {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女との約束を、\nのんびりと叶えていこう。"
+    },
+    {
+      "index": 45,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

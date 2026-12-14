@@ -3,16 +3,15 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:06.344046+00:00",
-  "line_count": 90,
-  "needs_review": 13,
+  "exported_at": "2026-12-14T05:53:55.413451+00:00",
+  "line_count": 85,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ふぅぅ〜〜〜〜〜〜〜〜〜〜…………",
-      "needs_review": true
+      "text": "ふぅぅ〜〜〜〜〜〜〜〜〜〜…………"
     },
     {
       "index": 2,
@@ -36,21 +35,13 @@
       "index": 5,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "まだ『{選抜試験|セレクション}』だというのに……",
-      "needs_review": true
+      "text": "まだ『{選抜試験|セレクション}』だというのに……"
     },
     {
       "index": 6,
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "実にハイレベルな\nオーディションでした。"
-    },
-    {
-      "index": 7,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "これが生ま",
-      "needs_review": true
     },
     {
       "index": 8,
@@ -94,13 +85,6 @@
       "text": "頭の中で、自分のささやき声が\n聴こえてた。"
     },
     {
-      "index": 15,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "負けたら終",
-      "needs_review": true
-    },
-    {
       "index": 16,
       "type": "scene_transition",
       "text": ""
@@ -110,13 +94,6 @@
       "type": "dialogue",
       "speaker": "広",
       "text": "負けたら終わり。\n負けたら破滅……って。"
-    },
-    {
-      "index": 18,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "最高に",
-      "needs_review": true
     },
     {
       "index": 19,
@@ -194,8 +171,7 @@
       "index": 31,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "効果はてきめんでした。",
-      "needs_review": true
+      "text": "効果はてきめんでした。"
     },
     {
       "index": 32,
@@ -236,15 +212,7 @@
       "index": 38,
       "type": "dialogue",
       "speaker": "広",
-      "text": "がーん。",
-      "needs_review": true
-    },
-    {
-      "index": 39,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "最初の犠牲",
-      "needs_review": true
+      "text": "がーん。"
     },
     {
       "index": 40,
@@ -277,13 +245,6 @@
       "text": "女神のようなアイドル・篠澤広による、\n灼熱のライブです。"
     },
     {
-      "index": 45,
-      "type": "dialogue",
-      "speaker": "プロデューサー",
-      "text": "トップアイ",
-      "needs_review": true
-    },
-    {
       "index": 46,
       "type": "scene_transition",
       "text": ""
@@ -298,8 +259,7 @@
       "index": 48,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "トップアイドルにだって通用する。\nそう信じていますよ――",
-      "needs_review": true
+      "text": "トップアイドルにだって通用する。\nそう信じていますよ――"
     },
     {
       "index": 49,
@@ -341,8 +301,7 @@
       "index": 55,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "あたしも観てたよ、『{選抜試験|セレクション}』。\n広ちゃんのライブ。",
-      "needs_review": true
+      "text": "あたしも観てたよ、『{選抜試験|セレクション}』。\n広ちゃんのライブ。"
     },
     {
       "index": 56,
@@ -421,8 +380,7 @@
       "index": 68,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "――広ちゃん。",
-      "needs_review": true
+      "text": "――広ちゃん。"
     },
     {
       "index": 69,
@@ -482,8 +440,7 @@
       "index": 78,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "本当の勝負だぁあぁ〜〜〜〜〜！！！",
-      "needs_review": true
+      "text": "本当の勝負だぁあぁ〜〜〜〜〜！！！"
     },
     {
       "index": 79,

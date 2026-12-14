@@ -1,0 +1,418 @@
+{
+  "session": "bsauto_sena_34",
+  "share_id": "sena_34",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:56.916722+00:00",
+  "line_count": 68,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――あなたたち。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私を応援しに来てくれたのかしら。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい。ふふ、当然でしょう？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "お世話になっているプロデューサーの\n晴れ舞台なんですから。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "解散ライブの件、\nお世話になっております。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "プロデューサーにも、\nよろしくお伝えください。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いいのよ。美鈴のプロデュースに\n必要なことだもの。\n彼もきっとそう言うわ。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "マスターオーディションのときは、\n忙しくてそれどころじゃなかったから。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "今日、見せてもらうわ。\n今代の{『一番星』|プリマステラ}にして、\nトップアイドル。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "十王星南の、最新の姿を。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "こいつ、会長のファンなんです。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あら嬉しい。\n今日は楽しんでいって頂戴。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "想像しているよりも\n上の私を見せられると思うわ。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "へえ……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "りんちゃん……\nあまり近づかないでください。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしのプロデューサーですよ？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "なぁに〜？　嫉妬しちゃってるわけ〜？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そうではなく……\nもう、わかっているくせに。\n変なことをしたら怒りますからね。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "はいはい♪"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ……\n美鈴をプロデュースしていく以上……\nいいえ、たとえそうでなくとも。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたたちとは長い付き合いになると\n思っているの。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もっと気軽に接してくれて構わないわ。\n仲良くしましょう――"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "美鈴、手毬、燐羽。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "だってさ。残念だったわね、美鈴。\nこちらこそ――仲良くしましょ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "星南先輩♡"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "あらためてよろしくお願いします、\n星南先輩。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "むぅ……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "手毬、そんなに丁寧でなくても\n構わないのよ？\nなんなら呼び捨てでもいいくらい。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "さすがにそれは……わかりました。\nすこしずつ距離感を調整していきます。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "じゃあ、その一環というわけ\nじゃないですけど。踏み込んだ質問を\nしてもいいですか？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "遠慮なくどうぞ。私に答えられること\nであればいいのだけれど。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "――どうして、まだ100プロに\n入っていないんですか？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "（うっ……本当に遠慮のない質問を\nしてきたわね……！）",
+      "inner_voice": true
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "星南先輩は、去年の夏、\n{『一番星』|プリマステラ}になりましたよね。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "そのときに、プロ入りの話が\nなかったとは思えなくて。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――なかったわ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "一同",
+      "text": "えっ？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "当時、十王社長に呼び出されて……\nこう言われたの。"
+    },
+    {
+      "index": 39,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "十王社長",
+      "text": "君はプロでは通用しないだろう。"
+    },
+    {
+      "index": 41,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そんなことはないと思いますが……\nいえ、そうではないんですね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "なんて……せっかちな親子。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ。『プロでは通用しない』……\nそう聞かされた私も、\nあなたと同じように察したわ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "これは、十王星南がトップアイドルの\n水準に達していない\nという意味なのだと。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "確かにその通りだったから。\n私も食い下がりはしなかった。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "{『一番星』|プリマステラ}として、初星学園のために\nしたいことがたくさんあったしね。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "その後、長い迷走を経て、\nプロデューサーと出逢い、\n本当に色々あって……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "トップアイドルと呼ばれるように\nなったけれど。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "今度はメジャーデビューなんか\nしている場合じゃなくなっちゃった\nみたいね。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そういうことよ。\n後輩のため、初星学園のため、\n担当アイドルのため……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なにより、私自身が\nより高みを目指すために。\nいまは『H.I.F』に集中したい。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "4連覇を成し遂げるわ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……ああ、悩ましいですね、\nまりちゃん。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "ほんとだよ。仕方ないとはいえ、\n今回の『H.I.F』に出ていないことが\n悔しいな。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "『H.I.F』の大舞台で……\nあなたを打ちのめすことができたなら。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "さぞや……晴れ晴れとした\n気持ちになれたでしょうに。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私は今年で卒業してしまうけれど……"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "直接競い合う機会がきっとあるわ。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたたちも来るのでしょう？\n――プロの世界に。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "手毬",
+      "text": "はい……いずれ、必ず。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "まあ、そのうちにね。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そんなに待たせはしませんよ。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフフ……まったく……\n1年生の台詞じゃないわね。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "一時的なものとはいえ……\nあなたたちを担当できて光栄よ。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "美鈴！　手毬！　燐羽！"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今代の{『一番星』|プリマステラ}を、\n目に焼き付けておきなさい！"
+    },
+    {
+      "index": 68,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

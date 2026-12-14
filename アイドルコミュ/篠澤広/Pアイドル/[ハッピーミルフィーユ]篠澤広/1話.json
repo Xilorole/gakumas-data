@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:07.880542+00:00",
+  "exported_at": "2026-12-14T05:53:58.830696+00:00",
   "line_count": 36,
-  "needs_review": 1,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -77,8 +77,7 @@
       "index": 12,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "……………………………………………………………………………………",
-      "needs_review": true
+      "text": "………………………………………………"
     },
     {
       "index": 13,

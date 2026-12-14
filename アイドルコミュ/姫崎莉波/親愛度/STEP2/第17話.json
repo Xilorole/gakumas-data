@@ -1,0 +1,269 @@
+{
+  "session": "bsauto_rinami_17",
+  "share_id": "rinami_17",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:33.719354+00:00",
+  "line_count": 43,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}くん。\nただいま。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最高のライブでした。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。私もそう思う。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ステージから、今日来てくれた\nファンのみんなの顔を見てたら、"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "『N.I.A』が始まってからのこと、\nこれまでの3年間のこと――"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "いろいろ思い出しちゃって……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ずっと我慢してたんだけど、\n泣きそうになっちゃった。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よく頑張りました。本当に。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "最初は不安だったよ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ほかのアイドルの子と競い合う\nなんて、私にできるかなって。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でも、たくさんのファンの\nみんなが、私に力をくれた。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "みんなが応援してくれるから、\n頑張れた。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ファンのみんなが――"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私をこのステージに\n連れてきてくれたんだ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうです。そして――"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたがファンのみんなを、\nこのステージまで連れてきてくれた。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私が、みんなを……？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルに夢を託すファンと、\nファンに夢を見せるアイドル。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のステージは、お互いの\n作りあげた、最高の光景でした。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふふっ、そうだね。\nファンのみんなと、私と――"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみで作ったステージだね。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}くん。\n私ね――"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "もう3年生になっちゃって、\nずっと落ちこぼれで。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "だから、トップアイドルに\nなんてなれなくても――"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみがずっとそばにいてくれて、\n普通の素敵なアイドルになれたら、"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "それで十分幸せって、思ってた。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さん……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――でも。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "『N.I.A』のオーディションを、\nきみと一緒に勝ち抜いて――"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "みんなで作った、\n今日のステージの景色を見て――"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "絶対{『一番星』|プリマステラ}になりたい\n――って、思ったよ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "てっぺんの景色を、\nみんなと一緒に見たいって。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――姫崎さん。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……は、はい。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "約束します。俺は、あなたを必ず\nトップアイドルにしてみせます。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だから、姫崎さんも、\n約束してくれますか――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺を、{『一番星』|いちばんぼし}の見える場所に、\n連れて行ってくれると。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん、するよ……約束する。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "夏の『H.I.F』で――"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "『一番星』が昇るところ――\nきみの一番そばで、見せてあげる。"
+    },
+    {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

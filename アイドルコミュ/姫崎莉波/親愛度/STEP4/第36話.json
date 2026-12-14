@@ -1,0 +1,339 @@
+{
+  "session": "bsauto_rinami_36",
+  "share_id": "rinami_36",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:38.920387+00:00",
+  "line_count": 55,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "『Hatsuboshi IDOL FESTIVAL』――"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "初星学園一のアイドルを決める大祭は、\n今冬より生まれ変わった。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "アイドルの頂点{『一番星』|プリマステラ}を生み出す\n世界有数のイベントにじゃ！！！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "選び抜かれた精鋭たちよ！\n見事な激闘であった。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "そして……ご来場の方々。\n長らくお待たせした。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "これより――\n{『一番星』|プリマステラ}授与式を執り行う。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "『Hatsuboshi IDOL FESTIVAL』\n優勝者――"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "姫崎莉波！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "はい！"
+    },
+    {
+      "index": 10,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "現{『一番星』|プリマステラ}――十王星南！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "はい！"
+    },
+    {
+      "index": 13,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "おめでとう、莉波。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "生徒会で、ずっと一緒に初星を\n見守り続けてきたあなたが、"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "{『一番星』|プリマステラ}になってくれたこと、\n嬉しく思うわ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたは、人の心に\n触れるのがとても上手で――"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私も、生徒会のみんなも、\nあなたの優しさに助けられた。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "星南会長……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "大好きな人に、\nそんなこと、言われたら……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "泣いちゃいますよ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私が、ここに立てたのは――"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あなたが、私に{『一番星』|いちばんぼし}の\n憧れを見せてくれたから。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "誰よりも努力して、\n誰よりもアイドルが好きで、"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "誰よりもこの学園を愛している、\nあなたがいたからです。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あなたのような、\n素敵な{『一番星』|プリマステラ}になりたかった。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "莉波。今日からは、\nあなたが{『一番星』|プリマステラ}よ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ありがとう、ございます。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "《《星南ちゃん》》。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……――"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ふふ……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "さあ、莉波。ファンのみんなが\nあなたを待っているわ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "{『一番星』|プリマステラ}として、\n胸を張って声をとどけなさい。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（これが、{『一番星』|いちばんぼし}の景色――）",
+      "inner_voice": true
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（……{producer}くん。\nきみも見てるかな――）",
+      "inner_voice": true
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（ほんとうに素敵な景色だよ）"
+    },
+    {
+      "index": 41,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "初星学園、3年1組。\n姫崎莉波です。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私が{『一番星』|プリマステラ}になりました。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "応援してくれたファンの皆さん、\n『H.I.F』運営スタッフの皆さんに、"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "まずは、お礼を申し上げます。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがとうございました。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私は、3年生になるまで、\nずっと落ちこぼれのアイドルでした。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "焦って、うまくいかなくて、\n自信をなくして――"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "アイドルになること、\n諦めようとしたこともありました。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でも、諦めなくてよかった。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "仲間が、プロデューサーさんが、\nファンのみんながいてくれて、"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "憧れの{『一番星』|プリマステラ}が、ずっと、\n憧れであり続けてくれたから――"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私はここに来ることができました。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "最後に――"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "今のこの気持ち、\n叫んじゃってもいいですか？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "みんな、大好きだよーーーーーっ！"
+    },
+    {
+      "index": 57,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

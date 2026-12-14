@@ -1,0 +1,375 @@
+{
+  "session": "bsauto_mao_4",
+  "share_id": "mao_4",
+  "title": null,
+  "idol": "mao",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:20.893468+00:00",
+  "line_count": 61,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……〜っ！\nも、もういいですっ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "結局、あなたもみんなと\n同じことを言うんですね！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "カッコイイ王子様なんて諦めて、\n普通のアイドルらしく振る舞えって。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――いいえ、違います。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ほら、やっぱり――\n……え、違う？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いわゆる、可愛いアイドルを\n演じたところで――"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "王子様を演じていたこれまでと、\n本質的にはなにも変わりません。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……それは、そうですね。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたは、すでに可愛いので――\n可愛く振る舞う必要なんてありません。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "かっ、かわっ……！？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ただ、ステージの上で、\n素のあなたを見せて欲しいんです。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "素のボクを……？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。あなたは今の自分に目を背け、\n理想の姿を無理に演じてきました。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……はい。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが、それでは――\nあなたの本当の魅力は伝わりません。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……そう、なんでしょうね……\n認めますよ、それは。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "無理にキャラを作っているから、\n笑顔もぎこちなくて――"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "歌やダンスにも全力で集中できなくて、\nぜんぶぜんぶ、空回りしちゃって――"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "でも、どうすればいいか、\nわからないんです。本当に……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクはまだ、憧れを捨てたくない。\nカッコイイ王子様になりたいんです。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "捨てる必要なんて、全然ありません。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……え？\n捨てなくて、いい……？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。ただ――"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなた自身のことを、\n好きになってください。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボク自身を……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自分のことを嫌いな人は、\nアイドルにはなれません。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……っ！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……そう、ですよね……\nそんな当たり前のこと、ボクは……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、たとえトップアイドルでも、\nときに忘れがちになることです。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あの、プロデューサー……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "ボクは――\n今のボクを、好きになれますか？"
+    },
+    {
+      "index": 32,
+      "type": "choice",
+      "text": "――なれます\n俺があなたを、好きにならせます"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……――。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……わかりました。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "今のボクを好きになれるように、\n努力してみます。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。自分を好きになって――"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "演技やキャラ作りではない、\n素の魅力を出すことができれば、"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの『カッコイイ』も――\nきっとファンの人たちに伝わります。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そ、そうでしょうか……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "素のボクは、ちんちくりんで、\n全然カッコいいって感じじゃないし。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "学園のトップアイドルたちのことを、\n思い出してください。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "容姿、歌唱力、ダンスの上手さ――\n外にわかりやすく見える能力、"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それだけでトップに立っている人は、\nひとりもいないはずです。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……言われてみれば、\nそう、ですね……"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルが本当に\nファンの心を掴むのは――"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "内に秘めた本来の魅力が、\n自然に発揮されたときなんです。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "内に秘めた、魅力……\nボクの？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうです。可憐な姿に秘められた、\n気高さ、凜々しさ、カッコよさ――"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたのその魅力を自然に引き出せば、\n可愛いとカッコイイを兼ね備えた、"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "無敵の王子様系アイドルになれます！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "無敵の王子様系アイドル……！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……ふっ、\nふふっ……ふふふっ……"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "それは、たしかに――\nくすぐられるワードですね。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "そんなボクなら、\n好きになれそうです。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "……わかりました。\nなってみせますよ。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "可愛くて、カッコイイ、\n無敵の王子様系アイドルに――"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "麻央",
+      "text": "あらためて、よろしくお願いします。\nプロデューサー。"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "「可愛くてカッコいい」\n麻央さんらしいアイドル像だな。"
+    },
+    {
+      "index": 61,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

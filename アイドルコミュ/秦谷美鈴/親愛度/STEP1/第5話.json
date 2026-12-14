@@ -1,0 +1,405 @@
+{
+  "session": "bsauto_misuzu_5",
+  "share_id": "misuzu_5",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:30.266691+00:00",
+  "line_count": 66,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー……最近、\n曇り空ばかりで憂鬱です。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おかげで秦谷さんが毎日レッスンに\n励んでくれるので、"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありがたい限りです。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "空が曇ってさえいれば、\nわたしがサボらないとでも？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……怖いことを言わないでくださいよ。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さて、気を取り直して仕事の話です。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さんのソロライブを考えています。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ、ありがとうございます。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "以前、歌唱力の強化を提案しましたが。\n秦谷さんはライブまでに、"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ソロアイドルとしての歌い方を\n身につけなくてはなりません。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ええと……いまのわたしは、\nユニットでの歌い方をしている……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "と、いうことでしょうか？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さんが所属していたユニット\n『SyngUp!』は、"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村手毬を主軸に、他ふたりが\nサポートするスタイルでしたね。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい。とても……調和の取れた\nユニットだったと思っています。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "調べた限りでは、ぎりぎりのバランスで\n成り立っていたように思えますが……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ともあれ3年間は、各自が仕事を\n分担し、上手く機能していた。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ……つまり、プロデューサーは、\nこう言いたいのでしょうか？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "仲間を失ったいまのわたしは……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ソロアイドルとして、たったひとりで、\nすべてをこなさなくてはならないと。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "月村さんは、彼女らしい激情を歌に\n乗せて観客に届けていました。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それを支え、ともに歌うのが……\n……幸せでした。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ソロアイドルは、\n自分の感情で歌わなければ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……自分の感情で歌う"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしは、\nできていないのでしょうか？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "非常に高いレベルでできています。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……では、\nなにが問題なのでしょう？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『皆にやすらぎを与えたい』\n『穏やかに、ゆっくりと歩きたい』"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷美鈴が歌に乗せたい想いは、\n本当にそれだけですか？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "おっしゃる意味がわかりません。\nわたしは、あの子のように、"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "激しい想いで歌うタイプでは\nないように思います。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷美鈴のプロデューサーとして、\n断言します。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたがステージに懸ける想いは……"
+    },
+    {
+      "index": 36,
+      "type": "choice",
+      "text": "月村さんに負けるものではないと"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『SyngUp!』は、\n熱く傲慢で自分本位な、"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "似た者同士で組んだ\nユニットだったのだと。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "気のせいでしょうか……あまり\n褒められてはいないような？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "褒めてはいません。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ、やっぱり。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……わかった気がします。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "悪い想いも……込めてしまえと\nおっしゃるのでしょう？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "包み隠さず、歌で届けてしまえと。\nあの子が、そうしているように。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さんは……\n自分の歌を聴いた{観客|ファン}に……"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どんな気持ちになって欲しいですか？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "穏やかで、やすらかな心地に。\n甘やかに、まどろむような心地に。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それだけですか？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……………………………………\nいいえ――…………"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "心を……わたしで埋め尽くしたい。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしがいないと……\n生きていけないようにしたいです。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……………………えっ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "なっ……なんですか、その反応は。\n自分で促したくせに。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "想定よりもずっと……\n怖いことを言うので。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "これがわたしの本心です"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "文句は、わたしの\nプロデューサーへどうぞ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その意気です。それでいきましょう。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "背を押されたからには、\n遠慮はしません。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "想いを込めて歌います。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "皆さんの心が……わたしで\n満たされますように、と。"
+    },
+    {
+      "index": 62,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "連日の曇天。そして、意識の変化。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女の歌は、さらに進化するだろう。"
+    },
+    {
+      "index": 66,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

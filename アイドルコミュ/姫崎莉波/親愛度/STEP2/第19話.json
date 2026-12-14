@@ -1,0 +1,234 @@
+{
+  "session": "bsauto_rinami_19",
+  "share_id": "rinami_19",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:34.227662+00:00",
+  "line_count": 37,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "はぁっ、はぁっ、はぁっ……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "くっくっく……\nなるほど、な。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "審査の必要はない。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――《《私の負けだ》》。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……え？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "誰のパフォーマンスが\n優れていたかは――"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "観客の顔を見れば一目瞭然。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "まさか、この私に最後まで\n食い付いてくるとはな。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "光栄に思え、姫崎莉波。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "お前は、私が名を覚えるに\n相応しいアイドルだ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（……この人、あんなに激しい\n　パフォーマンスをしたのに……）",
+      "inner_voice": true
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（全然、息が乱れてない！？）",
+      "inner_voice": true
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "私とまともにやり合えるのは、\n十王星南だけかと思っていたが、"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "しばらくは退屈せずに済みそうだ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "なかなか楽しめたぞ、\n――姫崎莉波。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "あるいは――"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "雛鳥を育てた飼い主の名も、\n覚えておくべきか。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――{producer}、だったな？"
+    },
+    {
+      "index": 19,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――『FINALE』優勝、\nおめでとうございます。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ありがとう、\n{producer}くん。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でも、あの人――\nまだ本気を出してなかった。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "それに、私は『N.I.A』のために、\nたくさん準備してきて、"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "絶好調だったんだから、\nぜんぜん、実力では勝ってないよ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでも、白草月花は\nトップレベルのアイドル。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女に勝利したことは、\n誇っていいと思います。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そ、そうかな。えへへ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そっかぁ。\n優勝、したんだ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "やっ――――\nたあああああああっ！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}くん？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ああ、すみません。\nこの後はライブでしたね。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これまで応援してくれた、\nファンの皆さんに――"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この大会で成長したあなたの姿を、\n見せてあげてください。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。目一杯の感謝をこめて――"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "最高のステージにするよっ！"
+    },
+    {
+      "index": 37,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

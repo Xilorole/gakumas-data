@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:11.733357+00:00",
+  "exported_at": "2026-12-14T05:54:07.679895+00:00",
   "line_count": 95,
-  "needs_review": 1,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -182,8 +182,7 @@
       "index": 31,
       "type": "dialogue",
       "speaker": "撫子",
-      "text": "……っくぅ〜〜〜〜〜〜！",
-      "needs_review": true
+      "text": "……っくぅ〜〜〜〜〜〜〜〜！"
     },
     {
       "index": 32,

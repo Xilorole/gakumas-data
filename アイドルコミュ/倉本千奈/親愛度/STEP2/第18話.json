@@ -1,0 +1,130 @@
+{
+  "session": "bsauto_china_18",
+  "share_id": "china_18",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:47.338239+00:00",
+  "line_count": 20,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さん、我々が参加する\nオーディションは――――"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『FINALE』です。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まぁっ……ついに、ですのね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "篠澤さんとの約束……\n果たす日がきましたわ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "燃えていますね。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こんなにも闘争心に溢れた倉本さんは、\nはじめて見ました。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えへへ……それはきっと、先生と……\n素敵なライバルのおかげですわ。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "篠澤さんも、藍井さんも、\n他の皆さまも、すごいアイドルばかり。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "今日、わたくしは決して\n優勝候補ではありませんわ。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですけれど……勝ち目がゼロだとは\n思いませんの。精一杯がんばって――"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さん。話の腰を折って\n申し訳ありませんが。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日、『FINALE』に\n参加するアイドルの中で、"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さんが一番人気のある\nアイドルです。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えっ？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ええぇええ〜〜〜〜〜ッ！？\nどっ、どどど、どういうことですの！？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし珍しく落ち着いていました\nのに、急に心がはちゃめちゃですわ！？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さあ、ブレイク《《しかけている》》ここが\n正念場ですよ。勝ってきてください。"
+    },
+    {
+      "index": 18,
+      "type": "choice",
+      "text": "優勝候補の倉本千奈さん"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "は、はいぃぃ〜〜〜〜っ！？"
+    },
+    {
+      "index": 20,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

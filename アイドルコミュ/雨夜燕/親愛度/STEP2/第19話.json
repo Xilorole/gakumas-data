@@ -1,0 +1,440 @@
+{
+  "session": "bsauto_tsubame_19",
+  "share_id": "tsubame_19",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:11.201377+00:00",
+  "line_count": 72,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "ちょっと、燕！\n何時だと思っているの！？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "も、もうちょっとだけ……！\nもうちょっとで終わるから！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "テレビ",
+      "text": "助けに来たぞ、みんな！\n悪いな、少し遅れちまった。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "テレビ",
+      "text": "でも、ヒーローってのは、\n遅れてやってくるもんだろ？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "か、かっこいい〜〜〜！！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "まったくもう……\n燕はこういうアニメが好きねぇ。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私も、こういうアニメの、\nヒーローみたいになりたい！！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "あら？　燕は星南ちゃんと一緒に、\nアイドルになるんじゃなかったの？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "う、うん……そうだけど、"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "でも、アイドルだって、\nヒーローみたいになれるよね？"
+    },
+    {
+      "index": 11,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "これは、",
+      "inner_voice": true
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "自分で導き出した答えだ。"
+    },
+    {
+      "index": 14,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "はぁ、はぁ……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ふっ――"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――私の負けだ、雨夜燕。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "まだ審査の結果は出ていないぞ？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "観客の顔を見れば、一目瞭然だ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "お前のパフォーマンスに敬意を表す。\n本当に、素晴らしかった。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……貴様が、そんな台詞を吐くとはな。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "不覚にも、お前というアイドルに\nあてられてしまったようだ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なんだと……？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "結果が出たようだぞ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おめでとうございます、雨夜さん。\nあなたの勝ちです。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最高のライブでした。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そう、か……\nありがとう、プロデューサー。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……月花姉様が、負けるなんて。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "見ていたのか、白草四音。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どうだ？　私のパフォーマンスは、\n貴様の心を救えたか？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……自惚れないでください。\nあなたに救われる私ではありません。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……そうか、残念だ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どうやら、私が理想とするアイドルには\nまだまだ辿り着けないようだ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……まさかとは思いますが、\nあなた、私のために――"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "何をしている？　四音。\nさっさと帰るぞ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "は？？？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "か、帰る？\n私と月花姉様が、一緒に……ですか？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "そうだ。\n少し思うところがあってな。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ついてこい。\nその歪んだ根性を叩き直してやる。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "えっ、ちょっ、はぁ〜〜〜！？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……なんだあいつらは。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "少しは、あなたの想いが届いたのでは？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フッ、そういうことにしておくか。"
+    },
+    {
+      "index": 44,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "燕！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "む、星南か。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……おめでとう。\nちゃんと、見届けていたわ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "すごかった。本当に。\nふたりとも、{天高|そらたか}くで競い合って――"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "気づいたら、見えなくなってしまった。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……何を言っている？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いえ……何でもないわ。\n本当に、心を打たれたというだけよ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……………………"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ハーッハッハッハ！！\nそうだろうとも！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そういえば、1年どもの結果は\nどうなった？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "美鈴が優勝したわ。\nこれで、初星の完全勝利ね。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そうかそうか！\n素晴らしい結果ではないか！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ……本当に。\n何もかも、あなたのおかげだわ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フハハハハハ！\n珍しく殊勝なことを言う！"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "今夜は生徒会で祝杯だな！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そうね。\n燕と美鈴を、祝ってあげなきゃ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――なぁ、十王星南。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "どうしたの？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ようやく、貴様の見ている景色が、\n私にも見えたような気がする。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そ、それって――"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "これからは、私が貴様の重荷を\n背負ってやろう。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――――――――"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ……燕になら、任せられるわ。\nよろしくね。"
+    },
+    {
+      "index": 69,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "観客A",
+      "text": "おいおい、勝っちまったよ……！\nあの白草月花に、雨夜燕が……！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "観客B",
+      "text": "トップアイドルに競り勝つなんて――\n次の{『一番星』|プリマステラ}は雨夜燕で決まりだな。"
+    },
+    {
+      "index": 72,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

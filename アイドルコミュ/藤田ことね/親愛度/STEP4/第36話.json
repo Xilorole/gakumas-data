@@ -1,0 +1,476 @@
+{
+  "session": "bsauto_kotone_36",
+  "share_id": "kotone_36",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:01.650568+00:00",
+  "line_count": 78,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "『Hatsuboshi IDOL FESTIVAL』――"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "初星学園一のアイドルを決める大祭は、\n今冬より生まれ変わった。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "アイドルの頂点{『一番星』|プリマステラ}を生み出す\n世界有数のイベントにじゃ！！！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "選び抜かれた精鋭たちよ！\n見事な激闘であった。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "そして……ご来場の方々。\n長らくお待たせした。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "これより――\n{『一番星』|プリマステラ}授与式を執り行う。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "『Hatsuboshi IDOL FESTIVAL』\n優勝者――"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "藤田ことね！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――はいッ！"
+    },
+    {
+      "index": 10,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "現{『一番星』|プリマステラ}――十王星南！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――はい。"
+    },
+    {
+      "index": 13,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ことね。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "とっ………………ても。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "楽しかったわ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしもです。憧れの大舞台で、\n憧れのアイドルと一緒に……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "思いっきり歌って、踊って……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "幸せです。いま、この瞬間も。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ふふっ……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "はじめての感覚よ。この私が、\n負けて笑っているなんて……\nこんなにも悔しいのに……"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたの輝きが、\n私の心を満たしているの。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "この学園で、藤田ことねを\n一番高く評価しているのは私。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――思い上がりだったわ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたが……こんなにも早く花開き、\n十王星南を超えていくなんて。\n予想していなかったもの。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "まさか、私さえも導いて……\nあぁ……ほんとうに、夢のよう。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今日、私たちの誰よりも……\n好意を集め、好意を返したアイドル。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "おめでとう、ことね。\nあなたこそが{『一番星』|プリマステラ}よ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ありがとう……ございます……"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南先輩……\nあたし……あたし……っ……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "泣いてはだめよ。\n学園一に、なったのでしょう？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はい……！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それと……\n『星南先輩』じゃあ、ないでしょう？\n私とあなたは……"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "友達に……なったのだから。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あは……そうですね……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南ちゃん。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……ふふ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なら私からは……ことねちゃん？\n……なんだかくすぐったいわね。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "お互いの呼び方については、\n今後ふたりで相談しましょう。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――さぁ、{『一番星』|プリマステラ}。\n皆さんを待たせてしまったわ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたらしい言葉を聞かせて頂戴。"
+    },
+    {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――皆さん。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "{『一番星』|プリマステラ}藤田ことねです。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『H.I.F』！\n楽しんでいただけましたか！？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのこと、\nもっともっとも〜っと好きになって\nいただけましたか！？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ありがとうございま〜〜〜ッス♪\nうれしぃ〜〜〜〜〜〜〜〜♡"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしも、皆さんが大好きです！\n軽い言葉だなんて言わせませんよ！"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしは……中等部での3年間、\nずっと落ちこぼれだったんです。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "定期公演に出て、『N.I.A』で優勝して\n……学外タイトルに挑戦して。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "多くの皆さんに\n名前を覚えていただきました。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だけどそれまでは……\nまったくの無名アイドルだったんです。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんな落ちこぼれのあたしを！\n中等部時代から応援してくれていた\n……超奇特な方！"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いらっしゃいますよねッ――\nこの中に！！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "とぼけたって無駄ですよっ。\n顔！　覚えてますから！！！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いつも全力コールしてくれる《《あなた》》！\nSNSであたしの曲を踊ってくれている\n《《あなた》》！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "《《あなた》》も、《《あなた》》も、《《あなた》》も、\n《《あなた》》も――…………"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いま、画面越しに\n見てくださっている《《あなた》》もです。",
+      "inner_voice": true
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あなたのおかげで、\nアイドルを諦めずにいられました！！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そして……あたしが這い上がっていく\n道のりで、藤田ことねを好きになって\nくださった皆さん。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしの名前が、アイドルとして、\n話題になるたび……\nどれだけ嬉しかったか……"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "貴重なお時間を割いて、\n大切なおカネを払って、"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしのライブを観てくださった人が\nいる。楽しんでくださった人がいる。\nそれがどれだけ励みになったか……"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "――皆さん。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしをアイドルにしてくれて、\nありがとう。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしを好きになってくれて、\nありがとう！"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしは――"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしを好きな、\n皆さんのことが大好きです！！"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もっともっと好きになりたいので！\nもっともっと好きになってください！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしをもっともっともぉ〜っと、\nお金持ちにしてください♡"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "がめついアイドルだなぁって、\n幻滅しちゃいました？"
+    },
+    {
+      "index": 73,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "ことねファン",
+      "text": "しってた！！！！"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ひゃははっ〜♪\nと〜っくにバレてますよねぇ〜♪"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ではッ、優勝ライブの前に、\nあらためて自己紹介。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "{『一番星』|プリマステラ}藤田ことね！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "目指せ！　億万長者のトップアイドル！"
+    },
+    {
+      "index": 79,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:12.967411+00:00",
-  "line_count": 51,
-  "needs_review": 2,
+  "exported_at": "2026-12-14T05:54:10.386872+00:00",
+  "line_count": 48,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -17,17 +17,10 @@
       "index": 2,
       "type": "dialogue",
       "speaker": "学園長",
-      "text": "初星学園一のアイドルを読める大祭は、\n今冬より生まれ変わった。",
-      "needs_review": true
+      "text": "初星学園一のアイドルを読める大祭は、\n今冬より生まれ変わった。"
     },
     {
       "index": 3,
-      "type": "dialogue",
-      "speaker": "学園長",
-      "text": "アイドルの頂点『{一番星|プリマステラ}』を生み出す\n世界有数のイベントにじゃ！！！"
-    },
-    {
-      "index": 4,
       "type": "dialogue",
       "speaker": "学園長",
       "text": "アイドルの頂点『{一番星|プリマステラ}』を生み出す\n世界有数のイベントにじゃ！！！"
@@ -49,18 +42,6 @@
       "type": "dialogue",
       "speaker": "学園長",
       "text": "これより――\n{『一番星』|プリマステラ}授与式を執り行う。"
-    },
-    {
-      "index": 8,
-      "type": "dialogue",
-      "speaker": "学園長",
-      "text": "『Hatsuboshi IDOL"
-    },
-    {
-      "index": 9,
-      "type": "dialogue",
-      "speaker": "学園長",
-      "text": "『Hatsuboshi IDOL FESTIVAL』"
     },
     {
       "index": 10,
@@ -196,8 +177,7 @@
       "index": 38,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "―アイドルとしては、忌々しいわ。",
-      "needs_review": true
+      "text": "一アイドルとしては、忌々しいわ。"
     },
     {
       "index": 39,
@@ -293,7 +273,7 @@
       "index": 54,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "あなたが応援して"
+      "text": "あなたが応援してくれた、\n月村手毬として。"
     },
     {
       "index": 55,

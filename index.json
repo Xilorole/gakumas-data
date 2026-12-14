@@ -1,18 +1,190 @@
 [
   {
-    "path": "アイドルコミュ/その他/bsauto_ume_1.json",
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP1/第10.5話.json",
     "segments": [
       "アイドルコミュ",
-      "その他",
-      "bsauto_ume_1"
+      "倉本千奈",
+      "親愛度",
+      "STEP1",
+      "第10.5話"
     ],
-    "session": "bsauto_ume_1",
-    "idol": "ume",
+    "session": "bsauto_china_10.5",
+    "idol": "china",
     "comm_type": "affection",
-    "exported_at": "2026-12-08T22:22:20.257324+00:00",
-    "line_count": 0,
+    "exported_at": "2026-12-14T05:55:45.365583+00:00",
+    "line_count": 33,
     "needs_review": 0,
-    "share_id": "bsauto_ume_1"
+    "share_id": "china_10.5"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP1/第10話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP1",
+      "第10話"
+    ],
+    "session": "bsauto_china_10",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:45.124537+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "china_10"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP1/第1話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP1",
+      "第1話"
+    ],
+    "session": "bsauto_china_1",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:44.864571+00:00",
+    "line_count": 55,
+    "needs_review": 0,
+    "share_id": "china_1"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP1/第2話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP1",
+      "第2話"
+    ],
+    "session": "bsauto_china_2",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:47.837423+00:00",
+    "line_count": 53,
+    "needs_review": 0,
+    "share_id": "china_2"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP1/第3話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP1",
+      "第3話"
+    ],
+    "session": "bsauto_china_3",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:50.521411+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "china_3"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP1/第4話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP1",
+      "第4話"
+    ],
+    "session": "bsauto_china_4",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:52.758021+00:00",
+    "line_count": 81,
+    "needs_review": 0,
+    "share_id": "china_4"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP1/第5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP1",
+      "第5話"
+    ],
+    "session": "bsauto_china_5",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:53.000117+00:00",
+    "line_count": 47,
+    "needs_review": 0,
+    "share_id": "china_5"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP1/第6話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP1",
+      "第6話"
+    ],
+    "session": "bsauto_china_6",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:53.242545+00:00",
+    "line_count": 80,
+    "needs_review": 0,
+    "share_id": "china_6"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP1/第7話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP1",
+      "第7話"
+    ],
+    "session": "bsauto_china_7",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:53.487488+00:00",
+    "line_count": 85,
+    "needs_review": 0,
+    "share_id": "china_7"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP1/第8話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP1",
+      "第8話"
+    ],
+    "session": "bsauto_china_8",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:53.749382+00:00",
+    "line_count": 62,
+    "needs_review": 0,
+    "share_id": "china_8"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP1/第9話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP1",
+      "第9話"
+    ],
+    "session": "bsauto_china_9",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:54.002571+00:00",
+    "line_count": 52,
+    "needs_review": 0,
+    "share_id": "china_9"
   },
   {
     "path": "アイドルコミュ/倉本千奈/親愛度/STEP2/第11話.json",
@@ -23,14 +195,149 @@
       "STEP2",
       "第11話"
     ],
-    "session": "china_11",
-    "title": "第11話",
+    "session": "bsauto_china_11",
     "idol": "china",
     "comm_type": "affection",
-    "exported_at": "2026-12-09T15:22:48.038304+00:00",
-    "line_count": 77,
-    "needs_review": 1,
+    "exported_at": "2026-12-14T05:55:45.606318+00:00",
+    "line_count": 83,
+    "needs_review": 0,
     "share_id": "china_11"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP2/第12話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP2",
+      "第12話"
+    ],
+    "session": "bsauto_china_12",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:45.855865+00:00",
+    "line_count": 75,
+    "needs_review": 0,
+    "share_id": "china_12"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP2/第13話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP2",
+      "第13話"
+    ],
+    "session": "bsauto_china_13",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:46.104663+00:00",
+    "line_count": 57,
+    "needs_review": 0,
+    "share_id": "china_13"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP2/第14話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP2",
+      "第14話"
+    ],
+    "session": "bsauto_china_14",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:46.354955+00:00",
+    "line_count": 56,
+    "needs_review": 0,
+    "share_id": "china_14"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP2/第15話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP2",
+      "第15話"
+    ],
+    "session": "bsauto_china_15",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:46.607919+00:00",
+    "line_count": 32,
+    "needs_review": 0,
+    "share_id": "china_15"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP2/第16話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP2",
+      "第16話"
+    ],
+    "session": "bsauto_china_16",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:46.853446+00:00",
+    "line_count": 53,
+    "needs_review": 0,
+    "share_id": "china_16"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP2/第17話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP2",
+      "第17話"
+    ],
+    "session": "bsauto_china_17",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:47.096484+00:00",
+    "line_count": 54,
+    "needs_review": 0,
+    "share_id": "china_17"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP2/第18話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP2",
+      "第18話"
+    ],
+    "session": "bsauto_china_18",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:47.338239+00:00",
+    "line_count": 20,
+    "needs_review": 0,
+    "share_id": "china_18"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP2/第19話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP2",
+      "第19話"
+    ],
+    "session": "bsauto_china_19",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:47.588694+00:00",
+    "line_count": 38,
+    "needs_review": 0,
+    "share_id": "china_19"
   },
   {
     "path": "アイドルコミュ/倉本千奈/親愛度/STEP2/第20話.json",
@@ -41,14 +348,1577 @@
       "STEP2",
       "第20話"
     ],
-    "session": "china_20",
-    "title": "第20話",
+    "session": "bsauto_china_20",
     "idol": "china",
     "comm_type": "affection",
-    "exported_at": "2026-12-09T15:22:48.159812+00:00",
-    "line_count": 59,
+    "exported_at": "2026-12-14T05:55:48.080952+00:00",
+    "line_count": 60,
     "needs_review": 0,
     "share_id": "china_20"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP3/第21話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP3",
+      "第21話"
+    ],
+    "session": "bsauto_china_21",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:48.324024+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "china_21"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP3/第22話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP3",
+      "第22話"
+    ],
+    "session": "bsauto_china_22",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:48.572787+00:00",
+    "line_count": 67,
+    "needs_review": 0,
+    "share_id": "china_22"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP3/第23話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP3",
+      "第23話"
+    ],
+    "session": "bsauto_china_23",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:48.813427+00:00",
+    "line_count": 67,
+    "needs_review": 0,
+    "share_id": "china_23"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP3/第24話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP3",
+      "第24話"
+    ],
+    "session": "bsauto_china_24",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:49.060573+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "china_24"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP3/第25話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP3",
+      "第25話"
+    ],
+    "session": "bsauto_china_25",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:49.305375+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "china_25"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP3/第26話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP3",
+      "第26話"
+    ],
+    "session": "bsauto_china_26",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:49.549555+00:00",
+    "line_count": 102,
+    "needs_review": 0,
+    "share_id": "china_26"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP3/第27話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP3",
+      "第27話"
+    ],
+    "session": "bsauto_china_27",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:49.792338+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "china_27"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP4/第28話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP4",
+      "第28話"
+    ],
+    "session": "bsauto_china_28",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:50.036561+00:00",
+    "line_count": 72,
+    "needs_review": 0,
+    "share_id": "china_28"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP4/第29話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP4",
+      "第29話"
+    ],
+    "session": "bsauto_china_29",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:50.278442+00:00",
+    "line_count": 85,
+    "needs_review": 0,
+    "share_id": "china_29"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP4/第30話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP4",
+      "第30話"
+    ],
+    "session": "bsauto_china_30",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:50.779692+00:00",
+    "line_count": 82,
+    "needs_review": 0,
+    "share_id": "china_30"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP4/第31話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP4",
+      "第31話"
+    ],
+    "session": "bsauto_china_31",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:51.032488+00:00",
+    "line_count": 83,
+    "needs_review": 0,
+    "share_id": "china_31"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP4/第32話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP4",
+      "第32話"
+    ],
+    "session": "bsauto_china_32",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:51.284595+00:00",
+    "line_count": 95,
+    "needs_review": 0,
+    "share_id": "china_32"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP4/第33話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP4",
+      "第33話"
+    ],
+    "session": "bsauto_china_33",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:51.528837+00:00",
+    "line_count": 68,
+    "needs_review": 0,
+    "share_id": "china_33"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP4/第34話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP4",
+      "第34話"
+    ],
+    "session": "bsauto_china_34",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:51.770998+00:00",
+    "line_count": 67,
+    "needs_review": 0,
+    "share_id": "china_34"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP4/第35話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP4",
+      "第35話"
+    ],
+    "session": "bsauto_china_35",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:52.012030+00:00",
+    "line_count": 48,
+    "needs_review": 0,
+    "share_id": "china_35"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP4/第36話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP4",
+      "第36話"
+    ],
+    "session": "bsauto_china_36",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:52.261688+00:00",
+    "line_count": 68,
+    "needs_review": 0,
+    "share_id": "china_36"
+  },
+  {
+    "path": "アイドルコミュ/倉本千奈/親愛度/STEP4/第37話.json",
+    "segments": [
+      "アイドルコミュ",
+      "倉本千奈",
+      "親愛度",
+      "STEP4",
+      "第37話"
+    ],
+    "session": "bsauto_china_37",
+    "idol": "china",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:52.510391+00:00",
+    "line_count": 85,
+    "needs_review": 0,
+    "share_id": "china_37"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP1/第10話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP1",
+      "第10話"
+    ],
+    "session": "bsauto_sena_10",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:50.494192+00:00",
+    "line_count": 60,
+    "needs_review": 0,
+    "share_id": "sena_10"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP1/第1話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP1",
+      "第1話"
+    ],
+    "session": "bsauto_sena_1",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:50.253386+00:00",
+    "line_count": 83,
+    "needs_review": 0,
+    "share_id": "sena_1"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP1/第2話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP1",
+      "第2話"
+    ],
+    "session": "bsauto_sena_2",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:52.976456+00:00",
+    "line_count": 68,
+    "needs_review": 0,
+    "share_id": "sena_2"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP1/第3話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP1",
+      "第3話"
+    ],
+    "session": "bsauto_sena_3",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:55.677630+00:00",
+    "line_count": 90,
+    "needs_review": 0,
+    "share_id": "sena_3"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP1/第4話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP1",
+      "第4話"
+    ],
+    "session": "bsauto_sena_4",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:57.901050+00:00",
+    "line_count": 80,
+    "needs_review": 0,
+    "share_id": "sena_4"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP1/第5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP1",
+      "第5話"
+    ],
+    "session": "bsauto_sena_5",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:58.147283+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "sena_5"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP1/第6話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP1",
+      "第6話"
+    ],
+    "session": "bsauto_sena_6",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:58.388595+00:00",
+    "line_count": 65,
+    "needs_review": 0,
+    "share_id": "sena_6"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP1/第7話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP1",
+      "第7話"
+    ],
+    "session": "bsauto_sena_7",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:58.629833+00:00",
+    "line_count": 74,
+    "needs_review": 0,
+    "share_id": "sena_7"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP1/第8話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP1",
+      "第8話"
+    ],
+    "session": "bsauto_sena_8",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:58.875390+00:00",
+    "line_count": 50,
+    "needs_review": 0,
+    "share_id": "sena_8"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP1/第9話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP1",
+      "第9話"
+    ],
+    "session": "bsauto_sena_9",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:59.121066+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "sena_9"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP2/第11話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP2",
+      "第11話"
+    ],
+    "session": "bsauto_sena_11",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:50.736445+00:00",
+    "line_count": 65,
+    "needs_review": 0,
+    "share_id": "sena_11"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP2/第12話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP2",
+      "第12話"
+    ],
+    "session": "bsauto_sena_12",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:50.985325+00:00",
+    "line_count": 58,
+    "needs_review": 0,
+    "share_id": "sena_12"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP2/第13話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP2",
+      "第13話"
+    ],
+    "session": "bsauto_sena_13",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:51.233186+00:00",
+    "line_count": 57,
+    "needs_review": 0,
+    "share_id": "sena_13"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP2/第14話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP2",
+      "第14話"
+    ],
+    "session": "bsauto_sena_14",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:51.488955+00:00",
+    "line_count": 82,
+    "needs_review": 0,
+    "share_id": "sena_14"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP2/第15話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP2",
+      "第15話"
+    ],
+    "session": "bsauto_sena_15",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:51.735902+00:00",
+    "line_count": 60,
+    "needs_review": 0,
+    "share_id": "sena_15"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP2/第16話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP2",
+      "第16話"
+    ],
+    "session": "bsauto_sena_16",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:51.982522+00:00",
+    "line_count": 75,
+    "needs_review": 0,
+    "share_id": "sena_16"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP2/第17話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP2",
+      "第17話"
+    ],
+    "session": "bsauto_sena_17",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:52.223797+00:00",
+    "line_count": 72,
+    "needs_review": 0,
+    "share_id": "sena_17"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP2/第18話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP2",
+      "第18話"
+    ],
+    "session": "bsauto_sena_18",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:52.471764+00:00",
+    "line_count": 58,
+    "needs_review": 0,
+    "share_id": "sena_18"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP2/第19話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP2",
+      "第19話"
+    ],
+    "session": "bsauto_sena_19",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:52.724894+00:00",
+    "line_count": 49,
+    "needs_review": 0,
+    "share_id": "sena_19"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP2/第20話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP2",
+      "第20話"
+    ],
+    "session": "bsauto_sena_20",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:53.222796+00:00",
+    "line_count": 61,
+    "needs_review": 0,
+    "share_id": "sena_20"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP3/第21話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP3",
+      "第21話"
+    ],
+    "session": "bsauto_sena_21",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:53.466897+00:00",
+    "line_count": 79,
+    "needs_review": 0,
+    "share_id": "sena_21"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP3/第22話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP3",
+      "第22話"
+    ],
+    "session": "bsauto_sena_22",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:53.708400+00:00",
+    "line_count": 88,
+    "needs_review": 0,
+    "share_id": "sena_22"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP3/第23話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP3",
+      "第23話"
+    ],
+    "session": "bsauto_sena_23",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:53.950795+00:00",
+    "line_count": 94,
+    "needs_review": 0,
+    "share_id": "sena_23"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP3/第24話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP3",
+      "第24話"
+    ],
+    "session": "bsauto_sena_24",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:54.199403+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "sena_24"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP3/第25話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP3",
+      "第25話"
+    ],
+    "session": "bsauto_sena_25",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:54.443152+00:00",
+    "line_count": 99,
+    "needs_review": 0,
+    "share_id": "sena_25"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP3/第26話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP3",
+      "第26話"
+    ],
+    "session": "bsauto_sena_26",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:54.692642+00:00",
+    "line_count": 67,
+    "needs_review": 0,
+    "share_id": "sena_26"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP3/第27話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP3",
+      "第27話"
+    ],
+    "session": "bsauto_sena_27",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:54.943005+00:00",
+    "line_count": 126,
+    "needs_review": 0,
+    "share_id": "sena_27"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP4/第28話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP4",
+      "第28話"
+    ],
+    "session": "bsauto_sena_28",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:55.187329+00:00",
+    "line_count": 92,
+    "needs_review": 0,
+    "share_id": "sena_28"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP4/第29話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP4",
+      "第29話"
+    ],
+    "session": "bsauto_sena_29",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:55.429880+00:00",
+    "line_count": 106,
+    "needs_review": 0,
+    "share_id": "sena_29"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP4/第30話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP4",
+      "第30話"
+    ],
+    "session": "bsauto_sena_30",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:55.923684+00:00",
+    "line_count": 97,
+    "needs_review": 0,
+    "share_id": "sena_30"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP4/第31話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP4",
+      "第31話"
+    ],
+    "session": "bsauto_sena_31",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:56.167694+00:00",
+    "line_count": 99,
+    "needs_review": 0,
+    "share_id": "sena_31"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP4/第32話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP4",
+      "第32話"
+    ],
+    "session": "bsauto_sena_32",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:56.422972+00:00",
+    "line_count": 98,
+    "needs_review": 0,
+    "share_id": "sena_32"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP4/第33話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP4",
+      "第33話"
+    ],
+    "session": "bsauto_sena_33",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:56.670893+00:00",
+    "line_count": 79,
+    "needs_review": 0,
+    "share_id": "sena_33"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP4/第34話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP4",
+      "第34話"
+    ],
+    "session": "bsauto_sena_34",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:56.916722+00:00",
+    "line_count": 68,
+    "needs_review": 0,
+    "share_id": "sena_34"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP4/第35話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP4",
+      "第35話"
+    ],
+    "session": "bsauto_sena_35",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:57.159792+00:00",
+    "line_count": 87,
+    "needs_review": 0,
+    "share_id": "sena_35"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP4/第36話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP4",
+      "第36話"
+    ],
+    "session": "bsauto_sena_36",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:57.406514+00:00",
+    "line_count": 58,
+    "needs_review": 0,
+    "share_id": "sena_36"
+  },
+  {
+    "path": "アイドルコミュ/十王星南/親愛度/STEP4/第37話.json",
+    "segments": [
+      "アイドルコミュ",
+      "十王星南",
+      "親愛度",
+      "STEP4",
+      "第37話"
+    ],
+    "session": "bsauto_sena_37",
+    "idol": "sena",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:57.649803+00:00",
+    "line_count": 80,
+    "needs_review": 0,
+    "share_id": "sena_37"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP1/第10.5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP1",
+      "第10.5話"
+    ],
+    "session": "bsauto_rinami_10.5",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:31.991844+00:00",
+    "line_count": 33,
+    "needs_review": 0,
+    "share_id": "rinami_10.5"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP1/第10話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP1",
+      "第10話"
+    ],
+    "session": "bsauto_rinami_10",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:31.747629+00:00",
+    "line_count": 92,
+    "needs_review": 0,
+    "share_id": "rinami_10"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP1/第1話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP1",
+      "第1話"
+    ],
+    "session": "bsauto_rinami_1",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:31.505427+00:00",
+    "line_count": 73,
+    "needs_review": 0,
+    "share_id": "rinami_1"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP1/第2話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP1",
+      "第2話"
+    ],
+    "session": "bsauto_rinami_2",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:34.474303+00:00",
+    "line_count": 84,
+    "needs_review": 0,
+    "share_id": "rinami_2"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP1/第3話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP1",
+      "第3話"
+    ],
+    "session": "bsauto_rinami_3",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:37.201292+00:00",
+    "line_count": 66,
+    "needs_review": 0,
+    "share_id": "rinami_3"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP1/第4話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP1",
+      "第4話"
+    ],
+    "session": "bsauto_rinami_4",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:39.413557+00:00",
+    "line_count": 89,
+    "needs_review": 0,
+    "share_id": "rinami_4"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP1/第5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP1",
+      "第5話"
+    ],
+    "session": "bsauto_rinami_5",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:39.655588+00:00",
+    "line_count": 61,
+    "needs_review": 0,
+    "share_id": "rinami_5"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP1/第6話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP1",
+      "第6話"
+    ],
+    "session": "bsauto_rinami_6",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:39.898120+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "rinami_6"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP1/第7話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP1",
+      "第7話"
+    ],
+    "session": "bsauto_rinami_7",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:40.141822+00:00",
+    "line_count": 81,
+    "needs_review": 0,
+    "share_id": "rinami_7"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP1/第8話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP1",
+      "第8話"
+    ],
+    "session": "bsauto_rinami_8",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:40.393480+00:00",
+    "line_count": 90,
+    "needs_review": 0,
+    "share_id": "rinami_8"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP1/第9話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP1",
+      "第9話"
+    ],
+    "session": "bsauto_rinami_9",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:40.640785+00:00",
+    "line_count": 87,
+    "needs_review": 0,
+    "share_id": "rinami_9"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP2/第11話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP2",
+      "第11話"
+    ],
+    "session": "bsauto_rinami_11",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:32.240511+00:00",
+    "line_count": 48,
+    "needs_review": 0,
+    "share_id": "rinami_11"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP2/第12話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP2",
+      "第12話"
+    ],
+    "session": "bsauto_rinami_12",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:32.495331+00:00",
+    "line_count": 117,
+    "needs_review": 0,
+    "share_id": "rinami_12"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP2/第13話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP2",
+      "第13話"
+    ],
+    "session": "bsauto_rinami_13",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:32.746686+00:00",
+    "line_count": 98,
+    "needs_review": 0,
+    "share_id": "rinami_13"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP2/第14話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP2",
+      "第14話"
+    ],
+    "session": "bsauto_rinami_14",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:32.993417+00:00",
+    "line_count": 52,
+    "needs_review": 0,
+    "share_id": "rinami_14"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP2/第15話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP2",
+      "第15話"
+    ],
+    "session": "bsauto_rinami_15",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:33.235049+00:00",
+    "line_count": 60,
+    "needs_review": 0,
+    "share_id": "rinami_15"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP2/第16話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP2",
+      "第16話"
+    ],
+    "session": "bsauto_rinami_16",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:33.477747+00:00",
+    "line_count": 55,
+    "needs_review": 0,
+    "share_id": "rinami_16"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP2/第17話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP2",
+      "第17話"
+    ],
+    "session": "bsauto_rinami_17",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:33.719354+00:00",
+    "line_count": 43,
+    "needs_review": 0,
+    "share_id": "rinami_17"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP2/第18話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP2",
+      "第18話"
+    ],
+    "session": "bsauto_rinami_18",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:33.982519+00:00",
+    "line_count": 109,
+    "needs_review": 0,
+    "share_id": "rinami_18"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP2/第19話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP2",
+      "第19話"
+    ],
+    "session": "bsauto_rinami_19",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:34.227662+00:00",
+    "line_count": 37,
+    "needs_review": 0,
+    "share_id": "rinami_19"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP2/第20話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP2",
+      "第20話"
+    ],
+    "session": "bsauto_rinami_20",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:34.731615+00:00",
+    "line_count": 85,
+    "needs_review": 0,
+    "share_id": "rinami_20"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP3/第21話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP3",
+      "第21話"
+    ],
+    "session": "bsauto_rinami_21",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:34.973685+00:00",
+    "line_count": 58,
+    "needs_review": 0,
+    "share_id": "rinami_21"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP3/第22話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP3",
+      "第22話"
+    ],
+    "session": "bsauto_rinami_22",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:35.216653+00:00",
+    "line_count": 97,
+    "needs_review": 0,
+    "share_id": "rinami_22"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP3/第23話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP3",
+      "第23話"
+    ],
+    "session": "bsauto_rinami_23",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:35.467286+00:00",
+    "line_count": 92,
+    "needs_review": 0,
+    "share_id": "rinami_23"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP3/第24話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP3",
+      "第24話"
+    ],
+    "session": "bsauto_rinami_24",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:35.715594+00:00",
+    "line_count": 60,
+    "needs_review": 0,
+    "share_id": "rinami_24"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP3/第25話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP3",
+      "第25話"
+    ],
+    "session": "bsauto_rinami_25",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:35.966412+00:00",
+    "line_count": 121,
+    "needs_review": 0,
+    "share_id": "rinami_25"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP3/第26話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP3",
+      "第26話"
+    ],
+    "session": "bsauto_rinami_26",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:36.210966+00:00",
+    "line_count": 102,
+    "needs_review": 0,
+    "share_id": "rinami_26"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP3/第27話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP3",
+      "第27話"
+    ],
+    "session": "bsauto_rinami_27",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:36.461354+00:00",
+    "line_count": 116,
+    "needs_review": 0,
+    "share_id": "rinami_27"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP4/第28話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP4",
+      "第28話"
+    ],
+    "session": "bsauto_rinami_28",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:36.703457+00:00",
+    "line_count": 66,
+    "needs_review": 0,
+    "share_id": "rinami_28"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP4/第29話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP4",
+      "第29話"
+    ],
+    "session": "bsauto_rinami_29",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:36.945611+00:00",
+    "line_count": 73,
+    "needs_review": 0,
+    "share_id": "rinami_29"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP4/第30話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP4",
+      "第30話"
+    ],
+    "session": "bsauto_rinami_30",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:37.446311+00:00",
+    "line_count": 89,
+    "needs_review": 0,
+    "share_id": "rinami_30"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP4/第31話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP4",
+      "第31話"
+    ],
+    "session": "bsauto_rinami_31",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:37.690270+00:00",
+    "line_count": 96,
+    "needs_review": 0,
+    "share_id": "rinami_31"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP4/第32話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP4",
+      "第32話"
+    ],
+    "session": "bsauto_rinami_32",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:37.938728+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "rinami_32"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP4/第33話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP4",
+      "第33話"
+    ],
+    "session": "bsauto_rinami_33",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:38.185021+00:00",
+    "line_count": 105,
+    "needs_review": 0,
+    "share_id": "rinami_33"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP4/第34話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP4",
+      "第34話"
+    ],
+    "session": "bsauto_rinami_34",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:38.427608+00:00",
+    "line_count": 54,
+    "needs_review": 0,
+    "share_id": "rinami_34"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP4/第35話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP4",
+      "第35話"
+    ],
+    "session": "bsauto_rinami_35",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:38.674210+00:00",
+    "line_count": 79,
+    "needs_review": 0,
+    "share_id": "rinami_35"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP4/第36話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP4",
+      "第36話"
+    ],
+    "session": "bsauto_rinami_36",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:38.920387+00:00",
+    "line_count": 55,
+    "needs_review": 0,
+    "share_id": "rinami_36"
+  },
+  {
+    "path": "アイドルコミュ/姫崎莉波/親愛度/STEP4/第37話.json",
+    "segments": [
+      "アイドルコミュ",
+      "姫崎莉波",
+      "親愛度",
+      "STEP4",
+      "第37話"
+    ],
+    "session": "bsauto_rinami_37",
+    "idol": "rinami",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:39.168085+00:00",
+    "line_count": 83,
+    "needs_review": 0,
+    "share_id": "rinami_37"
   },
   {
     "path": "アイドルコミュ/月村手毬/親愛度/STEP1/第10.5話.json",
@@ -60,9 +1930,9 @@
       "第10.5話"
     ],
     "session": "temari_10.5",
-    "exported_at": "2026-12-09T15:23:09.843547+00:00",
+    "exported_at": "2026-12-14T05:54:03.483905+00:00",
     "line_count": 34,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "temari_10.5"
   },
   {
@@ -75,8 +1945,8 @@
       "第10話"
     ],
     "session": "temari_10",
-    "exported_at": "2026-12-09T15:23:09.736850+00:00",
-    "line_count": 83,
+    "exported_at": "2026-12-14T05:54:03.240188+00:00",
+    "line_count": 81,
     "needs_review": 0,
     "share_id": "temari_10"
   },
@@ -90,9 +1960,9 @@
       "第1話"
     ],
     "session": "temari_1",
-    "exported_at": "2026-12-09T18:06:54.278923+00:00",
+    "exported_at": "2026-12-14T05:54:02.995207+00:00",
     "line_count": 40,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "temari_1"
   },
   {
@@ -105,9 +1975,9 @@
       "第2話"
     ],
     "session": "temari_2",
-    "exported_at": "2026-12-09T15:32:44.680804+00:00",
-    "line_count": 62,
-    "needs_review": 2,
+    "exported_at": "2026-12-14T05:54:05.947259+00:00",
+    "line_count": 61,
+    "needs_review": 0,
     "share_id": "temari_2"
   },
   {
@@ -120,8 +1990,8 @@
       "第3話"
     ],
     "session": "temari_3",
-    "exported_at": "2026-12-09T15:23:12.185210+00:00",
-    "line_count": 72,
+    "exported_at": "2026-12-14T05:54:08.669896+00:00",
+    "line_count": 71,
     "needs_review": 0,
     "share_id": "temari_3"
   },
@@ -135,9 +2005,9 @@
       "第4話"
     ],
     "session": "temari_4",
-    "exported_at": "2026-12-09T15:23:13.202925+00:00",
+    "exported_at": "2026-12-14T05:54:10.877201+00:00",
     "line_count": 83,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "temari_4"
   },
   {
@@ -150,9 +2020,9 @@
       "第5話"
     ],
     "session": "temari_5",
-    "exported_at": "2026-12-09T18:06:58.231464+00:00",
+    "exported_at": "2026-12-14T05:54:11.120502+00:00",
     "line_count": 75,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "temari_5"
   },
   {
@@ -165,9 +2035,9 @@
       "第6話"
     ],
     "session": "temari_6",
-    "exported_at": "2026-12-09T15:26:56.464486+00:00",
+    "exported_at": "2026-12-14T05:54:11.373706+00:00",
     "line_count": 83,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "temari_6"
   },
   {
@@ -180,9 +2050,9 @@
       "第7話"
     ],
     "session": "temari_7",
-    "exported_at": "2026-12-09T18:06:58.811148+00:00",
+    "exported_at": "2026-12-14T05:54:11.619758+00:00",
     "line_count": 68,
-    "needs_review": 2,
+    "needs_review": 0,
     "share_id": "temari_7"
   },
   {
@@ -210,9 +2080,9 @@
       "第9話"
     ],
     "session": "temari_9",
-    "exported_at": "2026-12-09T15:32:45.696828+00:00",
+    "exported_at": "2026-12-14T05:54:12.104521+00:00",
     "line_count": 85,
-    "needs_review": 2,
+    "needs_review": 0,
     "share_id": "temari_9"
   },
   {
@@ -255,9 +2125,9 @@
       "第13話"
     ],
     "session": "temari_13",
-    "exported_at": "2026-12-09T18:06:54.835047+00:00",
-    "line_count": 80,
-    "needs_review": 3,
+    "exported_at": "2026-12-14T05:54:04.228272+00:00",
+    "line_count": 79,
+    "needs_review": 0,
     "share_id": "temari_13"
   },
   {
@@ -270,9 +2140,9 @@
       "第14話"
     ],
     "session": "temari_14",
-    "exported_at": "2026-12-09T15:23:10.283411+00:00",
+    "exported_at": "2026-12-14T05:54:04.473419+00:00",
     "line_count": 76,
-    "needs_review": 3,
+    "needs_review": 0,
     "share_id": "temari_14"
   },
   {
@@ -285,9 +2155,9 @@
       "第15話"
     ],
     "session": "temari_15",
-    "exported_at": "2026-12-09T15:23:10.394811+00:00",
-    "line_count": 58,
-    "needs_review": 4,
+    "exported_at": "2026-12-14T05:54:04.721247+00:00",
+    "line_count": 57,
+    "needs_review": 0,
     "share_id": "temari_15"
   },
   {
@@ -300,9 +2170,9 @@
       "第16話"
     ],
     "session": "temari_16",
-    "exported_at": "2026-12-09T18:06:55.405098+00:00",
+    "exported_at": "2026-12-14T05:54:04.969310+00:00",
     "line_count": 75,
-    "needs_review": 4,
+    "needs_review": 0,
     "share_id": "temari_16"
   },
   {
@@ -330,9 +2200,9 @@
       "第18話"
     ],
     "session": "temari_18",
-    "exported_at": "2026-12-09T15:23:10.731075+00:00",
+    "exported_at": "2026-12-14T05:54:05.459297+00:00",
     "line_count": 65,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "temari_18"
   },
   {
@@ -345,9 +2215,9 @@
       "第19話"
     ],
     "session": "temari_19",
-    "exported_at": "2026-12-09T15:23:10.842313+00:00",
+    "exported_at": "2026-12-14T05:54:05.704430+00:00",
     "line_count": 56,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "temari_19"
   },
   {
@@ -360,9 +2230,9 @@
       "第20話"
     ],
     "session": "temari_20",
-    "exported_at": "2026-12-09T18:06:55.976025+00:00",
+    "exported_at": "2026-12-14T05:54:06.189451+00:00",
     "line_count": 64,
-    "needs_review": 2,
+    "needs_review": 0,
     "share_id": "temari_20"
   },
   {
@@ -405,9 +2275,9 @@
       "第23話"
     ],
     "session": "temari_23",
-    "exported_at": "2026-12-09T15:23:11.400324+00:00",
-    "line_count": 113,
-    "needs_review": 1,
+    "exported_at": "2026-12-14T05:54:06.943283+00:00",
+    "line_count": 112,
+    "needs_review": 0,
     "share_id": "temari_23"
   },
   {
@@ -420,9 +2290,9 @@
       "第24話"
     ],
     "session": "temari_24",
-    "exported_at": "2026-12-09T18:06:56.547495+00:00",
+    "exported_at": "2026-12-14T05:54:07.190464+00:00",
     "line_count": 89,
-    "needs_review": 4,
+    "needs_review": 0,
     "share_id": "temari_24"
   },
   {
@@ -450,9 +2320,9 @@
       "第26話"
     ],
     "session": "temari_26",
-    "exported_at": "2026-12-09T15:23:11.733357+00:00",
+    "exported_at": "2026-12-14T05:54:07.679895+00:00",
     "line_count": 95,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "temari_26"
   },
   {
@@ -465,9 +2335,9 @@
       "第27話"
     ],
     "session": "temari_27",
-    "exported_at": "2026-12-09T18:06:57.104988+00:00",
+    "exported_at": "2026-12-14T05:54:07.921566+00:00",
     "line_count": 68,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "temari_27"
   },
   {
@@ -495,8 +2365,8 @@
       "第29話"
     ],
     "session": "temari_29",
-    "exported_at": "2026-12-09T15:23:12.074088+00:00",
-    "line_count": 78,
+    "exported_at": "2026-12-14T05:54:08.415036+00:00",
+    "line_count": 77,
     "needs_review": 0,
     "share_id": "temari_29"
   },
@@ -585,9 +2455,9 @@
       "第35話"
     ],
     "session": "temari_35",
-    "exported_at": "2026-12-09T18:06:57.672339+00:00",
-    "line_count": 90,
-    "needs_review": 2,
+    "exported_at": "2026-12-14T05:54:10.143853+00:00",
+    "line_count": 87,
+    "needs_review": 0,
     "share_id": "temari_35"
   },
   {
@@ -600,9 +2470,9 @@
       "第36話"
     ],
     "session": "temari_36",
-    "exported_at": "2026-12-09T15:23:12.967411+00:00",
-    "line_count": 51,
-    "needs_review": 2,
+    "exported_at": "2026-12-14T05:54:10.386872+00:00",
+    "line_count": 48,
+    "needs_review": 0,
     "share_id": "temari_36"
   },
   {
@@ -615,10 +2485,1285 @@
       "第37話"
     ],
     "session": "temari_37",
-    "exported_at": "2026-12-09T15:23:13.085024+00:00",
+    "exported_at": "2026-12-14T05:54:10.632838+00:00",
     "line_count": 85,
-    "needs_review": 2,
+    "needs_review": 0,
     "share_id": "temari_37"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP1/第10.5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP1",
+      "第10.5話"
+    ],
+    "session": "bsauto_mao_10.5",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:13.516351+00:00",
+    "line_count": 33,
+    "needs_review": 0,
+    "share_id": "mao_10.5"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP1/第10話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP1",
+      "第10話"
+    ],
+    "session": "bsauto_mao_10",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:13.270478+00:00",
+    "line_count": 81,
+    "needs_review": 0,
+    "share_id": "mao_10"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP1/第1話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP1",
+      "第1話"
+    ],
+    "session": "bsauto_mao_1",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:13.019077+00:00",
+    "line_count": 71,
+    "needs_review": 0,
+    "share_id": "mao_1"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP1/第2話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP1",
+      "第2話"
+    ],
+    "session": "bsauto_mao_2",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:15.975076+00:00",
+    "line_count": 92,
+    "needs_review": 0,
+    "share_id": "mao_2"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP1/第3話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP1",
+      "第3話"
+    ],
+    "session": "bsauto_mao_3",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:18.698194+00:00",
+    "line_count": 67,
+    "needs_review": 0,
+    "share_id": "mao_3"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP1/第4話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP1",
+      "第4話"
+    ],
+    "session": "bsauto_mao_4",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:20.893468+00:00",
+    "line_count": 61,
+    "needs_review": 0,
+    "share_id": "mao_4"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP1/第5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP1",
+      "第5話"
+    ],
+    "session": "bsauto_mao_5",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:21.140103+00:00",
+    "line_count": 62,
+    "needs_review": 0,
+    "share_id": "mao_5"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP1/第6話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP1",
+      "第6話"
+    ],
+    "session": "bsauto_mao_6",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:21.385897+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "mao_6"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP1/第7話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP1",
+      "第7話"
+    ],
+    "session": "bsauto_mao_7",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:21.629904+00:00",
+    "line_count": 79,
+    "needs_review": 0,
+    "share_id": "mao_7"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP1/第8話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP1",
+      "第8話"
+    ],
+    "session": "bsauto_mao_8",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:21.876019+00:00",
+    "line_count": 90,
+    "needs_review": 0,
+    "share_id": "mao_8"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP1/第9話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP1",
+      "第9話"
+    ],
+    "session": "bsauto_mao_9",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:22.120167+00:00",
+    "line_count": 67,
+    "needs_review": 0,
+    "share_id": "mao_9"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP2/第11話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP2",
+      "第11話"
+    ],
+    "session": "bsauto_mao_11",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:13.770055+00:00",
+    "line_count": 48,
+    "needs_review": 0,
+    "share_id": "mao_11"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP2/第12話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP2",
+      "第12話"
+    ],
+    "session": "bsauto_mao_12",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:14.017513+00:00",
+    "line_count": 119,
+    "needs_review": 0,
+    "share_id": "mao_12"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP2/第13話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP2",
+      "第13話"
+    ],
+    "session": "bsauto_mao_13",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:14.258971+00:00",
+    "line_count": 97,
+    "needs_review": 0,
+    "share_id": "mao_13"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP2/第14話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP2",
+      "第14話"
+    ],
+    "session": "bsauto_mao_14",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:14.500781+00:00",
+    "line_count": 87,
+    "needs_review": 0,
+    "share_id": "mao_14"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP2/第15話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP2",
+      "第15話"
+    ],
+    "session": "bsauto_mao_15",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:14.754302+00:00",
+    "line_count": 96,
+    "needs_review": 0,
+    "share_id": "mao_15"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP2/第16話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP2",
+      "第16話"
+    ],
+    "session": "bsauto_mao_16",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:15.001318+00:00",
+    "line_count": 43,
+    "needs_review": 0,
+    "share_id": "mao_16"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP2/第17話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP2",
+      "第17話"
+    ],
+    "session": "bsauto_mao_17",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:15.243722+00:00",
+    "line_count": 57,
+    "needs_review": 0,
+    "share_id": "mao_17"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP2/第18話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP2",
+      "第18話"
+    ],
+    "session": "bsauto_mao_18",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:15.485009+00:00",
+    "line_count": 89,
+    "needs_review": 0,
+    "share_id": "mao_18"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP2/第19話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP2",
+      "第19話"
+    ],
+    "session": "bsauto_mao_19",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:15.730318+00:00",
+    "line_count": 62,
+    "needs_review": 0,
+    "share_id": "mao_19"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP2/第20話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP2",
+      "第20話"
+    ],
+    "session": "bsauto_mao_20",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:16.229791+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "mao_20"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP3/第21話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP3",
+      "第21話"
+    ],
+    "session": "bsauto_mao_21",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:16.480193+00:00",
+    "line_count": 100,
+    "needs_review": 0,
+    "share_id": "mao_21"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP3/第22話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP3",
+      "第22話"
+    ],
+    "session": "bsauto_mao_22",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:16.728859+00:00",
+    "line_count": 87,
+    "needs_review": 0,
+    "share_id": "mao_22"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP3/第23話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP3",
+      "第23話"
+    ],
+    "session": "bsauto_mao_23",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:16.980678+00:00",
+    "line_count": 109,
+    "needs_review": 0,
+    "share_id": "mao_23"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP3/第24話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP3",
+      "第24話"
+    ],
+    "session": "bsauto_mao_24",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:17.223165+00:00",
+    "line_count": 71,
+    "needs_review": 0,
+    "share_id": "mao_24"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP3/第25話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP3",
+      "第25話"
+    ],
+    "session": "bsauto_mao_25",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:17.465569+00:00",
+    "line_count": 93,
+    "needs_review": 0,
+    "share_id": "mao_25"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP3/第26話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP3",
+      "第26話"
+    ],
+    "session": "bsauto_mao_26",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:17.707642+00:00",
+    "line_count": 64,
+    "needs_review": 0,
+    "share_id": "mao_26"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP3/第27話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP3",
+      "第27話"
+    ],
+    "session": "bsauto_mao_27",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:17.951707+00:00",
+    "line_count": 114,
+    "needs_review": 0,
+    "share_id": "mao_27"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP4/第28話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP4",
+      "第28話"
+    ],
+    "session": "bsauto_mao_28",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:18.195027+00:00",
+    "line_count": 86,
+    "needs_review": 0,
+    "share_id": "mao_28"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP4/第29話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP4",
+      "第29話"
+    ],
+    "session": "bsauto_mao_29",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:18.449937+00:00",
+    "line_count": 86,
+    "needs_review": 0,
+    "share_id": "mao_29"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP4/第30話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP4",
+      "第30話"
+    ],
+    "session": "bsauto_mao_30",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:18.942525+00:00",
+    "line_count": 83,
+    "needs_review": 0,
+    "share_id": "mao_30"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP4/第31話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP4",
+      "第31話"
+    ],
+    "session": "bsauto_mao_31",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:19.184245+00:00",
+    "line_count": 73,
+    "needs_review": 0,
+    "share_id": "mao_31"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP4/第32話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP4",
+      "第32話"
+    ],
+    "session": "bsauto_mao_32",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:19.427397+00:00",
+    "line_count": 86,
+    "needs_review": 0,
+    "share_id": "mao_32"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP4/第33話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP4",
+      "第33話"
+    ],
+    "session": "bsauto_mao_33",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:19.670561+00:00",
+    "line_count": 90,
+    "needs_review": 0,
+    "share_id": "mao_33"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP4/第34話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP4",
+      "第34話"
+    ],
+    "session": "bsauto_mao_34",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:19.916678+00:00",
+    "line_count": 54,
+    "needs_review": 0,
+    "share_id": "mao_34"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP4/第35話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP4",
+      "第35話"
+    ],
+    "session": "bsauto_mao_35",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:20.166241+00:00",
+    "line_count": 65,
+    "needs_review": 0,
+    "share_id": "mao_35"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP4/第36話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP4",
+      "第36話"
+    ],
+    "session": "bsauto_mao_36",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:20.407751+00:00",
+    "line_count": 51,
+    "needs_review": 0,
+    "share_id": "mao_36"
+  },
+  {
+    "path": "アイドルコミュ/有村麻央/親愛度/STEP4/第37話.json",
+    "segments": [
+      "アイドルコミュ",
+      "有村麻央",
+      "親愛度",
+      "STEP4",
+      "第37話"
+    ],
+    "session": "bsauto_mao_37",
+    "idol": "mao",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:20.649251+00:00",
+    "line_count": 64,
+    "needs_review": 0,
+    "share_id": "mao_37"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP1/第10話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP1",
+      "第10話"
+    ],
+    "session": "bsauto_misuzu_10",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:22.611688+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "misuzu_10"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP1/第1話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP1",
+      "第1話"
+    ],
+    "session": "bsauto_misuzu_1",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:22.363980+00:00",
+    "line_count": 45,
+    "needs_review": 0,
+    "share_id": "misuzu_1"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP1/第2話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP1",
+      "第2話"
+    ],
+    "session": "bsauto_misuzu_2",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:25.084247+00:00",
+    "line_count": 72,
+    "needs_review": 0,
+    "share_id": "misuzu_2"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP1/第3話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP1",
+      "第3話"
+    ],
+    "session": "bsauto_misuzu_3",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:27.812335+00:00",
+    "line_count": 65,
+    "needs_review": 0,
+    "share_id": "misuzu_3"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP1/第4話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP1",
+      "第4話"
+    ],
+    "session": "bsauto_misuzu_4",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:30.025317+00:00",
+    "line_count": 65,
+    "needs_review": 0,
+    "share_id": "misuzu_4"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP1/第5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP1",
+      "第5話"
+    ],
+    "session": "bsauto_misuzu_5",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:30.266691+00:00",
+    "line_count": 66,
+    "needs_review": 0,
+    "share_id": "misuzu_5"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP1/第6話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP1",
+      "第6話"
+    ],
+    "session": "bsauto_misuzu_6",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:30.513747+00:00",
+    "line_count": 65,
+    "needs_review": 0,
+    "share_id": "misuzu_6"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP1/第7話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP1",
+      "第7話"
+    ],
+    "session": "bsauto_misuzu_7",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:30.765786+00:00",
+    "line_count": 69,
+    "needs_review": 0,
+    "share_id": "misuzu_7"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP1/第8話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP1",
+      "第8話"
+    ],
+    "session": "bsauto_misuzu_8",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:31.009162+00:00",
+    "line_count": 72,
+    "needs_review": 0,
+    "share_id": "misuzu_8"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP1/第9話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP1",
+      "第9話"
+    ],
+    "session": "bsauto_misuzu_9",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:31.258690+00:00",
+    "line_count": 77,
+    "needs_review": 0,
+    "share_id": "misuzu_9"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP2/第11話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP2",
+      "第11話"
+    ],
+    "session": "bsauto_misuzu_11",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:22.861431+00:00",
+    "line_count": 60,
+    "needs_review": 0,
+    "share_id": "misuzu_11"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP2/第12話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP2",
+      "第12話"
+    ],
+    "session": "bsauto_misuzu_12",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:23.108791+00:00",
+    "line_count": 65,
+    "needs_review": 0,
+    "share_id": "misuzu_12"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP2/第13話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP2",
+      "第13話"
+    ],
+    "session": "bsauto_misuzu_13",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:23.353057+00:00",
+    "line_count": 49,
+    "needs_review": 0,
+    "share_id": "misuzu_13"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP2/第14話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP2",
+      "第14話"
+    ],
+    "session": "bsauto_misuzu_14",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:23.598621+00:00",
+    "line_count": 58,
+    "needs_review": 0,
+    "share_id": "misuzu_14"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP2/第15話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP2",
+      "第15話"
+    ],
+    "session": "bsauto_misuzu_15",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:23.843160+00:00",
+    "line_count": 59,
+    "needs_review": 0,
+    "share_id": "misuzu_15"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP2/第16話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP2",
+      "第16話"
+    ],
+    "session": "bsauto_misuzu_16",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:24.092164+00:00",
+    "line_count": 81,
+    "needs_review": 0,
+    "share_id": "misuzu_16"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP2/第17話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP2",
+      "第17話"
+    ],
+    "session": "bsauto_misuzu_17",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:24.345714+00:00",
+    "line_count": 82,
+    "needs_review": 0,
+    "share_id": "misuzu_17"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP2/第18話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP2",
+      "第18話"
+    ],
+    "session": "bsauto_misuzu_18",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:24.590484+00:00",
+    "line_count": 44,
+    "needs_review": 0,
+    "share_id": "misuzu_18"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP2/第19話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP2",
+      "第19話"
+    ],
+    "session": "bsauto_misuzu_19",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:24.839737+00:00",
+    "line_count": 55,
+    "needs_review": 0,
+    "share_id": "misuzu_19"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP2/第20話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP2",
+      "第20話"
+    ],
+    "session": "bsauto_misuzu_20",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:25.326697+00:00",
+    "line_count": 84,
+    "needs_review": 0,
+    "share_id": "misuzu_20"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP3/第21話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP3",
+      "第21話"
+    ],
+    "session": "bsauto_misuzu_21",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:25.569439+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "misuzu_21"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP3/第22話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP3",
+      "第22話"
+    ],
+    "session": "bsauto_misuzu_22",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:25.817407+00:00",
+    "line_count": 65,
+    "needs_review": 0,
+    "share_id": "misuzu_22"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP3/第23話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP3",
+      "第23話"
+    ],
+    "session": "bsauto_misuzu_23",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:26.066917+00:00",
+    "line_count": 64,
+    "needs_review": 0,
+    "share_id": "misuzu_23"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP3/第24話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP3",
+      "第24話"
+    ],
+    "session": "bsauto_misuzu_24",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:26.321439+00:00",
+    "line_count": 90,
+    "needs_review": 0,
+    "share_id": "misuzu_24"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP3/第25話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP3",
+      "第25話"
+    ],
+    "session": "bsauto_misuzu_25",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:26.566464+00:00",
+    "line_count": 90,
+    "needs_review": 0,
+    "share_id": "misuzu_25"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP3/第26話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP3",
+      "第26話"
+    ],
+    "session": "bsauto_misuzu_26",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:26.810924+00:00",
+    "line_count": 74,
+    "needs_review": 0,
+    "share_id": "misuzu_26"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP3/第27話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP3",
+      "第27話"
+    ],
+    "session": "bsauto_misuzu_27",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:27.059650+00:00",
+    "line_count": 97,
+    "needs_review": 0,
+    "share_id": "misuzu_27"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP4/第28話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP4",
+      "第28話"
+    ],
+    "session": "bsauto_misuzu_28",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:27.306913+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "misuzu_28"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP4/第29話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP4",
+      "第29話"
+    ],
+    "session": "bsauto_misuzu_29",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:27.564551+00:00",
+    "line_count": 95,
+    "needs_review": 0,
+    "share_id": "misuzu_29"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP4/第30話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP4",
+      "第30話"
+    ],
+    "session": "bsauto_misuzu_30",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:28.058058+00:00",
+    "line_count": 73,
+    "needs_review": 0,
+    "share_id": "misuzu_30"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP4/第31話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP4",
+      "第31話"
+    ],
+    "session": "bsauto_misuzu_31",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:28.300290+00:00",
+    "line_count": 102,
+    "needs_review": 0,
+    "share_id": "misuzu_31"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP4/第32話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP4",
+      "第32話"
+    ],
+    "session": "bsauto_misuzu_32",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:28.544044+00:00",
+    "line_count": 61,
+    "needs_review": 0,
+    "share_id": "misuzu_32"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP4/第33話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP4",
+      "第33話"
+    ],
+    "session": "bsauto_misuzu_33",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:28.786073+00:00",
+    "line_count": 69,
+    "needs_review": 0,
+    "share_id": "misuzu_33"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP4/第34話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP4",
+      "第34話"
+    ],
+    "session": "bsauto_misuzu_34",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:29.038969+00:00",
+    "line_count": 71,
+    "needs_review": 0,
+    "share_id": "misuzu_34"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP4/第35話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP4",
+      "第35話"
+    ],
+    "session": "bsauto_misuzu_35",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:29.290477+00:00",
+    "line_count": 49,
+    "needs_review": 0,
+    "share_id": "misuzu_35"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP4/第36話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP4",
+      "第36話"
+    ],
+    "session": "bsauto_misuzu_36",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:29.536075+00:00",
+    "line_count": 108,
+    "needs_review": 0,
+    "share_id": "misuzu_36"
+  },
+  {
+    "path": "アイドルコミュ/秦谷美鈴/親愛度/STEP4/第37話.json",
+    "segments": [
+      "アイドルコミュ",
+      "秦谷美鈴",
+      "親愛度",
+      "STEP4",
+      "第37話"
+    ],
+    "session": "bsauto_misuzu_37",
+    "idol": "misuzu",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:29.781265+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "misuzu_37"
   },
   {
     "path": "アイドルコミュ/篠澤広/Pアイドル/[みちなるひろがる]篠澤広/1話.json",
@@ -630,9 +3775,9 @@
       "1話"
     ],
     "session": "hiro_michinaru_1",
-    "exported_at": "2026-12-09T15:23:08.427361+00:00",
+    "exported_at": "2026-12-14T05:54:00.301044+00:00",
     "line_count": 43,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "hiro_michinaru_1"
   },
   {
@@ -660,9 +3805,9 @@
       "3話"
     ],
     "session": "hiro_michinaru_3",
-    "exported_at": "2026-12-09T15:23:08.644062+00:00",
+    "exported_at": "2026-12-14T05:54:00.799622+00:00",
     "line_count": 35,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "hiro_michinaru_3"
   },
   {
@@ -780,9 +3925,9 @@
       "2話"
     ],
     "session": "hiro_sunfaded_2",
-    "exported_at": "2026-12-09T15:23:09.189112+00:00",
+    "exported_at": "2026-12-14T05:54:02.015857+00:00",
     "line_count": 41,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "hiro_sunfaded_2"
   },
   {
@@ -795,9 +3940,9 @@
       "3話"
     ],
     "session": "hiro_sunfaded_3",
-    "exported_at": "2026-12-09T15:23:09.299116+00:00",
+    "exported_at": "2026-12-14T05:54:02.262657+00:00",
     "line_count": 48,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "hiro_sunfaded_3"
   },
   {
@@ -810,9 +3955,9 @@
       "1話"
     ],
     "session": "hiro_happymille_1",
-    "exported_at": "2026-12-09T15:23:07.880542+00:00",
+    "exported_at": "2026-12-14T05:53:58.830696+00:00",
     "line_count": 36,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "hiro_happymille_1"
   },
   {
@@ -855,9 +4000,9 @@
       "1話"
     ],
     "session": "hiro_miracle_1",
-    "exported_at": "2026-12-09T15:23:08.754916+00:00",
+    "exported_at": "2026-12-14T05:54:01.047220+00:00",
     "line_count": 41,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "hiro_miracle_1"
   },
   {
@@ -885,9 +4030,9 @@
       "3話"
     ],
     "session": "hiro_miracle_3",
-    "exported_at": "2026-12-09T15:23:08.973304+00:00",
+    "exported_at": "2026-12-14T05:54:01.535822+00:00",
     "line_count": 36,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "hiro_miracle_3"
   },
   {
@@ -1035,9 +4180,9 @@
       "第10.5話"
     ],
     "session": "hiro_10.5",
-    "exported_at": "2026-12-09T17:36:32.311352+00:00",
+    "exported_at": "2026-12-14T05:53:50.501047+00:00",
     "line_count": 32,
-    "needs_review": 2,
+    "needs_review": 0,
     "share_id": "hiro_10.5"
   },
   {
@@ -1050,9 +4195,9 @@
       "第10話"
     ],
     "session": "hiro_10",
-    "exported_at": "2026-12-09T18:06:50.884081+00:00",
+    "exported_at": "2026-12-14T05:53:50.258423+00:00",
     "line_count": 82,
-    "needs_review": 11,
+    "needs_review": 0,
     "share_id": "hiro_10"
   },
   {
@@ -1066,9 +4211,9 @@
     ],
     "session": "hiro_01",
     "title": "篠澤広 第1話",
-    "exported_at": "2026-12-09T17:36:27.554538+00:00",
-    "line_count": 81,
-    "needs_review": 6,
+    "exported_at": "2026-12-14T05:53:48.036397+00:00",
+    "line_count": 79,
+    "needs_review": 0,
     "share_id": "hiro_01"
   },
   {
@@ -1081,8 +4226,8 @@
       "第2話"
     ],
     "session": "hiro_02",
-    "exported_at": "2026-12-09T17:36:28.167383+00:00",
-    "line_count": 67,
+    "exported_at": "2026-12-14T05:53:48.281982+00:00",
+    "line_count": 66,
     "needs_review": 0,
     "share_id": "hiro_02"
   },
@@ -1096,9 +4241,9 @@
       "第3話"
     ],
     "session": "hiro_03",
-    "exported_at": "2026-12-09T18:06:50.178254+00:00",
+    "exported_at": "2026-12-14T05:53:48.526355+00:00",
     "line_count": 86,
-    "needs_review": 18,
+    "needs_review": 0,
     "share_id": "hiro_03"
   },
   {
@@ -1111,9 +4256,9 @@
       "第4話"
     ],
     "session": "hiro_04",
-    "exported_at": "2026-12-09T17:36:29.348851+00:00",
+    "exported_at": "2026-12-14T05:53:48.770063+00:00",
     "line_count": 59,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "hiro_04"
   },
   {
@@ -1126,9 +4271,9 @@
       "第5話"
     ],
     "session": "hiro_05",
-    "exported_at": "2026-12-09T17:36:29.939738+00:00",
-    "line_count": 88,
-    "needs_review": 1,
+    "exported_at": "2026-12-14T05:53:49.015984+00:00",
+    "line_count": 87,
+    "needs_review": 0,
     "share_id": "hiro_05"
   },
   {
@@ -1141,8 +4286,8 @@
       "第6話"
     ],
     "session": "hiro_06",
-    "exported_at": "2026-06-15T14:06:32.496468+00:00",
-    "line_count": 82,
+    "exported_at": "2026-12-14T05:53:49.260408+00:00",
+    "line_count": 88,
     "needs_review": 0,
     "share_id": "hiro_06"
   },
@@ -1156,9 +4301,9 @@
       "第7話"
     ],
     "session": "hiro_07",
-    "exported_at": "2026-12-09T17:37:07.668841+00:00",
+    "exported_at": "2026-12-14T05:53:49.513804+00:00",
     "line_count": 68,
-    "needs_review": 4,
+    "needs_review": 0,
     "share_id": "hiro_07"
   },
   {
@@ -1171,9 +4316,9 @@
       "第8話"
     ],
     "session": "hiro_08",
-    "exported_at": "2026-12-09T17:36:31.120317+00:00",
+    "exported_at": "2026-12-14T05:53:49.766603+00:00",
     "line_count": 82,
-    "needs_review": 4,
+    "needs_review": 0,
     "share_id": "hiro_08"
   },
   {
@@ -1231,9 +4376,9 @@
       "第13話"
     ],
     "session": "hiro_13",
-    "exported_at": "2026-12-09T15:22:48.482960+00:00",
+    "exported_at": "2026-12-14T05:53:51.244386+00:00",
     "line_count": 70,
-    "needs_review": 2,
+    "needs_review": 0,
     "share_id": "hiro_13"
   },
   {
@@ -1246,9 +4391,9 @@
       "第14話"
     ],
     "session": "hiro_14",
-    "exported_at": "2026-12-09T18:06:51.443365+00:00",
-    "line_count": 49,
-    "needs_review": 2,
+    "exported_at": "2026-12-14T05:53:51.488673+00:00",
+    "line_count": 48,
+    "needs_review": 0,
     "share_id": "hiro_14"
   },
   {
@@ -1276,9 +4421,9 @@
       "第16話"
     ],
     "session": "hiro_16",
-    "exported_at": "2026-12-09T15:22:48.809180+00:00",
+    "exported_at": "2026-12-14T05:53:51.975961+00:00",
     "line_count": 32,
-    "needs_review": 6,
+    "needs_review": 0,
     "share_id": "hiro_16"
   },
   {
@@ -1291,9 +4436,9 @@
       "第17話"
     ],
     "session": "hiro_17",
-    "exported_at": "2026-12-09T15:22:48.924768+00:00",
+    "exported_at": "2026-12-14T05:53:52.218505+00:00",
     "line_count": 72,
-    "needs_review": 7,
+    "needs_review": 0,
     "share_id": "hiro_17"
   },
   {
@@ -1306,9 +4451,9 @@
       "第18話"
     ],
     "session": "hiro_18",
-    "exported_at": "2026-12-09T15:22:49.035658+00:00",
+    "exported_at": "2026-12-14T05:53:52.463595+00:00",
     "line_count": 19,
-    "needs_review": 2,
+    "needs_review": 0,
     "share_id": "hiro_18"
   },
   {
@@ -1321,9 +4466,9 @@
       "第19話"
     ],
     "session": "hiro_19",
-    "exported_at": "2026-12-09T18:06:52.014058+00:00",
+    "exported_at": "2026-12-14T05:53:52.711512+00:00",
     "line_count": 43,
-    "needs_review": 4,
+    "needs_review": 0,
     "share_id": "hiro_19"
   },
   {
@@ -1351,9 +4496,9 @@
       "第21話"
     ],
     "session": "hiro_21",
-    "exported_at": "2026-12-09T15:22:49.364404+00:00",
+    "exported_at": "2026-12-14T05:53:53.203845+00:00",
     "line_count": 73,
-    "needs_review": 7,
+    "needs_review": 0,
     "share_id": "hiro_21"
   },
   {
@@ -1366,9 +4511,9 @@
       "第22話"
     ],
     "session": "hiro_22",
-    "exported_at": "2026-12-09T18:06:52.578619+00:00",
+    "exported_at": "2026-12-14T05:53:53.447868+00:00",
     "line_count": 80,
-    "needs_review": 13,
+    "needs_review": 0,
     "share_id": "hiro_22"
   },
   {
@@ -1381,9 +4526,9 @@
       "第23話"
     ],
     "session": "hiro_23",
-    "exported_at": "2026-12-09T15:22:49.586230+00:00",
+    "exported_at": "2026-12-14T05:53:53.690714+00:00",
     "line_count": 84,
-    "needs_review": 5,
+    "needs_review": 0,
     "share_id": "hiro_23"
   },
   {
@@ -1396,9 +4541,9 @@
       "第24話"
     ],
     "session": "hiro_24",
-    "exported_at": "2026-12-09T15:22:49.694361+00:00",
+    "exported_at": "2026-12-14T05:53:53.933623+00:00",
     "line_count": 82,
-    "needs_review": 5,
+    "needs_review": 0,
     "share_id": "hiro_24"
   },
   {
@@ -1411,9 +4556,9 @@
       "第25話"
     ],
     "session": "hiro_25",
-    "exported_at": "2026-12-09T18:06:53.152689+00:00",
-    "line_count": 92,
-    "needs_review": 4,
+    "exported_at": "2026-12-14T05:53:54.177021+00:00",
+    "line_count": 90,
+    "needs_review": 0,
     "share_id": "hiro_25"
   },
   {
@@ -1426,9 +4571,9 @@
       "第26話"
     ],
     "session": "hiro_26",
-    "exported_at": "2026-12-09T15:22:49.916815+00:00",
+    "exported_at": "2026-12-14T05:53:54.431440+00:00",
     "line_count": 83,
-    "needs_review": 3,
+    "needs_review": 0,
     "share_id": "hiro_26"
   },
   {
@@ -1441,9 +4586,9 @@
       "第27話"
     ],
     "session": "hiro_27",
-    "exported_at": "2026-12-09T15:22:50.030528+00:00",
-    "line_count": 69,
-    "needs_review": 9,
+    "exported_at": "2026-12-14T05:53:54.683914+00:00",
+    "line_count": 71,
+    "needs_review": 0,
     "share_id": "hiro_27"
   },
   {
@@ -1456,9 +4601,9 @@
       "第28話"
     ],
     "session": "hiro_28",
-    "exported_at": "2026-12-09T15:22:50.139154+00:00",
+    "exported_at": "2026-12-14T05:53:54.929545+00:00",
     "line_count": 61,
-    "needs_review": 2,
+    "needs_review": 0,
     "share_id": "hiro_28"
   },
   {
@@ -1471,9 +4616,9 @@
       "第29話"
     ],
     "session": "hiro_29",
-    "exported_at": "2026-12-09T15:23:06.234926+00:00",
-    "line_count": 87,
-    "needs_review": 11,
+    "exported_at": "2026-12-14T05:53:55.172390+00:00",
+    "line_count": 86,
+    "needs_review": 0,
     "share_id": "hiro_29"
   },
   {
@@ -1486,9 +4631,9 @@
       "第30話"
     ],
     "session": "hiro_30",
-    "exported_at": "2026-12-09T15:23:06.344046+00:00",
-    "line_count": 90,
-    "needs_review": 13,
+    "exported_at": "2026-12-14T05:53:55.413451+00:00",
+    "line_count": 85,
+    "needs_review": 0,
     "share_id": "hiro_30"
   },
   {
@@ -1501,9 +4646,9 @@
       "第31話"
     ],
     "session": "hiro_31",
-    "exported_at": "2026-12-09T15:23:06.455618+00:00",
+    "exported_at": "2026-12-14T05:53:55.656509+00:00",
     "line_count": 84,
-    "needs_review": 3,
+    "needs_review": 0,
     "share_id": "hiro_31"
   },
   {
@@ -1516,9 +4661,9 @@
       "第32話"
     ],
     "session": "hiro_32",
-    "exported_at": "2026-12-09T15:23:06.565481+00:00",
+    "exported_at": "2026-12-14T05:53:55.902417+00:00",
     "line_count": 75,
-    "needs_review": 6,
+    "needs_review": 0,
     "share_id": "hiro_32"
   },
   {
@@ -1531,9 +4676,9 @@
       "第33話"
     ],
     "session": "hiro_33",
-    "exported_at": "2026-12-09T15:23:06.674673+00:00",
-    "line_count": 56,
-    "needs_review": 9,
+    "exported_at": "2026-12-14T05:53:56.148206+00:00",
+    "line_count": 53,
+    "needs_review": 0,
     "share_id": "hiro_33"
   },
   {
@@ -1546,9 +4691,9 @@
       "第34話"
     ],
     "session": "hiro_34",
-    "exported_at": "2026-12-09T15:23:06.784117+00:00",
-    "line_count": 88,
-    "needs_review": 10,
+    "exported_at": "2026-12-14T05:53:56.389881+00:00",
+    "line_count": 86,
+    "needs_review": 0,
     "share_id": "hiro_34"
   },
   {
@@ -1561,9 +4706,9 @@
       "第35話"
     ],
     "session": "hiro_35",
-    "exported_at": "2026-12-09T15:23:06.897621+00:00",
+    "exported_at": "2026-12-14T05:53:56.635107+00:00",
     "line_count": 90,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "hiro_35"
   },
   {
@@ -1576,9 +4721,9 @@
       "第36話"
     ],
     "session": "hiro_36",
-    "exported_at": "2026-12-09T18:06:53.713343+00:00",
+    "exported_at": "2026-12-14T05:53:56.876663+00:00",
     "line_count": 66,
-    "needs_review": 16,
+    "needs_review": 0,
     "share_id": "hiro_36"
   },
   {
@@ -1591,10 +4736,3733 @@
       "第37話"
     ],
     "session": "hiro_37",
-    "exported_at": "2026-12-09T15:23:07.122494+00:00",
+    "exported_at": "2026-12-14T05:53:57.119924+00:00",
     "line_count": 72,
-    "needs_review": 4,
+    "needs_review": 0,
     "share_id": "hiro_37"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP1/第10.5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP1",
+      "第10.5話"
+    ],
+    "session": "bsauto_sumika_10.5",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:59.859569+00:00",
+    "line_count": 32,
+    "needs_review": 0,
+    "share_id": "sumika_10.5"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP1/第10話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP1",
+      "第10話"
+    ],
+    "session": "bsauto_sumika_10",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:59.615530+00:00",
+    "line_count": 65,
+    "needs_review": 0,
+    "share_id": "sumika_10"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP1/第1話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP1",
+      "第1話"
+    ],
+    "session": "bsauto_sumika_1",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:59.363858+00:00",
+    "line_count": 61,
+    "needs_review": 0,
+    "share_id": "sumika_1"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP1/第2話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP1",
+      "第2話"
+    ],
+    "session": "bsauto_sumika_2",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:02.316197+00:00",
+    "line_count": 82,
+    "needs_review": 0,
+    "share_id": "sumika_2"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP1/第3話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP1",
+      "第3話"
+    ],
+    "session": "bsauto_sumika_3",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:05.025916+00:00",
+    "line_count": 81,
+    "needs_review": 0,
+    "share_id": "sumika_3"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP1/第4話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP1",
+      "第4話"
+    ],
+    "session": "bsauto_sumika_4",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:07.251251+00:00",
+    "line_count": 83,
+    "needs_review": 0,
+    "share_id": "sumika_4"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP1/第5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP1",
+      "第5話"
+    ],
+    "session": "bsauto_sumika_5",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:07.493716+00:00",
+    "line_count": 58,
+    "needs_review": 0,
+    "share_id": "sumika_5"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP1/第6話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP1",
+      "第6話"
+    ],
+    "session": "bsauto_sumika_6",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:07.738857+00:00",
+    "line_count": 87,
+    "needs_review": 0,
+    "share_id": "sumika_6"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP1/第7話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP1",
+      "第7話"
+    ],
+    "session": "bsauto_sumika_7",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:07.989399+00:00",
+    "line_count": 84,
+    "needs_review": 0,
+    "share_id": "sumika_7"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP1/第8話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP1",
+      "第8話"
+    ],
+    "session": "bsauto_sumika_8",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:08.239768+00:00",
+    "line_count": 93,
+    "needs_review": 0,
+    "share_id": "sumika_8"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP1/第9話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP1",
+      "第9話"
+    ],
+    "session": "bsauto_sumika_9",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:08.488004+00:00",
+    "line_count": 68,
+    "needs_review": 0,
+    "share_id": "sumika_9"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP2/第11話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP2",
+      "第11話"
+    ],
+    "session": "bsauto_sumika_11",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:00.101932+00:00",
+    "line_count": 64,
+    "needs_review": 0,
+    "share_id": "sumika_11"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP2/第12話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP2",
+      "第12話"
+    ],
+    "session": "bsauto_sumika_12",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:00.347213+00:00",
+    "line_count": 91,
+    "needs_review": 0,
+    "share_id": "sumika_12"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP2/第13話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP2",
+      "第13話"
+    ],
+    "session": "bsauto_sumika_13",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:00.598440+00:00",
+    "line_count": 116,
+    "needs_review": 0,
+    "share_id": "sumika_13"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP2/第14話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP2",
+      "第14話"
+    ],
+    "session": "bsauto_sumika_14",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:00.846892+00:00",
+    "line_count": 126,
+    "needs_review": 0,
+    "share_id": "sumika_14"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP2/第15話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP2",
+      "第15話"
+    ],
+    "session": "bsauto_sumika_15",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:01.090030+00:00",
+    "line_count": 27,
+    "needs_review": 0,
+    "share_id": "sumika_15"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP2/第16話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP2",
+      "第16話"
+    ],
+    "session": "bsauto_sumika_16",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:01.332866+00:00",
+    "line_count": 45,
+    "needs_review": 0,
+    "share_id": "sumika_16"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP2/第17話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP2",
+      "第17話"
+    ],
+    "session": "bsauto_sumika_17",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:01.584588+00:00",
+    "line_count": 34,
+    "needs_review": 0,
+    "share_id": "sumika_17"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP2/第18話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP2",
+      "第18話"
+    ],
+    "session": "bsauto_sumika_18",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:01.829296+00:00",
+    "line_count": 32,
+    "needs_review": 0,
+    "share_id": "sumika_18"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP2/第19話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP2",
+      "第19話"
+    ],
+    "session": "bsauto_sumika_19",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:02.072509+00:00",
+    "line_count": 45,
+    "needs_review": 0,
+    "share_id": "sumika_19"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP2/第20話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP2",
+      "第20話"
+    ],
+    "session": "bsauto_sumika_20",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:02.559651+00:00",
+    "line_count": 32,
+    "needs_review": 0,
+    "share_id": "sumika_20"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP3/第21話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP3",
+      "第21話"
+    ],
+    "session": "bsauto_sumika_21",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:02.810660+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "sumika_21"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP3/第22話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP3",
+      "第22話"
+    ],
+    "session": "bsauto_sumika_22",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:03.055671+00:00",
+    "line_count": 75,
+    "needs_review": 0,
+    "share_id": "sumika_22"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP3/第23話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP3",
+      "第23話"
+    ],
+    "session": "bsauto_sumika_23",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:03.305395+00:00",
+    "line_count": 71,
+    "needs_review": 0,
+    "share_id": "sumika_23"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP3/第24話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP3",
+      "第24話"
+    ],
+    "session": "bsauto_sumika_24",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:03.547009+00:00",
+    "line_count": 49,
+    "needs_review": 0,
+    "share_id": "sumika_24"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP3/第25話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP3",
+      "第25話"
+    ],
+    "session": "bsauto_sumika_25",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:03.789725+00:00",
+    "line_count": 92,
+    "needs_review": 0,
+    "share_id": "sumika_25"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP3/第26話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP3",
+      "第26話"
+    ],
+    "session": "bsauto_sumika_26",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:04.032845+00:00",
+    "line_count": 67,
+    "needs_review": 0,
+    "share_id": "sumika_26"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP3/第27話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP3",
+      "第27話"
+    ],
+    "session": "bsauto_sumika_27",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:04.286112+00:00",
+    "line_count": 64,
+    "needs_review": 0,
+    "share_id": "sumika_27"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP4/第28話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP4",
+      "第28話"
+    ],
+    "session": "bsauto_sumika_28",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:04.535720+00:00",
+    "line_count": 107,
+    "needs_review": 0,
+    "share_id": "sumika_28"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP4/第29話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP4",
+      "第29話"
+    ],
+    "session": "bsauto_sumika_29",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:04.780953+00:00",
+    "line_count": 62,
+    "needs_review": 0,
+    "share_id": "sumika_29"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP4/第30話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP4",
+      "第30話"
+    ],
+    "session": "bsauto_sumika_30",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:05.268728+00:00",
+    "line_count": 101,
+    "needs_review": 0,
+    "share_id": "sumika_30"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP4/第31話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP4",
+      "第31話"
+    ],
+    "session": "bsauto_sumika_31",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:05.511902+00:00",
+    "line_count": 116,
+    "needs_review": 0,
+    "share_id": "sumika_31"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP4/第32話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP4",
+      "第32話"
+    ],
+    "session": "bsauto_sumika_32",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:05.758255+00:00",
+    "line_count": 125,
+    "needs_review": 0,
+    "share_id": "sumika_32"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP4/第33話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP4",
+      "第33話"
+    ],
+    "session": "bsauto_sumika_33",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:06.007813+00:00",
+    "line_count": 83,
+    "needs_review": 0,
+    "share_id": "sumika_33"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP4/第34話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP4",
+      "第34話"
+    ],
+    "session": "bsauto_sumika_34",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:06.255514+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "sumika_34"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP4/第35話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP4",
+      "第35話"
+    ],
+    "session": "bsauto_sumika_35",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:06.511188+00:00",
+    "line_count": 47,
+    "needs_review": 0,
+    "share_id": "sumika_35"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP4/第36話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP4",
+      "第36話"
+    ],
+    "session": "bsauto_sumika_36",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:06.763031+00:00",
+    "line_count": 80,
+    "needs_review": 0,
+    "share_id": "sumika_36"
+  },
+  {
+    "path": "アイドルコミュ/紫雲清夏/親愛度/STEP4/第37話.json",
+    "segments": [
+      "アイドルコミュ",
+      "紫雲清夏",
+      "親愛度",
+      "STEP4",
+      "第37話"
+    ],
+    "session": "bsauto_sumika_37",
+    "idol": "sumika",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:07.008459+00:00",
+    "line_count": 92,
+    "needs_review": 0,
+    "share_id": "sumika_37"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP1/第10.5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP1",
+      "第10.5話"
+    ],
+    "session": "bsauto_ume_10.5",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:16.365584+00:00",
+    "line_count": 32,
+    "needs_review": 0,
+    "share_id": "ume_10.5"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP1/第10話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP1",
+      "第10話"
+    ],
+    "session": "bsauto_ume_10",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:16.121936+00:00",
+    "line_count": 83,
+    "needs_review": 0,
+    "share_id": "ume_10"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP1/第1話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP1",
+      "第1話"
+    ],
+    "session": "bsauto_ume_1",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:15.878298+00:00",
+    "line_count": 71,
+    "needs_review": 0,
+    "share_id": "ume_1"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP1/第2話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP1",
+      "第2話"
+    ],
+    "session": "bsauto_ume_2",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:18.827553+00:00",
+    "line_count": 79,
+    "needs_review": 0,
+    "share_id": "ume_2"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP1/第3話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP1",
+      "第3話"
+    ],
+    "session": "bsauto_ume_3",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:21.537709+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "ume_3"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP1/第4話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP1",
+      "第4話"
+    ],
+    "session": "bsauto_ume_4",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:23.775158+00:00",
+    "line_count": 82,
+    "needs_review": 0,
+    "share_id": "ume_4"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP1/第5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP1",
+      "第5話"
+    ],
+    "session": "bsauto_ume_5",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:24.019362+00:00",
+    "line_count": 86,
+    "needs_review": 0,
+    "share_id": "ume_5"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP1/第6話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP1",
+      "第6話"
+    ],
+    "session": "bsauto_ume_6",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:24.271527+00:00",
+    "line_count": 85,
+    "needs_review": 0,
+    "share_id": "ume_6"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP1/第7話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP1",
+      "第7話"
+    ],
+    "session": "bsauto_ume_7",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:24.517903+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "ume_7"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP1/第8話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP1",
+      "第8話"
+    ],
+    "session": "bsauto_ume_8",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:24.767696+00:00",
+    "line_count": 84,
+    "needs_review": 0,
+    "share_id": "ume_8"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP1/第9話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP1",
+      "第9話"
+    ],
+    "session": "bsauto_ume_9",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:25.011670+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "ume_9"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP2/第11話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP2",
+      "第11話"
+    ],
+    "session": "bsauto_ume_11",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:16.616077+00:00",
+    "line_count": 47,
+    "needs_review": 0,
+    "share_id": "ume_11"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP2/第12話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP2",
+      "第12話"
+    ],
+    "session": "bsauto_ume_12",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:16.863250+00:00",
+    "line_count": 81,
+    "needs_review": 0,
+    "share_id": "ume_12"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP2/第13話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP2",
+      "第13話"
+    ],
+    "session": "bsauto_ume_13",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:17.105406+00:00",
+    "line_count": 77,
+    "needs_review": 0,
+    "share_id": "ume_13"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP2/第14話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP2",
+      "第14話"
+    ],
+    "session": "bsauto_ume_14",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:17.351420+00:00",
+    "line_count": 51,
+    "needs_review": 0,
+    "share_id": "ume_14"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP2/第15話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP2",
+      "第15話"
+    ],
+    "session": "bsauto_ume_15",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:17.598982+00:00",
+    "line_count": 64,
+    "needs_review": 0,
+    "share_id": "ume_15"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP2/第16話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP2",
+      "第16話"
+    ],
+    "session": "bsauto_ume_16",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:17.847701+00:00",
+    "line_count": 56,
+    "needs_review": 0,
+    "share_id": "ume_16"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP2/第17話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP2",
+      "第17話"
+    ],
+    "session": "bsauto_ume_17",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:18.099382+00:00",
+    "line_count": 60,
+    "needs_review": 0,
+    "share_id": "ume_17"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP2/第18話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP2",
+      "第18話"
+    ],
+    "session": "bsauto_ume_18",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:18.343543+00:00",
+    "line_count": 19,
+    "needs_review": 0,
+    "share_id": "ume_18"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP2/第19話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP2",
+      "第19話"
+    ],
+    "session": "bsauto_ume_19",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:18.585717+00:00",
+    "line_count": 64,
+    "needs_review": 0,
+    "share_id": "ume_19"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP2/第20話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP2",
+      "第20話"
+    ],
+    "session": "bsauto_ume_20",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:19.078208+00:00",
+    "line_count": 71,
+    "needs_review": 0,
+    "share_id": "ume_20"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP3/第21話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP3",
+      "第21話"
+    ],
+    "session": "bsauto_ume_21",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:19.324613+00:00",
+    "line_count": 85,
+    "needs_review": 0,
+    "share_id": "ume_21"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP3/第22話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP3",
+      "第22話"
+    ],
+    "session": "bsauto_ume_22",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:19.574136+00:00",
+    "line_count": 69,
+    "needs_review": 0,
+    "share_id": "ume_22"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP3/第23話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP3",
+      "第23話"
+    ],
+    "session": "bsauto_ume_23",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:19.818387+00:00",
+    "line_count": 80,
+    "needs_review": 0,
+    "share_id": "ume_23"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP3/第24話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP3",
+      "第24話"
+    ],
+    "session": "bsauto_ume_24",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:20.064398+00:00",
+    "line_count": 102,
+    "needs_review": 0,
+    "share_id": "ume_24"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP3/第25話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP3",
+      "第25話"
+    ],
+    "session": "bsauto_ume_25",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:20.306596+00:00",
+    "line_count": 86,
+    "needs_review": 0,
+    "share_id": "ume_25"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP3/第26話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP3",
+      "第26話"
+    ],
+    "session": "bsauto_ume_26",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:20.548286+00:00",
+    "line_count": 100,
+    "needs_review": 0,
+    "share_id": "ume_26"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP3/第27話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP3",
+      "第27話"
+    ],
+    "session": "bsauto_ume_27",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:20.791588+00:00",
+    "line_count": 106,
+    "needs_review": 0,
+    "share_id": "ume_27"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP4/第28話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP4",
+      "第28話"
+    ],
+    "session": "bsauto_ume_28",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:21.039880+00:00",
+    "line_count": 71,
+    "needs_review": 0,
+    "share_id": "ume_28"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP4/第29話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP4",
+      "第29話"
+    ],
+    "session": "bsauto_ume_29",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:21.296291+00:00",
+    "line_count": 68,
+    "needs_review": 0,
+    "share_id": "ume_29"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP4/第30話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP4",
+      "第30話"
+    ],
+    "session": "bsauto_ume_30",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:21.786213+00:00",
+    "line_count": 91,
+    "needs_review": 0,
+    "share_id": "ume_30"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP4/第31話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP4",
+      "第31話"
+    ],
+    "session": "bsauto_ume_31",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:22.027414+00:00",
+    "line_count": 60,
+    "needs_review": 0,
+    "share_id": "ume_31"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP4/第32話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP4",
+      "第32話"
+    ],
+    "session": "bsauto_ume_32",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:22.281255+00:00",
+    "line_count": 75,
+    "needs_review": 0,
+    "share_id": "ume_32"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP4/第33話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP4",
+      "第33話"
+    ],
+    "session": "bsauto_ume_33",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:22.542238+00:00",
+    "line_count": 80,
+    "needs_review": 0,
+    "share_id": "ume_33"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP4/第34話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP4",
+      "第34話"
+    ],
+    "session": "bsauto_ume_34",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:22.797606+00:00",
+    "line_count": 71,
+    "needs_review": 0,
+    "share_id": "ume_34"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP4/第35話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP4",
+      "第35話"
+    ],
+    "session": "bsauto_ume_35",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:23.048600+00:00",
+    "line_count": 74,
+    "needs_review": 0,
+    "share_id": "ume_35"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP4/第36話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP4",
+      "第36話"
+    ],
+    "session": "bsauto_ume_36",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:23.291956+00:00",
+    "line_count": 59,
+    "needs_review": 0,
+    "share_id": "ume_36"
+  },
+  {
+    "path": "アイドルコミュ/花海佑芽/親愛度/STEP4/第37話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海佑芽",
+      "親愛度",
+      "STEP4",
+      "第37話"
+    ],
+    "session": "bsauto_ume_37",
+    "idol": "ume",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:23.533882+00:00",
+    "line_count": 83,
+    "needs_review": 0,
+    "share_id": "ume_37"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP1/第10.5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP1",
+      "第10.5話"
+    ],
+    "session": "bsauto_saki_10.5",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:41.379129+00:00",
+    "line_count": 32,
+    "needs_review": 0,
+    "share_id": "saki_10.5"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP1/第10話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP1",
+      "第10話"
+    ],
+    "session": "bsauto_saki_10",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:41.130398+00:00",
+    "line_count": 88,
+    "needs_review": 0,
+    "share_id": "saki_10"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP1/第1話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP1",
+      "第1話"
+    ],
+    "session": "bsauto_saki_1",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:40.887553+00:00",
+    "line_count": 68,
+    "needs_review": 0,
+    "share_id": "saki_1"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP1/第2話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP1",
+      "第2話"
+    ],
+    "session": "bsauto_saki_2",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:43.848518+00:00",
+    "line_count": 56,
+    "needs_review": 0,
+    "share_id": "saki_2"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP1/第3話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP1",
+      "第3話"
+    ],
+    "session": "bsauto_saki_3",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:46.566357+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "saki_3"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP1/第4話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP1",
+      "第4話"
+    ],
+    "session": "bsauto_saki_4",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:48.778118+00:00",
+    "line_count": 60,
+    "needs_review": 0,
+    "share_id": "saki_4"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP1/第5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP1",
+      "第5話"
+    ],
+    "session": "bsauto_saki_5",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:49.020557+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "saki_5"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP1/第6話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP1",
+      "第6話"
+    ],
+    "session": "bsauto_saki_6",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:49.270871+00:00",
+    "line_count": 73,
+    "needs_review": 0,
+    "share_id": "saki_6"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP1/第7話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP1",
+      "第7話"
+    ],
+    "session": "bsauto_saki_7",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:49.518963+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "saki_7"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP1/第8話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP1",
+      "第8話"
+    ],
+    "session": "bsauto_saki_8",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:49.763900+00:00",
+    "line_count": 86,
+    "needs_review": 0,
+    "share_id": "saki_8"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP1/第9話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP1",
+      "第9話"
+    ],
+    "session": "bsauto_saki_9",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:50.011522+00:00",
+    "line_count": 84,
+    "needs_review": 0,
+    "share_id": "saki_9"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP2/第11話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP2",
+      "第11話"
+    ],
+    "session": "bsauto_saki_11",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:41.623446+00:00",
+    "line_count": 52,
+    "needs_review": 0,
+    "share_id": "saki_11"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP2/第12話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP2",
+      "第12話"
+    ],
+    "session": "bsauto_saki_12",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:41.877987+00:00",
+    "line_count": 68,
+    "needs_review": 0,
+    "share_id": "saki_12"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP2/第13話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP2",
+      "第13話"
+    ],
+    "session": "bsauto_saki_13",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:42.125704+00:00",
+    "line_count": 44,
+    "needs_review": 0,
+    "share_id": "saki_13"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP2/第14話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP2",
+      "第14話"
+    ],
+    "session": "bsauto_saki_14",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:42.371627+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "saki_14"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP2/第15話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP2",
+      "第15話"
+    ],
+    "session": "bsauto_saki_15",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:42.618690+00:00",
+    "line_count": 25,
+    "needs_review": 0,
+    "share_id": "saki_15"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP2/第16話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP2",
+      "第16話"
+    ],
+    "session": "bsauto_saki_16",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:42.861603+00:00",
+    "line_count": 57,
+    "needs_review": 0,
+    "share_id": "saki_16"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP2/第17話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP2",
+      "第17話"
+    ],
+    "session": "bsauto_saki_17",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:43.102596+00:00",
+    "line_count": 45,
+    "needs_review": 0,
+    "share_id": "saki_17"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP2/第18話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP2",
+      "第18話"
+    ],
+    "session": "bsauto_saki_18",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:43.345754+00:00",
+    "line_count": 18,
+    "needs_review": 0,
+    "share_id": "saki_18"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP2/第19話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP2",
+      "第19話"
+    ],
+    "session": "bsauto_saki_19",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:43.596979+00:00",
+    "line_count": 30,
+    "needs_review": 0,
+    "share_id": "saki_19"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP2/第20話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP2",
+      "第20話"
+    ],
+    "session": "bsauto_saki_20",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:44.092291+00:00",
+    "line_count": 74,
+    "needs_review": 0,
+    "share_id": "saki_20"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP3/第21話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP3",
+      "第21話"
+    ],
+    "session": "bsauto_saki_21",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:44.333857+00:00",
+    "line_count": 88,
+    "needs_review": 0,
+    "share_id": "saki_21"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP3/第22話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP3",
+      "第22話"
+    ],
+    "session": "bsauto_saki_22",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:44.581648+00:00",
+    "line_count": 65,
+    "needs_review": 0,
+    "share_id": "saki_22"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP3/第23話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP3",
+      "第23話"
+    ],
+    "session": "bsauto_saki_23",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:44.828735+00:00",
+    "line_count": 92,
+    "needs_review": 0,
+    "share_id": "saki_23"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP3/第24話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP3",
+      "第24話"
+    ],
+    "session": "bsauto_saki_24",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:45.080897+00:00",
+    "line_count": 87,
+    "needs_review": 0,
+    "share_id": "saki_24"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP3/第25話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP3",
+      "第25話"
+    ],
+    "session": "bsauto_saki_25",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:45.328075+00:00",
+    "line_count": 112,
+    "needs_review": 0,
+    "share_id": "saki_25"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP3/第26話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP3",
+      "第26話"
+    ],
+    "session": "bsauto_saki_26",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:45.569251+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "saki_26"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP3/第27話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP3",
+      "第27話"
+    ],
+    "session": "bsauto_saki_27",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:45.811146+00:00",
+    "line_count": 88,
+    "needs_review": 0,
+    "share_id": "saki_27"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP4/第28話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP4",
+      "第28話"
+    ],
+    "session": "bsauto_saki_28",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:46.057332+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "saki_28"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP4/第29話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP4",
+      "第29話"
+    ],
+    "session": "bsauto_saki_29",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:46.309262+00:00",
+    "line_count": 89,
+    "needs_review": 0,
+    "share_id": "saki_29"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP4/第30話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP4",
+      "第30話"
+    ],
+    "session": "bsauto_saki_30",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:46.814026+00:00",
+    "line_count": 73,
+    "needs_review": 0,
+    "share_id": "saki_30"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP4/第31話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP4",
+      "第31話"
+    ],
+    "session": "bsauto_saki_31",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:47.056688+00:00",
+    "line_count": 83,
+    "needs_review": 0,
+    "share_id": "saki_31"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP4/第32話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP4",
+      "第32話"
+    ],
+    "session": "bsauto_saki_32",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:47.298459+00:00",
+    "line_count": 92,
+    "needs_review": 0,
+    "share_id": "saki_32"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP4/第33話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP4",
+      "第33話"
+    ],
+    "session": "bsauto_saki_33",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:47.540919+00:00",
+    "line_count": 75,
+    "needs_review": 0,
+    "share_id": "saki_33"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP4/第34話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP4",
+      "第34話"
+    ],
+    "session": "bsauto_saki_34",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:47.793358+00:00",
+    "line_count": 50,
+    "needs_review": 0,
+    "share_id": "saki_34"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP4/第35話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP4",
+      "第35話"
+    ],
+    "session": "bsauto_saki_35",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:48.043770+00:00",
+    "line_count": 58,
+    "needs_review": 0,
+    "share_id": "saki_35"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP4/第36話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP4",
+      "第36話"
+    ],
+    "session": "bsauto_saki_36",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:48.290789+00:00",
+    "line_count": 59,
+    "needs_review": 0,
+    "share_id": "saki_36"
+  },
+  {
+    "path": "アイドルコミュ/花海咲季/親愛度/STEP4/第37話.json",
+    "segments": [
+      "アイドルコミュ",
+      "花海咲季",
+      "親愛度",
+      "STEP4",
+      "第37話"
+    ],
+    "session": "bsauto_saki_37",
+    "idol": "saki",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:48.534776+00:00",
+    "line_count": 62,
+    "needs_review": 0,
+    "share_id": "saki_37"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP1/第10.5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP1",
+      "第10.5話"
+    ],
+    "session": "bsauto_lilja_10.5",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:04.140403+00:00",
+    "line_count": 34,
+    "needs_review": 0,
+    "share_id": "lilja_10.5"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP1/第10話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP1",
+      "第10話"
+    ],
+    "session": "bsauto_lilja_10",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:03.889380+00:00",
+    "line_count": 91,
+    "needs_review": 0,
+    "share_id": "lilja_10"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP1/第1話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP1",
+      "第1話"
+    ],
+    "session": "bsauto_lilja_1",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:03.638547+00:00",
+    "line_count": 71,
+    "needs_review": 0,
+    "share_id": "lilja_1"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP1/第2話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP1",
+      "第2話"
+    ],
+    "session": "bsauto_lilja_2",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:06.606694+00:00",
+    "line_count": 71,
+    "needs_review": 0,
+    "share_id": "lilja_2"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP1/第3話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP1",
+      "第3話"
+    ],
+    "session": "bsauto_lilja_3",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:09.329677+00:00",
+    "line_count": 62,
+    "needs_review": 0,
+    "share_id": "lilja_3"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP1/第4話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP1",
+      "第4話"
+    ],
+    "session": "bsauto_lilja_4",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:11.540028+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "lilja_4"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP1/第5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP1",
+      "第5話"
+    ],
+    "session": "bsauto_lilja_5",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:11.786524+00:00",
+    "line_count": 88,
+    "needs_review": 0,
+    "share_id": "lilja_5"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP1/第6話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP1",
+      "第6話"
+    ],
+    "session": "bsauto_lilja_6",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:12.029376+00:00",
+    "line_count": 53,
+    "needs_review": 0,
+    "share_id": "lilja_6"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP1/第7話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP1",
+      "第7話"
+    ],
+    "session": "bsauto_lilja_7",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:12.277416+00:00",
+    "line_count": 92,
+    "needs_review": 0,
+    "share_id": "lilja_7"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP1/第8話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP1",
+      "第8話"
+    ],
+    "session": "bsauto_lilja_8",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:12.529494+00:00",
+    "line_count": 94,
+    "needs_review": 0,
+    "share_id": "lilja_8"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP1/第9話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP1",
+      "第9話"
+    ],
+    "session": "bsauto_lilja_9",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:12.773627+00:00",
+    "line_count": 55,
+    "needs_review": 0,
+    "share_id": "lilja_9"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP2/第11話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP2",
+      "第11話"
+    ],
+    "session": "bsauto_lilja_11",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:04.386867+00:00",
+    "line_count": 44,
+    "needs_review": 0,
+    "share_id": "lilja_11"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP2/第12話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP2",
+      "第12話"
+    ],
+    "session": "bsauto_lilja_12",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:04.630682+00:00",
+    "line_count": 86,
+    "needs_review": 0,
+    "share_id": "lilja_12"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP2/第13話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP2",
+      "第13話"
+    ],
+    "session": "bsauto_lilja_13",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:04.873974+00:00",
+    "line_count": 59,
+    "needs_review": 0,
+    "share_id": "lilja_13"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP2/第14話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP2",
+      "第14話"
+    ],
+    "session": "bsauto_lilja_14",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:05.126175+00:00",
+    "line_count": 102,
+    "needs_review": 0,
+    "share_id": "lilja_14"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP2/第15話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP2",
+      "第15話"
+    ],
+    "session": "bsauto_lilja_15",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:05.371841+00:00",
+    "line_count": 42,
+    "needs_review": 0,
+    "share_id": "lilja_15"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP2/第16話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP2",
+      "第16話"
+    ],
+    "session": "bsauto_lilja_16",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:05.615092+00:00",
+    "line_count": 19,
+    "needs_review": 0,
+    "share_id": "lilja_16"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP2/第17話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP2",
+      "第17話"
+    ],
+    "session": "bsauto_lilja_17",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:05.861291+00:00",
+    "line_count": 57,
+    "needs_review": 0,
+    "share_id": "lilja_17"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP2/第18話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP2",
+      "第18話"
+    ],
+    "session": "bsauto_lilja_18",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:06.113507+00:00",
+    "line_count": 26,
+    "needs_review": 0,
+    "share_id": "lilja_18"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP2/第19話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP2",
+      "第19話"
+    ],
+    "session": "bsauto_lilja_19",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:06.357718+00:00",
+    "line_count": 47,
+    "needs_review": 0,
+    "share_id": "lilja_19"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP2/第20話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP2",
+      "第20話"
+    ],
+    "session": "bsauto_lilja_20",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:06.859652+00:00",
+    "line_count": 29,
+    "needs_review": 0,
+    "share_id": "lilja_20"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP3/第21話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP3",
+      "第21話"
+    ],
+    "session": "bsauto_lilja_21",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:07.103010+00:00",
+    "line_count": 84,
+    "needs_review": 0,
+    "share_id": "lilja_21"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP3/第22話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP3",
+      "第22話"
+    ],
+    "session": "bsauto_lilja_22",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:07.352544+00:00",
+    "line_count": 85,
+    "needs_review": 0,
+    "share_id": "lilja_22"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP3/第23話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP3",
+      "第23話"
+    ],
+    "session": "bsauto_lilja_23",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:07.599489+00:00",
+    "line_count": 58,
+    "needs_review": 0,
+    "share_id": "lilja_23"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP3/第24話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP3",
+      "第24話"
+    ],
+    "session": "bsauto_lilja_24",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:07.843556+00:00",
+    "line_count": 74,
+    "needs_review": 0,
+    "share_id": "lilja_24"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP3/第25話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP3",
+      "第25話"
+    ],
+    "session": "bsauto_lilja_25",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:08.086624+00:00",
+    "line_count": 124,
+    "needs_review": 0,
+    "share_id": "lilja_25"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP3/第26話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP3",
+      "第26話"
+    ],
+    "session": "bsauto_lilja_26",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:08.339525+00:00",
+    "line_count": 80,
+    "needs_review": 0,
+    "share_id": "lilja_26"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP3/第27話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP3",
+      "第27話"
+    ],
+    "session": "bsauto_lilja_27",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:08.584763+00:00",
+    "line_count": 73,
+    "needs_review": 0,
+    "share_id": "lilja_27"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP4/第28話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP4",
+      "第28話"
+    ],
+    "session": "bsauto_lilja_28",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:08.838593+00:00",
+    "line_count": 95,
+    "needs_review": 0,
+    "share_id": "lilja_28"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP4/第29話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP4",
+      "第29話"
+    ],
+    "session": "bsauto_lilja_29",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:09.085072+00:00",
+    "line_count": 108,
+    "needs_review": 0,
+    "share_id": "lilja_29"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP4/第30話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP4",
+      "第30話"
+    ],
+    "session": "bsauto_lilja_30",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:09.570372+00:00",
+    "line_count": 75,
+    "needs_review": 0,
+    "share_id": "lilja_30"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP4/第31話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP4",
+      "第31話"
+    ],
+    "session": "bsauto_lilja_31",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:09.816561+00:00",
+    "line_count": 74,
+    "needs_review": 0,
+    "share_id": "lilja_31"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP4/第32話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP4",
+      "第32話"
+    ],
+    "session": "bsauto_lilja_32",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:10.060696+00:00",
+    "line_count": 82,
+    "needs_review": 0,
+    "share_id": "lilja_32"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP4/第33話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP4",
+      "第33話"
+    ],
+    "session": "bsauto_lilja_33",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:10.307133+00:00",
+    "line_count": 68,
+    "needs_review": 0,
+    "share_id": "lilja_33"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP4/第34話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP4",
+      "第34話"
+    ],
+    "session": "bsauto_lilja_34",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:10.556377+00:00",
+    "line_count": 77,
+    "needs_review": 0,
+    "share_id": "lilja_34"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP4/第35話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP4",
+      "第35話"
+    ],
+    "session": "bsauto_lilja_35",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:10.800725+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "lilja_35"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP4/第36話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP4",
+      "第36話"
+    ],
+    "session": "bsauto_lilja_36",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:11.046038+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "lilja_36"
+  },
+  {
+    "path": "アイドルコミュ/葛城リーリヤ/親愛度/STEP4/第37話.json",
+    "segments": [
+      "アイドルコミュ",
+      "葛城リーリヤ",
+      "親愛度",
+      "STEP4",
+      "第37話"
+    ],
+    "session": "bsauto_lilja_37",
+    "idol": "lilja",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:11.294047+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "lilja_37"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP1/第10.5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP1",
+      "第10.5話"
+    ],
+    "session": "bsauto_kotone_10.5",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:54.743691+00:00",
+    "line_count": 32,
+    "needs_review": 0,
+    "share_id": "kotone_10.5"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP1/第10話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP1",
+      "第10話"
+    ],
+    "session": "bsauto_kotone_10",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:54.496935+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "kotone_10"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP1/第1話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP1",
+      "第1話"
+    ],
+    "session": "bsauto_kotone_1",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:54.249815+00:00",
+    "line_count": 43,
+    "needs_review": 0,
+    "share_id": "kotone_1"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP1/第2話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP1",
+      "第2話"
+    ],
+    "session": "bsauto_kotone_2",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:57.215276+00:00",
+    "line_count": 34,
+    "needs_review": 0,
+    "share_id": "kotone_2"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP1/第3話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP1",
+      "第3話"
+    ],
+    "session": "bsauto_kotone_3",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:59.926557+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "kotone_3"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP1/第4話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP1",
+      "第4話"
+    ],
+    "session": "bsauto_kotone_4",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:02.146272+00:00",
+    "line_count": 62,
+    "needs_review": 0,
+    "share_id": "kotone_4"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP1/第5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP1",
+      "第5話"
+    ],
+    "session": "bsauto_kotone_5",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:02.392429+00:00",
+    "line_count": 60,
+    "needs_review": 0,
+    "share_id": "kotone_5"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP1/第6話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP1",
+      "第6話"
+    ],
+    "session": "bsauto_kotone_6",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:02.637688+00:00",
+    "line_count": 79,
+    "needs_review": 0,
+    "share_id": "kotone_6"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP1/第7話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP1",
+      "第7話"
+    ],
+    "session": "bsauto_kotone_7",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:02.885212+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "kotone_7"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP1/第8話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP1",
+      "第8話"
+    ],
+    "session": "bsauto_kotone_8",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:03.143703+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "kotone_8"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP1/第9話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP1",
+      "第9話"
+    ],
+    "session": "bsauto_kotone_9",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:03.388367+00:00",
+    "line_count": 85,
+    "needs_review": 0,
+    "share_id": "kotone_9"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP2/第11話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP2",
+      "第11話"
+    ],
+    "session": "bsauto_kotone_11",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:54.988436+00:00",
+    "line_count": 60,
+    "needs_review": 0,
+    "share_id": "kotone_11"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP2/第12話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP2",
+      "第12話"
+    ],
+    "session": "bsauto_kotone_12",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:55.235518+00:00",
+    "line_count": 72,
+    "needs_review": 0,
+    "share_id": "kotone_12"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP2/第13話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP2",
+      "第13話"
+    ],
+    "session": "bsauto_kotone_13",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:55.485375+00:00",
+    "line_count": 85,
+    "needs_review": 0,
+    "share_id": "kotone_13"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP2/第14話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP2",
+      "第14話"
+    ],
+    "session": "bsauto_kotone_14",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:55.734554+00:00",
+    "line_count": 59,
+    "needs_review": 0,
+    "share_id": "kotone_14"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP2/第15話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP2",
+      "第15話"
+    ],
+    "session": "bsauto_kotone_15",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:55.985620+00:00",
+    "line_count": 44,
+    "needs_review": 0,
+    "share_id": "kotone_15"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP2/第16話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP2",
+      "第16話"
+    ],
+    "session": "bsauto_kotone_16",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:56.232428+00:00",
+    "line_count": 46,
+    "needs_review": 0,
+    "share_id": "kotone_16"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP2/第17話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP2",
+      "第17話"
+    ],
+    "session": "bsauto_kotone_17",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:56.473894+00:00",
+    "line_count": 76,
+    "needs_review": 0,
+    "share_id": "kotone_17"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP2/第18話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP2",
+      "第18話"
+    ],
+    "session": "bsauto_kotone_18",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:56.718455+00:00",
+    "line_count": 44,
+    "needs_review": 0,
+    "share_id": "kotone_18"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP2/第19話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP2",
+      "第19話"
+    ],
+    "session": "bsauto_kotone_19",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:56.959432+00:00",
+    "line_count": 28,
+    "needs_review": 0,
+    "share_id": "kotone_19"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP2/第20話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP2",
+      "第20話"
+    ],
+    "session": "bsauto_kotone_20",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:57.457684+00:00",
+    "line_count": 60,
+    "needs_review": 0,
+    "share_id": "kotone_20"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP3/第21話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP3",
+      "第21話"
+    ],
+    "session": "bsauto_kotone_21",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:57.710616+00:00",
+    "line_count": 86,
+    "needs_review": 0,
+    "share_id": "kotone_21"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP3/第22話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP3",
+      "第22話"
+    ],
+    "session": "bsauto_kotone_22",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:57.957634+00:00",
+    "line_count": 72,
+    "needs_review": 0,
+    "share_id": "kotone_22"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP3/第23話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP3",
+      "第23話"
+    ],
+    "session": "bsauto_kotone_23",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:58.201363+00:00",
+    "line_count": 58,
+    "needs_review": 0,
+    "share_id": "kotone_23"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP3/第24話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP3",
+      "第24話"
+    ],
+    "session": "bsauto_kotone_24",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:58.441923+00:00",
+    "line_count": 65,
+    "needs_review": 0,
+    "share_id": "kotone_24"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP3/第25話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP3",
+      "第25話"
+    ],
+    "session": "bsauto_kotone_25",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:58.692332+00:00",
+    "line_count": 40,
+    "needs_review": 0,
+    "share_id": "kotone_25"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP3/第26話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP3",
+      "第26話"
+    ],
+    "session": "bsauto_kotone_26",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:58.944063+00:00",
+    "line_count": 75,
+    "needs_review": 0,
+    "share_id": "kotone_26"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP3/第27話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP3",
+      "第27話"
+    ],
+    "session": "bsauto_kotone_27",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:59.189017+00:00",
+    "line_count": 82,
+    "needs_review": 0,
+    "share_id": "kotone_27"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP4/第28話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP4",
+      "第28話"
+    ],
+    "session": "bsauto_kotone_28",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:59.436975+00:00",
+    "line_count": 86,
+    "needs_review": 0,
+    "share_id": "kotone_28"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP4/第29話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP4",
+      "第29話"
+    ],
+    "session": "bsauto_kotone_29",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:55:59.684511+00:00",
+    "line_count": 124,
+    "needs_review": 0,
+    "share_id": "kotone_29"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP4/第30話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP4",
+      "第30話"
+    ],
+    "session": "bsauto_kotone_30",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:00.169800+00:00",
+    "line_count": 97,
+    "needs_review": 0,
+    "share_id": "kotone_30"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP4/第31話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP4",
+      "第31話"
+    ],
+    "session": "bsauto_kotone_31",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:00.420892+00:00",
+    "line_count": 80,
+    "needs_review": 0,
+    "share_id": "kotone_31"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP4/第32話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP4",
+      "第32話"
+    ],
+    "session": "bsauto_kotone_32",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:00.667687+00:00",
+    "line_count": 110,
+    "needs_review": 0,
+    "share_id": "kotone_32"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP4/第33話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP4",
+      "第33話"
+    ],
+    "session": "bsauto_kotone_33",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:00.913883+00:00",
+    "line_count": 107,
+    "needs_review": 0,
+    "share_id": "kotone_33"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP4/第34話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP4",
+      "第34話"
+    ],
+    "session": "bsauto_kotone_34",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:01.169250+00:00",
+    "line_count": 65,
+    "needs_review": 0,
+    "share_id": "kotone_34"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP4/第35話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP4",
+      "第35話"
+    ],
+    "session": "bsauto_kotone_35",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:01.409855+00:00",
+    "line_count": 82,
+    "needs_review": 0,
+    "share_id": "kotone_35"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP4/第36話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP4",
+      "第36話"
+    ],
+    "session": "bsauto_kotone_36",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:01.650568+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "kotone_36"
+  },
+  {
+    "path": "アイドルコミュ/藤田ことね/親愛度/STEP4/第37話.json",
+    "segments": [
+      "アイドルコミュ",
+      "藤田ことね",
+      "親愛度",
+      "STEP4",
+      "第37話"
+    ],
+    "session": "bsauto_kotone_37",
+    "idol": "kotone",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:56:01.897867+00:00",
+    "line_count": 102,
+    "needs_review": 0,
+    "share_id": "kotone_37"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP1/第10話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP1",
+      "第10話"
+    ],
+    "session": "bsauto_tsubame_10",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:08.984830+00:00",
+    "line_count": 81,
+    "needs_review": 0,
+    "share_id": "tsubame_10"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP1/第1話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP1",
+      "第1話"
+    ],
+    "session": "bsauto_tsubame_1",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:08.734007+00:00",
+    "line_count": 93,
+    "needs_review": 0,
+    "share_id": "tsubame_1"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP1/第2話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP1",
+      "第2話"
+    ],
+    "session": "bsauto_tsubame_2",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:11.445550+00:00",
+    "line_count": 80,
+    "needs_review": 0,
+    "share_id": "tsubame_2"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP1/第3話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP1",
+      "第3話"
+    ],
+    "session": "bsauto_tsubame_3",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:14.156879+00:00",
+    "line_count": 86,
+    "needs_review": 0,
+    "share_id": "tsubame_3"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP1/第4話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP1",
+      "第4話"
+    ],
+    "session": "bsauto_tsubame_4",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:14.399373+00:00",
+    "line_count": 54,
+    "needs_review": 0,
+    "share_id": "tsubame_4"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP1/第5話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP1",
+      "第5話"
+    ],
+    "session": "bsauto_tsubame_5",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:14.641603+00:00",
+    "line_count": 61,
+    "needs_review": 0,
+    "share_id": "tsubame_5"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP1/第6話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP1",
+      "第6話"
+    ],
+    "session": "bsauto_tsubame_6",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:14.887745+00:00",
+    "line_count": 80,
+    "needs_review": 0,
+    "share_id": "tsubame_6"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP1/第7話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP1",
+      "第7話"
+    ],
+    "session": "bsauto_tsubame_7",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:15.130486+00:00",
+    "line_count": 74,
+    "needs_review": 0,
+    "share_id": "tsubame_7"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP1/第8話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP1",
+      "第8話"
+    ],
+    "session": "bsauto_tsubame_8",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:15.388312+00:00",
+    "line_count": 90,
+    "needs_review": 0,
+    "share_id": "tsubame_8"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP1/第9話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP1",
+      "第9話"
+    ],
+    "session": "bsauto_tsubame_9",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:15.634913+00:00",
+    "line_count": 75,
+    "needs_review": 0,
+    "share_id": "tsubame_9"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP2/第11話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP2",
+      "第11話"
+    ],
+    "session": "bsauto_tsubame_11",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:09.227767+00:00",
+    "line_count": 64,
+    "needs_review": 0,
+    "share_id": "tsubame_11"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP2/第12話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP2",
+      "第12話"
+    ],
+    "session": "bsauto_tsubame_12",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:09.474007+00:00",
+    "line_count": 92,
+    "needs_review": 0,
+    "share_id": "tsubame_12"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP2/第13話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP2",
+      "第13話"
+    ],
+    "session": "bsauto_tsubame_13",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:09.716701+00:00",
+    "line_count": 104,
+    "needs_review": 0,
+    "share_id": "tsubame_13"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP2/第14話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP2",
+      "第14話"
+    ],
+    "session": "bsauto_tsubame_14",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:09.962564+00:00",
+    "line_count": 87,
+    "needs_review": 0,
+    "share_id": "tsubame_14"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP2/第15話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP2",
+      "第15話"
+    ],
+    "session": "bsauto_tsubame_15",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:10.214275+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "tsubame_15"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP2/第16話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP2",
+      "第16話"
+    ],
+    "session": "bsauto_tsubame_16",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:10.458450+00:00",
+    "line_count": 72,
+    "needs_review": 0,
+    "share_id": "tsubame_16"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP2/第17話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP2",
+      "第17話"
+    ],
+    "session": "bsauto_tsubame_17",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:10.705693+00:00",
+    "line_count": 54,
+    "needs_review": 0,
+    "share_id": "tsubame_17"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP2/第18話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP2",
+      "第18話"
+    ],
+    "session": "bsauto_tsubame_18",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:10.955151+00:00",
+    "line_count": 55,
+    "needs_review": 0,
+    "share_id": "tsubame_18"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP2/第19話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP2",
+      "第19話"
+    ],
+    "session": "bsauto_tsubame_19",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:11.201377+00:00",
+    "line_count": 72,
+    "needs_review": 0,
+    "share_id": "tsubame_19"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP2/第20話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP2",
+      "第20話"
+    ],
+    "session": "bsauto_tsubame_20",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:11.697689+00:00",
+    "line_count": 67,
+    "needs_review": 0,
+    "share_id": "tsubame_20"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP3/第21話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP3",
+      "第21話"
+    ],
+    "session": "bsauto_tsubame_21",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:11.941415+00:00",
+    "line_count": 87,
+    "needs_review": 0,
+    "share_id": "tsubame_21"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP3/第22話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP3",
+      "第22話"
+    ],
+    "session": "bsauto_tsubame_22",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:12.183838+00:00",
+    "line_count": 96,
+    "needs_review": 0,
+    "share_id": "tsubame_22"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP3/第23話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP3",
+      "第23話"
+    ],
+    "session": "bsauto_tsubame_23",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:12.431654+00:00",
+    "line_count": 133,
+    "needs_review": 0,
+    "share_id": "tsubame_23"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP3/第24話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP3",
+      "第24話"
+    ],
+    "session": "bsauto_tsubame_24",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:12.679595+00:00",
+    "line_count": 113,
+    "needs_review": 0,
+    "share_id": "tsubame_24"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP3/第25話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP3",
+      "第25話"
+    ],
+    "session": "bsauto_tsubame_25",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:12.925662+00:00",
+    "line_count": 70,
+    "needs_review": 0,
+    "share_id": "tsubame_25"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP3/第26話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP3",
+      "第26話"
+    ],
+    "session": "bsauto_tsubame_26",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:13.178842+00:00",
+    "line_count": 81,
+    "needs_review": 0,
+    "share_id": "tsubame_26"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP3/第27話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP3",
+      "第27話"
+    ],
+    "session": "bsauto_tsubame_27",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:13.424875+00:00",
+    "line_count": 74,
+    "needs_review": 0,
+    "share_id": "tsubame_27"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP4/第28話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP4",
+      "第28話"
+    ],
+    "session": "bsauto_tsubame_28",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:13.667742+00:00",
+    "line_count": 86,
+    "needs_review": 0,
+    "share_id": "tsubame_28"
+  },
+  {
+    "path": "アイドルコミュ/雨夜燕/親愛度/STEP4/第29話.json",
+    "segments": [
+      "アイドルコミュ",
+      "雨夜燕",
+      "親愛度",
+      "STEP4",
+      "第29話"
+    ],
+    "session": "bsauto_tsubame_29",
+    "idol": "tsubame",
+    "comm_type": "affection",
+    "exported_at": "2026-12-14T05:57:13.912159+00:00",
+    "line_count": 78,
+    "needs_review": 0,
+    "share_id": "tsubame_29"
   },
   {
     "path": "サポートコミュ/進化したお弁当、気になる/あいさつしてもいい？.json",
@@ -1619,9 +8487,9 @@
     ],
     "session": "support_obento_1",
     "title": "進化したお弁当、気になる / もうひとりの妹？",
-    "exported_at": "2026-12-09T15:23:09.408781+00:00",
+    "exported_at": "2026-12-14T05:54:02.507816+00:00",
     "line_count": 19,
-    "needs_review": 1,
+    "needs_review": 0,
     "share_id": "support_obento_1"
   }
 ]

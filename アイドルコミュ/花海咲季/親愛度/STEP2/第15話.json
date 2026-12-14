@@ -1,0 +1,160 @@
+{
+  "session": "bsauto_saki_15",
+  "share_id": "saki_15",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:42.618690+00:00",
+  "line_count": 25,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー！　わたしたちが\n挑むオーディションは――"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "『QUARTET』よ！！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "む、リアクションが薄いわね。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……なに？　まだ勝手に\n勝負を決めてきたこと、怒ってるの？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最初から怒っていませんよ。\nむしろ感心しています。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さすが咲季さんです。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そ、そ〜お？　えへへ……なんで\n褒められてるのかわからないけど。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "以前言いましたね、咲季さんに\n足りないものは格上のライバルだと。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "元3組にして、『いまの花海佑芽』を\nくだすほどの超強敵。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "相手にとって不足なし！　でしょ？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勝てますか？　あの燐羽様に。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なにその呼び方〜〜〜〜〜！？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "まさかプロデューサーまであいつの\nファンなんじゃないでしょうね！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "許さないわよ！　わたしという\nものがありながら！"
+    },
+    {
+      "index": 15,
+      "type": "choice",
+      "text": "咲季さんが一番です"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふふっ、当然よね。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽より弱いわたしが、\n佑芽に勝った相手に勝つ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "分が悪いことは承知の上よ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なのにどうしてかしら……あんなに\nひどかった手の震えが、今日はないの。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ファンは外付けの筋肉だって\nあなたは言ってたけど。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "確かにこれは……力の源なのかもね。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしのライブ、よーく見て、\n惚れ直しなさいプロデューサー。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "意地と見栄と実力と……\n外付けの勇気でぇっ！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "妹の仇を討ってくるわ！"
+    },
+    {
+      "index": 25,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "session": "bsauto_kotone_30",
+  "share_id": "kotone_30",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:00.169800+00:00",
+  "line_count": 97,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様に決闘を申しこむ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私こそが『十王星南のライバル』だ！！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "け、決闘って……\nそそっ、そんなコト言われても……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "その弱腰。なんと情けない……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "この大馬鹿者！\n『敵』を前にして臆するな！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんなこと言われても！！！\nなんなんですかホントにも〜〜ッ！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "雨夜先輩はあたしにとって、\n敵なんかじゃないんですケド！？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "めちゃくちゃお世話になってる\n大好きな先輩なんですケドぉ！？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ムッ……………………"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "たしかに貴様は、\n私にとって可愛い後輩だ。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "健気な働き者で、環境に恵まれず、\n苦難の道を歩みながらも。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "笑顔を絶やさず人を気遣う……\n感心な若者だと応援していたとも。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "………………褒めすぎです。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "褒めていない。\n事実を並べているだけだ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "プロデューサーが付いてから……\n藤田ことねは大きく変わった。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "定期公演で結果を出し、\n『N.I.A』で白草月花をくだし\n見事優勝を果たした。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "すべて見ていたぞ。\nずっと心配していたからな。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "雨夜先輩……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "くすぶっていた十王星南に発破をかけ、\n蘇らせたことも知っている。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様は、トップアイドル誕生の……\nきっかけとなったんだ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "偉業だ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私には、できなかったことだ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なにが……初星学園No.2だ…………！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なにが十王星南のライバルだ！！！！\n愚か者め！！！！！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私がやるべきだったことは、\nすべて貴様が成し遂げた。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……《《私ではなかった》》。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "だから……決闘、ですか？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "後輩相手に大人げないがな。\n構うものか。くだらんプライドなど、\nもはや砕けて跡形もない。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様に勝って、誇りを取り戻す。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……わかりました。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "その決闘……お受けしますッ！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "大好きな雨夜先輩が、あたしの\nライバルになってくださるなんて――"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "光栄ですッ！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……この期に及んで『光栄』だと？\n『大好き』だと？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "最後に忠告してやる。明確な敵意を\n向けてくる者を先輩などと呼んで\n敬うのはやめろ。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様の欠点はな、\n闘争心に欠けることだ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "アイドルとは、ほんのひとにぎりの\n頂点を目指し、\n友とさえ斬り合い進む茨の道。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "情や甘さを捨てなければ、\nトップアイドルになどなれん。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いわずもがな、\n恋にうつつを抜かすなど論外。\n意識を高く持ち、研ぎ澄ますことだ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私は不戦勝など望んでいない。\nくれぐれも体調には気を付けろ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……ふぅぅ〜〜〜〜〜〜〜〜〜〜〜っ。\n緊張したぁ〜〜〜〜〜〜……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ずいぶん……丁寧な忠告でしたね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そういうところが……\n大好きな先輩なんです。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ、プロデューサー。大丈夫でした？\n果たし状、ぱしーんって\n顔にぶつけられてましたけど。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まだひりひりしますよ……あぁ、\n決闘の詳細を、まったく説明せずに\n帰ったなと思ったら。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この果たし状に書いてあるようですね。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "えと……最後の{『選抜試験』|セレクション}で\n参加日程を合わせて勝負……\nできるんだ……そんなこと。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "う〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜ん。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "うぅうぅぅ〜〜〜〜〜〜〜〜〜〜〜ん。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "乗り気ではなさそうですね。\nあんなに力強く決闘を受けたのに。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "……断れるわけないです。\n気持ち、わかりますから。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もし、あたしが……逆の立場だったら\nって、思うんです。\n星南先輩の悩みをしらずにいて。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "《《他の誰か》》が……背中を押して……\n星南先輩をはげましていたら。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "トップアイドルになる、\nきっかけになっていたら。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "きっと、さっきの雨夜先輩みたいに……\n立派な態度は取れません。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "嫉妬でぐちゃぐちゃになって、\n潰れていたと思います。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんな事態にはさせませんし、\n《《仮に俺がいなかったとしても》》……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたは雨夜燕に負けない再起を\n果たしたでしょう。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ふふ、プロデューサーのせいで、\n自虐が一瞬で終わっちゃうんですけど。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "はぁ……\n闘争心がないのがあたしの欠点かぁ……\n恋にうつつを抜かすのは論外かぁ……"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "でっすよねぇ〜〜〜〜〜〜〜〜〜。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ア〜〜〜〜……………………どーしよ。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ハハ……担当アイドルが一瞬で\n新たな自虐をはじめたんですけど。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "真似しないでくださいよぉ！\n一緒に悩んでくださぁい！"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "悩むまでもありません。\nすでに方針はお伝えしたはず。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そこに雨夜燕との決闘が加わった。\nそれだけのことです。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサー。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしの一番大好きなアイドルは、\n十王星南です。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "初星学園一のアイドルは、\n{『一番星』|トップアイドル}十王星南です。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "藤田ことねの夢のはじまりで……\n特別なひと。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "その上で、言いますね。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "雨夜燕先輩は、\n超〜〜〜すごいアイドルなんです。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "星南先輩に……トップアイドルに、\n負けないくらい。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "夏の『H.I.F』でのライブも……\nド迫力でした！"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "一目で……負けた……って、\n思いました。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん調査済みです。\n殻を破ったいまの彼女は、\nまさしく{『超有望株』|トッププロスペクト}！"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そんな御方を、\n中間目標みたいに言えませぇん！\nメッチャびびってますぅ！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……相変わらず課題が明確な人ですね。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ぅぅぅ〜……"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田さん。覚えていますか、\nあなたのプロデューサーの言葉を。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『ことね、俺の夢を叶えてください』？"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……それではなく。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "『アイドルとして大切なもの』を\n見つけてください……って。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ステージの上で、ファンの顔を見て、\nこのライブは中間目標だ――なんて。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田ことねは、思うでしょうか？"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "…………………………プロデューサー。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ヒント出しすぎじゃないですか？"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さあ、なんのことでしょう。\nもし答えがわかったのなら、\n実践して見せてください。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "別に……\n急に自信がわいてきたわけでも、勝機が\n見えてきたわけでもないですけど。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "アイドルに……中間目標なんか\nないですよね。ファンの前で歌うなら、\n全部が大一番に決まってますよね。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "シンプルな話だったんです。\nあたしが《《いま》》やるべきことは……"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "雨夜先輩との決闘に\n思い悩むことなんかじゃなくて――"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "間近に迫った『舞道場』で、\n命を賭して賞金をぶんどるコト！！！"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "大舞台に集まった{金貨|ファン}たちと、\n思いっきりライブを楽しむことですッ♡"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ライバルなんか関係ない……\nあたしは自分の仕事をするだけ……"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ファンの皆さまに、藤田ことねの\n『Yellow Big Bang！』を\nぶちかましてきます！！！！"
+    },
+    {
+      "index": 97,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

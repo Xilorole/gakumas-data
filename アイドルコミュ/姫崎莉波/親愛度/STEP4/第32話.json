@@ -1,0 +1,465 @@
+{
+  "session": "bsauto_rinami_32",
+  "share_id": "rinami_32",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:37.938728+00:00",
+  "line_count": 76,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "嘘……燕ちゃんに、勝った？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ふん、なにを呆けている。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "姫崎は自分の実力を、\n過小評価しすぎだ。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "燕ちゃん……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "1年生の頃から、ずっと、\n姫崎の努力を見続けてきたんだ。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "日々の基礎レッスンを、\n姫崎は3年間休まず続けてきただろう。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なにかきっかけさえあれば、\n一気に飛躍するとは思っていたが――"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いいプロデューサーに\n出会えたようだな。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ありがとう、燕ちゃん。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "まあ、プロデューサーの\nお姉さんになると聞いて、\n正直、最初は心配したがな。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "もしふざけたプロデュースを\nしているようなら――"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "成敗してやろうかと、\n有村と話し合ったこともある。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そ、そうなんだ……あはは。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "次は本戦だな。\n負けないぞ、姫崎。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。私も、負けないよ。"
+    },
+    {
+      "index": 16,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『{選抜試験|セレクション}』通過、\nおめでとうございます。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがとう、\n{producer}くん。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "副会長の雨夜さんも、\n素晴らしいパフォーマンスでしたが、"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんのパフォーマンスが、\nそれを上回った。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この調子で『H.I.F』本戦も、\n勝ち進んでいきましょう。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ところで、\n{producer}くん。\nテーブルのこれはなんでしょう？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『{選抜試験|セレクション}』突破のお祝いに、\nお寿司をとりました。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "おすしー♪"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "せっかくなので、\n奮発して特上にしました。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ええっ、大丈夫なの？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "イクラもありますよ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "イクラ〜？　どこ〜？"
+    },
+    {
+      "index": 30,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本戦の出場も決まったところで、\n大事なお話があります。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "もしかして、\n{producer}くんが、\nずっと頑張ってた……あの？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。先ほど、\n初星の公式ページで告知をしました。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『H.I.F』の直前に――\nフェスイベントを開催します。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その名も――\n『初星お姉さんアイドルフェス』"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "全国の《《お姉さんアイドルの》》\n頂点を決めるイベントです。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お、お姉さんアイドルの頂点！？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "WEBのほうでは、\nすでにお姉さんの公募を始めました。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お姉さんを公募……？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "まってまって。\n情報が多くて、頭が追い付かないよ？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……すみません。\n公平性を保つため、事前に\n教えるわけにはいかなかったんです。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このイベントのために、\n各所と調整を続けてきました。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "準備期間はギリギリでしたが、\nどうにか開催に漕ぎ着けた……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ええっと、もしかして――\nそのフェスに、出場するの？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうです。そして――"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "優勝してください。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "えええええええっ！？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くん。\n説明を求めます。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんはすでに『N.I.A』で\n優勝を経験していますが、"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王会長は『H.I.F』の\n優勝を三度も経験し、"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ほかにもステージでの優勝経験は、\n数えきれません。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。星南会長のお家、\nトロフィーがたくさんあったよ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "対して、姫崎さんは――\nほかのアイドルに比べても、\nステージの場数は圧倒的に少ない。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そうだね。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "前のユニットを解散してからは、\nずっと基礎レッスンばかりだったし。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大舞台で優勝を経験しておけば、\n『H.I.F』のステージにも、\n自信を持ってのぞめるはずです。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "このフェスは、いわば大がかりな、\n『H.I.F』への予行練習。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんのアイドルとしての\n魅力を最大限に発揮できる舞台で、"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最高のパフォーマンスを、\n見せつけてください。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くん……"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私のために、頑張ってくれたんだね。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "優勝……したいけど、できるかな……"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "たしかに、このフェスには、\n各校の強豪お姉さんアイドルが\nエントリーしてくるでしょう。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まだ見ぬ初星学園の強敵も、\n牙を剥いてくるでしょう。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが、No.1お姉さんを、\n{『一番姉』|いちばんあね}を決めるフェスで――"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今の姫崎さんに負けはありません。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふふ、信頼だね。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。わかった。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お姉さんアイドルのフェスで\n優勝できないようじゃ、"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "『H.I.F』で、星南会長に\n勝てるわけないもんね。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その通りです。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがとう、\n{producer}くん。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私のために、\n晴れ舞台を用意してくれて。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "『初星お姉さんアイドルフェス』\n――絶対、優勝してみせるよ！"
+    },
+    {
+      "index": 76,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

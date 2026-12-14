@@ -1,0 +1,402 @@
+{
+  "session": "bsauto_misuzu_22",
+  "share_id": "misuzu_22",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:25.817407+00:00",
+  "line_count": 65,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "我が校が誇る夏の{一番星|プリマステラ}、その名は――"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "十王星南！"
+    },
+    {
+      "index": 3,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さて、秦谷さん。ライブ当日で\nお疲れだとは思いますが。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "緊急ミーティングを行います。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "かしこまりました。\nですが、その前に……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "大丈夫ですか、プロデューサー？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なにが、でしょうか。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしたちは敗北しました。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "不遜なふるまいは、実力が伴って、\nはじめて許されるもの。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "結果を出せなかった以上、\n積み上げた傲慢さは、\n自分自身にはねかえります。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたはとても優秀な方ですから……\n心配です。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "慣れない状況に、\n心が傷ついてはいないかと。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いや、あの……それは……\nこちらの台詞で……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さんこそ、大丈夫ですか？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ。心配してくださったんですね。\n嬉しいです。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "秦谷美鈴は……自他ともに認める、\n優秀なアイドルですが……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……まったく{堪|こた}えていないのか？）"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "決して、不敗のエリートというわけでは\nないんですよ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "むしろ……初星学園の中等部に\n入学してから、ずぅ……っと。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "負け続ける日々でした。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――――《《あぁ》》。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "続く台詞が想像通りなら、\nとてつもなく傲慢な考えですね。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "お察しの通りです。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしたち『SyngUp!』の\n太陽だった、{『一番星』|プリマステラ}賀陽継。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そして……その妹で、\nユニットの仲間だった賀陽燐羽。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "このふたりが……わたしにとって、\n超えるべき壁だったんです。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ハハ……アイドルとして、\nなんのレッスンもしていない……\n入学直後の時点で？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "よかった。\nやっと、笑ってくださいましたね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ご質問への回答は……\nもちろん、『はい』です。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……ふたりとも、とても……\nとても高い壁でした。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "毎日、毎日、負け続ける日々でした。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "篠澤さん流にいうのなら、実に……\nままならない日々でした。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしは彼女と違って、\n苦難を楽しむたちではないので、"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "悔しかったんです、ずぅ……っと。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……ボクシングの未経験者が\nチャンピオンに勝てないようなものだ）"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（ごく当たり前のことなのに……）"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "悔しかったんですね、秦谷さんは。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ええ……今日、いま、この瞬間と、\n同じように。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "懐かしい……あの頃は、\n毎日がこんな気分でした。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "敗北感……いえ、違いますね。\nうまく言えないのですが……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "どろどろとした熱いものが、\n胸の中で渦巻いて、\nジワリとたまっていくような。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "当時は、どうやって発散……\nその気持ちをやり過ごしたんですか？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "発散だなんて……そんなことをしたら、\n減ってしまうでしょう？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "この《《どろどろ》》は、大切なものなんです。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしの望みを叶えるために、\n必要なものだと思います。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よく、わかりました。あなたは敗北が、\n{堪|こた}えていないわけではなかった。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "恨みつらみを宝箱に貯めこんで、\n施錠しているだけだ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ、素敵な比喩。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "周囲のお友達や、大切な敵に、\n心配をかけるわけにはいきませんし。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "涙を見せたりはしませんよ。\n《《余程のこと》》がなければ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサーにも、ですか？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "…………いまのわたしには、\nあなたがいましたね。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それなら……あなたにだけ、特別に。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "この黒い気持ちを、\n分けて差し上げます。"
+    },
+    {
+      "index": 56,
+      "type": "choice",
+      "text": "大切にします"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "いいですか、\n{producer}くん。",
+      "in_flashback": true
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "敗北直後のミーティングとは、\n担当アイドルの心をケアし、\nふたたび進むための儀式。",
+      "in_flashback": true
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "あさり先生",
+      "text": "辛い悔しさや、前向きな目標を\nアイドルと共有できたなら上出来です♪",
+      "in_flashback": true
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたのおかげで、いまは……\n雨が上がったような気分。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まるで心に虹がかかったよう。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ありがとうございます、\nプロデューサー。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "一緒に、この恨みを晴らしましょうね。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（あさり先生……本当に、\nこれで良かったんですか……？）"
+    },
+    {
+      "index": 67,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

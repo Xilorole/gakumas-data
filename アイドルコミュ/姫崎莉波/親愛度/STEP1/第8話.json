@@ -1,0 +1,550 @@
+{
+  "session": "bsauto_rinami_8",
+  "share_id": "rinami_8",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:40.393480+00:00",
+  "line_count": 90,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "みんなー！\n今日も来てくれてありがとう！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "次のライブもよろしくね！\nお姉さんとの約束だよっ♪"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "観客A",
+      "text": "おおおおおーっ！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "観客B",
+      "text": "莉波ちゃん、応援してるよー！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがとうっ！\nみんなの声援で頑張れますっ！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "観客A",
+      "text": "あの子、最近きてるよねー。\n甘えたいお姉さんっていうか……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "観客B",
+      "text": "うん、わかる。\n姫崎莉波ちゃん、覚えたわ。"
+    },
+    {
+      "index": 8,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れ様でした。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがとう。\nお陰様で、少しずつだけど、"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ステージを観にきてくれる人、\n増えてきた気がするよ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ。そうですね……\nですが――"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まだ、少しぎこちない……\n演じてしまっているように見えます……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん、そうだよね……"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……難しいなぁ。\n昔は自然にできてたのにね。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみに対しても、\n昔と同じようにはいかないよ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あの頃のきみは、まだ小さな男の子で、\n本当の弟みたいに思っていたから……"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "焦らずにいきましょう。\n結果はきっと、ついて……きま……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（あ……れ……？）"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ど、どうしたの？\nなんだか、顔色が……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……いえ、大丈夫……で、す……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "大丈夫に見えないよ！\nちょっと、おでこ借りるね……"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……っ、大変！\nすごい熱……！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……たいした熱じゃ、ありません。\nこのくらい……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "だめだよ！\n早くきみの部屋に戻って、休まないと！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ほら、連れていってあげるから。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だめ……で、す……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルを……\n自分の部屋に……入れるわけ、には……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そんなこと言ってる場合じゃないよ。\n許可はとっておくから。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ほら、早く……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（うう……ん……意識が……）",
+      "in_flashback": true
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……このところ、ライブの準備で\n　あまり寝てなかったから……）",
+      "in_flashback": true
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（こんな……大事なときに……\n　プロデューサー失格……だな）",
+      "in_flashback": true
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……くん。\n{producer}くん。",
+      "in_flashback": true
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……もう、無理しすぎだよ。\n休むのも仕事のうちなんだから。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……すみません。\n迷惑をおかけしてしまって……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ううん。\n謝るのは、私のほうだよ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみは私のために、\nこんなに頑張ってくれてるのに、"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うまく結果が出せなくて……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんな……ことは……\nありま、せん……"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "必ず……あなたを……\nトップアイドルに……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……熱、まだ下がらないね。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "汗もびっしょり。\nほら、脱いで。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "え？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "汗、拭いてあげる。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そのままにしておくと、\nまた体が冷えちゃうよ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "い、いえ、大丈夫です……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "担当アイドルに、そんなことを……\nさせる、わけに……は……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "いいから。\nほら、両手をあげて。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……！？）"
+    },
+    {
+      "index": 53,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん、これでよしと。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すみません。\nありがとうございます。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ちょっと、待っててね。\nいま、お粥作ってあげる。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お薬も飲まないとね。"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふー。ふー。\nはい、どうぞ。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、自分で食べられますので。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "遠慮しなくていいの。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "病気の人は甘えるのが仕事だよ。\nはい、あーん。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……うまい。絶妙な塩加減……）"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "味が薄めなのは我慢してね。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……おいしいです。\nとても、優しい味です。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……よかった。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "それじゃあ、もう一口。\nふー。ふー。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……こ、これです。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "え？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この感じですよ……\n今のあなたをステージで出せれば、"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "誰にも負けない\nトップアイドル……に……"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "はいはい、わかったから。\n今はおとなしく寝てようね。"
+    },
+    {
+      "index": 73,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "うう、ん……"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "おはよう。{producer}くん。\n熱は、もう下がったみたいだね。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……お陰様で。\nご迷惑をおかけしました。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ぜんぜんご迷惑じゃないよ。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ごめんね。私のせいで、\n無理させちゃって……"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、そんな……"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……あのね。\n思い出せたような気がするの。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみを弟みたいに思ってた、\nお姉さんだった頃の気持ち。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみに対しての気持ちと、\nファンのみんなに対しての気持ち。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "まったく同じようにはできないと思う。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でも、少しだけわかった気がする。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "今の気持ち、忘れないようにするね。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……はい。\n今のあなたなら、きっと……"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "次のライブ、しっかり見ていて。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみの好きな私を――\n見せられると思うから。"
+    },
+    {
+      "index": 89,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "迷惑をかけてしまったが……何か\n掴めたなら、良かったのかもしれない。"
+    },
+    {
+      "index": 92,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

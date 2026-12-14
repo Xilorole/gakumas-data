@@ -1,0 +1,429 @@
+{
+  "session": "bsauto_tsubame_15",
+  "share_id": "tsubame_15",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:10.214275+00:00",
+  "line_count": 70,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……なぜか私の順位が上がっている。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "白草四音の意図通りに、私の動画は\n炎上していたはずだが……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "プロデューサー、どんな魔法を使った？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "炎上も上手く利用すれば、\n良い宣伝になると思いまして。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――これを見てください。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なんだこれは？　……ああ、\n私の広報用SNSアカウントか。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "『鬼教官アイドル爆誕』……！？\n何を勝手なことをやっているんだ！？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "属性を盛ってみました。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "盛ってみましたではない！\nむしろ炎上を煽っているだろうが！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが、順位は上がっている。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……確かに。\nなぜ、これで順位が上がっているのだ？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そもそも、あんな動画で順位が落ちる\nのは、まともなアイドルだけです。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なるほど、そういうことか。\n私はまともなアイドルではないからな。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……誰がおかしなアイドルだ！！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "良いノリツッコミです。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そこの評価はいらん！\nいったいどういうことだ！？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "素行が悪いのに、むしろ人気が増す\nロックスターっているでしょう？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あんな感じです。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どんな感じだ！？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "冗談はさておき、そもそも雨夜さんの\nイメージに反する動画ではないです。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "悪意を持って編集しても、アイドルに\n誇りを持っていることがよく分かる。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……そ、そうなのか？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……しかし、この動画を見ると、\n確かに言葉が厳しすぎたかもしれんな。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "秦谷は暖簾のように受け流すとはいえ、\n今後は気を付けた方が良さそうだ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですね。後輩を厳しく指導する\nことに問題はないですが、"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "言葉選びは大切ですから。\nたとえアイドルではなかったとしても。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……貴様の言う通りだ。\n反省する。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さて、『QUARTET』に向けて\n最終調整をしていきましょうか。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "うむ。\n今日もよろしく頼む。"
+    },
+    {
+      "index": 30,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "text": "――『QUARTET』当日。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "白草四音。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "おや、雨夜燕ですか。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "そういえば、上手な炎上商法でしたね。\n感服しました。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フン、貴様が私のプロデューサーに\n利用されただけだろう？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "なっ……！？\n何を根拠に、私だと……"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なぜ動揺している？\nまさか本当に貴様がやったのか？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……ど、動揺？　あなたの面白い\n推理に笑いがこみ上げてきただけです。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "小説家にでもなったらどうですか？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "くだらん茶番はいい。\n貴様のパフォーマンスはチェックした。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "何を取っても一級品の技術。\nおそらく相当な努力をしたのだろう。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……上から目線の評価ですね。\n何が言いたいのですか？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それだけの実力があって、\nなぜ卑怯な策を使う？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様はなぜアイドルをやっている？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……はぁ、仕方ないですね。\n教えてあげましょう。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "――月花姉様に屈辱を与えるため。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "すべては、そのための手段ですよ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "手始めに、月花姉様と一騎打ちをする\nあなたを、私が先に潰す。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたは当然のことながら、\n月花姉様の面目も丸つぶれでしょう。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "随分と回りくどいやり方だな。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "正々堂々、アイドルとして\n勝負を挑んだらどうだ？"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたの指示には従いません。\n私には、私のやり方がありますから。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……………………"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん。もうすぐ出番ですよ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "プロデューサーか。\n……その様子だと、聞いていたな？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "白草四音だが……どう見る？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ボーカル、ダンス、ビジュアル、\n何を取っても一級品ではありますが、"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それを同時に発揮できないようです。\n不器用なんでしょうね。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それは技術面だろう。\n私が聞きたいのは、心の話だ。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "やつはアイドルもファンも、\n目的のための道具だと思っている。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "誰の心にも届けようとしていない。\nそれがどうしても気になる。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なまじ技術があるからこそ、余計にな。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんは優しいですね。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "今は敵だが、この業界の後輩でもある。\nそれに、私はアイドルだからな。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "アイドルは、相手が誰であろうと、\n見捨てはしない。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……雨夜さんは自分のアイドル像を、\nちゃんと持っている。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "言葉で届かないのなら、\nやるべきことはひとつでしょう？"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様の言う通りだな。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "アイドルはアイドルらしく、\nパフォーマンスで勝負するとしよう。"
+    },
+    {
+      "index": 70,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

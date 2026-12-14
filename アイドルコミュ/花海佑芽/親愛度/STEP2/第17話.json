@@ -1,0 +1,371 @@
+{
+  "session": "bsauto_ume_17",
+  "share_id": "ume_17",
+  "title": null,
+  "idol": "ume",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:18.099382+00:00",
+  "line_count": 60,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさんっ！\nただいま戻りましたぁ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おかえりなさい、佑芽さん。\n……凄まじいライブでしたね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "へへ〜っ♪\nお姉ちゃんが観に来てくれましたから！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "いまのあたしの全力を見せないとって、\nがんばりましたッ！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "それより――どうしたんですか、\nこの控え室！？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃんのグッズが\nこんなにたくさん！？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』限定の花海咲季グッズです。\n勝利のお祝いに、プレゼントしますよ。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うわぁ〜〜〜〜ッ！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ありがとうございます\nプロデューサーさん！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "んっ？　同じ種類のグッズが\nたくさんあるのって、どうしてですか？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いくらかは、レッスンを手伝って\nくださった賀陽さんへの報酬です。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "え゛……"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それと、俺のぶんです。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさんも\nお姉ちゃん好きなんですか！？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なにをいまさら。\n当然でしょう。大ファンですよ。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あー！　堂々と言ったぁ！\n敵同士なのにぃ！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女を倒すために……調べれば調べる\nほど、好きになっていくんです。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんには、\n魔性の魅力がありますね。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "気持ちは！　すっごく！\nわかりますけども……！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしの胸で、もやもやもや〜って\n気持ちが、膨らんできましたよ！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "誤解しないでください。どんなに\n花海咲季のファンになったとしても。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺の担当アイドルは、\n花海佑芽ただひとりです。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……ならいーです！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……一応、聞きますけど。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃんより、\nあたしの方が好きなんですよね？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん。佑芽さんには、咲季さんに\n負けない魅力がたくさんありますよ。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "じゃあそれ、ぜひ説明してください！\n詳しく！　たっぷりと！"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "近い近い近い近い……その前に。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――咲季さん。\n盗み聞きはよくないですよ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――失礼ね！\n盗み聞きなんてしてないわ！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ええ〜っ！？　お姉ちゃん！？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ええ、お姉ちゃんよ！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あのね、あなたたち――\nなによいまの会話は！"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしのこと……好き……とか……\n大ファン……とか……"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしが登場しにくいじゃない〜〜！！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "見ましたか、プロデューサーさん！\nお姉ちゃんの可愛いところ！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "たったいま\nファンクラブに入会しました。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふふ〜ん、\nあたし会員ナンバー1桁ですよ！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "くっ……羨ましい……！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "も、もぉ〜っ！　本題に入るわよ！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ごほん――\n佑芽、素敵なライブだったわ！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ありがとう、お姉ちゃん！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そろそろ『N.I.A』の最終日……\n約束を果たすときが来たようね。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うん、ちゃんと覚えてるよ。\nあたしたち姉妹の……決着の日。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしがはじめて……\nお姉ちゃんに勝つ日！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そうはさせないわ。\n……そうはさせないけど。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……凄いアイドルになったわね。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃん……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー。\nあなたのおかげよ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽を、こんなに早く、こんなに強く\n育ててくれて……ありがとう。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……………………………あなたが。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしの敵で……本当によかった。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……こちらこそ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたが敵で、本当によかった。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽……わたしはあなたに、\n一度だって負けてあげない。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "たとえあなたが、\nどんなに強くなっていようともよ。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だってわたしは、\nあなたのお姉ちゃんだもの！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "よーく目に焼き付けておきなさい。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "花海咲季の生きざまをね！"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

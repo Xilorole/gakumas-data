@@ -3,16 +3,15 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:22:50.030528+00:00",
-  "line_count": 69,
-  "needs_review": 9,
+  "exported_at": "2026-12-14T05:53:54.683914+00:00",
+  "line_count": 71,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
       "type": "dialogue",
       "speaker": "広",
-      "text": "べたー。",
-      "needs_review": true
+      "text": "べたー。"
     },
     {
       "index": 2,
@@ -24,8 +23,7 @@
       "index": 3,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ふふ。べたー。",
-      "needs_review": true
+      "text": "ふふ。べたー。"
     },
     {
       "index": 4,
@@ -48,15 +46,13 @@
       "index": 7,
       "type": "dialogue",
       "speaker": "広",
-      "text": "――どうぞ。入っていいよ。",
-      "needs_review": true
+      "text": "――どうぞ。入っていいよ。"
     },
     {
       "index": 8,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "失礼いたしま――……はわぁ！？",
-      "needs_review": true
+      "text": "失礼いたしま――……はわぁ！？"
     },
     {
       "index": 9,
@@ -110,8 +106,7 @@
       "index": 17,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "ふぇえぇっ！？",
-      "needs_review": true
+      "text": "ふぇえぇっ！？"
     },
     {
       "index": 18,
@@ -136,6 +131,12 @@
       "type": "dialogue",
       "speaker": "広",
       "text": "プロデューサー。千奈の前だからって、\nまた篠澤さんって呼んだ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "ちゃんと……広って、呼んで。"
     },
     {
       "index": 23,
@@ -207,8 +208,7 @@
       "index": 34,
       "type": "dialogue",
       "speaker": "広",
-      "text": "いま、《《すごいこと》》をやってる。",
-      "needs_review": true
+      "text": "いま、《《すごいこと》》をやってる。"
     },
     {
       "index": 35,
@@ -250,8 +250,7 @@
       "index": 41,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "そのくらいじゃありませんと……\n『{一番星|プリマステラ}』にはなれませんもの！",
-      "needs_review": true
+      "text": "そのくらいじゃありませんと……\n『{一番星|プリマステラ}』にはなれませんもの！"
     },
     {
       "index": 42,
@@ -263,8 +262,7 @@
       "index": 43,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "はいっ、わたくし僭越ながら――",
-      "needs_review": true
+      "text": "はいっ、わたくし僭越ながら――"
     },
     {
       "index": 44,
@@ -277,6 +275,12 @@
       "type": "dialogue",
       "speaker": "千奈",
       "text": "いかがでしょう。篠澤さんもご一緒に。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "広",
+      "text": "先に言われちゃった。\nもちろん、そのつもり。"
     },
     {
       "index": 47,
@@ -360,8 +364,7 @@
       "index": 60,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "わたくしが『{一番星|プリマステラ}』に\nなれる確率は…………なんと……",
-      "needs_review": true
+      "text": "わたくしが『{一番星|プリマステラ}』に\nなれる確率は…………なんと……"
     },
     {
       "index": 61,

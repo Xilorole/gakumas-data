@@ -1,0 +1,662 @@
+{
+  "session": "bsauto_rinami_18",
+  "share_id": "rinami_18",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:33.982519+00:00",
+  "line_count": 109,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "みんなーーーっ！　ありがとーーー！"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}くん。\nただいま。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最高のライブでした。"
+    },
+    {
+      "index": 5,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "次はいよいよ――\n『FINALE』ですね。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『QUARTET』の結果が出ています。\n決勝で姫崎さんとあたるのは――"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……認めない。認めないぞ……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……！？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "この私が、お前のような、\n下級アイドルに負けるなどっ……"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まだ分からないんですか。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんのパフォーマンスは、\nあなたを上回っていた。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……っ、う、うるさいっ！\nうるさいうるさいっ！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あんなのはまぐれに過ぎないっ！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "次の『FINALE』で――\nそれを証明してやるっ！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたは負けたんです。\n『FINALE』に出場は――"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "フ、フフ、フ……お馬鹿さんですね。\nそんなことはぁ……"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "黒井理事長に頼めば、\nなんとでもなるんだ！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……っ！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あはははっ！　逃げるなよ、姫崎莉波。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "『FINALE』の舞台で、\nおまえを公開処刑してやるからなぁ！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "――愚妹が。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "実力で敗北してなお、\n恥の上塗りをする気か？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……なっ！？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "そこの雛鳥が、お前より優れた\nパフォーマンスをした。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――ただ、それだけのこと。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "これ以上喚くな。不愉快だ。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……げ、月花……姉様！？\nなぜ、ここに……？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ここにアイドルの雛鳥が\n集結していると聞いてな。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "戯れに足を伸ばしただけだ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "所詮は学生のままごとかと、\n落胆しかけていたが――"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……っ！？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "面白いな、お前。\n実に良い。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――っ、まさか……白草月花？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くん、\n知ってるの？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ。白草四音の姉にして――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "極月学園に君臨し続けた、\n伝説のトップアイドル。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "拠点はニューヨークのはずですが、\n帰国していたとは……"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……ぐっ……ね、姉様……\n私の邪魔を――"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――どけ、愚妹。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "私はもうお前には興味がない。\n才能を棒に振るゴミめ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "なっ！？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "先ほどのオーディション、\n最悪だったぞ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ファンのことをまったく考えていない、\n独り善がりなパフォーマンス。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ダンスや歌唱の巧拙以前の問題だ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ぐ……うう、う……"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "それにひきかえ、お前は良い。\n見どころを感じる。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "私は、アイドルの潜在的な才能を\n見抜く力があってな――"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（星南会長と、同じ能力……？）"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "なかなかの潜在能力を秘めている。\nまだ覚醒途中のようだが……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "どれほどのものか、興味がある。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "審査員A",
+      "text": "おお、白草様。\nここにおられましたか。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "審査員B",
+      "text": "すでに帰国していたとは、\n驚きました。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "審査員C",
+      "text": "先ほどのステージ、\nまさに圧巻でした。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "『N.I.A』の審査員のお歴々が、\nわざわざ挨拶に？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "審査員A",
+      "text": "それはもう。《《白草様》》は、\nアイドル界の至宝ですからね。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……っ！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "……ふん。まあ、ちょうどいいか。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "審査員A",
+      "text": "……？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――お前たち。\nそこの雛鳥と私の勝負の場を設けろ。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……え？"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "審査員A",
+      "text": "……は？"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ライブの観客も、\nいい具合に仕上がっている。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "帰国後のウォーミングアップには、\nちょうどお誂えむきだ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――待ってください。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ああ？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女のプロデューサーとして、\nそんな勝手なことは認められません。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "後日、初星学園を通して、\n正式な許可を――"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "おいおい、眠たいことを言うなよ。\n興が削がれるだろうが。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "私は今、推せるかもしれない\nアイドルを見て――"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ひさしぶりに滾っているんだよ。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "こんな気持ちになったのは、\n十王星南以来だ。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……『FINALE』に出場する\nアイドルはもう決まっている。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "……ああ、あのつまらん連中か。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "『FINALE』の出場予定者なら、\n《《すでに倒してきた》》。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……な、に？"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "その枠に私が入るだけだ、\n何の問題がある？"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "主催の961プロはもちろん、\n観客たちも認めたぞ。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "審査員のお歴々はどうだ？"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "審査員A",
+      "text": "それは……月花様のステージを、\n見られるのなら――"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "審査員B",
+      "text": "少々イレギュラーではありますが、\n我々はかまいません。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――だそうだが？"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……――"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――雛鳥、名を名乗れ。\n覚えてやろう。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……初星学園、3年。\n姫崎莉波です。"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――そうか。では、姫崎。\n私の勝負を受ける気はあるか？"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さん。こんな無茶な勝負、\n受ける必要は――"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……{producer}くん。\n私、やってみたい……かも。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……姫崎さん？"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……っ！？"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ふっ――"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ここで逃げたら、応援してくれた\nファンのみんなをがっかりさせちゃう。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "この人に勝たなきゃ、本当に\n優勝したことにならない。"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみと一緒に戦ってきた『N.I.A』で、\n最後まで勝ち抜きたいから。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "それに――\n私、この人と戦ってみたい。"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "伝説のトップアイドルと\n同じステージに立って、"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "今の私がどこまで通じるのか、\n試してみたいんだ。"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さん……"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ごめんね、わがままで。"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……いえ。そんなに――"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "担当アイドルに、そんなに愉しそうな\n顔をされてしまったら……"
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "止めるわけには、いきませんね。"
+    },
+    {
+      "index": 106,
+      "type": "choice",
+      "text": "がんばれ、\n莉波お姉さん！"
+    },
+    {
+      "index": 107,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――ありがとう、\n{producer}くん。"
+    },
+    {
+      "index": 108,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "絶対勝って、優勝するよっ！"
+    },
+    {
+      "index": 109,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

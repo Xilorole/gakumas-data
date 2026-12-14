@@ -1,0 +1,350 @@
+{
+  "session": "bsauto_sena_12",
+  "share_id": "sena_12",
+  "title": null,
+  "idol": "sena",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:50.985325+00:00",
+  "line_count": 58,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "なに……星南を『N.I.A』に\n出場させるじゃと？　フム……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "――よかろう。なんの遠慮もいらん。\n見せつけてやるがよい。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "初星学園の頂点、{『一番星』|プリマステラ}の力を！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本当にいいんですか？　提案しておいて\nなんですが、多くの問題が……"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "いつじゃったかな……『N.I.A』は、\n黒井の小僧と、わしの息子が、"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "わしを除け者にして、\nこそこそ企画したイベントなのじゃ。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "初星学園も完全な一枚岩ではないという\nことよ。ま、そこはどうでもよくてな。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "こんな面白そうなことを、わし抜きで？\nハァ〜……最近の若者は、ハァ〜ッ！"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "ずぅ〜〜〜〜〜〜〜っと、\n根に持っておったんじゃよね。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "発端は白草月花君の暴走で、黒井の\n小僧は、まだなにもしらんのじゃろ？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "ふっふっふ、ならばことの次第と共に、\n星南の参加表明をしてしまえ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "悪餓鬼めが、もはや逃れられんぞ！"
+    },
+    {
+      "index": 13,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "黒井",
+      "text": "やってくれるではないか、\nこの老いぼれがァ〜〜〜ッ！"
+    },
+    {
+      "index": 15,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "ハーッハッハッハッ！\n悔しそうな吠え面が目に浮かぶわい！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "安心するがよい。\n批判の矢面には、わしら4人が立つ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "4人……黒井氏と、学園長と、\n十王社長と……あとひとりは？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "おぬしじゃ！　わかっとるくせに〜。"
+    },
+    {
+      "index": 20,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――というわけで。\n出場許可をいただいてきました。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサー。\nあなたの献身に感謝を。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "代わりに、勝利を約束するわ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十分です。それと……\n学園長から言付けがあります。"
+    },
+    {
+      "index": 25,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "トップアイドル2名が参加する『N.I.A』\nは、大きな批判を受けるであろう。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "あくまでアレは、新人アイドルのための\n大会でなくてはならん。そこで――"
+    },
+    {
+      "index": 28,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ルール改定などの調整が成されると、\n学園長は予想しているようです。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『N.I.A』はファン投票によって\nランキングが変動し、大会最終日――"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "上位ランカーの公開オーディションに\nよって、優勝者が決まるというルール。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "大会の最終日を飾る『FINALE』の\n公開オーディションと、優勝ライブ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それが『N.I.A』最大の見どころ……\nだったわね。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おそらく『FINALE』の\n公開オーディションにおいて、"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドル同士の一騎打ちを、\n別枠で設ける……"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そういった形になるのでは、と。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私たちとは別に『N.I.A』の優勝者が\n生まれるわけ、ね。"
+    },
+    {
+      "index": 38,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "星南よ。トップアイドル同士の決戦に、\nおぬし自身が勝利するだけではなく。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "学園長",
+      "text": "初星学園の後輩を、導き、育て、\n『N.I.A』で優勝させるのじゃ！"
+    },
+    {
+      "index": 41,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "――承ったわ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサー。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私が、生徒会に有望なアイドルを\n集めているのはしっているわね？"
+    },
+    {
+      "index": 45,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ、自らの手でプロデュースする\nために集めた、と。"
+    },
+    {
+      "index": 47,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "彼女たちを鍛えて『N.I.A』に出すわ。\nあなたの力が必要よ。助けてくれる？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "喜んで。十王星南の本格的な\nプロデューサー転身は、まだ先ですが。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "『いまから学ぶことには意味がある』\n――でしょう？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先に言われてしまいましたね。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では、初星学園が『N.I.A』を席巻する\nために、もう1つ案を。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あら、自信がありそうね。\n聞かせて頂戴。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南さん。今日、これから、\nプロデューサーとして――"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藤田ことねさんを\nスカウトしましょう！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "フフ、それは――――"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "トップアイドルに\n勝つよりも難しい課題ね。"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

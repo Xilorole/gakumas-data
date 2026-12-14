@@ -1,0 +1,317 @@
+{
+  "session": "bsauto_ume_14",
+  "share_id": "ume_14",
+  "title": null,
+  "idol": "ume",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:17.351420+00:00",
+  "line_count": 51,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ウォォォォ〜〜〜〜〜〜〜〜〜！！\n燐羽ちゃんめぇ〜〜〜〜〜〜〜〜！！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さん、いつになく燃えていますね。\n賀陽さんとなにかあったんですか？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はいっ！　ヤツはとんでもないコトを\nしでかしてくれました！！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたし、あの人だいっキライです！！\nすっ〜〜〜〜ごく怒ってます！！！！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ですから――――"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "オーディションで燐羽ちゃんを\nぶっ飛ばしてリベンジします！"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "事情はわかりませんが……\n佑芽さんらしい怒り方ですね。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あの子に勝てなきゃ、\nお姉ちゃんにも勝てませんから。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "とゆーわけで、あらためて聞きます。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさん。\nあたし、なにをしたらいいですか！？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "見取り稽古をしましょう。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "おぉ〜〜！　この大ピンチを、\nなんとかする作戦があるんですね！！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "つい先日、賀陽さんのパフォーマンスを\n観察することで、ごく短期間のうちに、"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さんは大きく成長しましたね。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はい……思い出すだけで悔しいです。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あれを――賀陽さん以外のアイドルが\n相手でも、できそうですか？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "相手が、燐羽ちゃんと同じくらい、\nすっごいアイドルなら……たぶん。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "じゃあ10回くらいはやりたいですね。\n賀陽さんとの勝負までに。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トップアイドル級を相手にした\n見取り稽古を。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うぇぇっ！？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そ、そんな急に……ライブを観に行くに\nしても、チケットとか、必要なんじゃ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "抜かりありません。\n関係者席を用意していただきました。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ほぇぇぇっ！？"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん数日中にライブがない方の\nほうが多いので。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "特別にレッスンの見学許可なども\nいただいてきました。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えっと……あのあの、\nプロデューサーさん？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "見学だけでは足りませんか？\nそれなら軽い勝負の提案なども……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ホントですか！？\nぜひお願いしま――じゃなくて！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "色々ありすぎてなにを聞いたらいいか\nもうわかんないんですけれども！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……《《どうやった》》んですか？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "国内すべての大手プロダクションの\n社長に会ってきました。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "皆、目と耳の良い傑物ばかり……すでに\n佑芽さんのことをよくご存じでしたよ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えぇ〜……ど、どんな話を？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "将来的な移籍を匂わせつつ、\nおねだりをしてきました。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "嘘ついたってことですか！？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "人聞きが悪いですね。まるきりの嘘、\nというわけでもありませんよ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えっ……"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "俺は、花海佑芽を、この先も\nずっとプロデュースしていきたい。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "最高の環境で、我々の望むがままに、\nアイドル活動を続けていきたい。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさん……"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのためなら、\nどんな手段でも使います。……もしも。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{100|じゅうおう}プロ以上の環境があったなら、\n一緒に移籍しましょうね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "悪い顔してる〜〜〜〜！"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……あのですね、プロデューサーさん。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そーゆー悪だくみは、燐羽ちゃんを\nやっつけてからにしましょう。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "将来の話は、あたしがお姉ちゃんに\n勝ってからにしましょう。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "きっと、ぜんぶ、あたしの\nなにもかもは……それからなんです。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうでしたね。\nでは、さっそく出発しましょうか。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "無敵の咲季さんを打ち破る、\n新たな武器を得るために！"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お〜〜〜〜〜〜っ！！"
+    },
+    {
+      "index": 51,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

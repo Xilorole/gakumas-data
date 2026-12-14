@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T18:06:50.884081+00:00",
+  "exported_at": "2026-12-14T05:53:50.258423+00:00",
   "line_count": 82,
-  "needs_review": 11,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -135,15 +135,13 @@
       "index": 22,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "連日ずっとレッスン漬けで、\nついこの間ライブをしたばかり。",
-      "needs_review": true
+      "text": "連日ずっとレッスン漬けで、\nついこの間ライブをしたばかり。"
     },
     {
       "index": 23,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "疲労が溜まっていて当然です。",
-      "needs_review": true
+      "text": "疲労が溜まっていて当然です。"
     },
     {
       "index": 24,
@@ -185,15 +183,13 @@
       "index": 30,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしに、昔のことを\nちっとも聞かないのは、なんで？",
-      "needs_review": true
+      "text": "わたしに、昔のことを\nちっとも聞かないのは、なんで？"
     },
     {
       "index": 31,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "単に、事前調査済みだったから、\nというのもありますし……",
-      "needs_review": true
+      "text": "単に、事前調査済みだったから、\nというのもありますし……"
     },
     {
       "index": 32,
@@ -211,8 +207,7 @@
       "index": 34,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたしの経歴を見た先生？　は……\n逆のことを言ってたよ。",
-      "needs_review": true
+      "text": "わたしの経歴を見た先生？　は……\n逆のことを言ってたよ。"
     },
     {
       "index": 35,
@@ -320,15 +315,13 @@
       "index": 52,
       "type": "dialogue",
       "speaker": "広",
-      "text": "どんなに成功しても、安定も、\n安泰もない仕事だから。",
-      "needs_review": true
+      "text": "どんなに成功しても、安定も、\n安泰もない仕事だから。"
     },
     {
       "index": 53,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "その条件を満たす職業は、\n他にもあるはずです。",
-      "needs_review": true
+      "text": "その条件を満たす職業は、\n他にもあるはずです。"
     },
     {
       "index": 54,
@@ -476,29 +469,25 @@
       "index": 79,
       "type": "dialogue",
       "speaker": "広",
-      "text": "……そうなんだ。",
-      "needs_review": true
+      "text": "……そうなんだ。"
     },
     {
       "index": 80,
       "type": "dialogue",
       "speaker": "広",
-      "text": "それなら、ずっと、楽しいね。",
-      "needs_review": true
+      "text": "それなら、ずっと、楽しいね。"
     },
     {
       "index": 81,
       "type": "dialogue",
       "speaker": "広",
-      "text": "わたし、もう元気になった、から。",
-      "needs_review": true
+      "text": "わたし、もう元気になった、から。"
     },
     {
       "index": 82,
       "type": "dialogue",
       "speaker": "広",
-      "text": "デートの続き、しよ。",
-      "needs_review": true
+      "text": "デートの続き、しよ。"
     },
     {
       "index": 83,

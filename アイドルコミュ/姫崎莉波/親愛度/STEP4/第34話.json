@@ -1,0 +1,334 @@
+{
+  "session": "bsauto_rinami_34",
+  "share_id": "rinami_34",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:38.427608+00:00",
+  "line_count": 54,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そっか。遠いところに、\n行っちゃうんだ……"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ううん。きっと、また会えるよ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "だから、泣かないで。\n泣きそうになったら――"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――お姉さんの歌を思い出して。"
+    },
+    {
+      "index": 5,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……う……ん……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "（……目覚ましより早く、\n起きちゃった……）",
+      "inner_voice": true
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――"
+    },
+    {
+      "index": 9,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いよいよ、『H.I.F』本戦です。\n調子はどうですか？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。大丈夫。\n睡眠もちゃんととれたよ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それはよかった。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "衣装、どうかな？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "似合っています。とても。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "えへへ、よかった。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "今朝ね、夢を見たんだ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夢？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。子供の頃の夢。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみは、へたっぴな私の歌が大好きで。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私は、私の歌で、\nきみが喜んでくれるのが嬉しくて。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ずっとずっと、歌を歌って――"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――{producer}くん。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{『一番星』|プリマステラ}になるよ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "……こほん。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……！？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "お姉ちゃん、悪いんだけどさー。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "みんな見てるよ。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "し、汐莉ちゃん！？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ご家族とリモートで\nカメラを繋げています。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……〜っ、早く言って〜！"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "母",
+      "text": "……莉波。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お母さん……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "母",
+      "text": "お母さん、アイドルのことは、\nよくわからないけど……応援してるよ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "父",
+      "text": "莉波。子供の頃から、\nおまえは遠慮がちで――\nわがままを言わない子供だったな。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "父",
+      "text": "おまえの選んだ道だ。\n悔いの残らないようにな。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お父さん……ありがとう。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "父",
+      "text": "……あと、な。たまには、\n実家に帰ってくるように。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あはは……\n夏以来、帰ってなかったもんね。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "凱旋ライブの準備は進めています。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夏に伺ったとき、\n候補地の目星を付けていました。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……さすがだなあ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "地元の商工会の皆さんも、\n協力してくださるとのことなので、"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "盛大な凱旋ライブにしましょう。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。ありがとう。\n地元の凱旋ライブ、夢だったんだ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くん、ちょっと、\nお願いがあるんだけど、いいかな？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんなりと。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "凱旋ライブの会場は、\n《《あの場所》》がいいんだ。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私が、最初のファンに向けて、\nライブをした場所。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……わかりました。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "アナウンス",
+      "text": "――本戦出場者の方は、\nステージにお集まりください。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "行きましょう、姫崎さん。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――うん。"
+    },
+    {
+      "index": 54,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

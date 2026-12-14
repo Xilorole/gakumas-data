@@ -1,0 +1,483 @@
+{
+  "session": "bsauto_ume_2",
+  "share_id": "ume_2",
+  "title": null,
+  "idol": "ume",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:18.827553+00:00",
+  "line_count": 79,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさん、あたしたち\nどこに向かっているんですか？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "活動拠点となる教室……いうなれば、\n我々の事務所にあたる場所です。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……事務所？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ピンときませんか。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あはは……すみません。\nアイドルのこと、よくしらなくて。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "………なるほど。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "構いませんよ。知らないのなら、\n学べばいいだけですから。"
+    },
+    {
+      "index": 8,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お〜、ここがあたしたちの\n『事務所』？　ですかっ？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい、ミーティングなどでたびたび\n来てもらうことになりますので、"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "場所を覚えてくださいね。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "は〜いっ！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いい返事です。では、\nさっそくプロデュースを――"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "待ちなさい！！"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……あなたは――――"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃん！？"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふっふっふっふ………………"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そう……佑芽のお姉ちゃんにして\n学園一の美少女にして学年首席。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "未来のトップアイドル・花海咲季とは、\nこのわたしよっ！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたが佑芽のプロデューサーね！\n話は聞かせてもらったわ！"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……佑芽さん。\nお姉さんがこう言っていますが……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えへへ〜っ、\nたくさん自慢しちゃいました！"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "すっごく嬉しかったのでっ！"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ぐぬぬぬぬ〜〜〜〜〜〜〜っ！\nす、すでに仲よさそうじゃない……！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたが佑芽をプロデュースする\nなんて、認めていないんだからね！"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……花海さん。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "咲季よ。紛らわしいから\n名前で呼びなさい。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では咲季さん。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さんのプロデュースに、\nあなたの許可が必要ですか？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "もちろん必要よ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしの大切な妹を任せられるか、\n厳しくチェックしなくちゃ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お、お姉ちゃんは過保護すぎるよ！\nあたしのプロデューサーさんなのに！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あら、佑芽。自分が選んだ\nプロデューサーを信じられないの？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "むむむ〜〜〜っ！\n信じられるに決まってるよ！"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "それならわたしが試したって、\nなんの問題もないわね。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うんっ！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……丸め込まれるの早いな）"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そういうわけで、\nあなたを試させてもらうわ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでふたりの信頼を得られるなら、\n安いものです。なんでもどうぞ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "いい返事よ。ふふん……\nなら、遠慮なくいくわ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしに佑芽の\nプロデュース{計画|プラン}を聞かせなさい。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あなたが本当に実力のある\nプロデューサーなら、できるはずよ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽とは出会ったばかり――だなんて。\nそんな言い訳をするようなら――"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日、佑芽さんに\n渡すつもりだった資料です。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんもどうぞ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "…………は？　え？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "わぁ〜、ありがとうございます、\nプロデューサーさん！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "元アスリートである佑芽さんが\nまずすべきことは、"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルという『スポーツ競技』への\n適応です。すなわち……"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ちょ、ちょちょちょ、\nちょお〜っと待ちなさい！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "なんであなた、ほぼ初対面の佑芽を\n訳知り顔で語れるのよ！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "出会ってから、すぐに調べました。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "な……じゃ、じゃあこの資料は\nどういうこと！？"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "これ、うちの両親が使ってる\nフォーマットじゃない！"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おふたりのご両親から\nいただいたんです。\n今後はこの書式を使って欲しいと。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "げほっげほっ！？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ぷ、プロデューサーさん！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お父さんとお母さんに\n会ったんですか！？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。ご両親の公式webサイトから\n面会予約をしたところ、"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "すぐに会っていただけるとのことで。\nさっそく行ってきました。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あのすぐ後に、\nわざわざ愛知まで行ったんですか！？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "感激です、プロデューサーさん！"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしのために、\nそこまでしてくださったなんてっ！"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ふふ〜ん、見た？　お姉ちゃん！"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "これがあたしの\nプロデューサーさんだよ！"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ぐぬぬ……なかなかやるじゃない……！"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "今日のところは引き下がってあげるわ！\n覚えてなさい〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "べ〜〜〜〜〜〜っ！"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あははは、すごーい！\nプロデューサーさん！"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしたち、見事お姉ちゃんを\n撃退しましたねっ！"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お姉さんと、とても仲がいいんですね。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はい！"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしが絶対に勝ちたい人。\n花海佑芽の宿敵で――――"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "最高のお姉ちゃんですよ！"
+    },
+    {
+      "index": 76,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんに納得してもらうためにも、\nもう少し計画を練るか。"
+    },
+    {
+      "index": 79,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

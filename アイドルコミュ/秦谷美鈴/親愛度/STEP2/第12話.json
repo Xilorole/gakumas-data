@@ -1,0 +1,399 @@
+{
+  "session": "bsauto_misuzu_12",
+  "share_id": "misuzu_12",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:23.108791+00:00",
+  "line_count": 65,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "text": "〜極月学園〜"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……美鈴。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "しばらくぶりですね、りんちゃん。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……ハァ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "どうして私、あなたと会う羽目に\nなっているのかしら。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "参考までに教えてくれる？\n……どんな魔法を使ったの？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "さあ……どうやったんでしょう。敵地で\n面会の手筈を整えてしまうなんて……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "きっとわたしのプロデューサーは、\n凄腕の魔法使いなんですよ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "そ。――それで？　なにか用？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "今回の移籍について、\n事情を聴きにきました。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……ハ。いつまで仲間面しているわけ？\n関係ないでしょ。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まりちゃんが……泣きそうな顔で\nおろおろしていましたよ？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……だから？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたはわたしを、\n無下に追い返したりはしない。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そうでしょう？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "勘違いしないでくれる。いま、こうして\nあなたと会ってあげているのは……"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "うっとうしいから仕方なく、よ。\n手毬なんかどうでもいい。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふっ……そのキャラ作り、\nいつまで続けるつもりなんですか？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "似合っていませんよ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "チッ――……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あなたのそういうところ、大っ嫌い。\n消えてくれない？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "奇遇ですね。わたしも《《燐羽》》の\nそういうところ、嫌いです。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そう急かさずとも、\n用が済めば帰りますよ。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ハァ……相変わらず、暖簾に腕押しね。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい、そうなんです。\n……さ、どうします？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……なら、こうしない？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "オーディションで\n私に勝ったら教えてあげる。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あなたが負けたら、\n二度と私に関わってこないで。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……なんて回りくどい。\nいま言えばいいのに……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そちらも相変わらずですね……\n……仕方のない子。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いいですよ、それで。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "ずいぶん余裕じゃない、美鈴。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "あなたに歌を教えてあげたのが誰か……\n忘れちゃった？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いいえ、覚えていますよ。\nただ……《《リーダー》》こそ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まだ……わたしよりも上にいると\n思っているんですか？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燐羽",
+      "text": "……試してみる？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ええ、ぜひ。\nはっきりさせておきましょう――"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "『SyngUp!』で、誰が一番上なのか。"
+    },
+    {
+      "index": 39,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "極月学園の生徒",
+      "text": "――と、学内の施設は、\nこんなところですわねっ！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "助かりました。ひとりで\n迷っていたところだったので。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "わざわざ案内を申し出てくださって……\n改めて、ありがとうございます。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "極月学園の生徒",
+      "text": "いいえ〜、どういたしましてっ！\n学園見学のお客様♪"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "極月学園の生徒",
+      "text": "極月学園の生徒として、恥ずかしくない\n振る舞いをしただけのことですわ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "極月学園の生徒",
+      "text": "あら、そういえば……\nまだ名乗っておりませんでしたわね。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "極月学園の生徒",
+      "text": "あたくしは――"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "藍井撫子さんですね。御高名は、\nかねがねうかがっております。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "ご、御高名っ！？\nあたくしが……？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。『N.I.A』に参加する、\n極月学園の精鋭だと。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "まあ……精鋭……えへへっ♪"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "初星学園のプロデューサーたちの間で、\n噂になっていましたよ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "可愛いあの子を、\nぜひプロデュースしたい、と。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "あら〜〜〜〜〜〜〜〜〜♡\n照れちゃいますわ〜〜〜〜〜〜〜♡"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "なにやら聞き捨てならないお言葉が\nあったよーな気もしますが……"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "浮かれて頭が回りませんわ〜♡"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "あっ、そうですわ！"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "このあとお茶会がありますの。\nもしよかったら――"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "――――ぴぇっ。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "？　藍井さん、急にどうしまし……"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ……担当アイドルを待っている間に\n浮気だなんて、悪い方。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "！？"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "さ……《《初星学園》》へ帰りましょうね、\n《《プロデューサー》》。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "言い訳は、道中……\nゆっくりと聞かせていただきます。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "ふぇぇ……は、初星学園……\nおっかない方ばかりですわぁ……"
+    },
+    {
+      "index": 65,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

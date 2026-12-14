@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:22:50.139154+00:00",
+  "exported_at": "2026-12-14T05:53:54.929545+00:00",
   "line_count": 61,
-  "needs_review": 2,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -94,8 +94,7 @@
       "index": 15,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "無謀な挑戦のはじまりですわ〜〜〜♪",
-      "needs_review": true
+      "text": "無謀な挑戦のはじまりですわ〜〜〜♪"
     },
     {
       "index": 16,
@@ -159,8 +158,7 @@
       "index": 26,
       "type": "dialogue",
       "speaker": "広",
-      "text": "{『一番星』|プリマステラ}篠澤広に、こうご期待。",
-      "needs_review": true
+      "text": "{『一番星』|プリマステラ}篠澤広に、こうご期待。"
     },
     {
       "index": 27,

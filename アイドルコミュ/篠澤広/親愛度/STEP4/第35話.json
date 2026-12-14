@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:06.897621+00:00",
+  "exported_at": "2026-12-14T05:53:56.635107+00:00",
   "line_count": 90,
-  "needs_review": 1,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -493,8 +493,7 @@
       "index": 85,
       "type": "dialogue",
       "speaker": "広",
-      "text": "ほんとは、ね。{『一番星』|プリマステラ}になって\nから、言うつもりだった。",
-      "needs_review": true
+      "text": "ほんとは、ね。{『一番星』|プリマステラ}になって\nから、言うつもりだった。"
     },
     {
       "index": 86,

@@ -1,0 +1,362 @@
+{
+  "session": "bsauto_sumika_5",
+  "share_id": "sumika_5",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:07.493716+00:00",
+  "line_count": 58,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あ、Pっち！　おはよ〜！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おはようございます。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ゴメンね、この前は。\nちょっと言い過ぎたなって反省してる。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ、自分が強引すぎただけですから。\nこちらこそすみません。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そのおかげでふっきれたから、\nあたしは気にしてないよ〜。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "てか、Pっちには感謝してるんだ。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしの本当の気持ちに、\n気づかせてくれたからね！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それだけ気持ちが強いんですよ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うん。\nずっと目を逸らしてただけだった。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――あたしね、この学園に入る前は、\nバレエやってたんだよね。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その道では有名だったと聞いています。\n天才と、そう呼ばれていたと。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なーんか恥ずかしいって。\nそんな大層な感じじゃないよ！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "てか、やっぱり知ってるんだね？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "担当アイドルのことですから。\n出来る限りは調べますよ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……だったら、あたしに、\n何があったのかも知ってるよね？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……右ひざに大きな怪我を負ったと、\nそう聞きました。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うん。\nそれが原因で、バレエやめたんだ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あ、でも勘違いしないでね。\n怪我はとっくに完治してるんだ。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……でも、怪我してからずっと、\n今もまだ、怖がってる。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "走ったり、跳んだりした時、\nまたあの痛みが来るんじゃないかって。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "トラウマになっている、と？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "多分そうだと思う。\nずっと、隠してたんだけどね。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "話すのはPっちが初めて。\nPっちには、バレてるのかもだけど。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんとなく予想はしていました。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "努力家の清夏さんが諦める理由なんて、\nそうはないと思いますから。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "べ、別に努力家なんかじゃないよ。\nあたしのこと、なんだと思ってるわけ？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "不真面目を演じているだけの、\n頑張り屋で、誠実な女の子ですかね。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ち、ちがーう！\nあたしはそーゆーのじゃないってば！"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そういうことにしておきますか。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "なーんか釈然としないな……\nPっちの分かってる感、ムカつく〜。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "どうしてバレエへの復帰ではなく、\nアイドルに？"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ん〜、もうバレエやめちゃってから\nしばらく経ってたし……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "前にも言ったけどさ、\nリーリヤと一緒に学園のライブ見て\nアイドルに憧れちゃったから。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……それは嘘じゃないけど、当時は\nバレエと向き合いたくなかったのかも。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "逃げ道を探してた、と。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "うん。あくまでその時の話で、\n今はもうバレエに未練はないけどね。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それより本気になりたいもの、\n見つけちゃったから。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "アイドルはさ、こんなあたしにも\n勇気と元気をくれるんだ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "それこそ、バレエをやめて、\n何も残ってなかったあたしにも。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "明日を生きる理由もなかったあたしの\n背中を押してくれた。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "だから、思ったの。\nあたしも、そうなりたいって。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "今度はあたしが、あたしみたいな子の\n力になれたらいいなって。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "立派な志ですね。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "へへ、ちょっと照れる〜。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そーゆーPっちはどうなの？\nなんでプロデューサーになったの？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "性分ですよ。\n頑張ってる人を手伝いたくなるんです。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そのきっかけがアイドルだった。\nそれだけの話です。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ふーん……\nなーんか、Pっちらしいね。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そうですか？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ウケる。\n自覚ないんだね。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自分のことは意外と見えませんから。\n清夏さんもそうだったでしょう。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "その反論の仕方、ウッザ〜。\nツンツンするぞコンニャロ〜。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "つつかないでください。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あれ？　もしかしてPっち、\nけっこーくすぐったいの弱い？"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そ、そんなことはありません。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "図星って顔じゃん♪\nあはは、これでも食らえーっ！！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一度、レポートをまとめなおそう。",
+      "in_flashback": true
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "せっかく前向きになってくれたんだ。\nトラウマの克服は急務だな。",
+      "in_flashback": true
+    }
+  ]
+}

@@ -1,0 +1,524 @@
+{
+  "session": "bsauto_ume_5",
+  "share_id": "ume_5",
+  "title": null,
+  "idol": "ume",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:24.019362+00:00",
+  "line_count": 86,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "にひー、佑芽！\n今回もわたしの勝ちよっ！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "むぅ〜〜〜〜〜〜〜！\n悔しい〜〜〜〜〜〜っ！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "前よりもずっと良くなってたわ。\n褒めてあげる。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だけど、そー簡単に\n勝たせてはあげないわよ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……から。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ん？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "お姉ちゃん！\nあたしっ、負けてないから！"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "い、いつもと違う反応ね。どう見ても\nわたしの完全勝利だったじゃない。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "それでもっ！　負けてない！　から！"
+    },
+    {
+      "index": 10,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――佑芽さん。今後『負けた』と\n言うのは禁止です。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えええ！？　あの、あたし、\nほぼ毎日負けてるんですけど！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "負けを認めないと潔くないですし、\n反省や改善もできませんし。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "普通はそうですね。敗北から\n得るものは大きいですから。ですが、"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さんは、もはや敗北の\nプロフェッショナルでしょう。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "こんなにひどい悪口を言われたの、\n生まれて初めてですっ！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "現状、佑芽さんが敗北から得られる\n経験は少ないので、"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "敗北に慣れきった意識を\n変えることを優先してください。"
+    },
+    {
+      "index": 19,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさぁん！\nあれでよかったんですか！？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ばっちりです。\n無様な負け惜しみでした。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うわぁ〜ん！　プロデューサーさんの\n指示だから挑戦したのにぃ！？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "何事も素直に受け入れる姿勢は、\n佑芽さんの大きな長所ですね。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あんまり嬉しくないですよ！"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "しかし……咲季さんは強敵ですね。\n想定よりも遥かに恐ろしい相手です。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "彼女だけが100倍の速度で成長して\nいるようにさえ見える。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そう！　超々々々〜強敵なんです！\nわかっていただけましたか！？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……いつもそうなんです。\nどんな競技でも、お姉ちゃんは。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "最初から上手くて、上達も早くて、\nみんなから褒められて……"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "なのに、誰よりも練習するんですよ。\n油断なんてしないんです。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さんを語るときの佑芽さんは、\nいつも嬉しそうですね。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はいっ！　大好きなのでっ！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……姉妹なのに、どうしてこんなに\n似てないんだろう。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そっくりな姉妹だと思いますが。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えっ……？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さんも、急成長しています。\nまるで……咲季さんのように。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "！！！　ぷ、プロデューサーさん……\nその褒め方はズルいです！！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "嬉しくて顔がにやけちゃう〜〜〜〜！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "で、でもあたし、さっきだって……\n負け！　ては！　いないですけども！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "以前はもっと大きな差がありましたよ。\n着実に姉妹の差は縮まっています。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "本当ですか！？\nプロデューサーさん！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたし、お姉ちゃんに――\nほんの少しでも追いつけていますか！？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "先日、ブレイクスルーの話を\nしたのを覚えていますか？"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はい！　お姉ちゃんに勝てたら、\nどーんと成長できるぞっていう！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "本末転倒な作戦のことですよね！"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さんは、いままさに\nブレイクスルーを果たしつつある。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『咲季さんに勝つ』以外の\nきっかけで、です。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "えええ……！？\nさすがに大げさすぎませんか！？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "確かに、作っていただいた\nプランのおかげで、"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ぐっと成長できたって思います！\nすごく感謝してます！　だけど……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "爆発的な成長かって言われると……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そこまでではないと？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……はい。実際、ぼっこぼこに負け\n――ては！　いないですけど！"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ブレイクスルーのきっかけは、\n俺のプロデュースだけではありません。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さんの成長を爆発的に\n促進しているのは、咲季さんです。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……お姉ちゃんが。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さんにとって咲季さんは、\n最強の宿敵で、頼りになる姉で……"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "優秀なトレーナーであり、\n最高のマネージャーでもある。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はいっ！　プロデューサーさんと\n同じくらい頼りにしてます！"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "以前、あなたには巨大な潜在能力が\n秘められていると言いましたね。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "イイ身体してるね、みたいなことを\n言っていただいた気がします！"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『アイドルとして』最高の数値を持つ\n肉体だと言いました。そこに……"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "計画に基づくレッスン、弛まぬ努力、\n咲季さんのサポートが加わった結果。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さんは急成長しつつある。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……なぁんだ。ふふふ……"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "……プロデューサーさん。あたし、\n戸惑っちゃったじゃないですか。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ブレイクスルーなんて、\nかっこいい言い方をするから……"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そんなの最初からわかってますよ。\nお姉ちゃんはいつだって……"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしにとってのお手本で、憧れで、\nやる気の源で、いつも導いてくれて。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "この《《感じ》》を花海佑芽のブレイクスルー\nなんだぞ！　っていうなら――"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "あたしは、いつでも《《そう》》です！"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "………………………………なるほど。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "佑芽さんは、いまのこの状態は、\n自分にとっていつものことであると。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "はい！　この軌道に乗った感じ……\nいつも覚えがあるやつなんです。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさんのおかげで、\nぐっと早まりましたけど！"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では……あくまで爆発的な\n成長などしていないと言うんですね？"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "まっ〜たく実感がないです！"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（咲季さんとばかり勝負するから……）"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "わかりました。少し早いですが、\n次の段階へと進みましょう。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "やったあ！\nお姉ちゃんと次の勝負ですね！"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "違います。オーディションです。\n次回、佑芽さんには――"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "咲季さん以外のアイドルと\n勝負してもらいます！"
+    },
+    {
+      "index": 83,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "順調に成長しているな。\n……次の一手は、どう響くだろうか。"
+    },
+    {
+      "index": 86,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "session": "bsauto_tsubame_18",
+  "share_id": "tsubame_18",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:10.955151+00:00",
+  "line_count": 55,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "――ついにこの日が来たな、燕。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……なんだ、月花。\n私は今、集中しているのだ。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ふっ、そう言うな。\n雛鳥たちの戦いは見ないのか？"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "他者のことを考えている余裕など、\n今の私にはない。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "どうやら私に勝つことの難しさを、\n正確に認識しているようだな。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "当然だろう。\n実績が違いすぎる。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "一騎打ちを見に来る観客は、\nほぼ確実に貴様が勝つと思っている。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "戦う前から言い訳か？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私の現在地の話だ。\n貴様という壁は、確かに高い。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だが、それだけだ。\n今日ここで、私は貴様を超える。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――そして、貴様に教えてやる。\n本当のアイドルというものを、な。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ほう？\nお前がそれを知っているのか？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "アイドルとは、そのパフォーマンスで\n人を救う者を指す。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "自分の妹すら救えない者を、\n私はトップアイドルと認めない。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "興味深い意見だが……\n愚妹に何の関係がある？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "私のパフォーマンスは、\nファンを楽しませるためにある。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ファンとは、私という存在に焦がれ、\n私なしでは生きられない者のことだ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "ファンでもなければ、アイドルとしても\n失格の愚妹に、興味はない。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "最も身近な存在をファンにできない、\n貴様というアイドルの底が知れるな。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "くくっ、言うじゃないか。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "もしお前が私に勝ったら、\nお前の言葉を検討してやってもいい。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "それは、お前が語るアイドル像が、\n私のそれよりも強いことを意味する。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いいだろう――白草月花。\nその不敵な面を足蹴にしてやる。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "月花",
+      "text": "来い――雨夜燕。\nこの私を、超えてみせろ。"
+    },
+    {
+      "index": 25,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん。\nそろそろ本番です。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』の締めくくりにして、\n『極月vs初星』を決定づける一戦です。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "調子はどうですか？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……………………"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さん？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ……すまん、プロデューサー。\n少し考え事をしていた。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……先ほど、白草月花さんと\n会話していましたね。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "聞いていたのか。\nならば、貴様はどう思う？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんにとってのアイドルは、\nヒーローのような存在なのでしょう。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが、アイドルとしての在り方は、\n人それぞれです。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……そうだな。\nそうなのかもしれないな。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "やつらを変えようとしている私は、\n間違っているのかもしれん。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それでも、やることは変わらんがな。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "間違ってなんかいませんよ。\nあなたの望みを叶える方法はある。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……ほう？\nでは、その方法を教えてくれ。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自分のアイドル像を押し付けたいなら、\nやることは決まっている。"
+    },
+    {
+      "index": 42,
+      "type": "choice",
+      "text": "魅せつけましょう"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "鮮烈に。強烈に。衝撃的に。圧倒的に。\n決して、忘れることのないように。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フッ……クックック……\nなんとも貴様らしい言葉だ。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今のあなたなら、それができる。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたのライブには、\n――人を変える力がある。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……不思議だな。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様の言葉を聞くと、迷いが消える。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "この会場にいる大半は、私が勝つなんて\n思ってもいないだろうが――"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――貴様は、どうだ？"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "信じています。\nあなたの勝利を。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "相変わらず、バカなやつだ。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "では、仕方ないから、証明してやろう。\nバカな貴様の担当アイドルが――"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――誰もが焦がれる、\n本物のアイドルであることを！"
+    },
+    {
+      "index": 55,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

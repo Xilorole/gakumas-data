@@ -1,0 +1,317 @@
+{
+  "session": "bsauto_sumika_24",
+  "share_id": "sumika_24",
+  "title": null,
+  "idol": "sumika",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:03.547009+00:00",
+  "line_count": 49,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "地道な筋トレを始めて約2か月。\n何か変化は感じますか？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……なんか、前より踊りやすいかも？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "傍から見ていても、ダンスに安定感が\n増しているように見えます。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "ほんとに？\nう〜ん、そこまで実感はないな〜。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（元々センスは一級品。必要なのは、\nそれを十全に発揮できる肉体だけ）"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（そう考えたのは確かだが……\nまさか、これほどの変化があるとは）"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "どしたの？　Pっち。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そろそろ清夏さんに、肉体改造の成果を\n実感してもらいます。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "そんなに良くなってるかなぁ？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。\nダンスにキレが出ています。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "というわけで、\nライブに出場しましょうか。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "いきなりすぎない！？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あっ、清夏ちゃん！　これ見て！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "何これ？　SNSのアカウント？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……って、もうあたしの出場が\n告知されてるんだけど！？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "サプライズです。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "サプライズが多すぎるってば！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それより、出場告知のメッセージを\nもう一度よく見てください。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "たくさんの清夏さんのファンが\n反応してくれているでしょう？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……あ、ほんとだ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "すごい勢いで、拡散されてる……\nこんなに、みんな、あたしのことを……"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』で増えたファンが、\n清夏さんのライブを待っています。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "《《期待に応えてあげましょう》》。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "………………"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "清夏ちゃん？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "あたしのバレエのこと、\n知ってる人もいるんだね。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "『神童バレリーナ、アイドルになる』\n……ほんとだ。記事になってる。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "バレエの映像もバズってる……\nこんなの、どこから拾ってきたんだろ？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』優勝で注目度が上がった\n影響ですね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……ううん、別にいいんだ。\n今はもう、隠すつもりないし。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "……でも、そっか。\nやっぱり、みんなも期待してるんだね。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "――あたしの、ダンスに。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "清夏さん？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "期待には、応えなきゃいけないよね。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "久しぶりのライブ、頑張るよ！"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "text": "ライブ当日。",
+      "in_flashback": true
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "清夏",
+      "text": "みんな、久しぶり！\n今日は盛り上がっていこうね〜！",
+      "in_flashback": true
+    },
+    {
+      "index": 39,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（……ダンスの質は、明らかに\n向上している。しかし――）",
+      "in_flashback": true
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（清夏さんの雰囲気が……硬い）",
+      "in_flashback": true
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "なんだか……昔の清夏ちゃんに、\n戻ったみたい。",
+      "in_flashback": true
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん？",
+      "in_flashback": true
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "バレエ中の清夏ちゃんは、真面目で、\nとっても集中してて……",
+      "in_flashback": true
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "誰も、周りに寄せ付けないような……\n張り詰めた空気を纏ってました。",
+      "in_flashback": true
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "なんだか、このライブの清夏ちゃんは、\nその時に戻ったみたい。",
+      "in_flashback": true
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なるほど。",
+      "in_flashback": true
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "でも……すごい、清夏ちゃん。",
+      "in_flashback": true
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ええ。\n圧倒的なダンスパフォーマンスです。",
+      "in_flashback": true
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "言葉など、出てこないぐらいに。",
+      "in_flashback": true
+    }
+  ]
+}

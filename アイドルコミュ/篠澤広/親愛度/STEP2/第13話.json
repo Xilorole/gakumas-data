@@ -3,16 +3,15 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:22:48.482960+00:00",
+  "exported_at": "2026-12-14T05:53:51.244386+00:00",
   "line_count": 70,
-  "needs_review": 2,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "篠澤さ〜〜〜〜んっ！\n聞いてくださいませぇ〜〜〜♡",
-      "needs_review": true
+      "text": "篠澤さ〜〜〜〜んっ！\n聞いてくださいませぇ〜〜〜♡"
     },
     {
       "index": 2,
@@ -270,8 +269,7 @@
       "index": 44,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "そのっ……わたくしを――……",
-      "needs_review": true
+      "text": "そのっ……わたくしを――……"
     },
     {
       "index": 45,

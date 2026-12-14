@@ -1,0 +1,325 @@
+{
+  "session": "bsauto_china_16",
+  "share_id": "china_16",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:46.853446+00:00",
+  "line_count": 53,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生〜っ！　見てくださいましたか！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "もちろん、余すところなく。\n見事、強敵をくだしましたね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えへへっ。先生のおかげで、\n藍井さんともお友達になれましたわ。"
+    },
+    {
+      "index": 4,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "ぷぷーっ、秘策だなんて！　どぉ〜ぞ、\nやってみればよろしいですわ。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　では――"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、藍井さんのお名前、聞いた\nことがある気がしていましたの。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生に教えていただいて、\nようやく思い出しましたわ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "な、なんのことですの？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしのお父様やお爺様と、\nあなたのお父様やお爺様は――"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "とーっても仲良しなのです。\nなぜなら藍井さんのおうちは、"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "倉本の子会社ですもの。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "………………………………………………\n………………………………………えっ？"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "くッ……くらもと会長の……孫娘？\nどっ、同姓同名……ではなく？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　正真正銘、わたくしこそが、\n倉本千奈ですわ！"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "撫子",
+      "text": "ぴぎゃああああああああああああ！！"
+    },
+    {
+      "index": 17,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "家族みんなが仲良しだとお伝えしたら、\nびっくりしていらっしゃいましたの。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "買い占められたグッズ、無事、\nファンの皆様のもとに届きそうですわ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（今回の件……放置しても最後は\n学園側で対処していたはずだが……）"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うふふっ……篠澤さんのファンたち、\n元気を取り戻すといいですわね。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（倉本さんがそこにいるだけで、\nあらゆる悪意が薄まって、消えていく）"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（それは決して……\n実家の権威だけが理由ではない）"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "どうしましたの、先生？\nとっても嬉しそうですわ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいえ、なんでもありません。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "突然、予定にないMCをはじめたときは\nどうなることかとハラハラしましたが。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "総じて、素晴らしい\nパフォーマンスでした。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ありがとうございます！\nあの……ハラハラしたとは？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、\nまたなにかやってしまいました？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あれです、あれ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はて……あっ。"
+    },
+    {
+      "index": 32,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "皆様のおかげでわたくし――"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "立派な二流アイドルだと\n胸を張れますわ〜〜〜♪"
+    },
+    {
+      "index": 35,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あれでしょうか？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "二流というのは、その……実力を誇る\n際には、あまり使わない言葉なので。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そうでしたの！？\nどうしましょう先生……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、やらかしてしまいましたわ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ファンの皆様に呆れられて\nしまったでしょうか……？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "観測した限りでは、『急になにを言い\n出すんだこの子は』『びっくりした』"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『でも確かに、いまの千奈ちゃんは\n一流アイドルじゃない？　よ……な？』"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "というのが、\nファンたちの総意のようです。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "皆さま、わたくしの実力を\nよくわかっておいでですわ〜！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『我々の力で千奈ちゃんを\n一流アイドルにしよう！』"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんな機運が高まっているようです。\nファンクラブの中で。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "心強いですけれど……！\nとてもありがたいですけれど……！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "複雑な気持ちですわ……わたくし、\nファンの皆様に頼り切りですわぁ……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ファンから応援される力こそが、\n倉本千奈、最大の武器ですよ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一流アイドルを目指して、\nがんばりましょう。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　先生！　ファンの皆様！\n見ていてくださいませ！"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、『N.I.A』を制覇して、\n一流アイドルになってみせますわ！"
+    },
+    {
+      "index": 53,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "session": "bsauto_kotone_1",
+  "share_id": "kotone_1",
+  "title": null,
+  "idol": "kotone",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:54.249815+00:00",
+  "line_count": 43,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "事前情報はこんなところか……\nよし、スカウトに行こう。"
+    },
+    {
+      "index": 2,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "お疲れ様でぇ〜っす♪\nお先に失礼しまっす！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ふぅ……今日のバイトも終わりっと。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "明日はぁ……\nよっし、レッスン行けそう！",
+      "inner_voice": true
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{藤田|ふじた}ことねさんですね。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あ、はい、そですけど……あなたは？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こういうものです。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "プロデューサー科？　って……"
+    },
+    {
+      "index": 10,
+      "type": "choice",
+      "text": "あなたをプロデュースさせてください"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ええーっ！？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そ、それって、\nスカウトってことですよね？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "じゃあ、あたしのこと……"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "資料を拝見しました。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "なら――どうしてあたしなんですか？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "他に、もっと成績のいい子だって、\nいるのに。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサー科の生徒の成績は、"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "担当アイドルの活躍いかんに\nよって決まってきます。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ですよね？　なら……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だから、あなたを選んだ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ちょ、ちょい待ちです！"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "いちおう確認しますけど\nこれナンパとかじゃないですよね！？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "違います。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "本気で言ってるってことですか！？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本気で言っています。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（ふわぁ〜〜〜〜〜〜〜〜〜〜〜〜！）",
+      "inner_voice": true
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（すっっげ〜〜〜〜〜\n嬉しいんですケドぉ！！）",
+      "inner_voice": true
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（ひっさしぶりに\n褒められた気がする！！）",
+      "inner_voice": true
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "ちょ、ちょーっとだけ！　考え中！"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（は〜〜、落ち着けあたし！\n舞い上がってる場合じゃねーし！）",
+      "inner_voice": true
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（ええっと、まずさ、\nこの人信用できんの？）",
+      "inner_voice": true
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（あたしの成績知ってるくせに、\n大口叩きすぎじゃね？）"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（だけど…………だけど……\nチャンスかもっ！！）",
+      "inner_voice": true
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（学園で成功してる人らって、\nたいてープロデューサー付いてるし）"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（もしもこの人が、\n口だけ野郎じゃないんなら）",
+      "inner_voice": true
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（……あたしにも\nワンチャンあるぞって言うなら……）",
+      "inner_voice": true
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（……信じてみても、いいのかも）",
+      "inner_voice": true
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "そのお話！\n受けさせていただきますっ！！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたし、\nぜったい叶えたい夢があるんです！"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "1年間、一緒に頑張りましょう！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（くふふふ……見てろよぉ〜、\nアイドル業界！　初星学園！）",
+      "inner_voice": true
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "（ぜーったい成り上がって、\n大金持ちになってやるからなぁ！）",
+      "inner_voice": true
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "無事、スカウトすることができたな。\nこれから一緒に頑張っていこう。",
+      "in_flashback": true
+    }
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "session": "bsauto_tsubame_8",
+  "share_id": "tsubame_8",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:15.388312+00:00",
+  "line_count": 90,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "こんにちは、プロデューサー。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これは、十王さん。\n何か御用でしょうか？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "聞いたわ。私の出るオーディションに、\nあえて燕を被せたって。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "耳が早いですね。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なぜ、そんな真似を？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんに直接聞いたらどうですか？"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたの差し金でしょう。\n燕が、私に《《挑むわけない》》のだから。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なぜ、そう思うんですか？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私には勝てないから。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そう思い込んでいるから、でしょう？"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今は違うと言うの？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "その言葉を信じたいけれど、"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "美鈴に負けた上に、この無謀な挑戦で、\n燕はさらに評価を落とすでしょう。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたのプロデュースは、\n今のところ目も当てられないわ。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "返す言葉もありません。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたには……失望したわ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南と何を話していた？"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ただの雑談ですよ。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様の悪口を言っているように\n聞こえたが？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "聞いていたんですね。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "最後だけだがな。\nククク、いい気味だ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ただの事実なので、仕方ありません。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "これに懲りたら、少しはまともな\nプロデュースを企てることだな。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "まともなプロデューサーだったら、\nあなたの役に立ちませんよ。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……それもそうか。"
+    },
+    {
+      "index": 27,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "はぁ、はぁ……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れ様です。\nだいぶ仕上がってきましたね。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私はちゃんと、カッコいいアイドルに\nなれているか？"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "これで星南に勝てると思うか？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勝てます。\n……と、言いたいところですが、"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "まだ足りんな。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南は、初星学園では別格です。\n雨夜さんと方向性も似ている。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "カッコいい……か。\n確かに、あいつもその系統だな。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だが、やるべきことは変わらん。\n真っ向勝負で、あいつの強みを喰う。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "見ている者に、雨夜燕の方が上だと、\n鮮烈に刻み付ける。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "見えてきたみたいですね。\n会長に勝つ自分のイメージが。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ。確かに星南は初星学園史上\n最高の{『一番星』|プリマステラ}だが――"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私も、すごいアイドルのようだ。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ようやく気付いたんですね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ずっと隣に星南がいたおかげだな。\nいつの間にか私も成長しているらしい。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "よかったら、聞かせてもらえませんか？\n雨夜さんたちの過去を。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "いいだろう。"
+    },
+    {
+      "index": 46,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あいつと私の家は昔から仲が良くてな、\n幼い頃から付き合いがあった。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "幼い頃の十王さんは、\nどんな人だったんですか？"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ただのぽんこつだった。\nそのうえ、すぐに泣きだす。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なんというか、意外ですね。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "今の星南を知っている者はみな\n信じられないと言うが……事実だ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私が世話を焼かなければ、\nあいつは何もできなかった。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どんな分野でも、\n私はあいつよりも上だった。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それなのに、あいつはいつも\n自信満々でな。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "当時、星南は十王家の教育で、\nアイドルを目指していた。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あいつに謎の自信を持たせているのは、\nアイドルの実力だと知った。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だったら、その自信を打ち砕いて、\nあざ笑ってやろうと思ったのだ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南にできることが、\n私にできないはずはないからな。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その結果が、今ですか。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フッ……くだらん動機だろう？"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あいつを打ち負かすためだけに始めた\nアイドルをずるずると続け、"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "気づけば、\nこんなところまで来てしまった。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それだけじゃないでしょう。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それだけで、雨夜さんほどの実力を\n得られるわけがない。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "信じられないのは分かるがな。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "現実として、ここにいるのは、\nただ諦めが悪いだけの女だ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんは、憧れているんですよ。\n十王星南というアイドルに。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なっ……！？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "わ、私が……あいつに！？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だから、あなたはアイドルを\n諦めなかったんですよ。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "馬鹿な！　憧れ、なんて――"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "否定できますか？"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "むぅ……………………"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "憧れは、アイドルへのモチベーション\nとなる素晴らしい感情ですが、"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたが十王さんに負け続けた理由は、\nそれだと思います。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どういうことだ？"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "会長に憧れ、過剰に神聖視して、\n超えられない壁だと思い込んでいた。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "本当は、雨夜さんの実力と\nかけ離れているわけではないのに。"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "プロデューサー……"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたのこれまでの道のりは\nちゃんとあなたの力になっています。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "だから、憧れる気持ちは\nいったん封印しましょうか。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なぜだ？"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南のライバルになるんでしょう？\n正しい目で相手を見てください。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……なるほどな。承知した。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "勝てますよ、雨夜さんなら。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フン、貴様に言われるまでもない。"
+    },
+    {
+      "index": 87,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "雨夜さんは殻を破り、羽ばたき始めた。\n本番が楽しみだ。"
+    },
+    {
+      "index": 90,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

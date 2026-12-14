@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:10.283411+00:00",
+  "exported_at": "2026-12-14T05:54:04.473419+00:00",
   "line_count": 76,
-  "needs_review": 3,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -185,8 +185,7 @@
       "index": 30,
       "type": "dialogue",
       "speaker": "撫子",
-      "text": "……ひうう。",
-      "needs_review": true
+      "text": "……ひぅぅ。"
     },
     {
       "index": 31,
@@ -215,8 +214,7 @@
       "index": 35,
       "type": "dialogue",
       "speaker": "美鈴",
-      "text": "賀陽燐羽が……どんな子か、ですか？\nそうですね、りんちゃんは――……",
-      "needs_review": true
+      "text": "賀陽燐羽が……どんな子か、ですか？\nそうですね、りんちゃんは――……"
     },
     {
       "index": 36,
@@ -431,8 +429,7 @@
       "index": 71,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "………………",
-      "needs_review": true
+      "text": "………………………………………………"
     },
     {
       "index": 72,

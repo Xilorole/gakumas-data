@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:06.674673+00:00",
-  "line_count": 56,
-  "needs_review": 9,
+  "exported_at": "2026-12-14T05:53:56.148206+00:00",
+  "line_count": 53,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -45,8 +45,7 @@
       "index": 7,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "わたくしの世界には――",
-      "needs_review": true
+      "text": "わたくしの世界には――"
     },
     {
       "index": 8,
@@ -94,8 +93,7 @@
       "index": 15,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "これから、わたくしは、\n不避なことを申し上げます。",
-      "needs_review": true
+      "text": "これから、わたくしは、\n不避なことを申し上げます。"
     },
     {
       "index": 16,
@@ -149,8 +147,7 @@
       "index": 24,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "――篠澤広さん。",
-      "needs_review": true
+      "text": "――篠澤広さん。"
     },
     {
       "index": 26,
@@ -193,8 +190,7 @@
       "index": 33,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "燃えておりますわ〜〜〜〜〜〜〜〜〜♪",
-      "needs_review": true
+      "text": "燃えておりますわ〜〜〜〜〜〜〜〜〜♪"
     },
     {
       "index": 35,
@@ -222,14 +218,6 @@
       "type": "dialogue",
       "speaker": "広",
       "text": "こんな顔じゃ、出ていけない。",
-      "in_flashback": true
-    },
-    {
-      "index": 39,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "プロデュー",
-      "needs_review": true,
       "in_flashback": true
     },
     {
@@ -273,14 +261,6 @@
       "in_flashback": true
     },
     {
-      "index": 46,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "ふっ……",
-      "needs_review": true,
-      "in_flashback": true
-    },
-    {
       "index": 47,
       "type": "scene_transition",
       "text": ""
@@ -300,14 +280,6 @@
       "in_flashback": true
     },
     {
-      "index": 50,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "大ぴん",
-      "needs_review": true,
-      "in_flashback": true
-    },
-    {
       "index": 51,
       "type": "scene_transition",
       "text": ""
@@ -317,7 +289,6 @@
       "type": "dialogue",
       "speaker": "広",
       "text": "大ぴんち。",
-      "needs_review": true,
       "in_flashback": true
     },
     {
@@ -332,7 +303,6 @@
       "type": "dialogue",
       "speaker": "プロデューサー",
       "text": "いわばこれは前哨戦。\n『H.I.F』を前にして――",
-      "needs_review": true,
       "in_flashback": true
     },
     {

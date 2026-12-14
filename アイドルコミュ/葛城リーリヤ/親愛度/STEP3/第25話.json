@@ -1,0 +1,747 @@
+{
+  "session": "bsauto_lilja_25",
+  "share_id": "lilja_25",
+  "title": null,
+  "idol": "lilja",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:08.086624+00:00",
+  "line_count": 124,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "今日は、何のレッスンですか？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……なぜ今日もいるんですか？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "えっ？　最低限の水準まで、\nわたしを鍛えてくれるんじゃ……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "そこまで他校の生徒の面倒を見ている\n暇があるわけないでしょう。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "私はあなたのコーチではありません。\nレッスンは自分でやりなさい。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そ、そんなぁ……。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "だいたい、昨日もそうですが、\nどうやってここに入っているんですか？"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "初星学園の生徒が簡単に入れるほど、\n極月学園は温いところではありません。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "なんか、センパイが黒井理事長に、\n話を通しているみたいで……"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あのプロデューサーの根回しか……！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "とにかく、お願いします……！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……なんて図々しい女なんだ。"
+    },
+    {
+      "index": 13,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "またリズムに遅れていますよ。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ、あわわ……どうすれば……"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたは基礎が疎かなんです。\nだから応用でいつも躓く。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "基本のステップからやってみなさい。\nほら、ワン、ツー、スリー、フォー！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "は、はい！"
+    },
+    {
+      "index": 19,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたは目の前のパフォーマンスに\n精一杯すぎるんですよ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "そこが一生懸命で応援したくなる――\nなどという意見もあるでしょう。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ですが、目の前に精一杯というのは、\n視野が狭いことを意味します。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "そして、基礎が疎かだから、\n目の前に精一杯になってしまうんです。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "うぅ……心当たりだらけです……。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "まったく……\nこれだから無能アイドルは……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "まずはその段階を抜けなければ、\n能力を自覚しても、使いこなせません。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "パフォーマンス中に、周りを見れる\n余裕を手に入れろってこと……ですか？"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "足りない頭でも、その程度のことは\n分かるようですね。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "リズムトレーニングをします。\n私が手本になるので真似してください。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "は、はい……！"
+    },
+    {
+      "index": 31,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "で、できてましたか！？"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "まるでゴミです。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "まるでゴミ！？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "足りない頭でも理解できるように、\nあなたが得意な格ゲーに例えましょう。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "初星の{『一番星』|プリマステラ}十王星南を、\n{伝説|レジェンド}のマンモスさんランクとします。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "それに対して、あなたは……"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ぞ、ぞうさんランクぐらいでしょうか？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ありさんランクです。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "初心者帯！？"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "そ、そんなぁ……\n結構できてた気がするのに……"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたが思う『できている』は、\n上のランクでは通用しません。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "『できている』と思っていることほど、\nその質を上げる必要があります。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "な、なるほど……！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……あれ？　でも、なんでわたしが\n格ゲー得意なこと、知ってるんですか？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……風の便りに聞いただけです。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ、その風さんって人、もしかして、\nわたしのファンでしょうか……！？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "そんなわけないだろ！！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "な、なんで怒るんですか！？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ええい……とにかく。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "その無能っぷりでは、一度に多くを\n教えても混乱するだけでしょう。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "課題は、必ずひとつずつです。\nゆっくりと、丁寧に。いいですね？"
+    },
+    {
+      "index": 53,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "（もしかして……この人……）"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "センスがないのに感覚でやろうと\nするから再現性がないんですよ、\nあなたは。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "凡人なのだから論理的に考えなさい。\nリズムを取れないなら裏拍の意識を――"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "（教えるの、すごく上手なんじゃ……）"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "text": "1か月後。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ライバルのもとで修業イベントを\nこなしたわたし……パワーアップです！"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おめでとうございます、葛城さん。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……なぜ当然のようにいるんですか？\nここは極月学園ですよ？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "そもそも、あなたごときがライバル？\n調子に乗らないでください。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "アイドルとして最低限のことが、\nできるようになっただけでしょう。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "センパイも、四音ちゃんも、\nありがとうございます……！"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "だから、褒めてないんだよ！"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "白草さんなら、葛城さんに的確な指導を\nしていただけると思っていました。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "私に仕事を押し付けないでください。\n……というか、何を根拠に？"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "白草さんは、基礎がしっかりしていて、\nバランスの良いアイドルです。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "その基礎を論理的に培っていった\nあなたは、人に教えるのも上手い。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "知ったような口を……"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "知っていますよ。\n白草四音は、良いアイドルでしたから。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "しかし最近は、人の足を引っ張ることに\nご執心のようですね。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ふん、他を蹴落とした方が楽でしょう？"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自分の可能性に、\n見切りをつけないでください。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたは、まだまだ伸びますよ。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "お、お前……私のプロデューサーに\nでもなったつもりか！？"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "こいつの指導をしろこいつの！"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうですね。\n出過ぎた真似でした。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さん、答えは見つかりましたか？"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "な、なんとなく……？"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "――自分で掴み始めているのなら、\n言ってみなさい。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "言葉で表現するなら……世界観？"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしが主人公の物語に、みんなを\n惹き込む力、みたいな……"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ごめんなさい。\n上手く言えないんですけど……。"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……表現は独特ですが。\nまあ、私の考えとも近いですね。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ほ、本当ですか！？"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたが持っているのは、\n一種のカリスマ性。"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "人を自分の世界に惹きこむ、{魔性|ビジュアル}――"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "わたしに、そんな力が……？"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "あなたに大した才能はない。\n誰もがそう思っていたことでしょう。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ですが、あなたにはそもそも、\n生まれ持った特別な才能があります。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "日本人離れした、美しく幻想的な容姿。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ええぇっ！？"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "四音ちゃんって……わたしのこと、\nそんなふうに思ってたんだ。"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……私個人の感性の話ではありません。"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "美醜は個人の感性では？"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "黙れ。"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "で、でも……わたし、学校だと、\n目立たないとか地味って言われるのに。"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "それは少し前までのあなたが、人前で\n縮こまり、俯いていたからでしょう？"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……！"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "白草さんの言う通りです。"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは、ビジュアルレッスンで、\n容姿や仕草を磨いていった結果ですよ。"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ステージに立つ時のあなたは、独特の\n幻想的な雰囲気を作る《《ことがあります》》。"
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ですが、あなたは常にその雰囲気を\n作れるわけではないようです。"
+    },
+    {
+      "index": 106,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "……！"
+    },
+    {
+      "index": 107,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 108,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "葛城さんの能力の発動条件は、\n『燃えるシチュエーション』です。"
+    },
+    {
+      "index": 109,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 110,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "（……そういうこと、だったんだ……）"
+    },
+    {
+      "index": 111,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "私に勝ったのは、あくまで《《偶然》》、\nその力を上手く使えたというだけ――"
+    },
+    {
+      "index": 112,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "依然として、実力差は隔絶しています。"
+    },
+    {
+      "index": 113,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "つまり、隔絶した実力差を覆す\n最強の能力ってことですか！？"
+    },
+    {
+      "index": 114,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "いちいち煽るなァ！"
+    },
+    {
+      "index": 115,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "ご、ごめんなさい……！？"
+    },
+    {
+      "index": 116,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "ハァ、ハァ……コホン！\nとにかく、その{魔性|ビジュアル}をどう使うか。"
+    },
+    {
+      "index": 117,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "後はあなたがたで決めなさい。\nこれ以上面倒を見るつもりはないです。"
+    },
+    {
+      "index": 118,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "あ、待って、四音ちゃん……！"
+    },
+    {
+      "index": 119,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……まだ何かありますか？"
+    },
+    {
+      "index": 120,
+      "type": "dialogue",
+      "speaker": "リーリヤ",
+      "text": "指導してくれて、\nありがとうございました。"
+    },
+    {
+      "index": 121,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "……ふん。勘違いしないでください。\n葛城リーリヤ。"
+    },
+    {
+      "index": 122,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "せいぜい足掻きなさい。\nどうせ、大した結果は出せません。"
+    },
+    {
+      "index": 123,
+      "type": "dialogue",
+      "speaker": "四音",
+      "text": "希望に満ち溢れたあなた方を、\n今度こそ、すりつぶしてあげますから。"
+    },
+    {
+      "index": 124,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

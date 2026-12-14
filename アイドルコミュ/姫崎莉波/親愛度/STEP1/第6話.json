@@ -1,0 +1,464 @@
+{
+  "session": "bsauto_rinami_6",
+  "share_id": "rinami_6",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:39.898120+00:00",
+  "line_count": 76,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――と、いうわけで。\nさっそく仕事を取ってきました。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……も、もう！？"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "もしかしてきみって……\nすごく優秀なプロデューサーさん？"
+    },
+    {
+      "index": 4,
+      "type": "choice",
+      "text": "これくらい\n当然です"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そ、そんなことないと思うよ？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "仕事を取ってくるのが、\nプロデューサーの役目なので。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "この仕事はきっと、\n成長のきっかけになると思います。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん、ありがとう。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみがそんなに頼りになると――"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "やっぱり、弟としては\n見られないかも……"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それは困ります。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ふふっ、冗談だよ。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でも、あんまり無理はしないでね。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "明日の午前中に、\n現場の下見に行きましょう。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "実際にステージを見ておいたほうが、\n本番でのイメージがわきますので。"
+    },
+    {
+      "index": 16,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "text": "――翌朝。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "んー、いいお天気だね。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ。当日も晴れるといいのですが――\nあそこが今回の野外ステージです。"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ここで歌うんだね……\n緊張するなぁ。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "大丈夫です。今度のお客さんは、\n普段のステージとは少し違うので。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……？"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "さて、下見はしましたし、\n昼食をとりましょうか。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あの、よかったら……\nそこの芝生で食べない？"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お弁当、作ってきちゃったんだ。\n……ええっと、きみのぶんも。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……！？\nそ、それは……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ご馳走になります。"
+    },
+    {
+      "index": 29,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……どう……かな……？"
+    },
+    {
+      "index": 31,
+      "type": "choice",
+      "text": "しぐれ煮が\n絶品です"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふふ、よかったぁ。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うちの流儀で、けっこう生姜を\n効かせてるんだ。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "普段から、お弁当なんですか？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん。お料理は好きだし、\nお金もかからないからね。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ひとり分もふたり分も、\nそんなに手間は変わらないから、"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "多く作っちゃったときは、\n寮の子たちにおすそわけしてるの。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……なるほど。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "冷凍食品も使ってるけど、\n栄養バランスは考えてあるよ。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とても感心な心がけです。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルにとって、滋養のある食事は、\nなによりも大切ですから。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみも、ちゃんとご飯は食べないと、\nだめだよ？"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あ、よかったら――"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみのお弁当、\n毎日作ってあげようか？"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "とても魅力的な提案ですが、\nそこまでして頂くわけにはいきません。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そっかぁ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お姉さんらしいこと、\nできると思ったんだけどなぁ。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ごちそうさまでした。\nうまかったです。とても。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "どういたしまして。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "気持ちいい風だね。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ……"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……あ、あのね。\nいま、ちょっと思いついたんだけど。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "私、きみのお姉さんだから……\n膝枕、してあげるね♪"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "え……？\nそ、それは、人の目もあるので……"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お姉さんになる訓練、でしょ？\nきみが言ったんだよ……？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみを膝枕することで、\nなにか大事なことが掴める……かも？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……！\nた、たしかに、そうかもしれません。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "でしょ？"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "それじゃあ、横になって。\nそう、芝生にごろんって。"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……なんだか、懐かしいね。\nあの頃に戻ったみたい。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "きみはいつも走り回って、\nすぐに疲れて寝ちゃったよね。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "それで私が膝枕してあげて、\n寝かしつけてあげて――"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたが歌ってくれた子守歌、\nいまでもよく覚えてますよ。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……子守歌？"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ああ、あれは子守歌じゃなくて……\n夕方にやってたアニメの主題歌なんだ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……そうだったんですか。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "思えば、きみが私のライブの、\n最初のお客さんだったんだね"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ふふふーん♪\nふふーふふふーん♪"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ああ、この歌です。\n子守歌がわりに聴いてた……"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "このまま、寝ちゃう？"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いえ……\nまだ、仕事が……ありますので……"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……うん、そうだね。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "お疲れ様、{producer}くん。\n少しだけでも、お休みしてね。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "一度、レポートをまとめなおそう。",
+      "in_flashback": true
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……いい感じに、お姉さん力が\nついてきているみたいだな。",
+      "in_flashback": true
+    }
+  ]
+}

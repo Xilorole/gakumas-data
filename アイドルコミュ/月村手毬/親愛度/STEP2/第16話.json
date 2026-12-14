@@ -3,9 +3,9 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T18:06:55.405098+00:00",
+  "exported_at": "2026-12-14T05:54:04.969310+00:00",
   "line_count": 75,
-  "needs_review": 4,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
@@ -41,8 +41,7 @@
       "index": 6,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "そ。",
-      "needs_review": true
+      "text": "そ。"
     },
     {
       "index": 7,
@@ -126,8 +125,7 @@
       "index": 20,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "…………！",
-      "needs_review": true
+      "text": "…………！"
     },
     {
       "index": 21,
@@ -217,8 +215,7 @@
       "index": 35,
       "type": "dialogue",
       "speaker": "燐羽",
-      "text": "ファンを……あの子たちを、\n誰かに話したかった。",
-      "needs_review": true
+      "text": "ファンを……あの子たちを、\n《《誰か》》に話したかった。"
     },
     {
       "index": 36,
@@ -242,8 +239,7 @@
       "index": 39,
       "type": "dialogue",
       "speaker": "手毬",
-      "text": "狙ってファンを話すなんて……\nできっこない。",
-      "needs_review": true
+      "text": "狙ってファンを話すなんて……\nできっこない。"
     },
     {
       "index": 40,

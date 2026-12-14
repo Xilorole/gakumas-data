@@ -3,29 +3,21 @@
   "title": null,
   "idol": null,
   "comm_type": null,
-  "exported_at": "2026-12-09T15:23:06.234926+00:00",
-  "line_count": 87,
-  "needs_review": 11,
+  "exported_at": "2026-12-14T05:53:55.172390+00:00",
+  "line_count": 86,
+  "needs_review": 0,
   "lines": [
     {
       "index": 1,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "あっ、広ちゃんだ！\nおっはよ〜〜〜っ！",
-      "needs_review": true
+      "text": "あっ、広ちゃんだ！\nおっはよ〜〜〜っ！"
     },
     {
       "index": 2,
       "type": "dialogue",
       "speaker": "千奈",
       "text": "おはようございます、篠澤さんっ！"
-    },
-    {
-      "index": 3,
-      "type": "dialogue",
-      "speaker": "広",
-      "text": "佑芽……",
-      "needs_review": true
     },
     {
       "index": 4,
@@ -66,8 +58,7 @@
       "index": 10,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "はいっ！\n星南お姉さまは、一夜にして――",
-      "needs_review": true
+      "text": "はいっ！\n星南お姉さまは、一夜にして――"
     },
     {
       "index": 11,
@@ -78,8 +69,7 @@
       "index": 12,
       "type": "dialogue",
       "speaker": "星南",
-      "text": "アイドルの頂点は――",
-      "needs_review": true
+      "text": "アイドルの頂点は――"
     },
     {
       "index": 13,
@@ -96,8 +86,7 @@
       "index": 15,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "アイドルの頂点へと\n上り詰めたのですわ〜〜〜♪",
-      "needs_review": true
+      "text": "アイドルの頂点へと\n上り詰めたのですわ〜〜〜♪"
     },
     {
       "index": 16,
@@ -127,8 +116,7 @@
       "index": 20,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "なにせ現{『一番星』|プリマステラ}がトップアイドルに\nなったのですもの。",
-      "needs_review": true
+      "text": "なにせ現{『一番星』|プリマステラ}がトップアイドルに\nなったのですもの。"
     },
     {
       "index": 21,
@@ -140,8 +128,7 @@
       "index": 22,
       "type": "dialogue",
       "speaker": "千奈",
-      "text": "トップアイドルですわ〜〜〜〜〜〜♪",
-      "needs_review": true
+      "text": "トップアイドルですわ〜〜〜〜〜〜♪"
     },
     {
       "index": 23,
@@ -294,8 +281,7 @@
       "index": 48,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "――勝つ可能性がわずかにある。",
-      "needs_review": true
+      "text": "――勝つ可能性がわずかにある。"
     },
     {
       "index": 49,
@@ -373,8 +359,7 @@
       "index": 61,
       "type": "dialogue",
       "speaker": "広",
-      "text": "『{一番星|プリマステラ}』になってはじめて……",
-      "needs_review": true
+      "text": "『{一番星|プリマステラ}』になってはじめて……"
     },
     {
       "index": 62,
@@ -446,8 +431,7 @@
       "index": 73,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "さあ！　まずはより難易度の増した\n『{選抜試験|セレクション}』を突破しなければ！",
-      "needs_review": true
+      "text": "さあ！　まずはより難易度の増した\n『{選抜試験|セレクション}』を突破しなければ！"
     },
     {
       "index": 74,
@@ -513,8 +497,7 @@
       "index": 84,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "わずかな勝機は、《《そこ》》にあります。",
-      "needs_review": true
+      "text": "わずかな勝機は、《《そこ》》にあります。"
     },
     {
       "index": 85,

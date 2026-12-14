@@ -1,0 +1,357 @@
+{
+  "session": "bsauto_rinami_21",
+  "share_id": "rinami_21",
+  "title": null,
+  "idol": "rinami",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:34.973685+00:00",
+  "line_count": 58,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "……ねえ、きみ。\nどうして泣いてるの……？"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "そっか。お友達がいなくて、\n……寂しいんだね。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "元気だして。お姉さんが、\nお歌を歌ってあげる。"
+    },
+    {
+      "index": 4,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "〜〜〜♪"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いい調子ですね、姫崎さん。\n歌声に確かな自信を感じます。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "そ、そうかな……えへへ。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "さっき、ボーカルトレーナーさんにも、\n褒められたんだ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『N.I.A』は、\nイレギュラーな形になりましたが――"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんはアイドルとして、\n飛躍的な成長を遂げたと思います。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "うん。成長、してると思う。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ほかのアイドルの子と競い合うの、\n最初は怖かったけど――"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "『N.I.A』に挑戦してよかった。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "決勝の大舞台で、\nあの白草月花を破ったことは、"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夏の『H.I.F』に挑戦する上で、\n自信になったはずです。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "あのときの白草さんは、\n全力を出せなかったみたいだし、"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ファンのみんなの応援があったから、\n実力以上の力が出せたんだ。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでも、『N.I.A』の優勝は、\n決してまぐれや奇跡ではない。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "姫崎さんのポテンシャルを\n出し切ることができれば、"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夏の『H.I.F』での勝算は、\n十分にあると考えています。"
+    },
+    {
+      "index": 21,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……って、{producer}くんは\n言ってくれたけど。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "正直、想像できないな……\n私が星南会長に勝つなんて。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……ううん。\n気持ちで負けてちゃ、だめ。"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "{producer}くんの、\nファンのみんなの、\n想いを背負ってるんだから。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……？　汐莉ちゃん？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "あ、お姉ちゃんっ。\nひさしぶりー。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "汐莉ちゃん、どうしたの？"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "どうしたの、じゃないよ。最近、\n電話してくれないから、心配してたの。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そうだったかな。\nごめんね、レッスンが多くて。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "お母さんの送った梅干し、\nちゃんと食べてる？　蜂蜜のやつ。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "疲れに効くし、喉にもいいんだから。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがたく頂いてます。\nお父さんは、元気してる？"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "元気だよ。毎日、お姉ちゃんの\nライブの配信観て、"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "うちわとかグッズも作って、\nご近所さんに配ってるんだから。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ライブ配信って、もしかして、\n『N.I.A』のときの！？"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "うん、それ。莉波お姉さんの、\n応援ボイスとか、お目覚めボイスとか、"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "お父さんも、目覚ましに使ってるよ。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ええっ！？"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "学校の友達にも広めてる。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "やめてー。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "みんな、お姉ちゃんの活躍、\nすっごく喜んでるよ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……そ、そう……\nそれは、嬉しいけど。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "でも、ちょっとだけ、\n寂しい……かも。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "お姉ちゃんが、＂みんなの＂\nお姉ちゃんになっちゃったなーって。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……――ふふっ。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "……どうしたの？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "汐莉ちゃん、プロデューサーくんと、\n同じこと言ってるなーって。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "……？　ま、お姉ちゃんが、\n元気そうでよかったよ。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "ありがとう。ごめんね、\n心配かけちゃって。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――そうだ。再来週ね、\n大事なステージがあるんだ。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "配信もあるから、\nお父さんと、お母さんにも、\n伝えておいて。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "莉波の妹",
+      "text": "うんっ、絶対みるみる！\nそれじゃーねー。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "……頑張らなくちゃ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "あれ？"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "？？？",
+      "text": "もしかして……リナぽよ？"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "莉波",
+      "text": "――カナぽよ？"
+    },
+    {
+      "index": 58,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

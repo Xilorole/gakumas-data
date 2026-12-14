@@ -1,0 +1,320 @@
+{
+  "session": "bsauto_china_9",
+  "share_id": "china_9",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:54.002571+00:00",
+  "line_count": 52,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生！！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いかがでしたかっ、わたくしの\nファーストライブはっ！"
+    },
+    {
+      "index": 3,
+      "type": "choice",
+      "text": "いくつかミスが\nありました"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "さ、さすが先生。目ざといですわ。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "目ざといもなにも、\n転びかけていたでしょう。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "うぅ……申し訳ございません〜〜。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが、すぐに立て直して\nみせたのはよかった。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "観客も、倉本さんが必死で頑張る姿を\n好意的に見ていたようです。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "総じて素晴らしいライブでした。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えへへ……照れちゃいますわっ！"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さん。……初めて会った日の\nことを、覚えていますか？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もちろんですわっ！"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生と出逢った運命の日ですもの！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "半年前、あなたのアイドルとしての\n実力は……ひどいものでした。"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "祝福ムードからの辛辣なお言葉ぁ！？"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの状態からよくぞ……\nここまで成長したものです。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "えへへっ、\n先生のご指導の賜物ですわっ！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサーなのに、\n奇妙な台詞ですが。"
+    },
+    {
+      "index": 19,
+      "type": "choice",
+      "text": "あなたは自慢の教え子です"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……先生は、いつもそうやって……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしを、本心から\n褒めてくださいますわね。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "お世辞も、忖度も、なにもなく。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いつも率直に……\n褒め、叱り、導いてくださった。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "プロデューサーとして、当然の――"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "『仕事を果たしたまで』……きっと\nそうおっしゃるのでしょうけれど。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それがどれだけ、わたくしを救い、\n背を押してくださったことか……"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "{producer}様。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あなたのプロデュースに、感謝を。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いつもありがとうございます、先生っ♪"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "『契約は終わり』だなんて、\nどうかおっしゃらないで。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ここに戻る前、\nお爺様に会ってきました。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "優しく怖いお爺様。少し前まで、\nご意思に逆らうことなんて……"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "考えもしませんでしたわ。\nですけれど……"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "きっちり認めさせてきましたわ！\nわたくしが――"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "これからも先生と一緒に、\nアイドルを続けることを！"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――――では。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！　プロデューサーは、\nこれからもずぅ〜〜〜〜〜〜〜っと！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしだけの先生ですわ！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今後も、大変な日々が続きそうですね。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もちろんですわっ！　だってわたくし、\nまだまだまだまだ未熟ですものっ！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ご存じのとおり、ステージに立てる\nギリギリの実力しかありませんものっ！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "自信満々に情けない台詞を言うのは、\n今後控えましょうね。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたはもう、\n立派なアイドルなのですから。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はいっ！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、もう自分を劣等生の\n最底辺アイドルだなんて呼びませんわ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしを応援してくださる\nファンの皆様に失礼ですもの。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そう、今日からのわたくしは、\nとっても立派なっ！"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "レベル1の駆け出しアイドルですわ！"
+    },
+    {
+      "index": 49,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "レポートをまとめなおそう。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "立派なアイドルに育ってくれた。\nここからが本当のスタートだ。"
+    },
+    {
+      "index": 52,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

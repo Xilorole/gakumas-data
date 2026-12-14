@@ -1,0 +1,516 @@
+{
+  "session": "bsauto_china_37",
+  "share_id": "china_37",
+  "title": null,
+  "idol": "china",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:55:52.510391+00:00",
+  "line_count": 85,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふぅぅうぅぅ〜〜〜〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "どうしましょう先生ぇ〜〜〜…………"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくし、勢いでとんでもないことを\n口走ってしまいましたわ……"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "{『一番星』|プリマステラ}倉本千奈さん、\n今日はまだ終わっていませんよ？"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "はっ！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そっ、そうですわね……"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "{『一番星』|プリマステラ}なら……\n星南お姉さまなら……"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "どんなに大きな発言をしたとしても、\nあとで臆したりはしないはずですもの。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "控え室で泣いたりしませんものっ！"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしだって、堂々と\nしていなければいけませんわね。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生！　わたくしね！\nこう思いますの！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "これからは初星学園を代表する\nアイドルとして――"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "なるべくカッコいい倉本千奈を、\n皆さまに見ていただこうと。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ありのままの倉本千奈を\n見せる方針だったのでは？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もちろん今後とも、ありのままを\nお見せしていきますけれども。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "それはそれとして、なるべくカッコいい\nところを押し出していきたいですわ。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "矛盾するようですが……先生ならば、\nやってくださると信じております。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さん……申し訳ありません。\n手遅れです。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "…………はい？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまのやり取り、\n全国配信されています。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……わたくしが、\n情けなく泣いているところから？"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "見栄を張ってプロデューサーに無茶ぶり\nするところまで、ばっちり。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ぴぎゃぁあぁぁ〜〜〜〜〜〜〜〜ッ！？"
+    },
+    {
+      "index": 24,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "もうっ……先生ったら。\n事前に教えてくださいませぇ……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "迫真の絶叫でしたね。\n新しいお友達の真似ですか？"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "心からのリアクションですわっ。\nうぅ……なんということでしょう……"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "せっかく{『一番星』|プリマステラ}になった\nというのに……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしのイメージ、\nあんまり変わらなさそうですわ。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "それでいい……\nそれがいいと思いますよ。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "可愛く慌てる倉本千奈も……\n凛々しく頼れる{『一番星』|プリマステラ}も……"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "皆が愛する、あなたの姿です。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……先生が、そうおっしゃるなら。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "………………………………………………"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生？　どうかなさいましたの？"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "倉本さん。今日、あなたは……\nトップアイドルにして{『一番星』|プリマステラ}。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王星南を倒しました。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……はい。"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまこのときより……あなたを\nこう呼ぶ者が出てくるでしょう。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――トップアイドルと。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "そう、ですわ、ね。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あえて……違うとは申しません。\n侮辱になってしまいますもの。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしは……倉本千奈は……いまや。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ふふ……とても言えませんわね――\nまだ、まだ。自分の口からは。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "こんなわたくしは……だめでしょうか？\nアイドルへの、侮辱でしょうか？"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいえ。とても……\n倉本さんらしいと思います。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "真摯な発言は、アイドルの格を\n下げるものではありません。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "……なら、安心いたします。"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生、あなたが……わたくしに\nなにを伝えようとしているのか。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わかっているつもりですわ。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……でしょうね。\nあなたは、{敏|さと}いですから。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あなたの大切な夢。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "叶えるのはどうか、もうすこしだけ……\nお待ちくださいませ。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしが、大きな声で……\n勝ちどきを上げる日まで。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "急かすつもりはありません。\nゆっくりでいい。なにせ――"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "当初のプランなら、あなたはまだまだ\n基礎レッスンをしていたはずなんです。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "まあ、そうでしたの？"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ。いま、タイムスリップをして、\n2年後の世界に立っている――"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そんな気分ですよ。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "出逢ったばかりの頃は、\n想像もできませんでしたわ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生と、こんな会話をする日が\nくるなんて……"
+    },
+    {
+      "index": 62,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "つまり、わたくしの\nアイドルとしての実力は！"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "全校生徒の中で、\n最下位ということになりますわ！"
+    },
+    {
+      "index": 65,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はじめて会った日のことを、\n忘れたことはありません。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生は、驚いていらっしゃいました\nわね。わたくしの圧倒的な実力に……"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ええ、まあ……やりがいのある\n仕事をいただいたな、と。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "いまだからこそ、\nよーくわかりますわ――"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "当時のわたくし、アイドルとして、\n本当に……だめだめでしたわ。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい……本当にだめだめでしたね。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "なんの忖度もない肯定……"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが、大きな可能性があった。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "アイドルにもっとも必要な、\n人に好かれる才能を持っていた。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あの日の短いやり取りだけで……\nあなたのことが大好きになったんです。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "先生……"
+    },
+    {
+      "index": 77,
+      "type": "choice",
+      "text": "あなたと出逢えてよかった"
+    },
+    {
+      "index": 78,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしもですわ。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "あの日、軽い気持ちで抱いた夢が……\nいま、こんなにも大きくなって。"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "きっと未来のアイドルたちに\n夢を見せた。責任重大ですね。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "なら、しっかりやりませんと！\nそれがアイドルのお仕事ですものっ♪"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "ですからどうか、今後とも……\nよろしくお願いいたします、先生。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "千奈",
+      "text": "わたくしの、トッププロデューサー。"
+    },
+    {
+      "index": 85,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

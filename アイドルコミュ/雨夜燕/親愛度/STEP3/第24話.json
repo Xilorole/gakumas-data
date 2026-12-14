@@ -1,0 +1,687 @@
+{
+  "session": "bsauto_tsubame_24",
+  "share_id": "tsubame_24",
+  "title": null,
+  "idol": "tsubame",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:57:12.679595+00:00",
+  "line_count": 113,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "セッティングは終わりました。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ご苦労、プロデューサー。"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "十王さんひとりが観客です。\n周りの目を気にする必要はない。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "随分と無茶を頼んだな。\n感謝する、プロデューサー。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "これぐらいお安い御用ですよ。\n何より俺が見たいので。"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『H.I.F』本戦で、\n雨夜さんと十王さんが競い合う姿を。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……フッ、では見せてやろう。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だが、このライブは目を瞑っておけ。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "何せ、今から行うライブは、\nたったひとりに捧げるものだからな。"
+    },
+    {
+      "index": 10,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ここは……ライブステージ？"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "誰もいないけれど……\n何が始まると言うの？"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "もちろんライブですよ！\n観客は、会長だけですけど！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ど、どういうことなの？？？"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "あたしの想いも、ぜんぶ……\nあの人に託しました。"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "ことね",
+      "text": "どうか……見届けてあげてください！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "え、ええ……？"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ようやく来たか、十王星南！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "燕！？"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "これはいったい、どういうことなの！？"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "見れば分かるだろう。\n今から、私がライブをする。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "このライブは、十王星南。\n貴様だけに捧げられるものだ。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "どう、して……"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……こんなことをしたって、\n私の気持ちは変わらないわよ？"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フン、私のライブが終わった後に、\n同じ台詞を言えるのか、見ものだな。"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――始めるぞ。"
+    },
+    {
+      "index": 27,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "はぁ、はぁ……"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "どうだ、星南！？\n私の新曲『クライアイ』は！？"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……良い曲ね、本当に。"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ああ、そうだろうとも！"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "伝わってきたわ、あなたの想いが。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……あなた、私のことが、\n私というアイドルが大好きなのね。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私の夢は、星南とプロの世界で\n競い合い、その上を行くことだ。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "だが、貴様に戦う気がないのであれば、\nもはや私にはどうしようもない。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様にアイドルを続けてほしい\nというのは、ただの私のエゴだ。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……では、星南がいなくなったら、\n私はアイドルを辞めてしまうのか？"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私のアイドルに対する想いは、\n星南がいなければ成立しないのか？"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "――違う。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私には理想のアイドル像がある！\n『N.I.A』で見つけた答えがある！"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ヒーローみたいなアイドルになる！\nその想いに、貴様の有無は関係ない！"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私はアイドルで在り続けるぞ！"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "燕……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "貴様が本当にアイドルを辞めたいなら、\nそれを否定するつもりはない。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "でも……今の私は、本当の十王星南を\nちゃんと見ているつもりだ。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "なぁ、星南！\nまだアイドルでいたいのだろう！？"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "自分がトップアイドルになることを、\n諦めたくないのだろう！？"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私、は……"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "幼い頃から、\nずっと貴様を見てきたんだぞ？"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "それぐらいのことが\n分からないとでも思ったか！"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……………………"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……認めるわ。\nアイドルへの後悔があることを。"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "だけど……私の{能力値|ステータス}は、\nもう上限に到達している。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "だから、覚醒して私を越えていった\n今のあなたには、もう届かないの！"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "フン、バカバカしい！"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "なっ……！？\n人がどれだけ悩んでいると思って……"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "{能力値|ステータス}とやらで結果が分かるのなら、\n私は月花に負けている！"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そ、れは……"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "アイドルの魅力は、\nそれだけじゃない。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……そうね。\nあなたの言う通りだわ。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "今日のあなたのパフォーマンスには、\n数値では測れない魅力を感じた。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "可能性は、示せたか？"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ええ……とっても。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私は覚悟を決めた。\n貴様がいない世界で生きる覚悟を。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……それでも、"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私は、貴様のアイドルとしての\n可能性を信じているよ。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "ひとりの最も古いファンとして。"
+    },
+    {
+      "index": 68,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたのおかげで、希望が見えたわ。"
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "いえ……見えてしまった、\nと言うべきかしら？"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "せっかく、昔のあなたが願った通り――"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "《《アイドルから解放された》》ところだった\nというのに。"
+    },
+    {
+      "index": 72,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……星南。"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私、嬉しかったのよ。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "もちろんアイドルを目指していたのは、\n私自身の意志でもあるけれど、"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "アイドルじゃない私のことを、\n忘れないでいてくれたことが。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……その私も、結局は貴様という\nアイドルに憧れてしまった。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "憧れが高じて、神聖化した。\nそのせいで、目が曇った。"
+    },
+    {
+      "index": 78,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "でも今は、正しく私を見ることが\nできているのでしょう？"
+    },
+    {
+      "index": 79,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……ああ。"
+    },
+    {
+      "index": 80,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南。今の貴様は……"
+    },
+    {
+      "index": 81,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "私よりも――弱い。"
+    },
+    {
+      "index": 82,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……ええ。"
+    },
+    {
+      "index": 83,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……以前、言ったな。\n貴様の重荷を、私が背負ってやる、と。"
+    },
+    {
+      "index": 84,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "あれはな、一緒に……という意味だ。"
+    },
+    {
+      "index": 85,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "え？"
+    },
+    {
+      "index": 86,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "初星学園を背負う重圧を、\n私にも分け与えろと、そう言ったのだ。"
+    },
+    {
+      "index": 87,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "まさかとは思うが、戦力外通告を\nされたとでも思っていたのか？"
+    },
+    {
+      "index": 88,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "は、はぁ〜！？\n紛らわしいのよあなたの言葉！"
+    },
+    {
+      "index": 89,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "そんな間抜けな勘違いをしているとは、\n思ってもいなかったからな。"
+    },
+    {
+      "index": 90,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたがそう言ってくれるならって、\n私は思って……！"
+    },
+    {
+      "index": 91,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……いえ、これはただの逃げね。"
+    },
+    {
+      "index": 92,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私は、諦める理由に、\nあなたの言葉を使ったのよ。"
+    },
+    {
+      "index": 93,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "本当は、諦めたくなんかない。"
+    },
+    {
+      "index": 94,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "プロデューサーになりたいのは本当！\nでも、アイドルは辞めたくない！"
+    },
+    {
+      "index": 95,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私は、トップアイドルになりたい！"
+    },
+    {
+      "index": 96,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……燕に、"
+    },
+    {
+      "index": 97,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "《《置いていかれたくない》》。"
+    },
+    {
+      "index": 98,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "星南……"
+    },
+    {
+      "index": 99,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたが羽ばたいていく姿を、\n地上から見ているだけ、なんて……"
+    },
+    {
+      "index": 100,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そんなの嫌よ。\n私……あなたに負けたくない。"
+    },
+    {
+      "index": 101,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "せめてプロデューサーとしては\nあなたに勝ちたいと思ったけれど……"
+    },
+    {
+      "index": 102,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "……きっと、無理ね。\nあなたはなんでもできるもの。"
+    },
+    {
+      "index": 103,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "燕は、アイドル以外の分野では、\n私なんかより……ずっとすごい人。"
+    },
+    {
+      "index": 104,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "それなのに、\nアイドルでも負けちゃったら……"
+    },
+    {
+      "index": 105,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "私、あなたの隣にいられない。"
+    },
+    {
+      "index": 106,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "……バカモノ。"
+    },
+    {
+      "index": 107,
+      "type": "dialogue",
+      "speaker": "燕",
+      "text": "隣にいることに理由など要らん。\nただの……友であるならば。"
+    },
+    {
+      "index": 108,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "そうね……やっと気づいたわ。\n私、あなたのライバルでいたいのね。"
+    },
+    {
+      "index": 109,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "ありがとう、燕。"
+    },
+    {
+      "index": 110,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "あなたのおかげで、\n私は本当の自分と向き合えたわ。"
+    },
+    {
+      "index": 111,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "きっと険しい道になるだろうけど、\nもう目を背けたりしない！"
+    },
+    {
+      "index": 112,
+      "type": "dialogue",
+      "speaker": "星南",
+      "text": "十王星南、\nアイドル引退を撤回するわ！"
+    },
+    {
+      "index": 113,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

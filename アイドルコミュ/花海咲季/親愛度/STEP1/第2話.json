@@ -1,0 +1,344 @@
+{
+  "session": "bsauto_saki_2",
+  "share_id": "saki_2",
+  "title": null,
+  "idol": "saki",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:43.848518+00:00",
+  "line_count": 56,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わたしの勝ちよ、佑芽！"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "うぅ〜〜〜、今日も負けたぁ！\n悔しい〜〜〜〜〜〜〜〜ッ！"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふっふっふっふ！\nふーっふっふっふ！！"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "これが入学試験首席の力よ！！"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "お姉ちゃんの偉大さを\n噛みしめるがいいわ！"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "お疲れ様でした、花海咲季さん。\nそれと、花海佑芽さん。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あらプロデューサー、見ていたの。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――わたしのことは咲季でいいわ。\n紛らわしいでしょ？"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "では咲季さん。姉妹揃って、\nいったいなにをしていたんです？"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "今日からレッスン室を\n借りられるというから――"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "さっそく勝負してたんですよ、\nプロデューサーさん！"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "佑芽に思い知らせていたの、\nアイドルとしての力の差ってやつをね。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "ぐぬぬぅ〜、お姉ちゃんめぇ。\n勝ち誇りやがってぇ〜〜〜！"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（彼女は花海佑芽。\n咲季さんの妹で――）"
+    },
+    {
+      "index": 15,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（――最大のライバル）"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "確かにいまのあたしじゃ、\nお姉ちゃんには敵わないけどっ！"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "そのうち\nぜぇったい勝ってやるんだからぁ！"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "プロデューサーさんもですからねっ！\n首を洗って待っててください！"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "佑芽",
+      "text": "覚えてろぉ〜〜〜〜〜〜〜〜！"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "元気な方ですね。"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "最高の妹よ。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "で、どう？\n現状、《《こんな感じ》》なんだけど。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "《《総合的に見て》》、咲季さん以上の\n1年生は、ほとんどいないでしょう。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そ、そう？\nわたしって、そんなにすごい？"
+    },
+    {
+      "index": 25,
+      "type": "choice",
+      "text": "さすが首席"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "えへへぇ……♡\nま、まぁ、しってたけどぉ〜。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――ですが。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "H.I.Fで勝ち残り、\n{『一番星』|プリマステラ}を獲れるほどではない。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "……む。"
+    },
+    {
+      "index": 30,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いまの咲季さんは、\n有力な1年生ではあっても、"
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "学園一のアイドルではないからです。"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ぬぐぐぅ……わ、わかってるわ！！"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "このままじゃ、佑芽に勝つどころか……\n勝負の場にさえ立てはしないって。"
+    },
+    {
+      "index": 34,
+      "type": "choice",
+      "text": "たったいま勝利\nしたばかりでは？"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "わかってるくせに聞かないでよ。\n《《そのうち勝てなくなる》》と言っているの。"
+    },
+    {
+      "index": 36,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "だって佑芽は、\nこのわたしの妹なんだもの。"
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "超々々々〜可愛くてっ、\n誰よりもすっごいんだから！"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "あっという間に\n追いついてくるに決まってるわ！"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "信じているんですね。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "うんっ！　いつだって――"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――そうだったもの。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー、\nわたし、このままだと負けるわ。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "はい。"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "そこまでハッキリ肯定されると\n頭にくるわね……！"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "しかし、このままでいるつもりは\nないのでしょう。"
+    },
+    {
+      "index": 46,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "ふんっ、当然でしょ！"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "プロデューサー……あなた言ったわね。\nわたしが勝つ手助けをするって。"
+    },
+    {
+      "index": 48,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "その……き、期待してるから！"
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "明日から\n本格的なプロデュースを始めます。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "楽しみにしていてください。"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "咲季",
+      "text": "――うんッ！"
+    },
+    {
+      "index": 52,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "今日のプロデュース状況を\nメモしておこう。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "首席の実力はさすがだった。\nしかし……咲季さんのライバル。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "花海佑芽さん……\n油断ならない相手だ。"
+    },
+    {
+      "index": 56,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "session": "bsauto_misuzu_37",
+  "share_id": "misuzu_37",
+  "title": null,
+  "idol": "misuzu",
+  "comm_type": "affection",
+  "exported_at": "2026-12-14T05:56:29.781265+00:00",
+  "line_count": 76,
+  "needs_review": 0,
+  "lines": [
+    {
+      "index": 1,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー、見つけました。"
+    },
+    {
+      "index": 2,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さん……"
+    },
+    {
+      "index": 3,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いけませんよ、祝勝会の途中なのに。"
+    },
+    {
+      "index": 4,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "担当アイドルを置いて、\n先に戻ってしまうなんて。"
+    },
+    {
+      "index": 5,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "『SyngUp!』の皆さんと、\n積もる話があったのでは？"
+    },
+    {
+      "index": 6,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "続きは明日にしておきます。\nいつまでも……尽きないので。"
+    },
+    {
+      "index": 7,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "今夜はあなたと……\n過ごしたかったんです。"
+    },
+    {
+      "index": 8,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……よく居場所がわかりましたね。"
+    },
+    {
+      "index": 9,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わかりますよ。\nあなたの担当アイドルですから。"
+    },
+    {
+      "index": 10,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……綺麗な夜空。"
+    },
+    {
+      "index": 11,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "雲ひとつなくて。\n月が、大きく輝いて。"
+    },
+    {
+      "index": 12,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あんなアイドルになりたい。"
+    },
+    {
+      "index": 13,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そう思います。"
+    },
+    {
+      "index": 14,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なっていましたよ。"
+    },
+    {
+      "index": 15,
+      "type": "choice",
+      "text": "素晴らしいライブでした"
+    },
+    {
+      "index": 16,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "夢のような舞台で、\n俺の夢を叶えてくれた。"
+    },
+    {
+      "index": 17,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "……ありがとう、秦谷さん。"
+    },
+    {
+      "index": 18,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "……涙を流すほど\n喜んでいただけるなんて。"
+    },
+    {
+      "index": 19,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "どうしてくれるんですか……\nせっかく落ち着いたばかりなのに……"
+    },
+    {
+      "index": 20,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしまで……"
+    },
+    {
+      "index": 21,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "プロデューサー。"
+    },
+    {
+      "index": 22,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "なりました……{『一番星』|プリマステラ}に。"
+    },
+    {
+      "index": 23,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしたちの……夢の始まり。\n『SyngUp!』が目指し、\n届かなかった、憧れの舞台。"
+    },
+    {
+      "index": 24,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "目障りな標だと、忌々しく思っていた\nはずなのに……"
+    },
+    {
+      "index": 25,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "手にしてみれば、こんなにも重くて、\n心が震えて……"
+    },
+    {
+      "index": 26,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "捧げます、あなたに。"
+    },
+    {
+      "index": 27,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "これが……わたしの4年間です。"
+    },
+    {
+      "index": 28,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "こんなに重いもの、\nひとりでは持てません。\n一緒に持ってください。"
+    },
+    {
+      "index": 29,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ、では……"
+    },
+    {
+      "index": 30,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 31,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "（手をつないだまま、夜空を見上げる）"
+    },
+    {
+      "index": 32,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "歌う前から、生涯最高のライブが\nできる自信があったんです。"
+    },
+    {
+      "index": 33,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "今日は、特別な日。"
+    },
+    {
+      "index": 34,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "未来のわたしにだって、\n負けはしないと。"
+    },
+    {
+      "index": 35,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "星々を統べる夜空に。今日、ここで、\nなってみせると。"
+    },
+    {
+      "index": 36,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 37,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "なっていましたよ。\nだからこそ、この結果がある。"
+    },
+    {
+      "index": 38,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "ですが……"
+    },
+    {
+      "index": 39,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい……わたしも、そう思います。"
+    },
+    {
+      "index": 40,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしたちが見ているあの星空は、\n{宙|そら}の一部でしかない。"
+    },
+    {
+      "index": 41,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "星の海は果てしなく広く……\nまだ見ぬ星々が{数多|あまた}輝いていて。"
+    },
+    {
+      "index": 42,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "掌に、おさまるかどうか。"
+    },
+    {
+      "index": 43,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "秦谷さん……"
+    },
+    {
+      "index": 44,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふ、あなたに弱気なことを\n申し上げたのは……\nこれがはじめてでしょうか。"
+    },
+    {
+      "index": 45,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "いいえ。はじめてお会いしたとき、\nあなたはこう言っていました。"
+    },
+    {
+      "index": 47,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "わたしでは、あなたの期待に\n応えられないと思いますよ。",
+      "in_flashback": true
+    },
+    {
+      "index": 49,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "そうでしたね。……懐かしい。"
+    },
+    {
+      "index": 50,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "実のところ、あの言葉は……"
+    },
+    {
+      "index": 51,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "落ち込み切っていて、力が出なくて。\n……本当に、自信がなかったんです。"
+    },
+    {
+      "index": 52,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そう……だったんですか？"
+    },
+    {
+      "index": 53,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい……当時のわたしは、\nプロデューサーと出逢って。"
+    },
+    {
+      "index": 54,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "心の弱みに……\nつけこまれてしまったんですよ。"
+    },
+    {
+      "index": 55,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "また人聞きの悪いことを……と、\n言いたいところですが。"
+    },
+    {
+      "index": 56,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "おかげであなたと契約できたの\nですから、よしとしましょう。"
+    },
+    {
+      "index": 57,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ。"
+    },
+    {
+      "index": 58,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "あなたの心が弱っていて、\n本当によかった。"
+    },
+    {
+      "index": 59,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ。まあ。"
+    },
+    {
+      "index": 60,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "ふふふふ……おかしな方。"
+    },
+    {
+      "index": 61,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたはいつも、\nわたしを温めてくださいますね。"
+    },
+    {
+      "index": 62,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "いつも、わたしの努力を評価し、\n褒めてくださいますね。"
+    },
+    {
+      "index": 63,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まどろむわたしの手をにぎり、\nただ、一緒に歩いてくださった。"
+    },
+    {
+      "index": 64,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたとだから、この道は幸福でした。"
+    },
+    {
+      "index": 65,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "空をあおげば、\n果てしない道が続いていて。\n届くかどうかもわからない。"
+    },
+    {
+      "index": 66,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "それが、嬉しいんです。"
+    },
+    {
+      "index": 67,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "あなたが隣にいてくれるなら。\n今日を、生涯最高の日にはしません。"
+    },
+    {
+      "index": 68,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
+      "index": 69,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "未来のわたしのその先へ。\n遥か{宙|そら}の彼方まで。"
+    },
+    {
+      "index": 70,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "一緒に歩いていきましょうね。"
+    },
+    {
+      "index": 71,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "――喜んで。"
+    },
+    {
+      "index": 72,
+      "type": "choice",
+      "text": "トップアイドル・秦谷美鈴さん"
+    },
+    {
+      "index": 73,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "はい、なんでしょうか。\nトッププロデューサーの、あなた。"
+    },
+    {
+      "index": 74,
+      "type": "dialogue",
+      "speaker": "プロデューサー",
+      "text": "そろそろ……あくびが出そうです。"
+    },
+    {
+      "index": 75,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "まあ。……実は、わたしもなんです。"
+    },
+    {
+      "index": 76,
+      "type": "dialogue",
+      "speaker": "美鈴",
+      "text": "約束を……果たしましょうか。"
+    },
+    {
+      "index": 77,
+      "type": "dialogue",
+      "speaker": "ふたり",
+      "text": "ふわぁ〜……ぁ。"
+    },
+    {
+      "index": 78,
+      "type": "scene_transition",
+      "text": ""
+    }
+  ]
+}
