@@ -1,9 +1,11 @@
+import type { CSSProperties } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { ManifestEntry } from "../../types";
 import type { TranscriptState } from "../../hooks/useTranscript";
 import type { TreeNode } from "../../lib/tree";
 import { seriesNeighbors } from "../../lib/tree";
 import { groupSegments, type Segment } from "../../lib/lineGroups";
+import { idolPlateColor } from "../../lib/speaker";
 import { LineGroup } from "../LineGroup/LineGroup";
 import { FlashbackBlock } from "../FlashbackBlock/FlashbackBlock";
 import { SceneBreak } from "../SceneBreak/SceneBreak";
@@ -46,9 +48,12 @@ export function Transcript({ entry, state, root, onNavigate }: TranscriptProps) 
   const groups = entry.segments.slice(0, -1);
   const leaf = entry.segments.at(-1) ?? "";
   const { prev, next } = seriesNeighbors(root, entry);
+  // その話のアイドルの色（アイドルコミュ/<アイドル>/…）。場面転換の印(SceneBreak)が使う。
+  const idol = idolPlateColor(entry.segments[1]);
+  const sceneStyle = idol == null ? undefined : ({ "--scene-color": idol } as CSSProperties);
 
   return (
-    <article className={styles.transcript} tabIndex={-1}>
+    <article className={styles.transcript} tabIndex={-1} style={sceneStyle}>
       <header className={styles.head}>
         <nav className={styles.breadcrumb} aria-label="パンくず">
           {groups.map((seg, i) => (

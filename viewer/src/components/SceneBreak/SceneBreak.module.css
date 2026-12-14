@@ -6,20 +6,35 @@
   margin: 26px 0;
   background: var(--border);
 }
-.icon {
+
+/* ゲームの場面転換の画面を小さくした印: アイドルの色の地に白い点 3 つ。
+   外側の輪（地の色）で線を切り、線の上に印が載って見えるようにする。 */
+.mark {
   display: flex;
-  background: var(--surface);
-  color: var(--text-muted);
-  padding: 0 10px;
+  align-items: center;
+  gap: 4px;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: var(--scene-color, var(--text-muted));
+  /* 白に近い色（リーリヤ）でもライト表示で形が分かるよう、ごく薄い縁を付ける */
+  border: 1px solid rgb(0 0 0 / 0.1);
+  box-shadow: 0 0 0 8px var(--surface);
+}
+.mark i {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #fff;
+  /* 白に近い色（リーリヤ）の上でも点が見えるよう、ごく薄い縁を付ける */
+  box-shadow: 0 0 0 0.5px rgb(0 0 0 / 0.22);
 }
 
-/* 回想(FlashbackBlock)の内側で使う配色。アイコンの背景は FlashbackBlock 側の
-   セピア背景(--flashback-bg)に合わせる。既定の --surface のままだと、
-   セピアの箱の中でアイコン周りだけ白く浮いて見えてしまうため。 */
+/* 回想(FlashbackBlock)の内側: 線・印ともセピア調。輪は FlashbackBlock の背景に合わせる
+   （--surface のままだと、セピアの箱の中で印の周りだけ白く浮く）。 */
 .flashback {
   background: var(--flashback-border);
 }
-.flashback .icon {
-  background: var(--flashback-bg);
-  color: var(--flashback-text);
+.flashback .mark {
+  background: var(--flashback-text);
+  box-shadow: 0 0 0 8px var(--flashback-bg);
 }
