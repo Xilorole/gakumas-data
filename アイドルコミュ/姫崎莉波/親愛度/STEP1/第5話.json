@@ -4,8 +4,8 @@
   "title": null,
   "idol": "rinami",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:56:39.655588+00:00",
-  "line_count": 61,
+  "exported_at": "2026-12-14T06:15:01.206455+00:00",
+  "line_count": 63,
   "needs_review": 0,
   "lines": [
     {
@@ -361,18 +361,26 @@
       "text": "……うんっ、頑張るよ！"
     },
     {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 61,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "今日のプロデュース状況を\nメモしておこう。",
-      "in_flashback": true
+      "text": "今日のプロデュース状況を\nメモしておこう。"
     },
     {
       "index": 62,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "後輩の前のような自然なお姉さんが、\nステージ上でもできるといいが……",
-      "in_flashback": true
+      "text": "後輩の前のような自然なお姉さんが、\nステージ上でもできるといいが……"
+    },
+    {
+      "index": 63,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

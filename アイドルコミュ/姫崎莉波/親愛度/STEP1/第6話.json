@@ -4,8 +4,8 @@
   "title": null,
   "idol": "rinami",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:56:39.898120+00:00",
-  "line_count": 76,
+  "exported_at": "2026-12-14T06:15:01.459039+00:00",
+  "line_count": 78,
   "needs_review": 0,
   "lines": [
     {
@@ -447,18 +447,26 @@
       "text": "お疲れ様、{producer}くん。\n少しだけでも、お休みしてね。"
     },
     {
+      "index": 75,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 76,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "一度、レポートをまとめなおそう。",
-      "in_flashback": true
+      "text": "一度、レポートをまとめなおそう。"
     },
     {
       "index": 77,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "……いい感じに、お姉さん力が\nついてきているみたいだな。",
-      "in_flashback": true
+      "text": "……いい感じに、お姉さん力が\nついてきているみたいだな。"
+    },
+    {
+      "index": 78,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

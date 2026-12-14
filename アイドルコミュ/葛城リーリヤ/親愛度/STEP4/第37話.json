@@ -4,8 +4,8 @@
   "title": null,
   "idol": "lilja",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:56:11.294047+00:00",
-  "line_count": 70,
+  "exported_at": "2026-12-14T06:14:59.955155+00:00",
+  "line_count": 72,
   "needs_review": 0,
   "lines": [
     {
@@ -409,25 +409,32 @@
       "text": "今度は俺があなたに伝えます。"
     },
     {
+      "index": 68,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 69,
       "type": "dialogue",
       "speaker": "リーリヤ",
-      "text": "……分かりました。",
-      "in_flashback": true
+      "text": "……分かりました。"
     },
     {
       "index": 70,
       "type": "dialogue",
       "speaker": "リーリヤ",
-      "text": "いつか来るその日まで、\nこれから先も、ずっとずっと――",
-      "in_flashback": true
+      "text": "いつか来るその日まで、\nこれから先も、ずっとずっと――"
     },
     {
       "index": 71,
       "type": "dialogue",
       "speaker": "リーリヤ",
-      "text": "わたしのプロデュース、\nよろしくお願いします、センパイ！",
-      "in_flashback": true
+      "text": "わたしのプロデュース、\nよろしくお願いします、センパイ！"
+    },
+    {
+      "index": 72,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

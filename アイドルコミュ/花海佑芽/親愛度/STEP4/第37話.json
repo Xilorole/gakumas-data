@@ -4,8 +4,8 @@
   "title": null,
   "idol": "ume",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:57:23.533882+00:00",
-  "line_count": 83,
+  "exported_at": "2026-12-14T06:15:01.950724+00:00",
+  "line_count": 85,
   "needs_review": 0,
   "lines": [
     {
@@ -480,32 +480,38 @@
       "text": "はいっ……！"
     },
     {
+      "index": 80,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 81,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "なってみせます……\n常勝不敗の{『一番星』|プリマステラ}に！",
-      "in_flashback": true
+      "text": "なってみせます……\n常勝不敗の{『一番星』|プリマステラ}に！"
     },
     {
       "index": 82,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "なってみせます！　皆さんの前で、\n宣言した通りのアイドルに！",
-      "in_flashback": true
+      "text": "なってみせます！　皆さんの前で、\n宣言した通りのアイドルに！"
     },
     {
       "index": 83,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "あたしこそは、\n世界最強のアイドル、花海佑芽！",
-      "in_flashback": true
+      "text": "あたしこそは、\n世界最強のアイドル、花海佑芽！"
     },
     {
       "index": 84,
       "type": "dialogue",
       "speaker": "佑芽",
-      "text": "今後とも！　よろしくお願いしますッ！",
-      "in_flashback": true
+      "text": "今後とも！　よろしくお願いしますッ！"
+    },
+    {
+      "index": 85,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

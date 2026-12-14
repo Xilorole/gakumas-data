@@ -4,8 +4,8 @@
   "title": null,
   "idol": "rinami",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:56:37.201292+00:00",
-  "line_count": 66,
+  "exported_at": "2026-12-14T06:15:00.960119+00:00",
+  "line_count": 68,
   "needs_review": 0,
   "lines": [
     {
@@ -391,18 +391,26 @@
       "text": "お姉さんになれるように、頑張るよ。"
     },
     {
+      "index": 65,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 66,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "今日のプロデュース状況を\nメモしておこう。",
-      "in_flashback": true
+      "text": "今日のプロデュース状況を\nメモしておこう。"
     },
     {
       "index": 67,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "姫崎さんの自然な魅力を、\nどうやって引き出すべきか……",
-      "in_flashback": true
+      "text": "姫崎さんの自然な魅力を、\nどうやって引き出すべきか……"
+    },
+    {
+      "index": 68,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

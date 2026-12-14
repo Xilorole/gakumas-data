@@ -4,8 +4,8 @@
   "title": null,
   "idol": "kotone",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:55:54.249815+00:00",
-  "line_count": 43,
+  "exported_at": "2026-12-14T06:15:04.423666+00:00",
+  "line_count": 45,
   "needs_review": 0,
   "lines": [
     {
@@ -271,11 +271,20 @@
       "inner_voice": true
     },
     {
+      "index": 43,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 44,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "無事、スカウトすることができたな。\nこれから一緒に頑張っていこう。",
-      "in_flashback": true
+      "text": "無事、スカウトすることができたな。\nこれから一緒に頑張っていこう。"
+    },
+    {
+      "index": 45,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }

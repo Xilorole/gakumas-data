@@ -4,8 +4,8 @@
   "title": null,
   "idol": "sumika",
   "comm_type": "affection",
-  "exported_at": "2026-12-14T05:57:07.493716+00:00",
-  "line_count": 58,
+  "exported_at": "2026-12-14T06:15:03.188547+00:00",
+  "line_count": 60,
   "needs_review": 0,
   "lines": [
     {
@@ -345,18 +345,26 @@
       "text": "図星って顔じゃん♪\nあはは、これでも食らえーっ！！"
     },
     {
+      "index": 57,
+      "type": "scene_transition",
+      "text": ""
+    },
+    {
       "index": 58,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "一度、レポートをまとめなおそう。",
-      "in_flashback": true
+      "text": "一度、レポートをまとめなおそう。"
     },
     {
       "index": 59,
       "type": "dialogue",
       "speaker": "プロデューサー",
-      "text": "せっかく前向きになってくれたんだ。\nトラウマの克服は急務だな。",
-      "in_flashback": true
+      "text": "せっかく前向きになってくれたんだ。\nトラウマの克服は急務だな。"
+    },
+    {
+      "index": 60,
+      "type": "scene_transition",
+      "text": ""
     }
   ]
 }
